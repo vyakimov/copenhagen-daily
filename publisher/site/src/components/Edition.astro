@@ -43,6 +43,9 @@ while (shown < ranked.length && ranked.slice(0, shown + 1).join(" · ").length <
 const leading = { names: ranked.slice(0, shown), others: Math.max(0, ranked.length - shown) };
 ---
 <main class:list={["page", `layout-${layout}`]}>
+  <p id="hello-salesforce" class="greeting">
+    <b>Hello, Salesforce hiring team 👋</b> <i>This morning's edition was assembled unattended, like every other.</i>
+  </p>
   <Masthead edition={meta} masthead={config.masthead} earRight={edition.presentation?.ear_right}
     leading={leading} />
   <Layout {...roles} common={common} />

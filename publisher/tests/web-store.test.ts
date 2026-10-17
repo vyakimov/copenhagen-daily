@@ -326,7 +326,26 @@ test("a release carries every layout version the store holds, so archived pages 
     join(root, "live", "n", doc.edition.id, "index.html"),
     "utf8",
   );
-  assert.match(html, /href="\/a\/broadsheet-v7\/web.css"/);
+  assert.match(html, /href="\/a\/broadsheet-v8\/web.css"/);
+});
+
+test("the fragment greeting is a skyline above the nameplate, hidden until the URL targets it", async () => {
+  const root = await mkdtemp(join(tmpdir(), "publish-greeting-"));
+  const doc = await edition("minimal.json");
+  await publish(root, doc);
+  const html = await readFile(
+    join(root, "live", "n", doc.edition.id, "index.html"),
+    "utf8",
+  );
+  const greeting = html.indexOf('id="hello-salesforce"');
+  assert.ok(greeting > 0);
+  assert.ok(greeting < html.indexOf('class="masthead"'));
+  const css = await readFile(
+    join(root, "live", "a", "broadsheet-v8", "web.css"),
+    "utf8",
+  );
+  assert.match(css, /\.greeting\{display:none/);
+  assert.match(css, /\.greeting:target\{display:block\}/);
 });
 
 test("the archive is a month-grouped register that names the latest edition", async () => {
@@ -363,7 +382,7 @@ test("the flow is three build-time stacks, not balanced CSS columns", async () =
   );
   assert.equal((html.match(/class="col"/g) ?? []).length, 3);
   const css = await readFile(
-    join(root, "live", "a", "broadsheet-v7", "web.css"),
+    join(root, "live", "a", "broadsheet-v8", "web.css"),
     "utf8",
   );
   assert.doesNotMatch(css, /\.flow\{[^}]*column-count/);
