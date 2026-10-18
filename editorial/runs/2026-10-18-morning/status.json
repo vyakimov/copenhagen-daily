@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-10-18-morning",
+ "cutoff_at": "2026-10-18T03:30:00.000000Z",
+ "started_at": "2026-10-18T03:30:04.201889Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-10-18T03:30:04.560775Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-10-18T03:30:04.561194Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-10-18T03:30:04.778367Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-10-18T03:26:18.714534Z",
+   "age_minutes": 3.8
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-10-18T03:30:26.316660Z",
+   "articles": 2982,
+   "feeds": 132,
+   "failed_feeds": 6
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-10-18T03:30:26.517693Z",
+   "editions": [
+    "2026-10-17-morning",
+    "2026-10-16-morning",
+    "2026-10-15-morning",
+    "2026-10-14-morning",
+    "2026-10-13-morning",
+    "2026-10-12-morning",
+    "2026-10-11-morning",
+    "2026-10-10-morning",
+    "2026-10-09-morning",
+    "2026-10-08-morning",
+    "2026-10-07-morning",
+    "2026-10-06-morning"
+   ],
+   "threads": 18,
+   "next_edition_number": 13
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-10-18T03:38:29.937987Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 483.1,
+    "session_id": "c99c65bb-58eb-44ac-baa4-631acadade5d",
+    "num_turns": 57,
+    "duration_ms": 482278,
+    "total_cost_usd": 4.1440541999999985,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "The desk work for edition 2026-10-18-morning is finished. All the files are in the run directory: `clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json` and `NOTES.md`. No copy has been written yet; the runner writes, checks and publishes from here.\n\n**Selection (22 stories, under the 24 limit):**\n- **Lead:** Saturday's protests in France: 1,200 arrested and 150 police injured. Six of the nine scoring publishers and five foreign outlets carried it. The scorer ranked it only 44th, because world stories carry a 0.7 section weight. That is my biggest departure from the ranking, and the log explains it.\n- **Secondaries:**\n  - Det Danske Folk's march in Copenhagen: eight arrests, and police struck two press photographers with batons.\n  - Enhedslisten's 50,000-kroner electric-car cheque. The scorer ranked it first, but I made it a secondary because it is a proposal, not a decision.\n  - Russia's overnight strikes on more than 15 Ukrainian energy sites, with Zelensky's response to the US sanctions pause.\n  - DMI's high-water warning, later lowered.\n- **Briefs (17):** these include Rubio's 60-day term for the sanctions pause, which is a new number on a story that ran yesterday. Several world briefs were promoted from outside the budget, and each one has its reason in the selection.\n\n**Left out:**\n- **Already run on the 17th, nothing new:** the sanctions suspension itself, Zacharia's exit as Trump's press secretary, and Trump's \"real estate\" remark about the Greenland defence agreement. The Commission's Ukraine money also ran on the 17th; the Oregon school shooting ran in an earlier edition.\n- **Eligible, dropped for space:** the party bus, the Norwegian oil fund, the Danish investor count, the Hellerup train death, the Moldova drones, the Canadian base fire and the German care-home stabbing.\n\n**Worth your attention:**\n- **Washington Post:** all six of its feeds failed to poll (126 of 132 succeeded), and the coverage note says so.\n- **Scoring:** 18 of the scorer's top 24 were Denmark-section stories, most of them single-outlet features. A crown-prince interview outranked the six-outlet French protests. The log flags this.\n- **Validator:** it removed and split nothing, so there were no splits for me to dispute.",
+    "auth": "token"
+   },
+   "stories": 22
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-10-18T03:40:31.824675Z",
+   "stories": 22,
+   "sessions": 22,
+   "cost_usd": 3.9313,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-10-18T03:46:03.830499Z",
+   "rounds": 2,
+   "struck": 1,
+   "send_back": [
+    "squishy-toys-no-health-risk",
+    "birch-beats-verstappen-portugal"
+   ],
+   "fallen": [],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-10-18T03:46:04.077257Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-10-18T03:46:12.251956Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-10-18T03:46:12.425426Z",
+   "activated": true,
+   "web_stories": 22
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-10-18T03:46:12.435821Z",
+   "touched": 6,
+   "total": 23
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-10-18T03:46:15.197162Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-10-18T03:46:15.211066Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-10-18-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:a59666ef4f4d1ce17e4dbe424eeda92f30867cf6249a8ed7a74b58ff371ee6ea",
+   "path": "n/2026-10-18-morning/"
+  },
+  "receipt": {
+   "sequence": 13,
+   "manifest_sha256": "sha256:a59666ef4f4d1ce17e4dbe424eeda92f30867cf6249a8ed7a74b58ff371ee6ea",
+   "web_story_ids": [
+    "france-protests-1200-arrests",
+    "det-danske-folk-march-police-batons",
+    "enhedslisten-50000-ev-checks",
+    "russia-hits-15-ukraine-energy-sites",
+    "baltic-high-water-forecast-lowered",
+    "trump-sanctions-pause-60-days",
+    "imf-walkout-siluanov-speech",
+    "taybeh-settlers-attack-european-delegation",
+    "milan-cost-of-living-clashes",
+    "parkinsons-man-abduction-charge",
+    "great-belt-wrong-way-driver-77",
+    "roskilde-volunteers-pay-fee",
+    "electricity-share-energy-2025",
+    "wichita-car-football-pitch",
+    "pope-leo-leaves-hospital",
+    "romania-f16s-down-two-drones",
+    "amazon-deforestation-lowest-recorded",
+    "stockholm-sports-hall-shooting-death",
+    "squishy-toys-no-health-risk",
+    "crown-prince-christian-hav-interview",
+    "birch-beats-verstappen-portugal",
+    "sonderthon-gavno-stream-records"
+   ]
+  }
+ },
+ "updated_at": "2026-10-18T03:46:15.211252Z",
+ "elapsed_s": 971.0
+}
