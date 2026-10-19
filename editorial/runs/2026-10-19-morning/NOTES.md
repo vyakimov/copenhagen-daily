@@ -1,0 +1,11 @@
+# Editorial log: Monday 19 October 2026, morning edition
+
+**Lead: Søren Gade leaves the Folketing.** All eight Danish scoring publishers carried it on Sunday evening, more than any other story, and it is Danish politics with a reason given in his own words. The ranking put it second, behind Macron, only because the cost-of-living thread scored stronger than the dormant Venstre thread. I moved it to the top on breadth. The sources include Troels Lund Poulsen's reaction and three named analysts.
+
+**Secondaries.** Macron's address is the new development in the French riots, which led yesterday. It runs as his words and an arrest count near 2,400, not as a rerun of Saturday. Denmark turning down Russia's offer of a sea-incidents agreement (INCSEA) gets the Defence kicker. The Wainwright base fire ranked 41st only because world stories weigh 0.7, but seven scoring publishers carried it. The police baton story is `already_covered` from the 18th. It runs because Politiken has reported the police to the Police Complaints Authority and an officer has apologised, both new actions. The Justice Ministry's search for prison places in more than 25 countries completes the six.
+
+**Briefs.** The ranking's places 13 to 24 were nearly all single-outlet Danish features: pumpkins, an Ikea test, men's groups, a podcast round-up. I passed over them for clusters that four to seven scoring publishers carried: Fruergaard at Lundbeck, the Leipzig fence, To Lam's state visit, Trump's endorsement of Netanyahu, and Lithuania's Starlink arson charge. Putin's proposal for a meeting with Trump and Xi and the Kyiv metro strike are the night's news from the war. Two Danish sport results run because Danish outlets led on them.
+
+**Left out.** The book relay, the Funen drink-driver, DSB's 2027 forecast and the Tvind investigation were eligible but carry no decision or consequence. Trump's "won't drive Russia away" post, Lithuania's drone alert, the St Petersburg oil terminal, the Lula–Bolsonaro debate and five others are `outside_budget`. Saturday's French protests and the Enhedslisten EV checks are `already_covered`, with no new development.
+
+**What felt wrong.** The world section holds nine of twenty stories, under half, but only just. The validator split nothing.

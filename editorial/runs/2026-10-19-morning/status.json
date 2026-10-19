@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-10-19-morning",
+ "cutoff_at": "2026-10-19T03:30:00.000000Z",
+ "started_at": "2026-10-19T03:30:05.126726Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-10-19T03:30:05.429020Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-10-19T03:30:05.429396Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-10-19T03:30:05.715185Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-10-19T03:20:37.072293Z",
+   "age_minutes": 9.5
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-10-19T03:30:28.295294Z",
+   "articles": 2413,
+   "feeds": 132,
+   "failed_feeds": 6
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-10-19T03:30:28.465103Z",
+   "editions": [
+    "2026-10-18-morning",
+    "2026-10-17-morning",
+    "2026-10-16-morning",
+    "2026-10-15-morning",
+    "2026-10-14-morning",
+    "2026-10-13-morning",
+    "2026-10-12-morning",
+    "2026-10-11-morning",
+    "2026-10-10-morning",
+    "2026-10-09-morning",
+    "2026-10-08-morning",
+    "2026-10-07-morning",
+    "2026-10-06-morning"
+   ],
+   "threads": 20,
+   "next_edition_number": 14
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-10-19T03:34:50.956471Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 262.3,
+    "session_id": "f47eed87-930c-434a-8f9a-b1453c443607",
+    "num_turns": 39,
+    "duration_ms": 259209,
+    "total_cost_usd": 3.3370226,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "The desk work for the 2026-10-19-morning edition is finished. All the phase files are in the run directory and the runner takes over from here.\n\n- **Clusters:** I grouped the window into 44 events. The validator split, removed and dissolved nothing. A subagent attached the foreign outlets to 10 of the clusters.\n- **Selection:** 20 stories: one lead, five secondaries and 14 briefs.\n  - **Lead:** Søren Gade leaves the Folketing. All eight Danish scoring publishers carried it. The ranking put it second, behind Macron, only because the French protests' running story scored higher than the Venstre one.\n  - **Secondaries:**\n    - Macron's address after the riots, run as the new step after yesterday's lead.\n    - Denmark refusing Russia's offer of an agreement on incidents at sea and in the air.\n    - The fire at the Wainwright army base in Canada. It ranked 41st only because world stories are weighted down, but seven Danish outlets carried it.\n    - Politiken's complaint to the Police Complaints Authority over the baton blows on its photographer. The ranking marked this as already covered on the 18th; it runs because the complaint and an officer's apology are new.\n    - The search for prison places in more than 25 countries.\n  - **Briefs:** The ranking's places 13 to 24 were mostly features from a single outlet. I left those out and took news events reported by more publishers instead. Every departure from the ranking has its reason in `selection.json`.\n- **Coverage note:** 126 of 132 feeds at 17 publishers were polled. The Washington Post's six feeds failed, and the note says so.\n- **One thing to watch:** world stories make up nine of the 20. That is under the handbook's half-the-page cap, but only just, and the log flags it.\n\nThe log is in `NOTES.md`.",
+    "auth": "token"
+   },
+   "stories": 20
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-10-19T03:36:55.771822Z",
+   "stories": 20,
+   "sessions": 21,
+   "cost_usd": 3.9172,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-10-19T03:41:27.870619Z",
+   "rounds": 2,
+   "struck": 3,
+   "send_back": [
+    "leth-bevort-madison-world-gold"
+   ],
+   "fallen": [
+    "to-lam-state-visit-begins"
+   ],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-10-19T03:41:28.083006Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-10-19T03:41:35.554552Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-10-19T03:41:35.725188Z",
+   "activated": true,
+   "web_stories": 20
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-10-19T03:41:35.729541Z",
+   "touched": 8,
+   "total": 23
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-10-19T03:41:38.494433Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-10-19T03:41:38.512316Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-10-19-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:24c5164c7a189772cdaa081a5f44df5110e76b13f0f168c466dd5c93030508dc",
+   "path": "n/2026-10-19-morning/"
+  },
+  "receipt": {
+   "sequence": 14,
+   "manifest_sha256": "sha256:24c5164c7a189772cdaa081a5f44df5110e76b13f0f168c466dd5c93030508dc",
+   "web_story_ids": [
+    "soren-gade-leaves-folketing",
+    "macron-anger-and-shame-address",
+    "denmark-rejects-russia-incsea",
+    "wainwright-fire-four-soldiers-dead",
+    "politiken-reports-police-baton-blows",
+    "prison-places-sought-in-25-countries",
+    "zelenskyy-us-intelligence-resumed",
+    "putin-proposes-meeting-trump-xi",
+    "kyiv-metro-station-strike",
+    "fruergaard-nominated-lundbeck-chair",
+    "leipzig-airport-fence-breached",
+    "to-lam-state-visit-begins",
+    "trump-endorses-netanyahu",
+    "lithuania-blames-russia-starlink-arson",
+    "finance-bill-negotiations-open",
+    "newt-activist-appeal-hearing",
+    "cleaner-locked-in-court-cell",
+    "skagerrak-fishing-boat-rescue",
+    "antonsen-loses-denmark-open-final",
+    "leth-bevort-madison-world-gold"
+   ]
+  }
+ },
+ "updated_at": "2026-10-19T03:41:38.512520Z",
+ "elapsed_s": 693.4
+}
