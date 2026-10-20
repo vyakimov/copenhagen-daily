@@ -1,0 +1,2356 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-10-20-morning",
+    "number": 15,
+    "name": "Tuesday edition",
+    "date": "2026-10-20",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-10-20T03:30:00.000000Z",
+    "generated_at": "2026-10-20T03:40:54.452033Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: Gade's successor, the 'Den sorte svane' lawyer in court, curfews in France"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-10-17T03:30:00.000000Z",
+    "checked_until": "2026-10-20T03:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.759091Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.860321Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.608271Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.640500Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.577994Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.785454Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.708122Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.810281Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.734596Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.834144Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.094156Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.432126Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.042586Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.268616Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.335818Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.215806Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.157381Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.928190Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.005665Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.511327Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.532827Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.474303Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.557203Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.496261Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.519052Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.513749Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.561115Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.697966Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.591747Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.463031Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.620937Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.736448Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.764345Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.015662Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.794653Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.825799Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.863953Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.928143Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.959493Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.993468Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.613795Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.861582Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.578635Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.921889Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.711026Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.742546Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.975302Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.034657Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.125972Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.002777Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.187666Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.285649Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.253910Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.064001Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.220670Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.159102Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.797499Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.770738Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.651457Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.947840Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.829126Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.462427Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.462671Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.462790Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.462493Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.462614Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.462553Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.462294Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.462365Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.462735Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.267334Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.166203Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.066736Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:31.998742Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.432089Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.197576Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.316555Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.232178Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.348361Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:32.028206Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:36.109730Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:36.581216Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:36.360315Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:36.033521Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.544540Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:36.854835Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:36.448555Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:36.265625Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:35.927735Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.550616Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.533881Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.512802Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.880729Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.880608Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:31.684553Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:31.833673Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:31.243614Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:31.581168Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:31.185322Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:31.528846Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:30.906912Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:31.916968Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:31.431736Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:31.364260Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:31.023246Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.304988Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.334807Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.368293Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.064104Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.218150Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.033493Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.182920Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.121487Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.444489Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.247006Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.096343Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:33.273915Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.395383Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:34.886022Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-20T03:29:36.943170Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-20T03:29:36.942889Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-20T03:29:36.943403Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-20T03:29:36.943037Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-20T03:29:36.943302Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-20T03:29:36.942679Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:37.107482Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:37.387314Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:37.289815Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:37.599245Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:37.444460Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:37.485826Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-20T03:29:36.965780Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 17 October and 05:30 on 20 October, Copenhagen time. 126 of 132 feeds at 17 publishers polled; the Washington Post's six feeds failed."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-10-20-0330",
+      "sha256": "sha256:07b6e97d9f585cd1dff8eb6a24015c6530005ea6bd91f224e8fa40deeaa84a07"
+    }
+  ],
+  "stories": [
+    {
+      "id": "manosphere-tiktok-minutes-report",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "TikTok shows misogynist content to young men within minutes, report finds",
+        "body": {
+          "extended": [
+            {
+              "text": "TikTok showed misogynist content to fictional profiles of young Danish men after three minutes on average, and once after 21 seconds, according to a report commissioned by the equality and digitalisation ministries. The researchers looked for content from the manosphere, a term for online communities and content that degrade women or promote limits on their freedom.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "The eight profiles, of men aged 16 to 19 interested in fitness, dating, investing or gaming, scrolled automatically for an hour.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "A year of viewing history shared by 29 young men aged 15 to 22 held five to six such videos a week on average. The researchers call that a minimum and say the group is not representative.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "'These are very stark figures and very stark content our young men are exposed to,' said Ane Halsboe-Jørgensen, the employment and equality minister, who wants tighter regulation and more talk about it in schools and homes. The digitalisation minister wants to tighten the law.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "TikTok says it removes 98.1 per cent of videos that break its rules on hate.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "TikTok showed misogynist content to fictional profiles of young Danish men after three minutes on average, and once after 21 seconds, according to a report commissioned by the equality and digitalisation ministries. The researchers looked for content from the manosphere, a term for online communities and content that degrade women or promote limits on their freedom.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "A year of viewing history shared by 29 young men aged 15 to 22 held five to six such videos a week on average, a figure the researchers call a minimum.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Ane Halsboe-Jørgensen, the employment and equality minister, wants tighter regulation of social media. TikTok says it removes 98.1 per cent of videos that break its rules on hate.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "TikTok showed misogynist content to fictional profiles of young Danish men after three minutes on average, according to a report commissioned by the equality and digitalisation ministries. Ane Halsboe-Jørgensen, the employment and equality minister, wants tighter regulation of social media.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Report finds misogyny in young men's TikTok feeds",
+        "deck": "Test profiles met it after three minutes on average; the equality minister wants tighter regulation."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "These are very stark figures and very stark content our young men are exposed to.",
+          "attribution": "Ane Halsboe-Jørgensen, employment and equality minister",
+          "attribution_source": "kristeligt_dagblad"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "0fd382c8-2c21-4d2e-b900-ae221b2f560f",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Unge mænd møder kvindefjendsk indhold efter få minutters scrolling",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/unge-maend-moeder-kvindefjendsk-indhold-efter-faa-minutters-scrolling",
+          "published_at": "2026-10-19T04:00:01.000000Z",
+          "content_hash": "sha256:9edcd56c396c04caa756698d5db257832f99d2b69dfa465052e2640c1c13ecfd",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:75977a7d-0ffd-5c10-8513-8fd791e5eb73",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Ny rapport tegner hidtil ukendt billede: Danske drenges telefoner bobler over i kvindehad",
+          "url": "https://www.berlingske.dk/indland/ny-rapport-tegner-hidtil-ukendt-billede-danske-drenges-telefoner-bobler-over-i-kvindehad",
+          "published_at": "2026-10-19T04:18:58.000000Z",
+          "content_hash": "sha256:e728b85a56aca1bd16628fbea3adfc2d93338c96fd161283c0ad68bd900010f2",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:94b17b50-d496-41b0-86bb-37f503fb1efb",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Unge mænds feed flyder over med kvindefjendsk indhold: De eksponeres næsten dagligt",
+          "url": "https://www.dr.dk/nyheder/indland/unge-maends-feed-flyder-over-med-kvindefjendsk-indhold-de-eksponeres-naesten-dagligt",
+          "published_at": "2026-10-19T04:00:00.000000Z",
+          "content_hash": "sha256:384be6f9ab353d4c834a9cf4a771ee79bb2488c8d9bf5ae0f748acb4dad93b0e",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-10-19-minister-er-rasende-over-kvindehad-paa-tiktok-vil-forbyde-algoritmer",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Minister er rasende over kvindehad på Tiktok – vil forbyde algoritmer",
+          "url": "https://nyheder.tv2.dk/samfund/2026-10-19-minister-er-rasende-over-kvindehad-paa-tiktok-vil-forbyde-algoritmer",
+          "published_at": "2026-10-19T12:40:11.000000Z",
+          "content_hash": "sha256:6066363d2a46377d8e2ac41114c6531d70480dd4dc8033c17fb80290cba3d622",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11021633",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Nu flytter kvindehadet ind i klasseværelserne",
+          "url": "https://politiken.dk/kultur/art11021633/Nu-flytter-kvindehadet-ind-i-klassev%C3%A6relserne",
+          "published_at": "2026-10-19T18:01:55.000000Z",
+          "content_hash": "sha256:d8f15de9c1cf9d1d36175b4c652532132796f9af13d07e72a95aab26e98b04f2",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:1961022b-392b-49a7-a824-1b0d1526f3d5",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Særligt to interesser risikerer at trække unge mænd ind i manosfærens loop",
+          "url": "https://www.dr.dk/nyheder/indland/saerligt-interesser-risikerer-traekke-unge-maend-ind-i-manosfaerens-loop",
+          "published_at": "2026-10-19T15:00:00.000000Z",
+          "content_hash": "sha256:1e039df079bfeb9aea7e7b8aa5279b1acb2c21cf06e528df54c76250e85e3a1c",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3925462f-8611-466c-ac1a-69b8d1de9ef3",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Børns Vilkår råder forældre til snak om kvindehad i drenges feeds",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/boerns-vilkaar-raader-foraeldre-til-snak-om-kvindehad-i-drenges-feeds",
+          "published_at": "2026-10-19T12:18:43.000000Z",
+          "content_hash": "sha256:d8ead81e55735b7215a80c1c92906706a3884a1c2e81dab1d3b13f5eabb421c6",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15225132/?publisherId=90520&lang=da",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Ny undersøgelse: Algoritmer fører unge mænd ufrivilligt ind i manosfærens kvindehad og snævre mandeidealer på få minutter",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15225132/ny-undersogelse-algoritmer-forer-unge-maend-ufrivilligt-ind-i-manosfaerens-kvindehad-og-snaevre-mandeidealer-pa-fa-minutter?lang=da",
+          "published_at": "2026-10-19T04:08:07.000000Z",
+          "content_hash": "sha256:c88fa87e68750fa0717f0fa2cdeb1c94f7b14b21244df2ce6a60e6665058ff85",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "flyvholm-follows-venstre-line",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Farm-law rebel's replacement says he will start out loyal to his party",
+        "body": {
+          "standard": [
+            {
+              "text": "Erik Flyvholm, a former mayor of Lemvig, a town in Jutland, will take Søren Gade's seat in parliament for Venstre, a liberal party.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen"
+              ]
+            },
+            {
+              "text": "Gade, the first Venstre MP to oppose the fertiliser law in public, resigned on Sunday evening, saying he could no longer stand behind the party's direction. Five of Venstre's 18 MPs voted against the law, which sets nitrogen quotas for farms, in September.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Jyllands-Posten writes that Flyvholm has in the past sharply criticised the law.",
+              "sources": [
+                "jp"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Erik Flyvholm, who takes Søren Gade's seat in parliament for Venstre, a liberal party, says he will in principle follow the party line on farm votes. Gade resigned on Sunday evening, saying he could no longer stand behind the party's direction.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "headline_short": "New MP will start out loyal to party line",
+        "deck": "Søren Gade left parliament on Sunday over Venstre's direction; more farm votes are due."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e353dfb3-f9c3-4171-842d-87c499c35921",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Søren Gades afløser vil som udgangspunkt overholde partilinjen",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/soeren-gades-afloeser-vil-som-udgangspunkt-overholde-partilinjen",
+          "published_at": "2026-10-19T05:25:15.000000Z",
+          "content_hash": "sha256:008402530c9bccdf38fd46e41edda0e2bee6304d126777557071473956537957",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/politik/2026-10-19-gades-arvtager-er-en-staedig-rad-af-den-gamle-skole",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Gades arvtager er en \"stædig rad\" af den gamle skole",
+          "url": "https://nyheder.tv2.dk/politik/2026-10-19-gades-arvtager-er-en-staedig-rad-af-den-gamle-skole",
+          "published_at": "2026-10-19T09:40:55.000000Z",
+          "content_hash": "sha256:2bc0f516185296a2eefed14c12b521aaa5e0efe927b9d9395faf30d84ae0d6d9",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19748818",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "I skarpe vendinger har han kritiseret »kvælningsloven«: Her er Venstres nye mand på Christiansborg",
+          "url": "https://jyllands-posten.dk/politik/ECE19748818/ny-hovedpine-for-troels-lund-poulsen-gades-afloeser-har-ogsaa-tordnet-mod-venstretoppens-linje/",
+          "published_at": "2026-10-19T15:00:00.000000Z",
+          "content_hash": "sha256:ff3cdfd43874ba994e860d7fc730bc6f9778886faa313577194c15fb939df511",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11026720",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "De tørnede sammen i valgkampen og er uenige om partilinjen, men i dag er Marie Bjerre ked af det",
+          "url": "https://politiken.dk/danmark/politik/art11026720/De-t%C3%B8rnede-sammen-i-valgkampen-og-er-uenige-om-partilinjen-men-i-dag-er-Marie-Bjerre-ked-af-det",
+          "published_at": "2026-10-19T14:14:59.000000Z",
+          "content_hash": "sha256:d1e9ec12ab6317787691e3e901c8ddf6d680b5075888fbf3acbd0d73979298bd",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/soren-gades-afloser-vil-som-udgangsgangspunkt-folge-partilinjen",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Søren Gades afløser vil som udgangsgangspunkt følge partilinjen",
+          "url": "https://borsen.dk/nyheder/politik/soren-gades-afloser-vil-som-udgangsgangspunkt-folge-partilinjen",
+          "published_at": "2026-10-19T09:58:36.000000Z",
+          "content_hash": "sha256:b4cd37ca46472a179635187ed6707e64a6555d788b3789266b37d7981de20c3c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "dyhr-trial-lyngby-opens",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Justice",
+      "copy": {
+        "headline": "Prosecutors play hidden-camera footage at a former top lawyer's trial",
+        "body": {
+          "standard": [
+            {
+              "text": "The trial of Nicolai Dyhr, a former partner at the law firm Horten, opened on Monday at the court in Lyngby, north of Copenhagen. Prosecutors charge him with gross neglect of duty and abusing his position as a lawyer and bankruptcy trustee. They want him jailed and barred from practising law.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Prosecutors played raw footage from 'Den sorte svane', a TV 2 documentary, in which Dyhr is told of fake invoices at a company run by Martin Malm Hansen, a businessman. Asked whether that could become a problem, Dyhr replies: 'It may, but I am not doing anything about it.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Dyhr, who denies the charges, is due to testify on Tuesday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The trial of Nicolai Dyhr, a former partner at the law firm Horten, opened on Monday at the court in Lyngby, north of Copenhagen. Prosecutors, who want him jailed for abusing his position as a bankruptcy trustee, played hidden-camera footage from a TV 2 documentary in court. Dyhr denies the charges.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Former top lawyer goes on trial",
+        "deck": "Nicolai Dyhr, filmed unawares for a TV 2 documentary, denies abusing his position as a bankruptcy trustee; prosecutors want him jailed."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "990e9c42-8d83-4e51-9bc2-414b0896e425",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Tidligere topadvokat fra Den sorte svane risikerer fængsel",
+          "url": "https://www.kristeligt-dagblad.dk/tidligere-topadvokat-fra-den-sorte-svane-risikerer-faengsel",
+          "published_at": "2026-10-19T03:30:01.000000Z",
+          "content_hash": "sha256:b1602ff4030396c25661934df0b280d285a0a82d29b541c69ad3d83cf85c254b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4891ff94-f457-4bd8-b301-c838b11e6589",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Råbånd fra Den sorte svane vises på storskærm i byretten",
+          "url": "https://www.kristeligt-dagblad.dk/raabaand-fra-den-sorte-svane-vises-paa-storskaerm-i-byretten",
+          "published_at": "2026-10-19T07:59:39.000000Z",
+          "content_hash": "sha256:c9fb3b192be90c890dd376a7879281e911ab037f41eccb2662cf54eeadb228e4",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a1227afc-b4bb-4780-837f-1eef136a13ba",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Kurator brugte 84 minutter på konkurssager og missede hvidvask",
+          "url": "https://www.kristeligt-dagblad.dk/kurator-brugte-84-minutter-paa-konkurssager-og-missede-hvidvask",
+          "published_at": "2026-10-19T13:56:59.000000Z",
+          "content_hash": "sha256:0c2f2719d3d66722012f6a78ba9140e1707f8e510dead4d36eb5f5de35390c90",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11026312",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Dokumenter fra en ukendt kilde kan blive en bombe i sag mod topadvokat fra 'Den sorte svane'",
+          "url": "https://politiken.dk/danmark/art11026312/Dokumenter-fra-en-ukendt-kilde-kan-blive-en-bombe-i-sag-mod-topadvokat-fra-Den-sorte-svane",
+          "published_at": "2026-10-19T17:13:02.000000Z",
+          "content_hash": "sha256:1131089ff254db1a0223e50393754dd08a35cf20faba24ceabe8c7db175e6c31",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:304451bb-1273-4f80-aa74-19cc1bd33d42",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Han var prominent topadvokat: Men så satte tv-program en lavine i gang",
+          "url": "https://www.dr.dk/nyheder/penge/han-var-prominent-topadvokat-men-saa-satte-tv-program-en-lavine-i-gang",
+          "published_at": "2026-10-19T09:12:30.000000Z",
+          "content_hash": "sha256:e8db9ccd4c589725cd9a65da517eab28f27b06083e7d76552978b7c06b86947b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "copenhagen-police-refer-baton-blows",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "Copenhagen police ask the complaints authority to investigate baton blows to two press photographers",
+        "body": {
+          "standard": [
+            {
+              "text": "Copenhagen Police have asked the Independent Police Complaints Authority to investigate how officers hit two press photographers, from the newspapers Ekstra Bladet and Politiken, with batons at demonstrations in the city on Saturday. The police said on Monday that they in no way wish to obstruct the press.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "According to Politiken, its photographer was struck several times and his camera smashed; he was taken to an emergency department. Christian Jensen, the paper's editor-in-chief, called it a deeply serious attack on the free press. The press photographers' association and the Danish Union of Journalists have asked the national police commissioner for a meeting.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Copenhagen Police have asked the Independent Police Complaints Authority to investigate how officers hit two press photographers, from Ekstra Bladet and Politiken, with batons at demonstrations in the city on Saturday. Christian Jensen, Politiken's editor-in-chief, called it a deeply serious attack on the free press.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Police seek inquiry into blows to photographers",
+        "deck": "Officers hit the photographers at demonstrations on Saturday; Politiken's editor calls it an attack on the free press."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "dede6473-6979-49bf-9143-d80b7c19fad1",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Politiet vil have undersøgt slag mod pressefotografer",
+          "url": "https://www.kristeligt-dagblad.dk/politiet-vil-have-undersoegt-slag-mod-pressefotografer",
+          "published_at": "2026-10-19T11:39:00.000000Z",
+          "content_hash": "sha256:5a1d00ee5ede34739afa4ae5d08ebb66c682348cfaf88938eec36309e7634f6e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:3b7a742c-5749-4ba7-88d7-3b2ac5ee90ac",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Københavns Politi beder DUP om at undersøge slag mod fotografer",
+          "url": "https://www.dr.dk/nyheder/seneste/koebenhavns-politi-beder-dup-om-undersoege-slag-mod-fotografer",
+          "published_at": "2026-10-19T11:34:57.000000Z",
+          "content_hash": "sha256:65af0813fc8209e790add4aadb84aad4400b4b895b51c38562ce6be9089f236a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "france-partial-curfews-paris",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "France imposes curfews in parts of Paris and in northern towns after riots",
+        "body": {
+          "standard": [
+            {
+              "text": "Parts of Paris came under a curfew from 23:00 on Monday. Lille, Douai, Wattignies and Denain, in northern France, have one from 20:00 to 06:00 on Monday and Tuesday. Sébastien Lecornu, France's prime minister, called for 'local and partial' curfews and said he was 'fully resolved to restore public order'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Laurent Nunez, the interior minister, admitted that police lost control in several cities during weekend protests that drew hundreds of thousands. More than 2,000 people were arrested and 600 officers injured. The protests began over conditions in French schools and widened into a protest against high living costs.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "bbc"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Parts of Paris and four towns in northern France, among them Lille, came under curfews on Monday. Laurent Nunez, the interior minister, admitted that police lost control in several cities during weekend protests. More than 2,000 people were arrested.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "France imposes curfews after riots",
+        "deck": "The interior minister admits police lost control; more than 2,000 people were arrested and 600 officers injured."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "66196f01-2964-4fa2-9c27-aff34570ee06",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Flere byer i Frankrig indfører udgangsforbud - herunder i dele af Paris",
+          "url": "https://www.kristeligt-dagblad.dk/udland/flere-byer-i-det-nordlige-frankrig-indfoerer-udgangsforbud",
+          "published_at": "2026-10-19T16:51:03.000000Z",
+          "content_hash": "sha256:ec95a933cd4422ea0f399a47a3364c350f8ea4b04b793efe0608b31bafea1c86",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "847f60e5-b70c-4914-a66e-3681f394276f",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Frankrigs premierminister åbner for udgangsforbud i flere byer",
+          "url": "https://www.kristeligt-dagblad.dk/udland/frankrigs-premierminister-aabner-udgangsforbud-i-flere-byer",
+          "published_at": "2026-10-19T11:22:41.000000Z",
+          "content_hash": "sha256:28a2a3a3afe19ac3acc5a0eaa50fe95e59581d33845f9b84c82087b32178599a",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/flere-byer-i-det-nordlige-frankrig-indforer-udgangsforbud",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Flere byer i det nordlige Frankrig indfører udgangsforbud",
+          "url": "https://borsen.dk/nyheder/udland/flere-byer-i-det-nordlige-frankrig-indforer-udgangsforbud",
+          "published_at": "2026-10-19T17:10:09.000000Z",
+          "content_hash": "sha256:631b35ec912a47d49de9d2a9431afc0378739fe319f093e9c4b30df043193698",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cx30ez03djyqo",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Curfew imposed in parts of central Paris and other cities after rioting across France",
+          "url": "https://www.bbc.co.uk/news/articles/cx30ez03djyqo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-19T21:14:53.000000Z",
+          "content_hash": "sha256:a8f0e88cb5641f11bacce8f5ccfe7029f4cb09da1e6bdc3d1526502698329d53",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/live/2026/oct/19/europe-france-protests-riots-macron-ukraine-russia-zelenskyy-sweden-latest-news-updates",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "French authorities announce partial curfews as PM blames ‘ultra-left’ for exploiting protests – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/oct/19/europe-france-protests-riots-macron-ukraine-russia-zelenskyy-sweden-latest-news-updates",
+          "published_at": "2026-10-19T20:34:54.000000Z",
+          "content_hash": "sha256:2691de01c2cfbd5800b8787e52f3254be1c7486c1d5b3b4d7a250e4667b95002",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/19/french-police-lost-control-during-riots-concedes-interior-minister",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "France imposes partial curfews in several cities, including parts of Paris",
+          "url": "https://www.theguardian.com/world/2026/oct/19/french-police-lost-control-during-riots-concedes-interior-minister",
+          "published_at": "2026-10-19T18:16:45.000000Z",
+          "content_hash": "sha256:2fd0b96f3415e2e05dc745a7c45dfc95a204c0d5874c7d4d103d21459d67e743",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/19/briefing/france-imposes-curfews.html",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "France Imposes Curfews",
+          "url": "https://www.nytimes.com/2026/10/19/briefing/france-imposes-curfews.html",
+          "published_at": "2026-10-19T21:54:15.000000Z",
+          "content_hash": "sha256:f2863959965e9bf340fb556d37cb4f4e6d5ea194a70fa23a0d8cc920addf2ba9",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/19/world/europe/france-protests-riots.html",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "France Imposes Curfews in Parts of Paris and Other Cities After Nationwide Rioting",
+          "url": "https://www.nytimes.com/2026/10/19/world/europe/france-protests-riots.html",
+          "published_at": "2026-10-19T19:25:50.000000Z",
+          "content_hash": "sha256:3d320f80a5a74713ae1464bd43e6346025557ac5f835867e424ef9e2ccdefc9d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "mackenzie-shakahola-guilty",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Kenyan cult leader is convicted of 191 murders, 190 of them children",
+        "body": {
+          "standard": [
+            {
+              "text": "A court in Kenya found Paul Mackenzie, a self-proclaimed pastor, and 30 others guilty of murder on Monday over the deaths of 190 children and one adult. They will be sentenced on 6 November.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "bbc",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Prosecutors said Mackenzie's Good News International Church told followers to starve themselves and their children to reach heaven before the world ended. The judge said some children were isolated and denied food as their parents watched. Mackenzie pleaded not guilty.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            },
+            {
+              "text": "More than 400 bodies have been found in shallow graves in the Shakahola forest, near the coast in south-eastern Kenya, since his arrest in 2023. Only 26 have been identified.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "A court in Kenya found Paul Mackenzie, a self-proclaimed pastor, and 30 others guilty of murder on Monday over the deaths of 190 children and one adult. Prosecutors said his church told followers to starve themselves and their children. Sentencing is on 6 November.",
+              "sources": [
+                "kristeligt_dagblad",
+                "bbc",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Kenyan cult leader convicted of murder",
+        "deck": "Paul Mackenzie, a self-proclaimed pastor, told parents to starve their children; he and 30 others will be sentenced on 6 November."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "92e3e996-d1a1-4872-bf65-6c39b75588c2",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Kenyansk sektleder fundet skyldig i sag om børns masseselvmord",
+          "url": "https://www.kristeligt-dagblad.dk/udland/sektleder-fundet-skyldig-i-sag-om-190-boerns-doed",
+          "published_at": "2026-10-19T15:46:00.000000Z",
+          "content_hash": "sha256:bd7fe2a8865c574e90db5de94699642960d6426dfb2f9e0b50f5d65951860c7b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:e4a1a5a7-9ffa-43e6-b420-1c8d54c1c6cf",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Kenyansk sektleder er fundet skyldig i drab i sag om 190 børns død",
+          "url": "https://www.dr.dk/nyheder/udland/kenyansk-kultleder-er-fundet-skyldig-i-sag-om-drab-paa-190-boern",
+          "published_at": "2026-10-19T16:03:49.000000Z",
+          "content_hash": "sha256:e987aa80b59223e7735c0e3b925dfbffcaa64d647349ba62279371b0f82a91e0",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/2026-10-19-praest-tvang-hundredevis-af-boern-til-at-sulte-sig-selv-ihjel",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Præst tvang hundredevis af børn til at sulte sig selv ihjel",
+          "url": "https://nyheder.tv2.dk/2026-10-19-praest-tvang-hundredevis-af-boern-til-at-sulte-sig-selv-ihjel",
+          "published_at": "2026-10-19T08:26:13.000000Z",
+          "content_hash": "sha256:7170a276459092985fd176c46395427c5170062699531baa57f7f0e44b18c721",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "ckd6d2l3dz4xo",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Kenya cult leader who told parents to starve children guilty of 191 murders",
+          "url": "https://www.bbc.co.uk/news/articles/ckd6d2l3dz4xo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-19T17:18:04.000000Z",
+          "content_hash": "sha256:8bbe2040ade44342fae2d765345f2bf864658fb523fc94d473f3f321e99e732a",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/19/kenya-starvation-cult-leader-guilty-murder-190-children",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Kenyan starvation cult leader guilty of murder of 190 children and one adult",
+          "url": "https://www.theguardian.com/world/2026/oct/19/kenya-starvation-cult-leader-guilty-murder-190-children",
+          "published_at": "2026-10-19T16:08:14.000000Z",
+          "content_hash": "sha256:89d7093f80c852f8d94ea1b8d1a162ce232ab5f725a16d77de8c5dca0dbf329a",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/19/world/africa/kenya-cult-deaths-paul-mackenzie-court-ruling.html",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Cult Leader Convicted of Mass Murder by Court in Kenya",
+          "url": "https://www.nytimes.com/2026/10/19/world/africa/kenya-cult-deaths-paul-mackenzie-court-ruling.html",
+          "published_at": "2026-10-19T21:57:02.000000Z",
+          "content_hash": "sha256:58f3af4d6ed031e8f1a49f55d67ea6cdceca84eb20a157db9c78ce2f8f7bea62",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "teachers-abused-by-pupils-survey",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Education",
+      "copy": {
+        "headline": "Pupils verbally abuse one in three teachers in a week, survey finds",
+        "body": {},
+        "lede": {
+          "text": "One in three Danish state-school teachers have been spoken to abusively by pupils in the past week, according to a survey of 1,901 members of Danmarks Lærerforening, the teachers' union, for Folkeskolen, a trade magazine.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "82c65d97-9987-4169-aa36-ce8bb973b232",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Lærere oplever ofte at blive talt groft til af elever i folkeskolen",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/hver-tredje-laerer-er-blevet-talt-groft-til-af-elever-i-den-seneste-uge",
+          "published_at": "2026-10-19T08:40:51.000000Z",
+          "content_hash": "sha256:279bcaabb7a7c809c5ca13b177261807a4fad99454f365917d90bac0bb645e53",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/samfund/elever-sviner-laererne-til-og-udfordrer-deres-autoritet",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Elever sviner lærerne til og udfordrer deres autoritet",
+          "url": "https://borsen.dk/nyheder/samfund/elever-sviner-laererne-til-og-udfordrer-deres-autoritet",
+          "published_at": "2026-10-19T19:00:00.000000Z",
+          "content_hash": "sha256:aad2025518a125952e52da4cead8f1b8b9020aa92e76990745d80317e5b40815",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-10-19-ny-undersoegelse-tegner-et-billede-af-en-folkeskole-i-krise-siger-forsker",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "\"Hvis du skriver hjem, så smadrer jeg dig\" – ny lærerundersøgelse vækker bekymring",
+          "url": "https://nyheder.tv2.dk/samfund/2026-10-19-ny-undersoegelse-tegner-et-billede-af-en-folkeskole-i-krise-siger-forsker",
+          "published_at": "2026-10-19T05:40:53.000000Z",
+          "content_hash": "sha256:80802d7085e57f078148c1954582a0602f82a506ed583c37855b70e807fbbada",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "odense-fredericia-cable-cut",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Cut cable halts regional trains between Odense and Fredericia",
+        "body": {},
+        "lede": {
+          "text": "On Monday, the day the line was due back at full capacity after a fire, a cable cut during digging halted all regional trains between Odense and Fredericia, provisionally until 14:00.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "fbf53f5b-00aa-48ef-acf8-1f2a4ef9e691",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Overgravet kabel aflyser alle regionaltog mellem Odense og Fredericia",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/overgravet-kabel-aflyser-alle-regionaltog-mellem-odense-og-fredericia",
+          "published_at": "2026-10-19T08:07:27.000000Z",
+          "content_hash": "sha256:7089aa116392ded7a0c34b86a74ffca67ef631701d2740dff2da314b8f22665a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:da512759-66e7-4182-bc63-fded2746e85c",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Ingen regionaltog mellem Odense og Fredericia frem til klokken 14",
+          "url": "https://www.dr.dk/nyheder/seneste/ingen-regionaltog-mellem-odense-og-fredericia-frem-til-klokken-14",
+          "published_at": "2026-10-19T08:09:02.000000Z",
+          "content_hash": "sha256:830843354934a58fd86f0fd7a89e7cb3b163cd3caeca69cb513fda4b5dc27c93",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "kliplev-bell-inconclusive",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Investigators cannot say whether missing bells cost a driver his life at a level crossing",
+        "body": {},
+        "lede": {
+          "text": "Havarikommissionen, Denmark's accident investigation board, could not say whether missing bells at a South Jutland level crossing mattered in a van driver's death in July 2025, but said barriers would probably have stopped him.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "33e1758b-7b84-49a0-95bc-cb519c45a6d7",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Kommission nævner blind vinkel i rapport om dødsulykke",
+          "url": "https://www.kristeligt-dagblad.dk/kommission-naevner-blind-vinkel-i-rapport-om-doedsulykke",
+          "published_at": "2026-10-19T11:08:55.000000Z",
+          "content_hash": "sha256:2f348ccd47203589820d616918128b5e1467585be392dc814fe242bd812ebedc",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:bedfe5ba-aabc-4036-8e87-a9603826125f",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Havarikommissionen: Usikkert, om klokke kunne have reddet 24-årigs liv",
+          "url": "https://www.dr.dk/nyheder/indland/havarikommissionen-usikkert-om-klokke-kunne-have-reddet-24-aarigs-liv",
+          "published_at": "2026-10-19T15:40:00.000000Z",
+          "content_hash": "sha256:09bfaaa3dcee3adf363eb6afca9ef0689ce816c518bfd7749e85215b0c6c4dbf",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ipcc-talks-end-without-plan",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Climate",
+      "copy": {
+        "headline": "UN climate panel ends meeting without a timetable for its next reports",
+        "body": {},
+        "lede": {
+          "text": "A week-long meeting of the IPCC, the UN's climate panel, ended on Friday with no agreed budget or timetable for reports Denmark wants out before the UN's 2028 climate summit.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6f7c3b7d-2335-40c1-9168-4bb34dd5f851",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "DMI: Forsinket statusrapport kan sætte klimahandling år tilbage",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/dmi-forsinket-statusrapport-kan-saette-klimahandling-aar-tilbage",
+          "published_at": "2026-10-19T12:11:41.000000Z",
+          "content_hash": "sha256:565719e1c203ecaac41980f37b77dc656037049680afe8bda46bb3520be8c6ef",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11026709",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Opråb fra dansk forsker efter historisk sammenbrud: »This work MUST go on!«",
+          "url": "https://politiken.dk/klima/art11026709/Opr%C3%A5b-fra-dansk-forsker-efter-historisk-sammenbrud-%C2%BBThis-work-MUST-go-on%C2%AB",
+          "published_at": "2026-10-19T18:40:47.000000Z",
+          "content_hash": "sha256:fbea55f5033865a683c3ff306b32d217080251eb203c1e338c44215fc5dba61d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "copenhagen-nappies-recycled",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "Copenhagen residents must now sort used nappies for recycling",
+        "body": {},
+        "lede": {
+          "text": "Copenhagen Municipality began putting up bins for used nappies in courtyards and at municipal day-care centres on Monday, sending them to Denmark's first nappy-recycling plant instead of general waste.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "34499d5f-0182-45e2-8e7f-4ffd7d076656",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Brugte bleer skal genanvendes i Københavns Kommune",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/brugte-bleer-skal-genanvendes-i-koebenhavns-kommune",
+          "published_at": "2026-10-19T09:49:07.000000Z",
+          "content_hash": "sha256:941ca818974f72eaed03c46a365aeace146a4a57fa7ac35dec3211bf8038e8a0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:71c806fe-f56c-423e-b662-95c6180c8a12",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Københavnerne skal nu sortere bleer",
+          "url": "https://www.dr.dk/nyheder/seneste/koebenhavnerne-skal-nu-sortere-bleer",
+          "published_at": "2026-10-19T07:17:54.000000Z",
+          "content_hash": "sha256:308916c439aadc1103f745c485baae5a640db9ffa3795354cd1a2f31a551a77c",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15192335/?publisherId=13560117&lang=da",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Nu skal københavnerne sortere bleer til genanvendelse",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15192335/nu-skal-kobenhavnerne-sortere-bleer-til-genanvendelse?lang=da",
+          "published_at": "2026-10-19T05:00:00.000000Z",
+          "content_hash": "sha256:cf7235a04231103e5e3372715cdfd53f27d82dd16ee98f2e6e6124acdcdce31f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "unemployment-up-100-september",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Unemployment rises by just 100 people in September",
+        "body": {},
+        "lede": {
+          "text": "Unemployment rose for a sixth month in September, by 100 full-time people to 94,000, or 3.1 per cent of the workforce, according to Styrelsen for Arbejdsmarked og Rekruttering, a government labour-market agency.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3b687249-c04e-466e-8178-8edb92cd47f5",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Ledigheden steg kun meget lidt i september",
+          "url": "https://www.kristeligt-dagblad.dk/ledigheden-steg-kun-meget-lidt-i-september",
+          "published_at": "2026-10-19T06:15:19.000000Z",
+          "content_hash": "sha256:adddda265639e7c570b73e2e40497fefc8c9103244beeb6845ea23df6063307d",
+          "primary": true,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "enhedslisten-three-billion-municipalities",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Enhedslisten wants a tax on company profits to fund 3 billion kroner for municipalities",
+        "body": {},
+        "lede": {
+          "text": "Enhedslisten, a far-left party, is demanding 3 billion kroner for hard-pressed municipalities in budget talks, paid for by a tax on companies' above-normal profits; an economist quoted by Berlingske calls it a bad idea.",
+          "sources": [
+            "berlingske",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:2b3172f8-f4ea-5295-bc35-2af054852786",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Pelle Dragsted med nyt milliardkrav til regeringen: »Det er en uacceptabel situation«",
+          "url": "https://www.berlingske.dk/politik/pelle-dragsted-med-nyt-milliardkrav-til-regeringen-det-er-en-uacceptabel-situation",
+          "published_at": "2026-10-19T04:51:55.000000Z",
+          "content_hash": "sha256:12a105febe8dfd1bff754f4b112716216ae4c1004e4b8927218e3d822636b157",
+          "primary": true
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/enhedslisten-vil-indfore-ny-topskat-pa-selskaber",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Enhedslisten vil indføre ny “topskat” på selskaber",
+          "url": "https://borsen.dk/nyheder/politik/enhedslisten-vil-indfore-ny-topskat-pa-selskaber",
+          "published_at": "2026-10-19T09:09:39.000000Z",
+          "content_hash": "sha256:e201c3be6f90d0dcc4c9ea84599d2fec0f7248a8983ea968c8936950856948d5",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "third-country-workers-danish-first",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Government wants employers to pay for foreign workers' Danish lessons",
+        "body": {},
+        "lede": {
+          "text": "Employers would have to pay for Danish lessons for non-EU workers before they arrive under a government plan saving 100 million kroner, Kaare Dybvad Bek, the Social Democrats' finance spokesman, said on Monday.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8cf38940-6b64-4a38-bb46-725414e20391",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Medarbejdere fra tredjelande skal lære dansk før de ankommer",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/medarbejdere-fra-tredjelande-skal-laere-dansk-foer-de-ankommer",
+          "published_at": "2026-10-19T07:41:37.000000Z",
+          "content_hash": "sha256:e0048be384d5e180c7639b6da2f0b66aae90c816a369797438c8d63963c29a1c",
+          "primary": true,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "stevie-wonder-divides-critics",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Stevie Wonder's Copenhagen concert divides Danish critics",
+        "body": {},
+        "lede": {
+          "text": "Stevie Wonder's sold-out concert on Sunday at Royal Arena, an indoor arena in Copenhagen, drew five stars from Berlingske, four hearts from Politiken and three out of six from Ekstra Bladet, a tabloid.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a26386f3-825d-41e6-9543-2b6f40cad0ae",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Udsolgt Stevie Wonder-koncert deler anmeldere",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/udsolgt-stevie-wonder-koncert-deler-anmeldere",
+          "published_at": "2026-10-19T06:31:07.000000Z",
+          "content_hash": "sha256:3bf3716427bd84407a3757a37cbb85b82ca0a465a86bd778197f4e02f63d7d95",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b804cbdc-a66f-576b-acaa-2b579f9cf650",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Fem stjerner til Stevie Wonder. Det er jo menneskeskabt vanvid!",
+          "url": "https://www.berlingske.dk/musik/fem-stjerner-til-stevie-wonder-det-er-jo-menneskeskabt-vanvid",
+          "published_at": "2026-10-19T05:55:15.000000Z",
+          "content_hash": "sha256:62cb8f2e0377825dd5a5dda9a9654b9f8ebae8192473e4d7ee5ee20c1b9738c5",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11002566",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Et geni snublede i sit eget mesterværk",
+          "url": "https://politiken.dk/kultur/musik/koncertanmeldelser/art11002566/Et-geni-snublede-i-sit-eget-mesterv%C3%A6rk",
+          "published_at": "2026-10-19T04:21:07.000000Z",
+          "content_hash": "sha256:295d22d4aaaeb0268cf44f8827262701a6360d8298bed48394b9a99ecd1404ad",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-open-to-three-way-summit",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump says he is open to meeting Putin and Xi",
+        "body": {},
+        "lede": {
+          "text": "Donald Trump said on Monday he is open to meeting the presidents of China and Russia to discuss nuclear disarmament; the Kremlin said it could happen at an Asia-Pacific summit in China next month.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "borsen",
+            "wsj"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e57d3f19-140a-4760-8c75-9177e3903ce7",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Trump er åben for møde med Putin og Xi",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-er-aaben-moede-med-putin-og-xi",
+          "published_at": "2026-10-19T19:56:29.000000Z",
+          "content_hash": "sha256:8ac5b630145f3d6d802d48315e1740e05a2cb9e521d2048133fcd4dac6f53ff3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:af0a8dba-46ce-49a4-8eeb-7334c0030f12",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Trump er åben for at mødes med Xi og Putin",
+          "url": "https://www.dr.dk/nyheder/seneste/trump-er-aaben-moedes-med-xi-og-putin",
+          "published_at": "2026-10-19T20:00:21.000000Z",
+          "content_hash": "sha256:c89c59575237a8b48f6755687191aff9f857acf93628217b16cac6f08746423f",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/trump-er-aben-for-mode-med-putin-og-xi",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Trump er åben for møde med Putin og Xi",
+          "url": "https://borsen.dk/nyheder/udland/trump-er-aben-for-mode-med-putin-og-xi",
+          "published_at": "2026-10-19T20:02:49.000000Z",
+          "content_hash": "sha256:d58145f838bda74a7d54c459303ee5622a4e6a56afa84b51e27647b2273ec0f7",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0003988829",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Trump Says He Would Be Open to Meeting With Putin and Xi",
+          "url": "https://www.wsj.com/world/trump-putin-xi-meeting-ee489ddd",
+          "published_at": "2026-10-19T21:55:00.000000Z",
+          "content_hash": "sha256:5226d63931e2b13420b742c03da28df33fa48c3b8f90ff409ce92fe569104f8c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-says-zelensky-blocks-peace",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump says Zelensky does not want to end the war",
+        "body": {},
+        "lede": {
+          "text": "'He does not want to end this war at all,' Donald Trump said of Volodymyr Zelensky, Ukraine's president, after the White House said it would scrap planned sanctions on Russia.",
+          "sources": [
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:b6f7b3be-ffa0-407c-bda6-cf2b687d2620",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Trump kritiserer Zelenskyj: 'Han ønsker slet ikke at afslutte denne krig'",
+          "url": "https://www.dr.dk/nyheder/udland/trump-kritiserer-zelenskyj-han-oensker-slet-ikke-afslutte-denne-krig",
+          "published_at": "2026-10-19T08:38:00.000000Z",
+          "content_hash": "sha256:bbed19af436d064828a7790af78a51bd3ae6a4b4541b986b5b1b4329cf7def4f",
+          "primary": true
+        },
+        {
+          "source": "jp",
+          "source_id": "19748856",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Trump langer igen ud efter Zelenskyj: Måske skal han finde en anden til at forhandle",
+          "url": "https://jyllands-posten.dk/international/ECE19748856/krigen-i-ukraine/",
+          "published_at": "2026-10-19T08:53:18.000000Z",
+          "content_hash": "sha256:dd6f0c34b6e5b69494583b589bda1cde6570cd4b1a33b592847a828fff60e272",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a88dbc5b-7272-5644-9b1a-7adc59de501c",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Dagene frem mod midtvejsvalget er »farlige«, sagde Zelenskyj. Kort efter kom Trump med et hårdt modsvar",
+          "url": "https://www.berlingske.dk/internationalt/dagene-frem-mod-midtvejsvalget-er-farlige-sagde-zelenskyj-kort-efter-kom-trump-med-et-haardt-modsvar",
+          "published_at": "2026-10-19T05:48:50.000000Z",
+          "content_hash": "sha256:320a4b9bed54547f89ca8b8ecde62a399cc1d6a68d72397989bd6d32afe98710",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "russian-missiles-550000-without-power",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Russian strike leaves at least 550,000 Ukrainian families without power",
+        "body": {},
+        "lede": {
+          "text": "Volodymyr Zelenskyy, Ukraine's president, says Russia fired 16 ballistic missiles at Kyiv and its surroundings on Sunday night without warning from the US, leaving at least 550,000 families without power.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "72ee0e42-a257-4ccb-97a8-6c6cb349c46c",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Ukraine blev ikke advaret forud for russisk missilangreb",
+          "url": "https://www.kristeligt-dagblad.dk/udland/ukraine-blev-ikke-advaret-forud-russisk-missilangreb",
+          "published_at": "2026-10-19T09:31:05.000000Z",
+          "content_hash": "sha256:bf080fd21012a9d0b67fc4c15f5f08e2e3503df0482e84bda0995e2115bb102c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/19/no-us-warning-russian-strikes-kyiv-power-plants-zelenskyy-ukraine-trump",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "US gave us no warning of Russian strikes on Kyiv power plants, Zelenskyy says",
+          "url": "https://www.theguardian.com/world/2026/oct/19/no-us-warning-russian-strikes-kyiv-power-plants-zelenskyy-ukraine-trump",
+          "published_at": "2026-10-19T09:03:55.000000Z",
+          "content_hash": "sha256:6ec462c19837a2e112ebd8048e6192f3ac564d915946cd86199e6f7ecbe834bb",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-approval-31-percent",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump's approval falls to 31 per cent, his lowest ever",
+        "body": {},
+        "lede": {
+          "text": "Donald Trump's approval has fallen to 31 per cent, his lowest ever, in a poll by Ipsos, a polling firm, for Reuters completed on Monday; Democrats lead Republicans by 12 points for Congress.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "47bb0bad-97d0-497d-a7a8-c80b1d7018f7",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Opbakningen til Trump er lavere end nogensinde",
+          "url": "https://www.kristeligt-dagblad.dk/udland/opbakningen-til-trump-er-lavere-end-nogensinde",
+          "published_at": "2026-10-19T21:10:33.000000Z",
+          "content_hash": "sha256:b7839bb8152c15ab6880cb8582bebd68e54360f8f09dbed4c154029709640bdd",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11027764",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Opbakningen til Trump er lavere end nogensinde",
+          "url": "https://politiken.dk/internationalt/int_usa/art11027764/Opbakningen-til-Trump-er-lavere-end-nogensinde",
+          "published_at": "2026-10-19T21:20:20.000000Z",
+          "content_hash": "sha256:af2e222e230e5366a0c802b450717b5ae2538425ce1ccd7b3dd338916266da77",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:2245823d-9646-494e-a09a-a6beffa50850",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Donald Trumps opbakning fra vælgere er lavere end nogensinde før",
+          "url": "https://www.dr.dk/nyheder/seneste/donald-trumps-opbakning-fra-vaelgere-er-lavere-end-nogensinde-foer",
+          "published_at": "2026-10-19T21:09:52.000000Z",
+          "content_hash": "sha256:accf37faef67b2d755837aae1c3ef54ed143b75fc1024e15b639517bc599b355",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nunez-resignation-refused",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "Macron refuses French interior minister's resignation",
+        "body": {},
+        "lede": {
+          "text": "Emmanuel Macron, France's president, refused on Monday the resignation of Laurent Nunez, his interior minister, citing the police response to protests across France, where nearly 2,400 people were arrested on Saturday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "ft"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "bf78b66a-17a2-4a59-b438-18a14d54fab7",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Macron afviser afskedsbegæring fra fransk indenrigsminister",
+          "url": "https://www.kristeligt-dagblad.dk/udland/macron-afviser-afskedsbegaering-fra-fransk-indenrigsminister",
+          "published_at": "2026-10-19T05:31:21.000000Z",
+          "content_hash": "sha256:f6b89db92c5ea0062e746dd0b1a0d30642fed6c1d7d97a566557708c67627c44",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "ft",
+          "source_id": "76117a3b-2cd6-481b-b485-4b743627589d",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "FirstFT: Macron rejects interior minister’s resignation",
+          "url": "https://www.ft.com/content/76117a3b-2cd6-481b-b485-4b743627589d",
+          "published_at": "2026-10-19T10:26:14.000000Z",
+          "content_hash": "sha256:4f8c4ab839b8d7586c79ff0f97180d71410ea636149f32964903ee99054d4982",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "helen-haines-hit-by-car",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Australian MP is in critical condition after apparent car attack",
+        "body": {},
+        "lede": {
+          "text": "Helen Haines, an independent Australian MP, is in critical condition after surgery; a 43-year-old man drove into her outside her office on Monday in what the prime minister called a deliberate act.",
+          "sources": [
+            "kristeligt_dagblad",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ddcdc7e4-f671-48e3-958f-8df2f4f56852",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Australsk politiker indlagt i kritisk tilstand efter formodet angreb",
+          "url": "https://www.kristeligt-dagblad.dk/udland/australsk-politiker-indlagt-i-kritisk-tilstand-efter-formodet-angreb",
+          "published_at": "2026-10-19T23:57:54.000000Z",
+          "content_hash": "sha256:fe94cfe1356d21d5565920c079d618327b8050a8bd0d593a48a077f001d0aa36",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "203f8546-72b5-4a5f-868d-256999baad0e",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Politi: Australsk politiker har kritiske skader efter muligt angreb",
+          "url": "https://www.kristeligt-dagblad.dk/udland/australsk-politiker-meldes-kritisk-saaret-i-muligt-angreb",
+          "published_at": "2026-10-19T08:37:47.000000Z",
+          "content_hash": "sha256:c5b761e4842f7db38f06a9b97ead214db7d49c6247a0b0f52c9ddd72ce9c5e25",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11026739",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Australsk politiker angrebet – på hospitalet med »kritiske skader«",
+          "url": "https://politiken.dk/internationalt/art11026739/Australsk-politiker-angrebet-%E2%80%93-p%C3%A5-hospitalet-med-%C2%BBkritiske-skader%C2%AB",
+          "published_at": "2026-10-19T08:29:17.000000Z",
+          "content_hash": "sha256:cffcc9035fd61518a069c1a8b0fc0c8be0640d04caaf8da29fd74e3371d7b764",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cwp9g43g2p07o",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Australian MP critically injured after being hit by car in apparent attack",
+          "url": "https://www.bbc.co.uk/news/articles/cwp9g43g2p07o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-19T14:09:54.000000Z",
+          "content_hash": "sha256:e17eb3a432b9845176e5ec5e6d98cae05b8e97e5cce99854d3f46b78e4dd6dbf",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cm5ynk1g88kwo",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "What we know about apparent attack on Australian MP hit by car",
+          "url": "https://www.bbc.co.uk/news/articles/cm5ynk1g88kwo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-19T11:59:26.000000Z",
+          "content_hash": "sha256:8617c5dbad144f5bff9ee91e2fb14d32df2ee7dacfed44e18d143477304b59b4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "thand-ringqvist-explores-government",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Centre Party leader to explore a centrist government for Sweden",
+        "body": {},
+        "lede": {
+          "text": "Sweden's Speaker, Andreas Norlén, on Monday asked Centre Party leader Elisabeth Thand Ringqvist to explore a centrist government; she reports back on 26 October and does not want to be prime minister herself.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ead715a8-3567-4458-a559-81b330301ecc",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Ny partileder skal undersøge mulighed for svensk midterregering",
+          "url": "https://www.kristeligt-dagblad.dk/udland/leder-af-centerpartiet-skal-forsoege-danne-svensk-regering",
+          "published_at": "2026-10-19T11:45:00.000000Z",
+          "content_hash": "sha256:9949bf54efef80f3e895e8eef143fab57e41784eac2e41495c8a314361e93960",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:cad22214-b922-43ec-a8a9-b64b3745d5bf",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "En måned efter valget er der fortsat ingen regering i Sverige. Nu skal midterpolitiker forsøge at bryde dødvandet",
+          "url": "https://www.dr.dk/nyheder/udland/en-maaned-efter-valget-er-der-fortsat-ingen-regering-i-sverige-nu-skal-midterpolitiker-forsoege",
+          "published_at": "2026-10-19T13:03:58.000000Z",
+          "content_hash": "sha256:7f950a10b1e869930889d9f1ecfda511c0c55b3cb69f191cde99067f727a5d91",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/ny-partileder-skal-undersoge-mulighed-for-svensk-midterregering",
+          "input_id": "export-2026-10-20-0330",
+          "original_title": "Ny partileder skal undersøge mulighed for svensk midterregering",
+          "url": "https://borsen.dk/nyheder/udland/ny-partileder-skal-undersoge-mulighed-for-svensk-midterregering",
+          "published_at": "2026-10-19T12:48:22.000000Z",
+          "content_hash": "sha256:25b69d8ca797fd89e2cf6ffe39a4b26398e8a4b0455e87ef5d0612fb44f40f25",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "flyvholm-follows-venstre-line",
+      "dyhr-trial-lyngby-opens",
+      "copenhagen-police-refer-baton-blows",
+      "france-partial-curfews-paris",
+      "mackenzie-shakahola-guilty",
+      "teachers-abused-by-pupils-survey",
+      "odense-fredericia-cable-cut",
+      "kliplev-bell-inconclusive",
+      "ipcc-talks-end-without-plan",
+      "copenhagen-nappies-recycled",
+      "unemployment-up-100-september",
+      "enhedslisten-three-billion-municipalities",
+      "third-country-workers-danish-first",
+      "stevie-wonder-divides-critics",
+      "trump-open-to-three-way-summit",
+      "trump-says-zelensky-blocks-peace",
+      "russian-missiles-550000-without-power",
+      "trump-approval-31-percent",
+      "nunez-resignation-refused",
+      "helen-haines-hit-by-car",
+      "thand-ringqvist-explores-government"
+    ]
+  }
+}
