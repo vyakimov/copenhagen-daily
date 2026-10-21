@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-10-21-morning",
+ "cutoff_at": "2026-10-21T03:30:00.000000Z",
+ "started_at": "2026-10-21T03:30:06.076764Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-10-21T03:30:06.450481Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-10-21T03:30:06.450838Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-10-21T03:30:06.693954Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-10-21T03:24:13.784163Z",
+   "age_minutes": 5.9
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-10-21T03:30:30.640840Z",
+   "articles": 3124,
+   "feeds": 132,
+   "failed_feeds": 6
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-10-21T03:30:30.815370Z",
+   "editions": [
+    "2026-10-20-morning",
+    "2026-10-19-morning",
+    "2026-10-18-morning",
+    "2026-10-17-morning",
+    "2026-10-16-morning",
+    "2026-10-15-morning",
+    "2026-10-14-morning",
+    "2026-10-13-morning",
+    "2026-10-12-morning",
+    "2026-10-11-morning",
+    "2026-10-10-morning",
+    "2026-10-09-morning",
+    "2026-10-08-morning",
+    "2026-10-07-morning"
+   ],
+   "threads": 19,
+   "next_edition_number": 16
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-10-21T03:36:29.363122Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 358.3,
+    "session_id": "bf78f4f6-0f15-461c-94d9-c9671c47f88c",
+    "num_turns": 51,
+    "duration_ms": 357240,
+    "total_cost_usd": 4.2394406,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "The desk work for edition 2026-10-21-morning (No. 16) is done. The files `clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json` and `NOTES.md` are in the run directory, and the runner takes over from here for writing, checking and publishing.\n\n- **Clusters:** I grouped the window into 69 events and a subagent attached the foreign outlets to them. The validator split, removed and dissolved nothing.\n- **Lead:** the arrest of two Ukrainian men suspected of spying on a North Jutland drone-defence firm, with Russian intelligence suspected. The ranking put it 7th. I moved it up because it is the only hard event of the day involving the Danish state; the three finance-bill items above it were a policy reversal and assessments.\n- **Secondaries (5):**\n  - the Economic Council's warning that the finance bill goes right up to the budget law's limit;\n  - the government dropping its seniorpension tightening;\n  - the EU's new Arctic strategy;\n  - Zelenskyy's Oslo talks with Witkoff, ranked 35th only because world stories carry a 0.7 section weight;\n  - the Economic Council's cost of serious stress.\n- **Briefs (15):** the rest of the finance-bill items, the new police baton video, Danish crime and Copenhagen stories, culture, and three world briefs I took from beyond the budget (Alberta, RAF Fairford, Ebola in Nigeria). Every departure from the ranking has a reason in `selection.json`.\n- **Coverage:** 126 of 132 feeds at 17 publishers were polled. All six failures are Washington Post feeds, and the coverage note says so.\n- **For you to decide:** I split the Economic Council report into three stories (fiscal warning, housing tax, stress). Each makes a separate claim, but one publication now fills three slots on the page, and you may prefer it as one story.\n\nTwo smaller things you might not expect:\n- **Firm's name:** the lead's sources don't name the firm. The name MyDefence appears only in a Berlingske fact box and a live blog, both left out, so the copy will say \"a North Jutland defence firm\".\n- **Linked-outlet sources:** for the Oslo, Alberta and Fairford stories I listed the linked articles the subagent returned without checking which outlet each comes from. Some outlets may appear more than once, against the one-article-per-publisher rule.",
+    "auth": "token"
+   },
+   "stories": 21
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-10-21T03:38:40.476258Z",
+   "stories": 21,
+   "sessions": 22,
+   "cost_usd": 4.2847,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-10-21T03:46:16.386359Z",
+   "rounds": 2,
+   "struck": 1,
+   "send_back": [
+    "vismaend-budget-limit-warning",
+    "vismaend-stress-cost-roundtables",
+    "vismaend-home-sale-gains-tax"
+   ],
+   "fallen": [
+    "blue-bloc-joint-tax-demand"
+   ],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-10-21T03:46:16.639984Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-10-21T03:46:24.563045Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-10-21T03:46:24.729834Z",
+   "activated": true,
+   "web_stories": 21
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-10-21T03:46:24.735706Z",
+   "touched": 9,
+   "total": 23
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-10-21T03:46:27.834000Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-10-21T03:46:27.848901Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-10-21-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:9f46cc7ee853122d12f7afafb39a291eee343d283827e73bf9f987f089167090",
+   "path": "n/2026-10-21-morning/"
+  },
+  "receipt": {
+   "sequence": 16,
+   "manifest_sha256": "sha256:9f46cc7ee853122d12f7afafb39a291eee343d283827e73bf9f987f089167090",
+   "web_story_ids": [
+    "mydefence-spy-suspects-held",
+    "vismaend-budget-limit-warning",
+    "seniorpension-plan-scrapped",
+    "eu-arctic-strategy-security-first",
+    "oslo-talks-witkoff-to-putin",
+    "vismaend-stress-cost-roundtables",
+    "blue-bloc-joint-tax-demand",
+    "su-14000-students-lose-grant",
+    "baton-video-four-blows",
+    "gade-1176-questions-minister",
+    "vismaend-home-sale-gains-tax",
+    "home-sales-fall-september",
+    "mandate-buying-bill-committee",
+    "svendborg-grooming-trial-68",
+    "teachers-union-stress-survey",
+    "welling-rebuts-pm-care-home-meat",
+    "dr-christmas-cards-criticised",
+    "nordic-council-prizes-all-norway",
+    "alberta-votes-to-stay",
+    "fairford-pair-rearrested",
+    "nigeria-first-ebola-case"
+   ]
+  }
+ },
+ "updated_at": "2026-10-21T03:46:27.849102Z",
+ "elapsed_s": 981.8
+}

@@ -1,0 +1,11 @@
+# Wednesday 21 October 2026, morning edition (No. 16)
+
+**Lead: the spying arrests in North Jutland.** Two young Ukrainian men are held for three days on suspicion of spying on a Danish drone-defence firm, and prosecutors suspect Russian intelligence is behind it. Five Danish outlets carried it, the justice minister responded and a former PET chief commented. The ranking had it seventh, under three finance-bill items. I moved it up because it is the day's one hard event involving the Danish state. The items above it were a policy reversal and an assessment. It continues the russia-hybrid-threat thread.
+
+**Secondaries.** The Economic Council's autumn report, which says the finance bill goes right up to the budget law's limit: eight outlets, the broadest story of the day. The government scrapping its seniorpension tightening: a new decision, after the cut and the veto threat ran earlier. The Commission's Arctic strategy: security first, no new oil or gas, with Danish ministers quoted. The Oslo talks, with Witkoff due to see Putin. The ranking had Oslo 35th only because world stories carry a 0.7 section weight. The Economic Council's stress costing, because the minister is calling in the labour-market parties.
+
+**Briefs.** The four blue-bloc parties' tax demand and the SU numbers (ranked 3rd and 4th) are briefs, because the finance-bill thread already has two secondaries. The new baton footage is the development in a story that ran on the 19th and 20th, so it gets one line. Below those: Gade's 1,176 questions, the housing-gains tax, slower home sales, the mandate-buying bill, the Svendborg grooming trial, the teachers' stress survey, the Copenhagen care-home meat row, DR's Christmas cards and the Nordic Council prizes. Three world briefs came in from beyond the budget: Alberta, Fairford and Ebola in Nigeria.
+
+**Left out.** Ekstra Bladet's new editor, the Dyhr testimony (the trial ran yesterday), smoke at Central Station, the Aarhus højskole occupation, Vinterberg, MobilePay, and Altinget's single-source Enhedslisten piece.
+
+**What felt wrong.** I split the Economic Council report into three clusters. That puts three stories from one publication on the page. Each makes a separate claim, but the owner may prefer one. The validator split nothing. The Washington Post failed on all six feeds, and the coverage note says so.

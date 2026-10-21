@@ -1,0 +1,2828 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-10-21-morning",
+    "number": 16,
+    "name": "Wednesday edition",
+    "date": "2026-10-21",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-10-21T03:30:00.000000Z",
+    "generated_at": "2026-10-21T03:42:09.285402Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: the economists' warning, the pension U-turn, the EU's Arctic plan"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-10-18T03:30:00.000000Z",
+    "checked_until": "2026-10-21T03:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.544971Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.646119Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.379797Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.465141Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.353202Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.571528Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.490429Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.596079Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.518561Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.620558Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.888130Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.246515Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.843636Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.074165Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.139889Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.019978Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.988904Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.744097Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.796498Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.311219Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.328838Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.273149Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.348937Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.295138Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.305798Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.300764Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.350058Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.490444Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.381191Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.251919Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.455116Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.531304Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.559045Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.834130Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.591156Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.626036Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.709323Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.743440Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.777150Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.810788Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.431274Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.703502Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.366243Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.733481Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.496620Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.530049Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.790739Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.858377Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.954405Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.823719Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.017542Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.144191Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.080643Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.922135Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.050437Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.986266Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.586918Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.560089Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.464107Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.762145Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.621210Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.275073Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.275458Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.275619Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.275152Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.275352Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.275245Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.274914Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.274997Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.275542Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.071487Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.969522Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.889955Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.831875Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.218068Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.002574Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.117182Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.036251Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.176764Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.852521Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.971470Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:19.419878Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:19.220441Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.889042Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.369202Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:19.671294Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:19.307774Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:19.124043Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:18.776714Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.348394Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.339907Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.319673Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.700947Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.700771Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.515574Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.669879Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.104443Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.412377Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.050560Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.364491Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:13.784163Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.744106Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.275029Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:14.218101Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:13.890163Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.120640Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.180522Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.212948Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.883527Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.040524Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.851806Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.004878Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.970229Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.242841Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.064903Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:15.945687Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:16.092015Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.203002Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:17.706278Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-21T03:24:19.752632Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-21T03:24:19.752485Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-21T03:24:19.752784Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-21T03:24:19.752564Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-21T03:24:19.752705Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-21T03:24:19.752356Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:19.881560Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:20.114389Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:20.044565Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:20.284920Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:20.160263Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:20.193431Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-21T03:24:19.771370Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 18 October and 05:30 on 21 October, Copenhagen time. 126 of 132 feeds at 17 publishers polled; the six Washington Post feeds failed."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-10-21-0330",
+      "sha256": "sha256:2132d676e55a47848092f0a4c2ce9e63466b491060f481e82f8ae9047dccf949"
+    }
+  ],
+  "stories": [
+    {
+      "id": "mydefence-spy-suspects-held",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Two men held on suspicion of spying on Danish anti-drone maker",
+        "body": {
+          "extended": [
+            {
+              "text": "Two men aged 18 and 21 are charged with spying on MyDefence, a maker of anti-drone systems in Nørresundby, near Aalborg in northern Jutland, whose customers include Ukraine. After a hearing on Tuesday, a court in Aalborg let police hold them for three days. The prosecution believes a Russian intelligence service is involved.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "politiken"
+              ]
+            },
+            {
+              "text": "Police suspect the men of photographing the company on Monday and sending the pictures over Telegram, an encrypted messaging service, to a third person who is still at large. The charge, under section 108 of the penal code, carries up to six years in prison. Both deny it. Their defence lawyer says they are from Ukraine.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "PET, Denmark's security and intelligence service, is helping North Jutland Police with the investigation. It warns people not to take jobs from strangers on social media: 'A seemingly simple photo task can be used to prepare sabotage.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Frank Jensen, a former head of PET, tells Jyllands-Posten that the Russians are willing to take bigger risks than during the cold war.",
+              "sources": [
+                "jp"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Two men aged 18 and 21 are charged with spying on MyDefence, a maker of anti-drone systems in Nørresundby, near Aalborg in northern Jutland, whose customers include Ukraine. After a hearing on Tuesday, a court in Aalborg let police hold them for three days. The prosecution believes a Russian intelligence service is involved.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "politiken"
+              ]
+            },
+            {
+              "text": "Police suspect the men of photographing the company on Monday and sending the pictures over Telegram, an encrypted messaging service, to a third person who is still at large. The charge carries up to six years in prison. Both deny it.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "PET, Denmark's security and intelligence service, is helping with the investigation. It warns: 'A seemingly simple photo task can be used to prepare sabotage.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Two men aged 18 and 21 are charged with photographing MyDefence, a maker of anti-drone systems in Nørresundby, near Aalborg in northern Jutland, and sending the pictures to a third person. A court in Aalborg let police hold them for three days, and the prosecution believes a Russian intelligence service is involved.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "politiken"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Two charged with spying on defence firm",
+        "deck": "Prosecutors believe Russian intelligence is involved; the company supplies Ukraine."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "It is right on the edge of what you would do if there were actual war.",
+          "attribution": "Frank Jensen, former head of PET",
+          "attribution_source": "jp"
+        },
+        {
+          "kind": "timeline",
+          "title": "How it unfolded",
+          "rows": [
+            {
+              "date": "Monday",
+              "text": "Two men photograph MyDefence and are arrested"
+            },
+            {
+              "date": "Tuesday",
+              "text": "North Jutland Police announce the charges"
+            },
+            {
+              "date": "16:30",
+              "text": "The custody hearing begins in Aalborg"
+            },
+            {
+              "date": "After the hearing",
+              "text": "Court lets police hold the men for three days"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3e5f0897-f1a6-46cb-aa27-aa90cea66df4",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "To er anholdt i sag om spionage mod dansk forsvarsvirksomhed",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/til-print-er-anholdt-i-sag-om-spionage-mod-dansk-forsvarsvirksomhed",
+          "published_at": "2026-10-20T17:00:00.000000Z",
+          "content_hash": "sha256:e5ad9d8ced665b3e7247168842c3f1f4a4abb165be0e259c9aa3e52b9cdb4a28",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b9d99843-d180-547d-b777-22de7d39a278",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "To unge mænd er anholdt for at spionere mod nordjysk virksomhed",
+          "url": "https://www.berlingske.dk/indland/to-unge-maend-er-anholdt-for-at-spionere-mod-nordjysk-virksomhed",
+          "published_at": "2026-10-20T16:26:49.000000Z",
+          "content_hash": "sha256:826a8ed2e4ffe9da1ba09d3f3a369283edad67a0f448ae8595626e62b0853c03",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:bc741cd7-abc6-4611-959d-40a4bfebf535",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Efter timelangt grundlovsforhør må politiet holde på sigtede i spionagesag i tre døgn",
+          "url": "https://www.dr.dk/nyheder/indland/efter-timelangt-langt-grundlovsforhoer-maa-politiet-holde-paa-sigtede-i-spionagesag-i-tre-doegn",
+          "published_at": "2026-10-20T20:13:32.000000Z",
+          "content_hash": "sha256:171fcc2ffbf32bb7b5222545848433fe43e91402f5b8736665ba74ffee01a433",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c0d765eb-b169-453a-9014-0cfe98d6cd65",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "To mænd er sigtet for spionage mod dansk forsvarsvirksomhed - her er, hvad vi ved",
+          "url": "https://www.dr.dk/nyheder/indland/maend-er-sigtet-spionage-mod-dansk-forsvarsvirksomhed-her-er-hvad-vi-ved",
+          "published_at": "2026-10-20T18:03:17.000000Z",
+          "content_hash": "sha256:d1dd4d40a481bedeaf7f7f79bf090fb910c052caf85babc753541d661252f30c",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11029140",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Ekspert om spionage-sigtelser: »Ruslands risikoappetit er blevet større«",
+          "url": "https://politiken.dk/danmark/art11029140/Ekspert-om-spionage-sigtelser-%C2%BBRuslands-risikoappetit-er-blevet-st%C3%B8rre%C2%AB",
+          "published_at": "2026-10-20T17:32:20.000000Z",
+          "content_hash": "sha256:b94425790078e9ebd871b084ed67ebc44ab7c9f64061c01b2150e0ebe86749e1",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19754622",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Tidligere PET-chef om spionagesag: »Det er lige på grænsen til det, man vil gøre, hvis der var egentlig krig«",
+          "url": "https://jyllands-posten.dk/indland/ECE19754622/tidligere-spionchef-en-udmelding-fra-pet-fortaeller-at-rusland-kan-gaa-helt-nye-veje-for-at-skaffe-efterretninger/",
+          "published_at": "2026-10-20T16:42:01.000000Z",
+          "content_hash": "sha256:5e071541ade22805fd6ae5ce98eb0ef8a0a06357dc6bc1bba4d38670445d01d6",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c2805381-948a-42d2-98ad-564fe4f49772",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Justitsminister ser med stor alvor på spionagesag i Nordjylland",
+          "url": "https://www.kristeligt-dagblad.dk/justitsminister-ser-med-stor-alvor-paa-spionagesag-i-nordjylland",
+          "published_at": "2026-10-20T19:04:27.000000Z",
+          "content_hash": "sha256:746dd59af590cab8445fe506ea9846b03d1c788c02f4b8f11d6b39f9e9d25f1b",
+          "primary": false,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "vismaend-budget-limit-warning",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Economic advisers say the government's budget goes right to the legal limit",
+        "body": {
+          "standard": [
+            {
+              "text": "The government's planned fiscal policy takes the deficit right up to the limit set by the budget law, the chairmanship of De Økonomiske Råd, Denmark's economic councils, said in its autumn report on Tuesday. Jakob Roland Munch, its new chairman, said the economy needs no extra speed.",
+              "sources": [
+                "borsen",
+                "jp",
+                "dr",
+                "berlingske",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The advisers warn of the largest deficit in the state's finances since the financial crisis. They would postpone central parts of the finance bill, which spends heavily on defence, welfare and tax cuts.",
+              "sources": [
+                "altinget"
+              ]
+            },
+            {
+              "text": "They forecast growth of 4.2 per cent this year, driven by the drugs industry, slowing to 1.8 per cent in 2027.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The government's planned fiscal policy takes the deficit right up to the budget law's limit, the chairmanship of De Økonomiske Råd, Denmark's economic councils, said on Tuesday. It would postpone central parts of the finance bill.",
+              "sources": [
+                "borsen",
+                "jp",
+                "kristeligt_dagblad",
+                "altinget"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Advisers urge a tighter budget",
+        "deck": "They forecast growth slowing from 4.2 per cent this year to 1.8 per cent in 2027."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b5d364cb-3477-4f5c-8b62-5b2958fdbb5d",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Vismænd forudser markant lavere vækst i dansk økonomi",
+          "url": "https://www.kristeligt-dagblad.dk/vismaend-forudser-markant-lavere-vaekst-i-dansk-oekonomi",
+          "published_at": "2026-10-20T10:00:02.000000Z",
+          "content_hash": "sha256:1dd063e20ba1e991529370a3a4baf33eea31bad970e78472872dcf135cb5dbaa",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:ee167bef-8a8f-5884-ad78-360ce61d1b2b",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Vismændene advarer regeringen: Forslag til finanslov er for lempeligt",
+          "url": "https://www.berlingske.dk/oekonomi/vismaendene-advarer-regeringen-forslag-til-finanslov-er-for-lempeligt",
+          "published_at": "2026-10-20T10:00:13.000000Z",
+          "content_hash": "sha256:db4673ad9ed8b101945cfeb06e8a4fd92a8364d8e0c94ddc8075a54765a5bad5",
+          "primary": false
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/kommunal/artikel/vismaend-advarer-mod-det-stoerste-underskud-paa-statens-finanser-siden-finanskrisen",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Vismænd advarer mod det største underskud på statens finanser siden finanskrisen",
+          "url": "https://www.altinget.dk/kommunal/artikel/vismaend-advarer-mod-det-stoerste-underskud-paa-statens-finanser-siden-finanskrisen",
+          "published_at": "2026-10-20T23:00:00.000000Z",
+          "content_hash": "sha256:124bca644f2c3e70bab54b268506224093b1b8acdbff649b73e312c4d65fc6e7",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/vismaend-skruer-markant-op-for-vaeksten-i-danmark",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Vismænd skruer markant op for væksten i Danmark",
+          "url": "https://borsen.dk/nyheder/okonomi/vismaend-skruer-markant-op-for-vaeksten-i-danmark",
+          "published_at": "2026-10-20T10:00:12.000000Z",
+          "content_hash": "sha256:ce98cf8b81dd0d4775a2ac7c881808148eba3e1f29a23adb15b15a3d94cb1e28",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:f11cdf2f-29e6-424c-b64b-6628c61de370",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Løftet pegefinger til Hummelgaard: Regeringen går 'helt til grænsen'",
+          "url": "https://www.dr.dk/nyheder/penge/loeftet-pegefinger-til-hummelgaard-regeringen-gaar-helt-til-graensen",
+          "published_at": "2026-10-20T09:59:52.000000Z",
+          "content_hash": "sha256:215a5b553eac933f53be4ca72a7b19ce402af7f6b8963265a2e8170463eab2f0",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19749695",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Spår høj vækst: Vismænd vil have regeringen til at lette trykket på speederen",
+          "url": "https://jyllands-posten.dk/okonomi/ECE19749695/de-oekonomiske-vismaend-regeringen-koerer-finanspolitikken-helt-til-graensen/",
+          "published_at": "2026-10-20T10:01:00.000000Z",
+          "content_hash": "sha256:7a8324b31ff973c46dde6da254b1b4e75b0fc7e992f4d0b02ea97987e11f3869",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11027041",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Ny vismandsrapport: Dansk økonomi ventes at blive i en behersket højkonjunktur",
+          "url": "https://politiken.dk/danmark/oekonomi/art11027041/Ny-vismandsrapport-Dansk-%C3%B8konomi-ventes-at-blive-i-en-behersket-h%C3%B8jkonjunktur",
+          "published_at": "2026-10-20T10:23:09.000000Z",
+          "content_hash": "sha256:521dda73ebc1b93fd1f7cfa8bb9010175cf2b5e3fab0a095bdb1092bf444509a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "seniorpension-plan-scrapped",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Welfare",
+      "copy": {
+        "headline": "Government drops plan to tighten a retirement scheme for worn-out workers",
+        "body": {
+          "standard": [
+            {
+              "text": "The government has dropped its plan to tighten the rules for seniorpension, a retirement scheme for older workers whose ability to work is reduced. Ane Halsboe-Jørgensen, the employment minister, announced it on Tuesday after the parties behind the scheme, each of which holds a veto, failed to agree.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "information",
+                "jp",
+                "borsen"
+              ]
+            },
+            {
+              "text": "Applicants would have had to show they could work at most 15 hours a week in any job, not just their latest one. The change was to save 800 million kroner in 2030, money the government's budget bill must now find elsewhere.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp"
+              ]
+            },
+            {
+              "text": "Dorthe Boe Danbjørg, who chairs Dansk Sygeplejeråd, the nurses' union, said worn-out nurses 'should not be forced to change profession'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The government has dropped its plan to tighten the rules for seniorpension, a retirement scheme for older workers whose ability to work is reduced, after the parties behind the scheme failed to agree on Tuesday. The change was to save 800 million kroner in 2030.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "jp"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Government drops senior pension plan",
+        "deck": "The parties behind the scheme would not agree, leaving an 800-million-kroner gap in the budget bill."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "208f5421-6398-4b48-a64c-69d2c57f33b5",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Regeringen opgiver strammere krav til seniorpension",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/regeringen-opgiver-strammere-krav-til-seniorpension",
+          "published_at": "2026-10-20T14:29:21.000000Z",
+          "content_hash": "sha256:a867ca48aab018aac0f67e0a964abe4e78a7aeb49636c1e80113f79151dba32a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e3da2eb9-b8fb-441e-ad44-ae17846ce618",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Sygeplejersker jubler over regeringens droppede pensionsplaner",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/sygeplejersker-jubler-over-regeringens-droppede-pensionsplaner",
+          "published_at": "2026-10-20T15:35:47.000000Z",
+          "content_hash": "sha256:398e53a2344a9065b7671a9ce2524359b4b43b93ff0d22c81d9bdb872be504bd",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:26a4ade3-43ec-59f2-9416-99279af67822",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Regeringen opgiver strammere krav til seniorpension",
+          "url": "https://www.berlingske.dk/politik/regeringen-opgiver-strammere-krav-til-seniorpension",
+          "published_at": "2026-10-20T15:27:55.000000Z",
+          "content_hash": "sha256:080a17757053584f4e336bfd645a3fc39a50d318c3edffbfcb7e9a0191fb74c0",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "843458 at https://www.information.dk",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Regeringen opgiver at stramme kravene til seniorpension",
+          "url": "https://www.information.dk/indland/2026/10/regeringen-opgiver-stramme-kravene-seniorpension",
+          "published_at": "2026-10-20T15:06:01.000000Z",
+          "content_hash": "sha256:3ada16cf37a3c2ef4a3952512207c4ff29bcdea0b53e4fe90c62f827f4a1ffb4",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19754429",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Regeringen skrinlægger pensionsforslag: »Det står klart, at der ikke er opbakning«",
+          "url": "https://jyllands-posten.dk/politik/ECE19754429/regeringen-opgiver-strammere-krav-til-seniorpension/",
+          "published_at": "2026-10-20T14:26:02.000000Z",
+          "content_hash": "sha256:dae687773e2603d0177ed6a20af81a5aedff272a480914ed3e49f07d29bff5d0",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/regeringen-opgiver-strammere-krav-til-seniorpension",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Regeringen opgiver strammere krav til seniorpension",
+          "url": "https://borsen.dk/nyheder/politik/regeringen-opgiver-strammere-krav-til-seniorpension",
+          "published_at": "2026-10-20T14:54:41.000000Z",
+          "content_hash": "sha256:f8e4f8b1c5acecd170f24071ee54e0185907e2062b9297ba17aaa5db531d74b2",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15237125/?publisherId=13560441&lang=da",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Ældre Sagen: Glædeligt at regeringen skåner seniorpensionen",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15237125/aeldre-sagen-glaedeligt-at-regeringen-skaner-seniorpensionen?lang=da",
+          "published_at": "2026-10-20T16:39:23.000000Z",
+          "content_hash": "sha256:5adca2cdd3381153c0abcb07a9f866eba9b0c2276277d89892592b2f509ae365",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "eu-arctic-strategy-security-first",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "EU puts security first in its new Arctic strategy",
+        "body": {
+          "standard": [
+            {
+              "text": "The European Commission's new Arctic strategy, presented on Tuesday, puts security at the top, unlike the 2021 version, which dealt mainly with co-operation, climate and the environment. Kaja Kallas, the EU's foreign-policy chief, said the Arctic had 'become a front line in global power competition' as Russia and China expand their presence.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "It calls for more icebreakers: EU countries have about 10, Russia an estimated 40. A new 'Arctic cable centre' would watch and repair undersea cables and later track Russia's shadow fleet, ships that carry sanctioned oil and gas. It sets no budget until member states have discussed it.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "The strategy also rules out extracting oil, coal and gas in the Arctic.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "information"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The European Commission's new Arctic strategy, presented on Tuesday, puts security first. It calls for more icebreakers, of which EU countries have about 10 to Russia's estimated 40, and a centre to guard undersea cables.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "EU's Arctic plan turns to security",
+        "deck": "The Commission wants more icebreakers; EU countries have about 10, Russia an estimated 40."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "930f7aa4-6377-4ab9-828e-7e79aaadc074",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Ny EU-strategi for Arktis øger fokus på sikkerhed",
+          "url": "https://www.kristeligt-dagblad.dk/udland/ny-eu-strategi-arktis-oeger-fokus-paa-sikkerhed",
+          "published_at": "2026-10-20T12:51:00.000000Z",
+          "content_hash": "sha256:199099fd3ae33936d5537410d33da8748d647cb31cd71d2b98153eabde5a6f7c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f1d3e067-ad04-4c28-8b3d-e98359b010f0",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "EU-Kommissionen siger nej til olie og gas fra de arktiske områder",
+          "url": "https://www.kristeligt-dagblad.dk/udland/eu-kommissionen-siger-nej-til-olie-og-gas-fra-de-arktiske-omraader",
+          "published_at": "2026-10-20T13:08:55.000000Z",
+          "content_hash": "sha256:c53f9d96e14ea24968b8ac0b83ce6e19be199362adcfcf9f0b4500f4da8b1247",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a37408b4-6b55-4e49-bb45-ef86a275bb55",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Dan Jørgensen: Arktis-strategi skal knytte Grønland tættere til EU",
+          "url": "https://www.kristeligt-dagblad.dk/udland/dan-joergensen-arktis-strategi-skal-knytte-groenland-taettere-til-eu",
+          "published_at": "2026-10-20T12:53:05.000000Z",
+          "content_hash": "sha256:e994ce5dbddfb4410a22e5bd20dea0087925340addf67d3760c62aed2c7eeb35",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c3a76cb4-b92e-4039-95a5-d18b0e771d92",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Efter Grønland-aftale: Flere isbrydere skal sikre kritisk infrastruktur",
+          "url": "https://www.dr.dk/nyheder/udland/eu/efter-groenland-aftale-flere-isbrydere-skal-sikre-kritisk-infrastruktur",
+          "published_at": "2026-10-20T13:27:02.000000Z",
+          "content_hash": "sha256:a64eb0788138ec07f5586ce7d69a317c266607b4377fa136758748ff52e40501",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "843448 at https://www.information.dk",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Ny strategi for Arktis skal give EU en plads i geopolitisk spil",
+          "url": "https://www.information.dk/udland/2026/10/ny-strategi-arktis-give-eu-plads-geopolitisk-spil",
+          "published_at": "2026-10-20T11:30:41.000000Z",
+          "content_hash": "sha256:4391767220ff805d896e07cd12faf40b8d66a03e2b3617c014ed8e7d94a3a141",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19749788",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Klar besked til Trump: EU siger nej til olie og gas fra den arktiske undergrund",
+          "url": "https://jyllands-posten.dk/international/ECE19749788/eu-tager-kampen-op-med-rusland-og-kina-paa-isen/",
+          "published_at": "2026-10-20T17:25:00.000000Z",
+          "content_hash": "sha256:0d7397acd951d7a3d42feec168ac0cb3c1a78f4ab5963513a7f3550fb6431e39",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/bade-trump-xi-og-putin-gar-efter-regionen-nu-melder-eu-klar-til-kamp",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Både Trump, Xi og Putin går efter regionen: Nu melder EU klar til kamp",
+          "url": "https://borsen.dk/nyheder/udland/bade-trump-xi-og-putin-gar-efter-regionen-nu-melder-eu-klar-til-kamp",
+          "published_at": "2026-10-20T15:30:00.000000Z",
+          "content_hash": "sha256:b5f62271d14c60493ddd4b61f713aaef1d84af921a0197cfd477baa84db921db",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:fad16a2b-791c-5b6f-bc04-656971a7b3bb",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Løkke: EU-strategi for Arktis vil styrke Europas tilstedeværelse",
+          "url": "https://www.berlingske.dk/internationalt/loekke-eu-strategi-for-arktis-vil-styrke-europas-tilstedevaerelse",
+          "published_at": "2026-10-20T14:26:47.000000Z",
+          "content_hash": "sha256:a63182a4692fdfe959d2a8e6e6d590d8a3b371f25c414db95eb7ce0036274741",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "oslo-talks-witkoff-to-putin",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump's envoy is to meet Putin after talks with Zelenskyy in Oslo",
+        "body": {
+          "standard": [
+            {
+              "text": "Steve Witkoff, Donald Trump's special envoy, is to meet Vladimir Putin in Russia on Wednesday, a US official told Axios and AFP. Axios was told the meeting would be in St Petersburg, AFP that it would be in Moscow.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Witkoff met Volodymyr Zelenskyy, Ukraine's president, in Oslo on Tuesday, with the leaders of Norway and Finland and European and NATO representatives. The official said the talks made 'meaningful progress' towards a coordinated approach to engaging Russia. Alexander Stubb, Finland's president, said they discussed air defence, energy plants and partial ceasefires.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "ft"
+              ]
+            },
+            {
+              "text": "Zelenskyy wants a three-way meeting with Putin and Trump next; Russia has so far refused. He said the US had resumed warning Ukraine of missile strikes.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "bbc"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Steve Witkoff, Donald Trump's special envoy, is to meet Vladimir Putin in Russia on Wednesday, a US official said, after talks with Volodymyr Zelenskyy, Ukraine's president, in Oslo on Tuesday that the official said made 'meaningful progress'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Trump's envoy to meet Putin",
+        "deck": "A US official says Tuesday's talks in Norway made progress; Zelenskyy says American missile warnings have resumed."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e4e2d718-2a53-4012-8ea5-52961370be1e",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Kilde: Trumps særlige udsending skal mødes med Putin onsdag",
+          "url": "https://www.kristeligt-dagblad.dk/udland/kilde-trumps-saerlige-udsending-skal-moedes-med-putin-onsdag",
+          "published_at": "2026-10-20T23:56:09.000000Z",
+          "content_hash": "sha256:69d44c2e614a550f2da386709337c3d7b2f5f2067746cfa0288eb772d244b893",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "deb24ca1-be3b-488c-bd9e-f4a611d4a4d2",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Norges statsminister kalder Ukraine-samtale med Witkoff for konstruktiv",
+          "url": "https://www.kristeligt-dagblad.dk/udland/norges-statsminister-kalder-ukraine-samtale-med-witkoff-konstruktiv",
+          "published_at": "2026-10-20T17:28:11.000000Z",
+          "content_hash": "sha256:53414b9e574d21c9dc3cb644823b7b4cdd9aebb42fc4c6906d4c8e4ea02b6358",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:b4fc7c02-73a2-4f9c-bc26-e71865796eb8",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Norge og Finland: Konstruktive samtaler om Ukraine",
+          "url": "https://www.dr.dk/nyheder/udland/norge-og-finland-konstruktive-samtaler-om-ukraine",
+          "published_at": "2026-10-20T19:38:46.000000Z",
+          "content_hash": "sha256:4c6aa2cd675a1698f9f7f4a98742cbe2afcb67c45419c1340f549b2b5ec8b460",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11028728",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Nu skal branden mellem USA og Ukraine slukkes",
+          "url": "https://politiken.dk/internationalt/art11028728/Nu-skal-branden-mellem-USA-og-Ukraine-slukkes",
+          "published_at": "2026-10-20T16:43:47.000000Z",
+          "content_hash": "sha256:63a2252247a57a5e5776c8c3cdffd5537e41d436da23d05991c660380b52c8d9",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19752874",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Analyse: Djævelen ligger i detaljen i ambitiøst forsøg på at skabe fred i Ukraine",
+          "url": "https://jyllands-posten.dk/international/europa/ECE19752874/fra-spilfaegteri-til-realiteter-hoejspaendt-ukrainediplomati-er-paa-vej-op-i-gear/",
+          "published_at": "2026-10-20T18:15:00.000000Z",
+          "content_hash": "sha256:5cb59be77673bd46873771b1a32735e00af3b93de9d7dfa3f544b49177079ace",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:40dbf51e-4992-58ff-8b95-3c7563537d37",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Kilde: Trumps særlige udsending skal mødes med Putin onsdag",
+          "url": "https://www.berlingske.dk/internationalt/kilde-trumps-saerlige-udsending-skal-moedes-med-putin-onsdag",
+          "published_at": "2026-10-20T23:56:45.000000Z",
+          "content_hash": "sha256:73eb4074a6a73f3ac6ec454835db9040cafa0c9423f762dc2535da7837e4ae20",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/21/ukraine-war-briefing-us-envoy-witkoff-to-meet-putin-after-constructive-talks-with-zelenskyy-in-norway",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Ukraine war briefing: US envoy Witkoff to meet Putin after ‘constructive’ talks with Zelenskyy in Norway",
+          "url": "https://www.theguardian.com/world/2026/oct/21/ukraine-war-briefing-us-envoy-witkoff-to-meet-putin-after-constructive-talks-with-zelenskyy-in-norway",
+          "published_at": "2026-10-20T23:33:14.000000Z",
+          "content_hash": "sha256:1b52eee87b9306ef3c0969ee3fe5eb36707e5a02d616f7f96194b4011b9ef501",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cq5ynkx3xy11o",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Zelensky says US intelligence sharing 'works now' after talks with Trump envoy in Oslo",
+          "url": "https://www.bbc.co.uk/news/articles/cq5ynkx3xy11o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-20T21:27:39.000000Z",
+          "content_hash": "sha256:a2c7eff9d6401547f1e2532d439199997a7c69d9196896f3d4894ac6597c2bdd",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "a068036c-a752-4267-9a2f-a95190ef619f",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Finnish president hails progress in talks about ending Russia’s war in Ukraine",
+          "url": "https://www.ft.com/content/a068036c-a752-4267-9a2f-a95190ef619f",
+          "published_at": "2026-10-20T21:30:25.000000Z",
+          "content_hash": "sha256:bb8a0478918efe7e9b18520c1c20538305974f2c13f349a2968c3a17b8ccbca8",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "ck9qzn193lrlo",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Zelensky and US envoys holding Oslo talks as Rubio denies withholding intelligence",
+          "url": "https://www.bbc.co.uk/news/articles/ck9qzn193lrlo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-20T16:11:56.000000Z",
+          "content_hash": "sha256:efa2f78ab942c5b77f501fd32a96dda448a29ec8c0e4a465dc108770f70e3369",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/20/us-has-resumed-sharing-intelligence-with-ukraine-about-russian-strikes-says-zelenskyy",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "US has resumed sharing intelligence with Ukraine about Russian strikes, says Zelenskyy",
+          "url": "https://www.theguardian.com/world/2026/oct/20/us-has-resumed-sharing-intelligence-with-ukraine-about-russian-strikes-says-zelenskyy",
+          "published_at": "2026-10-20T19:32:28.000000Z",
+          "content_hash": "sha256:dd7d1cdc61a612dac3db0b057268c23ea5891e6e6946bd27d6e3b2668fedc650",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "581d8a59-b128-4f68-9f34-6c066b36ca5b",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Trump envoys to hold fresh Ukraine talks in Norway",
+          "url": "https://www.ft.com/content/581d8a59-b128-4f68-9f34-6c066b36ca5b",
+          "published_at": "2026-10-20T09:31:28.000000Z",
+          "content_hash": "sha256:45541868ecb4315a439f61d64e1f3680995e9f47645c001847ca342ec30e1913",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "vismaend-stress-cost-roundtables",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Economic council: work-related stress keeps up to 39,000 people out of Denmark's workforce",
+        "body": {
+          "standard": [
+            {
+              "text": "Work-related stress leaves Denmark's labour supply between 16,000 and 39,000 people smaller, according to the autumn report of Det Økonomiske Råd, the economic council, published on Tuesday. More than one in ten people hit by serious stress do not return to work, and more than a third of early retirement pensioners receive the pension after a stress reaction. The report finds no sign that serious cases have become more common in the past 15 to 20 years.",
+              "sources": [
+                "kristeligt_dagblad",
+                "information",
+                "dr"
+              ]
+            },
+            {
+              "text": "Pia Olsen Dyhr, the economy minister, will hold the first of several roundtables with unions and employers on Friday. 'Stress makes us poorer,' she said, pointing to a 50-million-kroner prevention fund in the government's budget proposal for 2027.",
+              "sources": [
+                "kristeligt_dagblad",
+                "altinget",
+                "berlingske"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Work-related stress leaves Denmark's labour supply between 16,000 and 39,000 people smaller, according to the autumn report of Det Økonomiske Råd, the economic council, published on Tuesday. Pia Olsen Dyhr, the economy minister, will meet unions and employers about it on Friday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "altinget"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Stress shrinks Denmark's workforce",
+        "deck": "More than a third of early retirement pensions follow a stress reaction; the economy minister calls unions and employers to talks on Friday."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c4d3e966-a604-4908-8fc2-e9358297446f",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Olsen Dyhr indkalder aktører efter vismandsrapport om stress",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/olsen-dyhr-indkalder-aktoerer-efter-vismandsrapport-om-stress",
+          "published_at": "2026-10-20T10:32:06.000000Z",
+          "content_hash": "sha256:f2b964bd48d369f4e48688311a5ca6ddd195829a11946e63ac51a38d240f8b82",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "information",
+          "source_id": "843427 at https://www.information.dk",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Koster samfundet milliarder: Mere end en tredjedel af alle førtidspensioner skyldes stress",
+          "url": "https://www.information.dk/indland/2026/10/koster-samfundet-milliarder-mere-tredjedel-foertidspensioner-skyldes-stress",
+          "published_at": "2026-10-20T07:33:44.000000Z",
+          "content_hash": "sha256:9c61991df7390ddf2818c45081cd4cd3344a0815d5eaa831e725b42a991c9b0d",
+          "primary": false
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/kommunal/artikel/vismaend-saetter-tal-paa-stressens-pris-op-mod-99000-haender-tabt",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Vismænd sætter tal på stressens pris: Op mod 99.000 hænder tabt",
+          "url": "https://www.altinget.dk/kommunal/artikel/vismaend-saetter-tal-paa-stressens-pris-op-mod-99000-haender-tabt",
+          "published_at": "2026-10-20T14:29:00.000000Z",
+          "content_hash": "sha256:3649ced19a2356c775d9ba5b00813f6281d78d1c3371357fc0709a7f9c47535a",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:abbf6ef7-bbb5-4cfa-84f6-960b901411b4",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Stress sender titusindvis uden for arbejdsmarkedet, viser ny rapport",
+          "url": "https://www.dr.dk/nyheder/penge/stress-sender-titusindvis-uden-arbejdsmarkedet-viser-ny-rapport",
+          "published_at": "2026-10-20T10:24:00.000000Z",
+          "content_hash": "sha256:51839287e162a6f40e83a6bc640a9ad057bead4585cd05554efaa529bee935e6",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11022330",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Vismændene: »Vores analyse viser et stort omfang af stress«",
+          "url": "https://politiken.dk/danmark/oekonomi/art11022330/Vism%C3%A6ndene-%C2%BBVores-analyse-viser-et-stort-omfang-af-stress%C2%AB",
+          "published_at": "2026-10-20T10:00:29.000000Z",
+          "content_hash": "sha256:178543fdb26f6623cf945734c46c92b7f6598abc9df4d375b85c2ce1089687b4",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/samfund/vismand-hver-tredje-49-59-arige-har-haft-en-alvorlig-stressreaktion",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Vismand: Hver tredje 49-59-årige har haft en alvorlig stressreaktion",
+          "url": "https://borsen.dk/nyheder/samfund/vismand-hver-tredje-49-59-arige-har-haft-en-alvorlig-stressreaktion",
+          "published_at": "2026-10-20T13:45:00.000000Z",
+          "content_hash": "sha256:40134ee7754c277f311be454d36cf9b24e6077e162fe5ff2fc581b55f4a7e588",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b36bc506-d324-53ec-b612-1b273aafeb65",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Olsen Dyhr indkalder aktører efter vismandsrapport om stress",
+          "url": "https://www.berlingske.dk/politik/olsen-dyhr-indkalder-aktoerer-efter-vismandsrapport-om-stress",
+          "published_at": "2026-10-20T13:44:44.000000Z",
+          "content_hash": "sha256:7c4c63ba4b307bff9874bde36bb8f903d79bab97f20e0c4ce7e7dba28e0456a0",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15235185/?publisherId=13560159&lang=da",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Vismandsrapport: Reduktion af stress kan øge råderummet",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15235185/vismandsrapport-reduktion-af-stress-kan-oge-raderummet?lang=da",
+          "published_at": "2026-10-20T10:04:07.000000Z",
+          "content_hash": "sha256:f5782af006bdee61aca0dbab07084f6b109e9be14d8903a534e1c9f80dca54a9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "blue-bloc-joint-tax-demand",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Four right-wing parties demand tax cuts for lower earners",
+        "body": {},
+        "lede": {
+          "text": "Four right-wing parties demand tax cuts for lower earners",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "55a64833-9e61-4a27-bc7b-5e8de0d1d0c7",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Fire blå partier vil have skattelettelser til alle i regeringens plan",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/fire-blaa-partier-vil-have-skattelettelser-til-alle-i-regeringens-plan",
+          "published_at": "2026-10-20T18:11:47.000000Z",
+          "content_hash": "sha256:185b2c3192bac1a45a2052d5f88a51dcc22a5aef54a2d3e484a041280c4fd0ef",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/faelles-blat-skattekrav-alle-i-arbejde-skal-have-gevinst",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Fælles blåt skattekrav: Alle i arbejde skal have gevinst",
+          "url": "https://borsen.dk/nyheder/politik/faelles-blat-skattekrav-alle-i-arbejde-skal-have-gevinst",
+          "published_at": "2026-10-20T18:00:22.000000Z",
+          "content_hash": "sha256:f33c51c548e66fc7c8224912040de462def2cb425fa0b5c7fb5e9af5e7db984d",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4628c814-03ea-54fc-a36f-d57a8a74a7c3",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Fire blå partier vil have skattelettelser til alle i regeringens plan",
+          "url": "https://www.berlingske.dk/politik/fire-blaa-partier-vil-have-skattelettelser-til-alle-i-regeringens-plan",
+          "published_at": "2026-10-20T18:15:51.000000Z",
+          "content_hash": "sha256:7fb3fa1c6910f218fe6d9cbc616ce6b1f49aa8911df37f0ac04936cb18004c76",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c16a7fa7-4bc3-4ef6-a60a-60de6b67b45d",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Fire blå partier vil have skattelettelser til alle i regeringens plan",
+          "url": "https://www.dr.dk/nyheder/politik/fire-blaa-partier-vil-have-skattelettelser-til-alle-i-regeringens-plan",
+          "published_at": "2026-10-20T18:56:55.000000Z",
+          "content_hash": "sha256:b0e6da2702e98336a3300ee781207b32248773a24df9ceda3d37efb9f3e83c36",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language",
+        "headline_only"
+      ]
+    },
+    {
+      "id": "su-14000-students-lose-grant",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Budget plan would take the student grant from 14,000 living at home",
+        "body": {},
+        "lede": {
+          "text": "An expected 14,000 students in higher education who live with their parents would lose their whole state grant under the government's budget proposal, and 8,000 would get less, the education minister says.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b023de5b-9b6d-4d0f-8e6e-7f3b18a29dff",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "14.000 hjemmeboende på videregående uddannelser kan miste al SU",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/14000-hjemmeboende-paa-videregaaende-uddannelser-kan-miste-al-su",
+          "published_at": "2026-10-20T12:37:00.000000Z",
+          "content_hash": "sha256:bd98e7551f3445d1bc30711cf88c941b23437375d2ac7af0445e937d959ca869",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c4c4e189-56ea-55ca-81bf-52d1e4fd310c",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "14.000 hjemmeboende på videregående uddannelser kan miste al SU",
+          "url": "https://www.berlingske.dk/politik/14000-hjemmeboende-paa-videregaaende-uddannelser-kan-miste-al-su",
+          "published_at": "2026-10-20T13:13:52.000000Z",
+          "content_hash": "sha256:a0c8f97aa5554d2e842d6c2808c87e34f4900981d51b8d3bddd98d4fc4475ff9",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19754072",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "14.000 hjemmeboende på videregående uddannelser kan miste al SU",
+          "url": "https://jyllands-posten.dk/politik/ECE19754072/14000-hjemmeboende-paa-videregaaende-uddannelser-kan-miste-al-su/",
+          "published_at": "2026-10-20T13:14:00.000000Z",
+          "content_hash": "sha256:3ef5c3eefe36cf90b08600de320a3d78b9c0c9e136c2a6a70ded3f86da9abf3a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "baton-video-four-blows",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "New video shows officer hitting photographer four times with baton",
+        "body": {},
+        "lede": {
+          "text": "A video shared on Instagram shows a police officer hitting a photographer from the newspaper Politiken four times with a baton at Saturday's demonstration in Copenhagen, including after he had backed away.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6805be1b-515c-4929-aeb3-595a6ec00ca7",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Ny video viser politimand slå fotograf flere gange",
+          "url": "https://www.kristeligt-dagblad.dk/ny-video-viser-politimand-slaa-fotograf-flere-gange",
+          "published_at": "2026-10-20T11:12:21.000000Z",
+          "content_hash": "sha256:11d85e062a48834496506eb2671f310dae4796118fb6ff26387cacff5cbefbe0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11028000",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Video fra ny vinkel viser flere politislag mod fotograf",
+          "url": "https://politiken.dk/danmark/art11028000/Video-fra-ny-vinkel-viser-flere-politislag-mod-fotograf",
+          "published_at": "2026-10-20T13:33:21.000000Z",
+          "content_hash": "sha256:a6d28988553a27c462cc74ae4bb0f3324f18fb70b238962242df9a1b9bd967eb",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:043e12aa-9541-5a48-82f9-89de146bb746",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Ny video viser politimand slå fotograf flere gange",
+          "url": "https://www.berlingske.dk/indland/ny-video-viser-politimand-slaa-fotograf-flere-gange",
+          "published_at": "2026-10-20T13:03:44.000000Z",
+          "content_hash": "sha256:20baf93987aacbb3870851ff1cde3f3ba586c5cb5eef60d6417d42798005cc6c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "gade-1176-questions-minister",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Departing MP leaves environment minister 1,176 questions on sewage",
+        "body": {},
+        "lede": {
+          "text": "Søren Gade, a former defence minister, put 1,176 written questions about sewage overflows in all 98 municipalities to the environment minister, days before announcing on Sunday that he was leaving the Folketing.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske",
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "427e755b-e9a0-4474-a26b-50a35c74eca6",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Søren Gade stillede 1176 spørgsmål til minister inden afgang",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/soeren-gade-stillede-1176-spoergsmaal-til-minister-inden-afgang",
+          "published_at": "2026-10-20T11:01:57.000000Z",
+          "content_hash": "sha256:bc44c0975824d141d0e0c2b6f6a2de3e7cb566b2e81589babd458cd3b439d591",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:a0f8e79a-e531-42f5-b023-f8514c24423e",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Før sit exit sendte Søren Gade en regulær spørgsmålsstorm mod miljøministeren",
+          "url": "https://www.dr.dk/nyheder/politik/foer-sit-exit-sendte-soeren-gade-en-regulaer-spoergsmaalsstorm-mod-miljoeministeren",
+          "published_at": "2026-10-20T11:13:16.000000Z",
+          "content_hash": "sha256:035e5ed75b5004333b7d11d94a917e4c383a2b794db95dea25da8663156ffb26",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:dfe30c83-504b-5f70-896f-74cf86ed41ce",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Søren Gade stillede 1176 spørgsmål til minister inden afgang",
+          "url": "https://www.berlingske.dk/politik/soeren-gade-stillede-1176-spoergsmaal-til-minister-inden-afgang",
+          "published_at": "2026-10-20T11:18:45.000000Z",
+          "content_hash": "sha256:dbc089f2b733bd391243b3d464341751aab80c5deb97dd88f15a2fa60398cef7",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19753440",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Søren Gade sendte pludselig knap 1.200 spørgsmål til minister – fire dage senere trak han sig",
+          "url": "https://jyllands-posten.dk/politik/ECE19753440/soeren-gade-sendte-pludselig-knap-1200-spoergsmaal-til-minister-fire-dage-senere-trak-han-sig/",
+          "published_at": "2026-10-20T13:49:13.000000Z",
+          "content_hash": "sha256:2ac7609dd6fa9baf9cdd87d0a226f7505df6da4b23ba6799226e8e59078aa4d7",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "vismaend-home-sale-gains-tax",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Denmark's economic advisers back a tax on gains from home sales",
+        "body": {},
+        "lede": {
+          "text": "De Økonomiske Råd, Denmark's economic advisory council, said on Tuesday that owner-occupied homes are taxed too lightly, and made the case for taxing gains from home sales alongside the existing property value tax.",
+          "sources": [
+            "berlingske",
+            "borsen",
+            "altinget"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:36ffe519-0ede-52a6-89fd-fa6d09c5e76d",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Ny overvismand har hård besked til boligejerne: Bør betale mere i skat",
+          "url": "https://www.berlingske.dk/oekonomi/ny-overvismand-har-haard-besked-til-boligejerne-boer-betale-mere-i-skat",
+          "published_at": "2026-10-20T10:00:07.000000Z",
+          "content_hash": "sha256:71a7a58896b79c33cb5121f8bfcbd6c76c2d2135e4da5a8563554008b7826701",
+          "primary": true
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/kommunal/artikel/vismaendene-kalder-avanceskat-mere-fair-og-mere-forstaaelig",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Vismændene kalder avanceskat mere fair og mere forståelig",
+          "url": "https://www.altinget.dk/kommunal/artikel/vismaendene-kalder-avanceskat-mere-fair-og-mere-forstaaelig",
+          "published_at": "2026-10-20T14:25:00.000000Z",
+          "content_hash": "sha256:c4d0f2a1109302af8f7eb8ffe4b192c727e07c9c421ed56ce962ed0b670b1a65",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/vismaend-abner-for-ekstra-skat-pa-boliggevinster",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Vismænd åbner for ekstra skat på boliggevinster",
+          "url": "https://borsen.dk/nyheder/okonomi/vismaend-abner-for-ekstra-skat-pa-boliggevinster",
+          "published_at": "2026-10-20T10:02:43.000000Z",
+          "content_hash": "sha256:7a3fa9fd5c70787f4b1ea389417e22a8194d2bee086e3a0846a510e1a3f8099e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "home-sales-fall-september",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Danish home sales fall 12 per cent in September",
+        "body": {},
+        "lede": {
+          "text": "Denmark recorded 7,709 home sales in September, 12 per cent fewer than a year earlier, according to Boligsiden, a property portal; flat sales in Copenhagen are down 23 per cent this year.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "43c4034a-4ad4-496d-b034-e8720ac96917",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Boligmarkedet har mistet pusten - antallet af handler er faldende",
+          "url": "https://www.kristeligt-dagblad.dk/boligmarkedet-har-mistet-pusten-antallet-af-handler-er-faldende",
+          "published_at": "2026-10-20T04:00:00.000000Z",
+          "content_hash": "sha256:d495054163dae0451d65dc01602fdc80539370c369fa30912a224f8db72a0e11",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c47ab698-8cb1-57db-913f-3e066378e404",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Boligmarkedet har mistet pusten - antallet af handler er faldende",
+          "url": "https://www.berlingske.dk/business/boligmarkedet-har-mistet-pusten-antallet-af-handler-er-faldende",
+          "published_at": "2026-10-20T04:01:45.000000Z",
+          "content_hash": "sha256:6a7c33e8f1ae5b24080d489f4c9275ad39b530e237f00a3891cc618a6448a16a",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19751391",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Boligmarkedet har mistet pusten - antallet af handler er faldende",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19751391/boligmarkedet-har-mistet-pusten-antallet-af-handler-er-faldende/",
+          "published_at": "2026-10-20T04:46:46.000000Z",
+          "content_hash": "sha256:1637bd952a0b98579c7fa77aaadb7a3b6dc22ce3598aa8f9c5788c47a111f027",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/boligsalget-mister-fart",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Boligsalget mister fart",
+          "url": "https://borsen.dk/nyheder/okonomi/boligsalget-mister-fart",
+          "published_at": "2026-10-20T04:00:00.000000Z",
+          "content_hash": "sha256:fa1dcfac5835f6ba27893df441dde30260d04b9bb296a31fb6c1e3e868066895",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "mandate-buying-bill-committee",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Bill would make offering politicians money to quit a crime",
+        "body": {},
+        "lede": {
+          "text": "Offering politicians money to quit would carry up to two years in prison under a bill a parliamentary committee discusses on Wednesday, after Lars Løkke Rasmussen, the Moderates' leader, offered an MP money to quit in 2023.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d72a32c3-bd74-4444-ad8b-725470305ad2",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Medier: Lovforslag om at forbyde mandatkøb skal drøftes onsdag",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/medier-lovforslag-om-forbyde-mandatkoeb-skal-droeftes-onsdag",
+          "published_at": "2026-10-20T17:39:41.000000Z",
+          "content_hash": "sha256:78a06c565bc840bb982d0608b4c02141643ae880d9e7e3067728bab0f7bb278f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:0cdc3b1a-9b52-4383-94ca-d90172cb0787",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Efter Løkkes kælder-tilbud til Fonseca: Nyt lovforslag skal stoppe køb af mandater",
+          "url": "https://www.dr.dk/nyheder/politik/efter-loekkes-kaelder-tilbud-til-fonseca-nyt-lovforslag-skal-stoppe-koeb-af-mandater",
+          "published_at": "2026-10-20T17:12:51.000000Z",
+          "content_hash": "sha256:04a2c9158913c9f186ad0e70cfb57226e5a8fa40f0d805d4e7488fbfb806370b",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:64e87299-98fe-51a8-b88b-239649e944ef",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Medier: Lovforslag om at forbyde mandatkøb skal drøftes onsdag",
+          "url": "https://www.berlingske.dk/politik/medier-lovforslag-om-at-forbyde-mandatkoeb-skal-droeftes-onsdag",
+          "published_at": "2026-10-20T18:04:47.000000Z",
+          "content_hash": "sha256:a038d230e384ec89a9376e2df3caf951a848b89bd1263a20b27c40e52e104d4d",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/medier-lovforslag-om-at-forbyde-mandatkob-skal-droftes-onsdag",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Medier: Lovforslag om at forbyde mandatkøb skal drøftes onsdag",
+          "url": "https://borsen.dk/nyheder/politik/medier-lovforslag-om-at-forbyde-mandatkob-skal-droftes-onsdag",
+          "published_at": "2026-10-20T20:10:30.000000Z",
+          "content_hash": "sha256:a98eb9564fcb458d549d7fbc5d7d7e866ba1f657061a7befa07233d65e23a2ae",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "svendborg-grooming-trial-68",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Man accused of grooming up to 68 children goes on trial",
+        "body": {},
+        "lede": {
+          "text": "A 25-year-old man accused of grooming and extorting up to 68 children for sexual images went on trial in Svendborg, a town on Funen, on Tuesday; he admits several of the charges.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "18938ed4-3c69-47b3-a4e7-ae1b51a8f10c",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Tiltalt for krænkelser af 68 børn anklages også for brud på dyrevelfærdslov",
+          "url": "https://www.kristeligt-dagblad.dk/tiltalt-kraenkelser-af-68-boern-anklages-ogsaa-brud-paa-dyrevelfaerdslov",
+          "published_at": "2026-10-20T07:14:40.000000Z",
+          "content_hash": "sha256:7b43531496fa0bf5eb773a66dd14dcf9dc3dabf954f6ae50240dc7fb38616cac",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:1270d156-9ffb-414c-8ea9-1c5e862799cd",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Mentalerklæring anbefaler forvaring: Tiltalt for grooming og sexstortion af 68 børn",
+          "url": "https://www.dr.dk/nyheder/indland/mentalerklaering-anbefaler-forvaring-tiltalt-grooming-og-sexstortion-af-68-boern",
+          "published_at": "2026-10-20T11:29:28.000000Z",
+          "content_hash": "sha256:e3bbcf1b6d5337774a7a6df40f45589c2aa04250a76feb0db1861209a36449ef",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:bd51cf86-7e53-56d9-ae7d-97b84ca1574f",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Tiltalt for krænkelser af 68 børn anklages også for brud på dyrevelfærdslov",
+          "url": "https://www.berlingske.dk/indland/tiltalt-for-kraenkelser-af-68-boern-anklages-ogsaa-for-brud-paa-dyrevelfaerdslov",
+          "published_at": "2026-10-20T09:20:46.000000Z",
+          "content_hash": "sha256:d95592f51cc1b967ac5a50deb86fc47ed129899c403ecf61103de5a8485786db",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-10-20-ekspert-advarer-om-platform-efter-omfattende-sag-om-grooming-af-boern",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Ekspert advarer om platform efter omfattende sag om grooming af børn",
+          "url": "https://nyheder.tv2.dk/samfund/2026-10-20-ekspert-advarer-om-platform-efter-omfattende-sag-om-grooming-af-boern",
+          "published_at": "2026-10-20T07:34:52.000000Z",
+          "content_hash": "sha256:95906a87562e971cbf9bae89c7ef73203b9ba951a6a0486e17c030e269f9e226",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "teachers-union-stress-survey",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Education",
+      "copy": {
+        "headline": "More than half of teachers feel stressed at least weekly, union survey finds",
+        "body": {},
+        "lede": {
+          "text": "More than half of Danish public-school teachers feel stressed daily or weekly, according to a survey by Danmarks Lærerforening, the teachers' union; nine in ten of them blame conditions at work.",
+          "sources": [
+            "kristeligt_dagblad",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d90ecf1d-8b40-4f0e-b512-184b57e3dffa",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "For lidt tid og for meget uro får lærere til at føle sig stressede",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/lidt-tid-og-meget-uro-faar-laerere-til-foele-sig-stressede",
+          "published_at": "2026-10-20T03:30:02.000000Z",
+          "content_hash": "sha256:2583433e4f088c5289a9641a43d1904f2de2dcaf63aa99b65d98231d1fa0c48c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b7ee0609-abd5-52fa-84bf-2ac8c977b27d",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "For lidt tid og for meget uro får lærere til at føle sig stressede",
+          "url": "https://www.berlingske.dk/danmark/for-lidt-tid-og-for-meget-uro-faar-laerere-til-at-foele-sig-stressede",
+          "published_at": "2026-10-20T03:32:47.000000Z",
+          "content_hash": "sha256:0fb0bb9edae8365df59beff5a6b8d65ee201b668f260bdf0bf51873709e9ee79",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19751378",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "For lidt tid og for meget uro får lærere til at føle sig stressede",
+          "url": "https://jyllands-posten.dk/indland/ECE19751378/for-lidt-tid-og-for-meget-uro-faar-laerere-til-at-foele-sig-stressede/",
+          "published_at": "2026-10-20T03:40:48.000000Z",
+          "content_hash": "sha256:64024198961380f92e6782137f01019a848fff5a56295c0856e3648086463408",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-10-20-for-lidt-tid-og-for-meget-uro-faar-laerere-til-at-foele-sig-stressede",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "For lidt tid og for meget uro får lærere til at føle sig stressede",
+          "url": "https://nyheder.tv2.dk/samfund/2026-10-20-for-lidt-tid-og-for-meget-uro-faar-laerere-til-at-foele-sig-stressede",
+          "published_at": "2026-10-20T04:18:32.000000Z",
+          "content_hash": "sha256:6fd17c9c236e3e13ebf70243eea85d4030dc672bd0bc0d7fda1edd4ade8be795",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15228791/?publisherId=90383&lang=da",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Nye tal: Mere end hver anden lærer føler sig stresset",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15228791/nye-tal-mere-end-hver-anden-laerer-foler-sig-stresset?lang=da",
+          "published_at": "2026-10-20T03:31:00.000000Z",
+          "content_hash": "sha256:b9714d6c9918725b6e4dfae17d51d7804eb9a30354fd305dd074e724d5322645",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "welling-rebuts-pm-care-home-meat",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "Copenhagen's lord mayor rejects prime minister's claim about meat in care homes",
+        "body": {},
+        "lede": {
+          "text": "Sisse Marie Welling, Copenhagen's lord mayor, said Mette Frederiksen, the prime minister, was 'simply wrong' to claim the city proposes denying care-home residents the meat they want, adding that care homes set their own menus.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske",
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a066c730-75b9-44f2-9be6-8e28a41005b0",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Overborgmester går i rette med Mette F. om kød på plejehjem",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/overborgmester-gaar-i-rette-med-mette-f-om-koed-paa-plejehjem",
+          "published_at": "2026-10-20T04:49:44.000000Z",
+          "content_hash": "sha256:3d94b66013eda31d33186f28e72d3ee7a92570b019c3bbacf694dbbfbf856d5b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:b763f0de-536f-4bf9-943d-0f5c10fd12f9",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Overborgmester slår fast: Server den hakkebøf",
+          "url": "https://www.dr.dk/nyheder/indland/overborgmester-slaar-fast-server-den-hakkeboef",
+          "published_at": "2026-10-20T11:11:00.000000Z",
+          "content_hash": "sha256:82d63413b245fa9e0624ab32599b6b17e30b58bfd3f2cc348ac28cc30de4d158",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f47a9dbe-cfdf-5078-95f4-b345f36e773e",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Overborgmester går i rette med Mette F. om kød på plejehjem",
+          "url": "https://www.berlingske.dk/politik/overborgmester-gaar-i-rette-med-mette-f-om-koed-paa-plejehjem",
+          "published_at": "2026-10-20T04:50:47.000000Z",
+          "content_hash": "sha256:8d87c5cd76e4c1d176dd76fe2bfb3aa192d309c130048ad1c4c402ae8da6b60b",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19751448",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Overborgmester går i rette med Mette Frederiksen om kød på plejehjem",
+          "url": "https://jyllands-posten.dk/politik/ECE19751448/overborgmester-gaar-i-rette-med-mette-frederiksen-om-koed-paa-plejehjem/",
+          "published_at": "2026-10-20T05:07:48.000000Z",
+          "content_hash": "sha256:2708a7e4de820498ef7e3828ee521cc8278c4a1b0b8eee9db0515b0f2a708099",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "dr-christmas-cards-criticised",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Parents' group criticises DR's collector cards for its Christmas calendar",
+        "body": {},
+        "lede": {
+          "text": "DR, Denmark's public broadcaster, is following TV 2 with collector cards for its Christmas calendar; Skole og Forældre, a parents' organisation, says the cards can pressure children and their parents.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "tv2"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8c5a5ca0-d5ba-46ea-b10b-0d73f7b10993",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "DR vil undgå Tinka-tumult med nye samlekort til julekalender",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/dr-vil-undgaa-tinka-tumult-med-nye-samlekort-til-julekalender",
+          "published_at": "2026-10-20T12:35:33.000000Z",
+          "content_hash": "sha256:d315ebddd342b79c8def17ca9cd1e2705111572cf880d551a6ff1fb698050e90",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:595d69cb-8bdc-44c9-bf17-43695e3b0393",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Både DR og TV 2 lancerer samlekort til årets julekalendere - og det møder kritik",
+          "url": "https://www.dr.dk/nyheder/indland/dr-og-tv-2-lancerer-begge-samlekort-til-aarets-julekalendere-nu-handler-det-om-hvor-mange-penge-man",
+          "published_at": "2026-10-20T05:00:00.000000Z",
+          "content_hash": "sha256:bd4be452e2bf540c8e1e980e8ebdb77e7ded0f6cc9c630e1c6cabe2c2178aaae",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f525aec7-e8fe-5305-b580-f7749d3c5c39",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "DR vil undgå Tinka-problematik og dropper sær-samlekort til julekalender",
+          "url": "https://www.berlingske.dk/danmark/dr-vil-undgaa-tinka-problematik-og-dropper-saer-samlekort-til-julekalender",
+          "published_at": "2026-10-20T13:24:44.000000Z",
+          "content_hash": "sha256:c2580c04c22db930aeee60154065ff81f8907bee77eb5c8de27427edfce1406b",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19753791",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "DR forsvarer beslutning om samlekort med, at de gør det »på en god måde«. En meddelelse fra Coop indikerer noget andet",
+          "url": "https://jyllands-posten.dk/kultur/ECE19753791/der-var-tinkakort-og-valdekort-og-nu-kommer-dr-ogsaa-med-paa-den-udskaeldte-leg-brug-krudtet-paa-noget-public-service/",
+          "published_at": "2026-10-20T14:19:44.000000Z",
+          "content_hash": "sha256:d27848faccf577a3845e1bcda2ff68bc8807c400e5a6318dca6cfe9c56760f9b",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-10-20-samlekort-til-ny-dr-julekalender-faar-kritik",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Samlekort til ny DR-julekalender får kritik",
+          "url": "https://nyheder.tv2.dk/samfund/2026-10-20-samlekort-til-ny-dr-julekalender-faar-kritik",
+          "published_at": "2026-10-20T11:57:57.000000Z",
+          "content_hash": "sha256:1492bfd146bb036b4e5e93915d7a095d669b51aa0bacd4af79f22cf16b158e0a",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15234291/?publisherId=90407&lang=da",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "SuperBrugsen og Kvickly udfolder årets julekalender fra DR med samlekort i alle 280 butikker",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15234291/superbrugsen-og-kvickly-udfolder-arets-julekalender-fra-dr-med-samlekort-i-alle-280-butikker?lang=da",
+          "published_at": "2026-10-20T05:00:00.000000Z",
+          "content_hash": "sha256:b906ad8158523f06b73c07745081fdbe57d15358808299d26bf69be6001547ff",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nordic-council-prizes-all-norway",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Norway wins all five Nordic Council prizes for the first time",
+        "body": {},
+        "lede": {
+          "text": "The Nordic Council, the Nordic countries' inter-parliamentary body, named Norwegian winners for all five of its annual prizes on Tuesday, the first time one country has taken them all.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "afc9b22f-4031-4735-b744-46139a63b71d",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Første gang nogensinde: Norge løber med samtlige priser ved uddeling",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/foerste-gang-nogensinde-norge-loeber-med-samtlige-priser-ved-uddeling",
+          "published_at": "2026-10-20T10:00:01.000000Z",
+          "content_hash": "sha256:0f5ad037ae51ec592004258f49a24a0e6bef59f07363ca9aceff154461fa5593",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:aff74187-b816-4388-b72f-6786d9634f6a",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "For første gang nogensinde: Alle Nordisk Råds fem priser går til ét land",
+          "url": "https://www.dr.dk/nyheder/kultur/foerste-gang-nogensinde-alle-fem-nordisk-raads-priser-gaar-til-et-land",
+          "published_at": "2026-10-20T10:00:00.000000Z",
+          "content_hash": "sha256:48fa60fa153bd02f6c91d756654887e45e0a64b097394bca589041348f3e4f9e",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11027347",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "»Tiltrækker læseren fra første sætning«: Her er vinderen af Nordisk Råds Litteraturpris",
+          "url": "https://politiken.dk/kultur/boger/art11027347/%C2%BBTiltr%C3%A6kker-l%C3%A6seren-fra-f%C3%B8rste-s%C3%A6tning%C2%AB-Her-er-vinderen-af-Nordisk-R%C3%A5ds-Litteraturpris",
+          "published_at": "2026-10-20T10:00:00.000000Z",
+          "content_hash": "sha256:5bf9a6f61daf11ea8afa51bb1e08f557e3669357c9d797f1869a39d1caa4499e",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:953f5ac8-6433-5da0-8aa6-383bbaea8de3",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Første gang nogensinde: Norge løber med samtlige priser ved uddeling",
+          "url": "https://www.berlingske.dk/kultur/foerste-gang-nogensinde-norge-loeber-med-samtlige-priser-ved-uddeling",
+          "published_at": "2026-10-20T10:03:00.000000Z",
+          "content_hash": "sha256:3dced339d86699e88fe2b11a44bcc5a04d472bc4f53b4a22e5197ef697afbb21",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15228486/?publisherId=13562282&lang=da",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Joachim Trier vinder Nordisk Råds Filmpris",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15228486/joachim-trier-vinder-nordisk-rads-filmpris?lang=da",
+          "published_at": "2026-10-20T10:00:00.000000Z",
+          "content_hash": "sha256:cdf1bd99dc1f3a1fa68d23c036bd22813ef6c4665cf63c1d54b0a31223569626",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "alberta-votes-to-stay",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Alberta votes against leaving Canada",
+        "body": {},
+        "lede": {
+          "text": "About three in four voters in Alberta, a Canadian province, rejected starting a process to leave Canada in a referendum on Monday; separatists say they will keep fighting.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "wsj"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2a8443a3-feaa-4e6c-8b95-76917fc58519",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Albertas separatister vil kæmpe videre trods nederlag om løsrivelse",
+          "url": "https://www.kristeligt-dagblad.dk/udland/albertas-separatister-vil-kaempe-videre-trods-nederlag-om-loesrivelse",
+          "published_at": "2026-10-20T13:01:15.000000Z",
+          "content_hash": "sha256:5978f56921d0d71bffa525b614baa5048cff55fda2b74b4bca62ef35d2bd7a5f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:b1547f2f-4b81-4ff5-91ba-c7bcc0a20bf1",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Canadisk provins stemmer nej til løsrivelse: En sejr for Carney midt i handelskrig med USA",
+          "url": "https://www.dr.dk/nyheder/udland/canadisk-provins-stemmer-nej-til-loesrivelse",
+          "published_at": "2026-10-20T05:59:27.000000Z",
+          "content_hash": "sha256:b67d7ba39ef2eb6570cffda6965d8f12dcdf3b0db2aa5f0fe06993bde2db5618",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:40bcd59f-91f1-5906-9597-9529bf132910",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Prognose: Canadisk provins stemmer klart imod løsrivelse",
+          "url": "https://www.berlingske.dk/internationalt/prognose-canadisk-provins-stemmer-klart-imod-loesrivelse",
+          "published_at": "2026-10-20T07:28:45.000000Z",
+          "content_hash": "sha256:98a8fb31685e6616569bafc94c0ad5841255f92b2a81260ac3181bbc90da5388",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/udbrydere-nedstemt-region-forbliver-i-canada",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Udbrydere nedstemt: Region forbliver i Canada",
+          "url": "https://borsen.dk/nyheder/udland/udbrydere-nedstemt-region-forbliver-i-canada",
+          "published_at": "2026-10-20T06:29:33.000000Z",
+          "content_hash": "sha256:a804fdc6aaa3aae3c6be4fa8a15dd8d5341d5bb72842988caa94b543c07184b2",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11027884",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Prognose: Canadisk provins stemmer klart imod løsrivelse",
+          "url": "https://politiken.dk/internationalt/art11027884/Prognose-Canadisk-provins-stemmer-klart-imod-l%C3%B8srivelse",
+          "published_at": "2026-10-20T06:43:48.000000Z",
+          "content_hash": "sha256:21f0aeca4abed38bd745cf4df2100addb5048f3791a257e6020ecf847aef75fb",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/19/world/canada/alberta-secession-canada-referendum.html",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Alberta Voters Reject Leaving Canada in Referendum on Separatism",
+          "url": "https://www.nytimes.com/2026/10/19/world/canada/alberta-secession-canada-referendum.html",
+          "published_at": "2026-10-21T02:51:17.000000Z",
+          "content_hash": "sha256:766620f33440eca5d531a50b6cfff891b038f06a3deb38916e94c74917ceea16",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/20/world/canada/carney-alberta-referendum-trump.html",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "As Alberta Rejects Canada Separatism, Carney Gets Much of the Credit",
+          "url": "https://www.nytimes.com/2026/10/20/world/canada/carney-alberta-referendum-trump.html",
+          "published_at": "2026-10-21T00:25:00.000000Z",
+          "content_hash": "sha256:7bc1f3921c61d1cf17ee5621197d0f692774a14ff7eba94e38793bd01a4494dc",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0003992282",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Alberta Voted to Stay in Canada but the Separatists Vow to Fight On",
+          "url": "https://www.wsj.com/world/americas/alberta-voted-to-stay-in-canada-but-the-separatists-vow-to-fight-on-dc3fe0dd",
+          "published_at": "2026-10-20T22:24:00.000000Z",
+          "content_hash": "sha256:2d52f2e5278351afebe8ad8573fdf5fc775b2d7aefd549ccfc34d309d1ce33a1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "fairford-pair-rearrested",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Two men rearrested on suspicion of helping Iranian intelligence after British air base incident",
+        "body": {},
+        "lede": {
+          "text": "British counter-terrorism police on Tuesday rearrested two men suspected of helping Iranian intelligence over last month's incident at RAF Fairford, a British military base northwest of London that hosted American bombers.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "bbc",
+            "ft"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a249a4a8-f345-4cf0-95a7-cfe85a7cd3c6",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "To mænd anholdt igen i sag om hændelse ved britisk militærbase",
+          "url": "https://www.kristeligt-dagblad.dk/udland/maend-anholdt-igen-i-sag-om-haendelse-ved-britisk-militaerbase",
+          "published_at": "2026-10-20T17:43:07.000000Z",
+          "content_hash": "sha256:e6b657e63d240048328ddeac16a49a95f42ecf094cfdac27d9534e58fdd3d1c0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d9f16dee-4068-5b8f-b2e7-cb5f6340f9f6",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "To mænd anholdt igen i sag om hændelse ved britisk militærbase",
+          "url": "https://www.berlingske.dk/internationalt/to-maend-anholdt-igen-i-sag-om-haendelse-ved-britisk-militaerbase",
+          "published_at": "2026-10-20T18:19:46.000000Z",
+          "content_hash": "sha256:46284df6c30c12d4f479470c49b46b060c56b62e1a2206f73f546917ec979571",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19754859",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "To mænd anholdt igen i sag om hændelse ved britisk militærbase",
+          "url": "https://jyllands-posten.dk/international/europa/ECE19754859/to-maend-anholdt-igen-i-sag-om-haendelse-ved-britisk-militaerbase/",
+          "published_at": "2026-10-20T18:18:00.000000Z",
+          "content_hash": "sha256:3a7d0eac8c2a8ddaece88979dc5b96b8b584b8877b5e732e755f28f7957735c9",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11029225",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "To mænd anholdt igen i sag om hændelse ved britisk militærbase",
+          "url": "https://politiken.dk/internationalt/art11029225/To-m%C3%A6nd-anholdt-igen-i-sag-om-h%C3%A6ndelse-ved-britisk-milit%C3%A6rbase",
+          "published_at": "2026-10-20T18:28:19.000000Z",
+          "content_hash": "sha256:8199ad064afcf397defa7d23a0300019f982dc4144814bb1a0dd27a552f3ce06",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:6426711a-8ebe-4356-a7ef-7211dbceb813",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "To mænd er igen anholdt i sag om hændelse ved britisk base",
+          "url": "https://www.dr.dk/nyheder/seneste/maend-er-igen-anholdt-i-sag-om-haendelse-ved-britisk-base",
+          "published_at": "2026-10-20T18:33:12.000000Z",
+          "content_hash": "sha256:bbd9115ef4863864670c950bd2f1b31831938b283037ac10152ce6bce2191ff9",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cqm26z110vzko",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Two men re-arrested on suspicion of assisting Iran intelligence after RAF Fairford incident",
+          "url": "https://www.bbc.co.uk/news/articles/cqm26z110vzko?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-20T18:32:14.000000Z",
+          "content_hash": "sha256:e2925729f5d55be5fde684858287810995d5fe4041a3ba45fd3de51bfb0c4d3e",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "33573324-6eb8-447c-934d-5a992872509a",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Two rearrested over RAF Fairford incident on suspicion of helping Iranian intelligence",
+          "url": "https://www.ft.com/content/33573324-6eb8-447c-934d-5a992872509a",
+          "published_at": "2026-10-20T18:19:44.000000Z",
+          "content_hash": "sha256:24ead3fbdb6602ee4c5abad92552c7ce8207ce3e2cff6cf039cb4a07a0484282",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/uk-news/2026/oct/20/two-men-re-arrested-on-suspicion-of-aiding-iran-over-raf-fairford-incident",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Two men re-arrested on suspicion of aiding Iran over RAF Fairford incident",
+          "url": "https://www.theguardian.com/uk-news/2026/oct/20/two-men-re-arrested-on-suspicion-of-aiding-iran-over-raf-fairford-incident",
+          "published_at": "2026-10-20T17:54:11.000000Z",
+          "content_hash": "sha256:a9edf8a57cf13f2bff7106cdce1bca8e48c1423485c3b16be9fd0a4f480a3756",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nigeria-first-ebola-case",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Nigeria confirms its first Ebola case in years",
+        "body": {},
+        "lede": {
+          "text": "Nigeria confirmed its first Ebola case in years on Tuesday, in a woman in Abuja, the capital, who had travelled from Uganda; 44 of her close contacts have been identified.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c0813200-c701-49fd-87c6-fa7fe0a0b7c8",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Nigeria bekræfter sit første tilfælde af ebola i flere år",
+          "url": "https://www.kristeligt-dagblad.dk/udland/nigeria-bekraefter-sit-foerste-tilfaelde-af-ebola",
+          "published_at": "2026-10-20T17:44:35.000000Z",
+          "content_hash": "sha256:e5e97a4548fb190c3837cd4c119e0ca3ac61640e9d045d63a228821b4e92843e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:661c1e53-da54-5370-827f-01f72b3f24ba",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Nigeria bekræfter sit første tilfælde af ebola i flere år",
+          "url": "https://www.berlingske.dk/internationalt/nigeria-bekraefter-sit-foerste-tilfaelde-af-ebola-i-flere-aar",
+          "published_at": "2026-10-20T18:35:48.000000Z",
+          "content_hash": "sha256:415cc16dbcb3fec5c3c6a5de5c741c7c0c012ccb201d30829da2a92eed26b67c",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19754873",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Nigeria bekræfter sit første tilfælde af ebola i flere år",
+          "url": "https://jyllands-posten.dk/international/Afrika/ECE19754873/nigeria-bekraefter-sit-foerste-tilfaelde-af-ebola-i-flere-aar/",
+          "published_at": "2026-10-20T18:49:14.000000Z",
+          "content_hash": "sha256:d055929b0af36702dd78359c28b716c2abf0cc527d03ef67e27be0b3f96681c6",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11029215",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Nigeria bekræfter sit første tilfælde af ebola",
+          "url": "https://politiken.dk/internationalt/art11029215/Nigeria-bekr%C3%A6fter-sit-f%C3%B8rste-tilf%C3%A6lde-af-ebola",
+          "published_at": "2026-10-20T18:05:03.000000Z",
+          "content_hash": "sha256:9f9c2db813943e2d88d15ed9564adc178d6fb5001c188354c68bb1da6f76c94d",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/21/nigeria-first-ebola-case-africa-outbreak-latest",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Nigeria confirms Ebola case as outbreak spreads into western Africa",
+          "url": "https://www.theguardian.com/world/2026/oct/21/nigeria-first-ebola-case-africa-outbreak-latest",
+          "published_at": "2026-10-21T00:14:55.000000Z",
+          "content_hash": "sha256:930e0cdbc0ce8c5261f1e04cde3a5101642676f4a24e0e392b85e8edbb0ac728",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/20/world/africa/nigeria-ebola-outbreak.html",
+          "input_id": "export-2026-10-21-0330",
+          "original_title": "Nigeria Announces First Case of Ebola in Current Outbreak",
+          "url": "https://www.nytimes.com/2026/10/20/world/africa/nigeria-ebola-outbreak.html",
+          "published_at": "2026-10-21T01:01:48.000000Z",
+          "content_hash": "sha256:1b6b1c2b73ad877ea936a87300dc1b6cd43eed65d68cf693ab2cf5562d42d36e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "vismaend-budget-limit-warning",
+      "seniorpension-plan-scrapped",
+      "eu-arctic-strategy-security-first",
+      "oslo-talks-witkoff-to-putin",
+      "vismaend-stress-cost-roundtables",
+      "blue-bloc-joint-tax-demand",
+      "su-14000-students-lose-grant",
+      "baton-video-four-blows",
+      "gade-1176-questions-minister",
+      "vismaend-home-sale-gains-tax",
+      "home-sales-fall-september",
+      "mandate-buying-bill-committee",
+      "svendborg-grooming-trial-68",
+      "teachers-union-stress-survey",
+      "welling-rebuts-pm-care-home-meat",
+      "dr-christmas-cards-criticised",
+      "nordic-council-prizes-all-norway",
+      "alberta-votes-to-stay",
+      "fairford-pair-rearrested",
+      "nigeria-first-ebola-case"
+    ]
+  }
+}
