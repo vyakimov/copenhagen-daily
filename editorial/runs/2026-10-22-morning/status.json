@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-10-22-morning",
+ "cutoff_at": "2026-10-22T03:30:00.000000Z",
+ "started_at": "2026-10-22T03:30:00.418568Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-10-22T03:30:01.777810Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-10-22T03:30:01.778257Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-10-22T03:30:02.090329Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-10-22T03:20:16.059502Z",
+   "age_minutes": 9.8
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-10-22T03:30:27.805842Z",
+   "articles": 3721,
+   "feeds": 132,
+   "failed_feeds": 6
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-10-22T03:30:28.033321Z",
+   "editions": [
+    "2026-10-21-morning",
+    "2026-10-20-morning",
+    "2026-10-19-morning",
+    "2026-10-18-morning",
+    "2026-10-17-morning",
+    "2026-10-16-morning",
+    "2026-10-15-morning",
+    "2026-10-14-morning",
+    "2026-10-13-morning",
+    "2026-10-12-morning",
+    "2026-10-11-morning",
+    "2026-10-10-morning",
+    "2026-10-09-morning",
+    "2026-10-08-morning"
+   ],
+   "threads": 19,
+   "next_edition_number": 17
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-10-22T03:37:20.060414Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 411.7,
+    "session_id": "95adbe1d-8deb-4276-85f2-a49617869eb3",
+    "num_turns": 57,
+    "duration_ms": 410691,
+    "total_cost_usd": 7.788568400000001,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "I've finished the desk work for edition 2026-10-22-morning: the edition is selected and the editor's log is written. The runner takes over now to write, check and publish the stories.\n\n**The page: 21 stories (one lead, four secondaries, 16 briefs).**\n- **Lead:** two critical flaws in the PHP programming language took websites offline worldwide. In Denmark they shut Aula (the school platform) and DMI's website, and the national operational staff went on alert overnight. Seven Danish outlets carried it, the widest coverage of the day. The ranking had it sixth, so promoting it is a departure, and I gave the reason in the selection.\n- **Secondaries:**\n  - Witkoff meets Putin, an American prisoner is freed, and Russia says talks can resume in mid-November.\n  - Denmark guarantees a 750 million kroner loan to the Ukrainian arms maker Fire Point.\n  - Nicolai Dyhr is sentenced to six months in prison.\n  - A UN report says warming will exceed 1.5 degrees.\n- **Briefs:** new developments in running stories (how the MyDefence spy suspects were recruited, Musk named over Starshield, a majority for the ban on buying MPs' seats, Gade, Venstre and the finance bill). The rest is business and world news: DSV, Nets, Magasin, Energinet, employment, Spotify, Meta's $25bn penalty and the AfD's EU plan.\n\n**Departures from the ranking, each with a reason in `selection.json`:**\n- The scoring tool reported that Denmark stories held 21 of its top 24, against the handbook's cap of half the page. I added five stories that ranked low only because world, Europe and economy stories count for less in the score: Witkoff, the UN report, Meta, DSV and AfD.\n- To make room, I dropped nine Denmark stories from inside the top 24, including the E20 lorry crash, the train-screen outage and the Pilmark film.\n- The tool marked Gade's 1,176 questions eligible, but I rejected it as already covered: it repeats yesterday's brief with nothing new.\n\n**What happened along the way:**\n- The PHP cluster was first thrown out because it had 37 articles and the limit is 30. I cut it to 30 by removing live blogs and articles repeating the same text, then ran the check again. This is recorded in the notes and the log.\n- All six Washington Post feeds failed, and the coverage note says so.\n- One thing the log flags as wrong: Kristeligt Dagblad is the primary source on many stories because it carries Ritzau's wire copy in full. Ritzau gets the credit, but most headline links point to one outlet.\n\nFiles are in `editorial/runs/2026-10-22-morning/`:\n- clusters.json\n- clusters-checked.json\n- ranking.json\n- selection.json\n- NOTES.md",
+    "auth": "token"
+   },
+   "stories": 20
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-10-22T03:39:10.160018Z",
+   "stories": 20,
+   "sessions": 20,
+   "cost_usd": 3.7692,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-10-22T03:43:29.135634Z",
+   "rounds": 1,
+   "struck": 0,
+   "send_back": [],
+   "fallen": [],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-10-22T03:43:29.373415Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-10-22T03:43:39.807111Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-10-22T03:43:39.982529Z",
+   "activated": true,
+   "web_stories": 20
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-10-22T03:43:39.988420Z",
+   "touched": 8,
+   "total": 23
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-10-22T03:43:43.199906Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-10-22T03:43:43.212975Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-10-22-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:c985ade0ea85db0b52f5dc00ca644792737a661caf3f2c97758603737b2e3f13",
+   "path": "n/2026-10-22-morning/"
+  },
+  "receipt": {
+   "sequence": 17,
+   "manifest_sha256": "sha256:c985ade0ea85db0b52f5dc00ca644792737a661caf3f2c97758603737b2e3f13",
+   "web_story_ids": [
+    "php-flaws-shut-aula-dmi",
+    "witkoff-putin-hubbard-freed",
+    "fire-point-750-million-loan",
+    "dyhr-six-months-prison",
+    "unep-1-5-degrees-exceeded",
+    "mydefence-suspects-free-goods-post",
+    "musk-ordered-starshield-limit",
+    "gade-would-have-been-expelled",
+    "venstre-outside-budget-deal",
+    "mandate-buying-ban-majority",
+    "police-union-rep-baton-defence",
+    "tesla-spacex-merger-talks",
+    "energinet-grid-answers-november",
+    "magasin-goodie-breach",
+    "spotify-deletes-75-million-ai-tracks",
+    "employment-up-3600-august",
+    "nets-loses-competition-case",
+    "dsv-best-day-since-2008",
+    "meta-new-mexico-25-billion",
+    "afd-plan-abolish-eu-parliament"
+   ]
+  }
+ },
+ "updated_at": "2026-10-22T03:43:43.213129Z",
+ "elapsed_s": 822.7
+}

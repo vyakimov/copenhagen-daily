@@ -1,0 +1,2545 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-10-22-morning",
+    "number": 17,
+    "name": "Thursday edition",
+    "date": "2026-10-22",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-10-22T03:30:00.000000Z",
+    "generated_at": "2026-10-22T03:39:10.045811Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: Witkoff meets Putin, a UN warning on 1.5 degrees, six months for Nicolai Dyhr"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-10-19T03:30:00.000000Z",
+    "checked_until": "2026-10-22T03:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.676588Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.854826Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.542498Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.578452Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.508781Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.754923Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.612041Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.785672Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.646026Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.820807Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:22.161664Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:22.558532Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:22.110148Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:22.385856Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:22.474252Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:22.286885Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:22.244629Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.939415Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:22.007571Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.145952Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.178555Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.086565Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.212794Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.121517Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.790999Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.772784Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.840640Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.966484Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.880189Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.719837Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.918394Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.062547Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.102577Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.446097Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.144154Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.193293Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.241939Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.285006Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.324513Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.416948Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.278389Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.602670Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.238325Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.638192Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.361072Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.450451Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.752006Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.834097Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.913438Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.791689Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.037382Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.165493Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.125168Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.871002Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.083089Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.998031Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.521570Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.486900Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.321302Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.717430Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:20.560197Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:23.146722Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:23.147042Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:23.147439Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:23.146825Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:23.146973Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:23.146899Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:22.759338Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:23.146552Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:23.147367Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.469967Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.337490Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.234269Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.145796Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.674083Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.382964Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.532397Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.424449Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.571837Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.183095Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:24.372833Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:25.209878Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:24.827606Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:24.217707Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:23.495378Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:25.510541Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:24.976070Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:24.626095Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:24.036907Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.497773Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.486452Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.454900Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.876202Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.876119Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:17.643206Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:17.871060Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:16.789981Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:17.359613Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:16.566487Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:17.197508Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:16.059502Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:18.043314Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:17.061066Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:16.962886Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:16.296510Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.860923Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.902955Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.952147Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.520775Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.743361Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.476433Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.641759Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.590789Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.996613Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.781780Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.555832Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:19.818142Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.241113Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:21.887831Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-22T03:20:25.605715Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-22T03:20:25.605539Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-22T03:20:25.605898Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-22T03:20:25.605627Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-22T03:20:25.605820Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-22T03:20:25.605401Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:25.841501Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:26.166527Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:26.059957Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:26.432130Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:26.228070Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:26.280155Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-22T03:20:25.658020Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 19 October and 05:30 on 22 October, Copenhagen time. 126 of 132 feeds at 17 publishers polled; the Washington Post's six feeds failed."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-10-22-0330",
+      "sha256": "sha256:39e9eb96c1ca2403947ab13bc3e1fdce91bbcef3a6eab06020b959f04a01698c"
+    }
+  ],
+  "stories": [
+    {
+      "id": "php-flaws-shut-aula-dmi",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Flaws in web software shut public websites in Denmark and abroad",
+        "body": {
+          "extended": [
+            {
+              "text": "Public authorities in Denmark and elsewhere in Europe shut websites on Wednesday after two serious flaws were found in PHP, one of the most widely used programming languages behind websites, webshops and portals. Its developers said on Tuesday that they had found the flaws; a fix came at 13:45 on Wednesday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen"
+              ]
+            },
+            {
+              "text": "In Denmark, Copenhagen Municipality, the road directorate and DMI, the meteorological institute, took websites offline. Kombit, the municipalities' IT consortium, shut Aula, the communication platform of state schools and day-care. It confirmed to Ritzau that the PHP flaws were the cause.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Nost, the national staff that brings authorities together in a crisis, met on Wednesday evening and went to the lowest of its three alert levels. Lisbeth Bech-Nielsen, the emergency preparedness minister, calls it a 'global incident' rather than a cyberattack; on sites without the update, she says, 'the door is wide open'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "jp"
+              ]
+            },
+            {
+              "text": "The flaws lay hidden for more than ten years and were found with artificial intelligence, according to DI, the Confederation of Danish Industry. Reuters cites reports that hackers tried to exploit them before the fix.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Public authorities in Denmark and elsewhere in Europe shut websites on Wednesday after two serious flaws were found in PHP, one of the most widely used programming languages behind websites, webshops and portals. Its developers said on Tuesday that they had found the flaws; a fix came at 13:45 on Wednesday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen"
+              ]
+            },
+            {
+              "text": "In Denmark, Copenhagen Municipality, the road directorate and DMI, the meteorological institute, took websites offline. Kombit, the municipalities' IT consortium, shut Aula, the communication platform of state schools and day-care, and confirmed to Ritzau that the PHP flaws were the cause.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Nost, the national staff that brings authorities together in a crisis, went to the lowest of its three alert levels on Wednesday evening. Lisbeth Bech-Nielsen, the emergency preparedness minister, calls it a 'global incident', not a cyberattack.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Public authorities in Denmark and elsewhere in Europe shut websites on Wednesday after two serious flaws were found in PHP, a widely used programming language behind websites. Kombit, the municipalities' IT consortium, shut Aula, the communication platform of state schools, and the national crisis staff went to its lowest alert level.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Web software flaws shut public websites",
+        "deck": "Aula, the schools' communication platform, was shut; the national crisis staff met on Wednesday evening."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "All companies and authorities with PHP solutions on the internet must update now. Not tomorrow.",
+          "attribution": "Jeppe Engell, cyber-security expert at DI",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "How it unfolded",
+          "rows": [
+            {
+              "date": "Tuesday",
+              "text": "PHP's developers say they have found two critical flaws"
+            },
+            {
+              "date": "13:45",
+              "text": "A fix is released on Wednesday"
+            },
+            {
+              "date": "Afternoon",
+              "text": "Kombit shuts Aula"
+            },
+            {
+              "date": "Evening",
+              "text": "Nost meets and goes to its lowest alert level"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "cc6d7eb9-28f7-48c6-8de8-39744507411a",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Professor i cybersikkerhed kalder nedlukninger af hjemmesider for ”en af de helt store begivenheder”",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/dansk-industri-advarer-om-alvorlige-sikkerhedshuller-paa-hjemmesider",
+          "published_at": "2026-10-21T14:44:00.000000Z",
+          "content_hash": "sha256:bcc361d8463496a4455f03334987d7f1209b3c5337a9ba8a4483f4d3e183d8d8",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "39da2ffd-c852-4356-b02c-3188cb75609d",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Den Nationale Operative Stab er aktiveret på laveste niveau",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/den-nationale-operative-stab-er-aktiveret-paa-laveste-niveau",
+          "published_at": "2026-10-21T21:50:53.000000Z",
+          "content_hash": "sha256:0cb58d6a38091b8fa45c4d7a0e4dbdf5f2490a3b1b8fffee28bee7a5d193c557",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b0865db3-caff-46a6-9162-ce9f552c1a03",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Aula lukkes efter potentiel sikkerhedsrisiko",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/kommunale-it-systemer-lukkes-efter-potentiel-sikkerhedsrisiko",
+          "published_at": "2026-10-21T13:06:48.000000Z",
+          "content_hash": "sha256:23b60786334b689848e2be0c34b0f6db25b598fb835163fa432877ea1231140c",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:19245074-edc3-5d60-86d4-47481bb8814f",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Dansk Industri advarer om alvorlige sikkerhedshuller på hjemmesider",
+          "url": "https://www.berlingske.dk/danmark/dansk-industri-advarer-om-alvorlige-sikkerhedshuller-paa-hjemmesider",
+          "published_at": "2026-10-21T15:19:45.000000Z",
+          "content_hash": "sha256:9cf03d24ba8b517c68c8759720a5af0a2ab2a46e04804c00cfc7193619846948",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:0f90a2be-e3f8-5661-b862-aa964c48f9ec",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Hjemmesider verden over lukker ned– Det Hvide Hus orienteret om sikkerhedsbrist",
+          "url": "https://www.berlingske.dk/internationalt/hjemmesider-verden-over-lukker-ned-det-hvide-hus-orienteret-om-sikkerhedsbrist",
+          "published_at": "2026-10-21T15:54:39.000000Z",
+          "content_hash": "sha256:b4b95641298da8440c99bcadee8513f0b7b112805b1d9e97e392fa4e039f9c95",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:da2b31b0-c1e3-468e-ac04-88fecef5a872",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Efter global it-sikkerhedsbrist aktiveres national krisestab",
+          "url": "https://www.dr.dk/nyheder/indland/efter-global-sikkerhedsbrist-aktiveres-national-krisestab",
+          "published_at": "2026-10-22T02:28:44.000000Z",
+          "content_hash": "sha256:b8744e6a85d738401c23dffaed7a3a9c21206736b98873ca4e9b7d57bcb9e157",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11030642",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Kapløb mod tiden: Sikkerhedsbrister afsløret i systemet, der bruges til 70 procent af alle hjemmesider",
+          "url": "https://politiken.dk/danmark/art11030642/Kapl%C3%B8b-mod-tiden-Sikkerhedsbrister-afsl%C3%B8ret-i-systemet-der-bruges-til-70-procent-af-alle-hjemmesider",
+          "published_at": "2026-10-21T21:13:35.000000Z",
+          "content_hash": "sha256:a2e4b9481f251b1be043d9d3adbf5fb2252797f607f99b8736d751287b600ea8",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19758942",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Beredskabsministeren: »Døren står vidt åben« hos firmaer, der ikke sikkerhedsopdaterer",
+          "url": "https://jyllands-posten.dk/indland/ECE19758942/beredskabsminister-advarer-om-aabent-vindue-for-hackere/",
+          "published_at": "2026-10-21T18:13:24.000000Z",
+          "content_hash": "sha256:53dfab6da7fa835c528ee2e378cf83aeb8d3bd295df5229770018c73386d1d81",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19758811",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Kunstig intelligens afslørede alvorlige sikkerhedsfejl",
+          "url": "https://jyllands-posten.dk/tech/ECE19758811/kunstig-intelligens-afsloerede-alvorlige-sikkerhedsfejl/",
+          "published_at": "2026-10-21T16:35:32.000000Z",
+          "content_hash": "sha256:1dc6ee5103d087520d9a9c2d15d307a9c5e4e026e540924e65e82f4e3e6bdf94",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/samfund/sikkerhedshul-har-lukket-hjemmesider-verden-over",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Sikkerhedshul har lukket hjemmesider verden over",
+          "url": "https://borsen.dk/nyheder/samfund/sikkerhedshul-har-lukket-hjemmesider-verden-over",
+          "published_at": "2026-10-21T20:55:23.000000Z",
+          "content_hash": "sha256:0dd2edf045a0e3086a404f20fa8c103dc3c68d429c18c6b9de7b1a94655358a3",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-10-21-forsker-i-cybersikkerhed-ser-hjemmesidebrist-som-virkelig-alvorlig",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Sårbarheder opdaget i hjemmesider verden over: - Virkelig alvorligt, siger forsker",
+          "url": "https://nyheder.tv2.dk/samfund/2026-10-21-forsker-i-cybersikkerhed-ser-hjemmesidebrist-som-virkelig-alvorlig",
+          "published_at": "2026-10-21T18:07:55.000000Z",
+          "content_hash": "sha256:5f165dc08d04908ab1acef68133459c1e294769ac02bdabaa6d2df63875248a2",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15239524/?publisherId=13562509&lang=da",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Organisationer skal være opmærksomme: Kritisk sikkerhedsopdatering til PHP",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15239524/organisationer-skal-vaere-opmaerksomme-kritisk-sikkerhedsopdatering-til-php?lang=da",
+          "published_at": "2026-10-21T15:29:59.000000Z",
+          "content_hash": "sha256:45ba336df88129efacb53772a9a280479e82debb608379b95c8396a0cb12846b",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmly0lg3w5x2o",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Websites taken down worldwide as critical cyber-security update issued",
+          "url": "https://www.bbc.co.uk/news/articles/cmly0lg3w5x2o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-21T19:54:57.000000Z",
+          "content_hash": "sha256:c8698ff083d23589fb02a989eb01eef0595937fd8c078703ad7ffeb1bb061ac7",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/technology/2026/oct/21/flaw-in-php-computer-language-leads-to-shutdown-of-websites-around-world",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Flaw in PHP computer language leads to shutdown of websites around world",
+          "url": "https://www.theguardian.com/technology/2026/oct/21/flaw-in-php-computer-language-leads-to-shutdown-of-websites-around-world",
+          "published_at": "2026-10-22T00:39:15.000000Z",
+          "content_hash": "sha256:70afbe3822d3a3f8f33a388a2038b523f3d566c18c8ca27e88eacb1123e425fc",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0003993662",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "AI Just Found a Bug That Puts up to 70% of the World’s Websites at Risk",
+          "url": "https://www.wsj.com/tech/cybersecurity/ai-just-found-a-bug-that-puts-up-to-70-of-the-worlds-websites-at-risk-fd0902ea",
+          "published_at": "2026-10-21T22:05:00.000000Z",
+          "content_hash": "sha256:55101697738da6193de2d56584d34f7df64a521c9c206a565c39afa36b883517",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "witkoff-putin-hubbard-freed",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Russia frees a jailed American as Trump's envoy meets Putin",
+        "body": {
+          "standard": [
+            {
+              "text": "Russia has freed Stephen Hubbard, a 74-year-old retired teacher from Michigan held for more than four years, Vladimir Putin said on Wednesday as he met Steve Witkoff, Donald Trump's special envoy, in St Petersburg. Trump wrote that no swap was needed.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "bbc",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Hubbard was captured by Russian forces in Ukraine and in October 2024 sentenced to six years and ten months for fighting for Ukraine as a mercenary.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Witkoff called Putin a 'humanitarian'. Thom Tillis, a Republican senator, replied: 'WTF, Steve? Look up the definition of \"humanitarian\".'",
+              "sources": [
+                "guardian",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Yuri Ushakov, an adviser to Putin, said Russia was ready in principle to resume talks with America and Ukraine in mid-November.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Russia has freed Stephen Hubbard, a 74-year-old retired teacher from Michigan held for more than four years, Vladimir Putin said on Wednesday as he met Steve Witkoff, Donald Trump's special envoy. Russia says it is ready to resume talks with America and Ukraine in mid-November.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Russia frees a jailed American",
+        "deck": "Steve Witkoff called Putin a 'humanitarian'; Moscow says it is ready to resume Ukraine talks in mid-November."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "240132f4-9758-4479-86d0-e5f0fd5df0e7",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Amerikaner anklaget for at være lejesoldat er løsladt af Rusland",
+          "url": "https://www.kristeligt-dagblad.dk/udland/putin-amerikaner-anklaget-vaere-lejesoldat-er-loesladt",
+          "published_at": "2026-10-21T09:32:20.000000Z",
+          "content_hash": "sha256:2b407a4a1162fb1260217e8e24ba624a51140c232c8f7c51b15a360617d49d65",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "204d2d80-cabf-4fd3-b410-097510bb1be4",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Rusland melder klar til at genoptage forhandlinger med USA og Ukraine",
+          "url": "https://www.kristeligt-dagblad.dk/udland/rusland-melder-klar-til-genoptage-forhandlinger-med-usa-og-ukraine",
+          "published_at": "2026-10-21T14:02:31.000000Z",
+          "content_hash": "sha256:d0c4d7c8edb598ea40f3db15cbad43525cd9cc02c1f044d1dc1275fb51a31756",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:82446b73-aaff-57c8-88ae-b1157ceb83cb",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Witkoff storroser Putin: Du er en humanist",
+          "url": "https://www.berlingske.dk/internationalt/witkoff-storroser-putin-du-er-en-humanist",
+          "published_at": "2026-10-21T13:41:06.000000Z",
+          "content_hash": "sha256:10a9a1318e5cdeae52712948900f54feaa809b2558f9bd59ba9936ba18562c4b",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/putin-lover-godning-og-iran-fred-til-trump",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Putin lover gødning og Iran-fred til Trump",
+          "url": "https://borsen.dk/nyheder/udland/putin-lover-godning-og-iran-fred-til-trump",
+          "published_at": "2026-10-21T21:17:06.000000Z",
+          "content_hash": "sha256:1c93d54c6b667dcb88372d25ea13b22865780b501365b82d6307329bee8ae56f",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:02b03a52-704c-4bcf-a03c-cd44527c1749",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "USA og Rusland taler fred og forretning: 'Ukraine risikerer at betale prisen'",
+          "url": "https://www.dr.dk/nyheder/udland/usa-og-rusland-taler-fred-og-forretning-ukraine-risikerer-betale-prisen",
+          "published_at": "2026-10-21T19:00:00.000000Z",
+          "content_hash": "sha256:b15817b01ebecb1a45707ea322843e244aa1a576244f1d15db6284cf69e12788",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19756822",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Putin: Amerikaner anklaget for at være lejesoldat er løsladt",
+          "url": "https://jyllands-posten.dk/international/ECE19756822/putin-amerikaner-anklaget-for-at-vaere-lejesoldat-er-loesladt/",
+          "published_at": "2026-10-21T11:05:14.000000Z",
+          "content_hash": "sha256:859c70e0fd7930ec1af5cc1d3028090591b51ad8e58d0615772ba4943a3abafb",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6m24l9v3745o",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "US citizen Stephen Hubbard freed by Russia as Trump envoy meets Putin",
+          "url": "https://www.bbc.co.uk/news/articles/c6m24l9v3745o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-21T20:42:43.000000Z",
+          "content_hash": "sha256:210a1e8ee30eff7ac01f52c744e6e53c5ae3ea25b03d137abd811571d1851369",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/21/putin-witkoff-russia-ukraine-trump-stephen-hubbard-release",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Putin orders release of jailed American as he meets Trump envoy for Ukraine talks",
+          "url": "https://www.theguardian.com/world/2026/oct/21/putin-witkoff-russia-ukraine-trump-stephen-hubbard-release",
+          "published_at": "2026-10-22T01:16:20.000000Z",
+          "content_hash": "sha256:eb71ccdd65d3df300a4d5d741457687870da57d367312a0ea264be4e2d57627e",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/21/us/politics/russia-american-prisoner-release-stephen-hubbard-trump.html",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Russia Releases American Stephen Hubbard From Prison, State Media Reports",
+          "url": "https://www.nytimes.com/2026/10/21/us/politics/russia-american-prisoner-release-stephen-hubbard-trump.html",
+          "published_at": "2026-10-21T18:58:22.000000Z",
+          "content_hash": "sha256:c3f653899d202c780226c4f9e9c77fea644bbd0789fa843c397c91ab5dd1c61f",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0003994059",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Russia Releases Captured American in Sign of Warming Ties",
+          "url": "https://www.wsj.com/world/russia/russia-releases-captured-american-in-sign-of-warming-ties-d8acccaa",
+          "published_at": "2026-10-21T13:45:00.000000Z",
+          "content_hash": "sha256:76b3f8b01a26fcba37293b77e7fd52f3241f2da55452d23fff0d036b34ae0b13",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "d7345d46-f000-49b1-99f6-57edfbd5f0af",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Trump envoy proposes Ukraine talks and summit with Putin and Xi",
+          "url": "https://www.ft.com/content/d7345d46-f000-49b1-99f6-57edfbd5f0af",
+          "published_at": "2026-10-21T19:59:34.000000Z",
+          "content_hash": "sha256:af9634ca332efb3d83dc4824557c7155f13010487362a16090191bf594b2cf44",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/22/ukraine-war-briefing-peace-proposals-lack-substance-witkoff-putin-meeting",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Ukraine war briefing: New peace proposals lack ‘substance’, says Kremlin after Witkoff-Putin meeting in Russia",
+          "url": "https://www.theguardian.com/world/2026/oct/22/ukraine-war-briefing-peace-proposals-lack-substance-witkoff-putin-meeting",
+          "published_at": "2026-10-22T01:52:52.000000Z",
+          "content_hash": "sha256:beb7bd5f6b66478e5832cd38195ed6456840bb0160abd0ec23510c42fd00796c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "fire-point-750-million-loan",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Denmark guarantees a 750-million-kroner loan to a Ukrainian rocket-fuel maker",
+        "body": {
+          "standard": [
+            {
+              "text": "The Danish state will guarantee a 750-million-kroner loan to the Danish subsidiary of Fire Point, a Ukrainian defence company that plans to make rocket fuel in Denmark. The Business Ministry said in a statement on Wednesday that the war in Ukraine keeps Fire Point from borrowing on ordinary terms.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "Production in Vojens, a South Jutland town near Skrydstrup air base, is due to begin at the end of 2027, a year late, because construction has taken longer than expected.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "A law the Folketing, Denmark's parliament, passed in September 2025 lets Fire Point set aside more than 20 rules during construction, among them environmental and planning law.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The Danish state will guarantee a 750-million-kroner loan to the Danish subsidiary of Fire Point, a Ukrainian defence company that plans to make rocket fuel in Vojens, in South Jutland. Production is due to begin at the end of 2027, a year late.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Denmark backs a Ukrainian rocket-fuel plant",
+        "deck": "Production in South Jutland is a year late and due to begin at the end of 2027."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "53f8227a-e3aa-4da2-9412-210bdfbdf070",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Danmark låner ukrainsk forsvarsvirksomhed 750 millioner kroner",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/statslaan-skal-hjaelpe-ukrainsk-produktion-af-raketbraendstof-i-danmark",
+          "published_at": "2026-10-21T09:44:58.000000Z",
+          "content_hash": "sha256:e93f91c34cee364598fcc39afe28e38247f9da47886c6c1fa81ad3c162e85789",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f2e2aa45-9dc7-5043-953e-03334940f421",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Danmark låner ukrainsk forsvarsvirksomhed 750 millioner kroner",
+          "url": "https://www.berlingske.dk/politik/danmark-laaner-ukrainsk-forsvarsvirksomhed-750-millioner-kroner",
+          "published_at": "2026-10-21T10:03:03.000000Z",
+          "content_hash": "sha256:c969a1d593b63b45b88f634b0db24709d13b951b147f91810a12b3fa1ee8887c",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/danmark-laner-ukrainsk-forsvarsvirksomhed-750-mio-kr",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Danmark låner ukrainsk forsvarsvirksomhed 750 mio. kr.",
+          "url": "https://borsen.dk/nyheder/politik/danmark-laner-ukrainsk-forsvarsvirksomhed-750-mio-kr",
+          "published_at": "2026-10-21T14:26:52.000000Z",
+          "content_hash": "sha256:9dbd709b396084efc481ea27e88359f5867c7be778145bf6145f02d515ed143e",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15238383/?publisherId=5540552&lang=da",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Danmark tager yderligere skridt i støtten til Ukraines frihedskamp",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15238383/danmark-tager-yderligere-skridt-i-stotten-til-ukraines-frihedskamp?lang=da",
+          "published_at": "2026-10-21T09:31:37.000000Z",
+          "content_hash": "sha256:a316f8be3f2358c806f8790d2e74b93ee413f79c32471d022707b9116d540650",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "dyhr-six-months-prison",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Justice",
+      "copy": {
+        "headline": "Danish lawyer secretly filmed for a TV documentary gets six months in prison",
+        "body": {
+          "standard": [
+            {
+              "text": "Nicolai Dyhr, a former partner at the law firm Horten, was sentenced on Wednesday to six months in prison for abuse of position and gross neglect of duty. He is also barred from practising as a lawyer for at least five years, and can appeal within two weeks.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr"
+              ]
+            },
+            {
+              "text": "Dyhr, 53, was filmed in secret for 'Den sorte svane', a documentary by TV 2, a Danish broadcaster, released in May 2024. As trustee for two bankrupt companies in businessman Martin Malm Hansen's group, he was told of invoice fraud in January 2023 and did not tell the authorities.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Dyhr denied all charges. 'There was no ill intent,' he said before the verdict.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Nicolai Dyhr, a former partner at the law firm Horten who was filmed in secret for a TV documentary, was sentenced on Wednesday to six months in prison for abuse of position and gross neglect of duty. He is barred from practising as a lawyer for at least five years.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Former top lawyer gets six months in prison",
+        "deck": "Nicolai Dyhr learned of invoice fraud as a bankruptcy trustee and did not tell the authorities; he is barred from practising law and can appeal."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "cec04756-b060-4af8-8418-6a5ecae72c1a",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Nicolai Dyhr fra Den sorte svane idømt fængsel",
+          "url": "https://www.kristeligt-dagblad.dk/nicolai-dyhr-fra-den-sorte-svane-idoemt-faengsel",
+          "published_at": "2026-10-21T13:40:27.000000Z",
+          "content_hash": "sha256:09d593e1492eda26d0b5a890703049def2326428ab98ae23d0f4c8a606a5a99d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2ed940ab-ed97-4b01-9fb2-7f7f5703c0e3",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Advokat fra Den sorte svane: Det var ikke i ond mening",
+          "url": "https://www.kristeligt-dagblad.dk/advokat-fra-den-sorte-svane-det-var-ikke-i-ond-mening",
+          "published_at": "2026-10-21T12:51:36.000000Z",
+          "content_hash": "sha256:86439e8584d4b8b5203f9830c57b516cb736ddc8430b4009d3fcdc99eff97466",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f5dd21c5-2ed0-5d4f-9ea4-a57b05bac944",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Skandaleramt topadvokat skal seks måneder i fængsel",
+          "url": "https://www.berlingske.dk/virksomheder/skandaleramt-topadvokat-skal-seks-maaneder-i-faengsel",
+          "published_at": "2026-10-21T13:36:54.000000Z",
+          "content_hash": "sha256:ef80e9b07e6c4fd294f5f47e982f0f52d400b17e7747552da31cb2a9b4d74f05",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d694d3f3-36f2-429e-98fb-1cdf5c94379d",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Afsløret på skjulte optagelser i tv-dokumentar: Tidligere topadvokat får seks måneders fængsel",
+          "url": "https://www.dr.dk/nyheder/penge/afsloeret-paa-skjulte-optagelser-i-tv-dokumentar-tidligere-topadvokat-faar-seks-maaneders-faengsel",
+          "published_at": "2026-10-21T13:34:16.000000Z",
+          "content_hash": "sha256:2972e29a0f1b9050a20c3cd49feddea9e5a734738f48341440e0bf1567b56af2",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "unep-1-5-degrees-exceeded",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Climate",
+      "copy": {
+        "headline": "UN report says global warming will inevitably pass 1.5 degrees",
+        "body": {
+          "standard": [
+            {
+              "text": "Global warming can no longer be kept below 1.5 degrees above pre-industrial levels, the UN Environment Programme concludes in its annual report. That was the preferred limit in the 2015 Paris agreement. Whether the overshoot is temporary or permanent depends on how the world responds.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "guardian"
+              ]
+            },
+            {
+              "text": "At best, warming peaks at 1.7 to 1.8 degrees around mid-century and falls to 1.5 or below by 2100. That needs emissions cut from their 2025 level by 18 per cent by 2030, 45 per cent by 2035 and 69 per cent by 2040.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Current policies point to 2.8 degrees by 2100. 'Overshoot is not surrender,' António Guterres, the UN secretary-general, said in a statement.",
+              "sources": [
+                "kristeligt_dagblad",
+                "ft"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Global warming will pass 1.5 degrees above pre-industrial levels, the UN Environment Programme concludes. At best it peaks at 1.7 to 1.8 degrees and falls back to 1.5 or below by 2100; current policies point to 2.8 degrees.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "ft"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Warming will pass 1.5 degrees",
+        "deck": "At best it peaks at 1.7 to 1.8 degrees and falls back by 2100; current policies point to 2.8."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "358cebbf-8360-423e-b06a-a37473c2fa4b",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Global opvarmning vil uundgåeligt overskride 1,5 grader",
+          "url": "https://www.kristeligt-dagblad.dk/udland/global-opvarmning-vil-uundgaaeligt-overskride-15-grader",
+          "published_at": "2026-10-21T05:00:02.000000Z",
+          "content_hash": "sha256:e520ba3c00abdb238e2f5fe40ee52f21c07aa4bf1a6380be5f05a15a48f33be3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d1dbd3bb-e586-5a6e-8a13-c37fa09bdbd5",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "FAKTA: I bedste fald topper global opvarmning ved 1,8 grader",
+          "url": "https://www.berlingske.dk/internationalt/fakta-i-bedste-fald-topper-global-opvarmning-ved-18-grader",
+          "published_at": "2026-10-21T05:06:51.000000Z",
+          "content_hash": "sha256:1b9d0e051f02abd2a176112e1c1ad2e5a489be2742b8985dbd255aa2992e44a1",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11027427",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Den bliver kaldt verdens vigtigste klimarapport. Den nye udgave er »meget bekymrende og hård læsning«",
+          "url": "https://politiken.dk/klima/art11027427/Den-bliver-kaldt-verdens-vigtigste-klimarapport.-Den-nye-udgave-er-%C2%BBmeget-bekymrende-og-h%C3%A5rd-l%C3%A6sning%C2%AB",
+          "published_at": "2026-10-21T05:00:16.000000Z",
+          "content_hash": "sha256:6d450700d02ca59e1e464008ef09ddbd827345f20ab21253aeb0d94daeaed6f5",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:222ed4fd-5df4-4e0b-94f0-aea24e73c887",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Lysglimt: Fire positive nedslag i en ellers dybt alarmerende rapport",
+          "url": "https://www.dr.dk/nyheder/viden/klima/lysglimt-fire-positive-nedslag-i-en-ellers-dybt-alarmerende-rapport",
+          "published_at": "2026-10-21T17:34:00.000000Z",
+          "content_hash": "sha256:76774eeab2bbbf5d120f28ea70bf74cd1f357d61590c0abdaa12174f29f2bcd8",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "843481 at https://www.information.dk",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "1,5 grader er for sent. Nu handler det om at finde vejen tilbage",
+          "url": "https://www.information.dk/udland/leder/2026/10/15-grader-sent-handler-finde-vejen-tilbage",
+          "published_at": "2026-10-21T10:52:58.000000Z",
+          "content_hash": "sha256:07d15265893815845f86f132c6050b49b055281bf069643ca8903c74aa9d355e",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "76bf9a5f-a1f9-4b59-9473-35fe18a7a008",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "World headed for warming of 2.8C as fossil fuel emissions keep rising, UN warns",
+          "url": "https://www.ft.com/content/76bf9a5f-a1f9-4b59-9473-35fe18a7a008",
+          "published_at": "2026-10-21T05:00:03.000000Z",
+          "content_hash": "sha256:48ead224969204e382edffc131906d629bc05377523ef72eb674ba88bac2412e",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/environment/2026/oct/21/world-cut-emissions-un-climate-crisis",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "World must cut emissions by 18% in four years ‘to find our way back’, UN says",
+          "url": "https://www.theguardian.com/environment/2026/oct/21/world-cut-emissions-un-climate-crisis",
+          "published_at": "2026-10-21T05:00:04.000000Z",
+          "content_hash": "sha256:a5d78336fe8756e167f35a569097280d24ddaad8ace870c88c9d35c84394b21c",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/21/climate/united-states-climate-pledge-emissions-gap-report.html",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Emissions Gap Report Identifies U.S. as Outlier Among G20 Nations",
+          "url": "https://www.nytimes.com/2026/10/21/climate/united-states-climate-pledge-emissions-gap-report.html",
+          "published_at": "2026-10-21T05:00:06.000000Z",
+          "content_hash": "sha256:01c2358a200b30a7e63862c108e506eee5c85e29776d56357580395b3b3ef241",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "mydefence-suspects-free-goods-post",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Two Ukrainians charged with spying had answered an offer of a free microwave",
+        "body": {},
+        "lede": {
+          "text": "Two young Ukrainians charged with espionage in a case of Russian sabotage against a North Jutland defence company had answered a post in an online Ukraine group offering a free microwave and TV.",
+          "sources": [
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:10ccf28a-d727-471c-bff4-d444ed65613a",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Opslag i Ukraine-gruppe lovede gratis mikroovn og tv: Nu er to unge mænd sigtet for spionage",
+          "url": "https://www.dr.dk/nyheder/indland/opslag-i-ukraine-gruppe-lovede-gratis-mikroovn-og-tv-nu-er-unge-maend-sigtet-spionage",
+          "published_at": "2026-10-21T13:17:51.000000Z",
+          "content_hash": "sha256:84e94496151f84491a70dafd9d4809a091cab49d337750c30dd7c7136e429455",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:1fce1412-402e-5114-9bd8-bc2eb41ac435",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Ukrainere i hybridkrig for Rusland: »Hverver på samme måde som banderne i Sverige«",
+          "url": "https://www.berlingske.dk/indland/ukrainere-i-hybridkrig-for-rusland-hverver-paa-samme-maade-som-banderne-i-sverige",
+          "published_at": "2026-10-21T11:29:03.000000Z",
+          "content_hash": "sha256:be6591b295f8b90157054578fec7d15404c3e5bd82b50e5f539b9d24a2027961",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19755338",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "To ukrainske statsborgere anholdt i spionsag fra Nordjylland: Her er, hvad vi ved",
+          "url": "https://jyllands-posten.dk/indland/ECE19755338/to-ukrainske-statsborgere-anholdt-i-spionsag-fra-nordjylland-her-er-hvad-vi-ved/",
+          "published_at": "2026-10-21T09:07:25.000000Z",
+          "content_hash": "sha256:1146c9edd17b7a14123548a9d72b7776d8aa25c1abbf36f6ab4441465aec8736",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "musk-ordered-starshield-limit",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Report says Musk himself ordered limit on Ukraine's satellite links",
+        "body": {},
+        "lede": {
+          "text": "Elon Musk, SpaceX's founder, personally ordered the limit on Ukraine's satellite connections, the Wall Street Journal reports; Ukraine's president says the limit left Ukrainian forces unable to fend off Russian drones.",
+          "sources": [
+            "borsen",
+            "wsj",
+            "berlingske",
+            "jp",
+            "tv2"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/musk-gav-selv-ordre-til-at-begraense-ukraines-satellitforbindelser",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Musk gav selv ordre til at begrænse Ukraines satellitforbindelser",
+          "url": "https://borsen.dk/nyheder/udland/musk-gav-selv-ordre-til-at-begraense-ukraines-satellitforbindelser",
+          "published_at": "2026-10-21T08:29:33.000000Z",
+          "content_hash": "sha256:3397b82a2c712f13274b83a9ee3ccdd88adff210e97703b30a0db530981b150e",
+          "primary": true
+        },
+        {
+          "source": "jp",
+          "source_id": "19755531",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Musk udpeget som skurken bag Ukraines dødelige Starlink-problem. Nye tal viser prisen",
+          "url": "https://jyllands-posten.dk/international/ECE19755531/musk-udpeget-som-skurken-bag-ukraines-doedelige-starlinkproblem-nye-tal-viser-prisen/",
+          "published_at": "2026-10-21T09:39:25.000000Z",
+          "content_hash": "sha256:03b0e67e01f4fffdd1cc5d6c6bf5eca142495ef42723198ecdda2b1b9fcae68f",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/udland/2026-10-21-flere-kilder-peger-fingeren-mod-musk-mens-starlink-forvirring-fortsaetter",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Flere kilder peger fingeren mod Musk, mens Starlink-forvirring fortsætter",
+          "url": "https://nyheder.tv2.dk/udland/2026-10-21-flere-kilder-peger-fingeren-mod-musk-mens-starlink-forvirring-fortsaetter",
+          "published_at": "2026-10-21T07:26:21.000000Z",
+          "content_hash": "sha256:6f9ee8dc4f21cac44ca7ede20f897190ab62a2a183ea919f94c3ec8a00967019",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:0ce4fc6c-bc42-514a-ba64-9394d4bdcbb7",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Striden om Ukraines adgang til satellitsystem fortsætter – Washington og Elon Musk kaster skylden på hinanden",
+          "url": "https://www.berlingske.dk/internationalt/striden-om-ukraines-adgang-til-satellitsystem-fortsaetter-washington-og-elon-musk-kaster-skylden-paa-hinanden",
+          "published_at": "2026-10-21T09:19:03.000000Z",
+          "content_hash": "sha256:8ef181438c871903470a78faa0054c710a06b621a6228d78cbf37ad002ff6ed1",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0003993481",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Musk Ordered Starlink Slowdown That Crippled Ukraine’s Drones and Sowed Panic in Kyiv",
+          "url": "https://www.wsj.com/world/musk-ordered-starlink-slowdown-that-crippled-ukraines-drones-and-sowed-panic-in-kyiv-f907aab0",
+          "published_at": "2026-10-21T09:47:00.000000Z",
+          "content_hash": "sha256:35cc0a9a446b0631257fe61c040504f0a014ed675b8eb9ee4cfa013aee9ebfa4",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0003991992",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Musk Ordered Starlink Slowdown That Blindsided Ukraine",
+          "url": "https://www.wsj.com/world/ukraine-starlink-elon-musk-trump-dbc49193",
+          "published_at": "2026-10-21T08:13:00.000000Z",
+          "content_hash": "sha256:20244a24b42f8f5328eaf575ba982da3c011f1c74948a51110a432288639838e",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0003992060",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Order to Slow Down Starlink for Ukraine Came From Musk",
+          "url": "https://www.wsj.com/business/order-to-slow-down-starlink-for-ukraine-came-from-musk-af367811",
+          "published_at": "2026-10-20T21:28:00.000000Z",
+          "content_hash": "sha256:e4819636f37ac7af86a37335c54d4e09154b9dd50f6b7bb08c798873af0a16b0",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "gade-would-have-been-expelled",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "MP who quit says some in his party considered expelling him",
+        "body": {},
+        "lede": {
+          "text": "Søren Gade, who quit the Folketing, Denmark's parliament, last week, told a local paper that some in Venstre, a liberal party, had considered expelling him for opposing its line on farming.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "tv2"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "da55a2d6-2b46-4869-aa49-f8e21bf48621",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Gade overvejede om han ville blive smidt ud af Venstre inden exit",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/gade-overvejede-om-han-ville-blive-smidt-ud-af-venstre-inden-exit",
+          "published_at": "2026-10-21T17:58:37.000000Z",
+          "content_hash": "sha256:f7edec84953587d8864ef41cb3e9199440b620597db2c6cd5a908fdef64ed807",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/politik/2026-10-21-jeg-var-blevet-smidt-ud-hvis-ikke-jeg-var-gaaet-selv-siger-soeren-gade",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "- Jeg var blevet smidt ud, hvis ikke jeg var gået selv, siger Søren Gade",
+          "url": "https://nyheder.tv2.dk/politik/2026-10-21-jeg-var-blevet-smidt-ud-hvis-ikke-jeg-var-gaaet-selv-siger-soeren-gade",
+          "published_at": "2026-10-21T18:48:51.000000Z",
+          "content_hash": "sha256:d120626d2086c2092496574018b42ef7c675337f9819c4b789047de52585d8f1",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c5ba0b2c-0f1f-5e11-af5a-c286292318a3",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Gade overvejede om han ville blive smidt ud af Venstre inden exit",
+          "url": "https://www.berlingske.dk/politik/gade-overvejede-om-han-ville-blive-smidt-ud-af-venstre-inden-exit",
+          "published_at": "2026-10-21T18:24:46.000000Z",
+          "content_hash": "sha256:69b0fa4a9972d1a7168444394da3b151488494dcb9f5338bf9cc8ae06e5663c3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "venstre-outside-budget-deal",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Venstre expects to be left out of the 2027 budget deal",
+        "body": {},
+        "lede": {
+          "text": "Troels Lund Poulsen, leader of Venstre, a liberal party, told DR on Wednesday he does not expect to join a 2027 budget deal, saying the government had settled it with its support parties.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "007565c0-1de5-43d9-8303-1111f36aad5e",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Venstre regner ikke med at være med i en finanslovsaftale",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/venstre-regner-ikke-med-vaere-med-i-en-finanslovsaftale",
+          "published_at": "2026-10-21T10:59:38.000000Z",
+          "content_hash": "sha256:f986e0051ba2694f07239e6f6656b5777eeb2135816acc5c27d66763695e5869",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4da955e9-66d0-5cf3-8182-400479cd27bc",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Venstre regner ikke med at være med i en finanslovsaftale",
+          "url": "https://www.berlingske.dk/politik/venstre-regner-ikke-med-at-vaere-med-i-en-finanslovsaftale",
+          "published_at": "2026-10-21T12:34:48.000000Z",
+          "content_hash": "sha256:7d7705d9004f731c458bbdf24d956f1c8f5ce825bc8824304cbb182f03d3b2a9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "mandate-buying-ban-majority",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Majority backs ban on paying MPs to give up their seats",
+        "body": {},
+        "lede": {
+          "text": "A majority in the Folketing, Denmark's parliament, backs a planned ban on offering MPs money to give up their seats, after Lars Løkke Rasmussen, a former prime minister, offered one about 370,000 kroner in 2023.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a96d8b77-13f7-44d7-b317-8c93279e3492",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Politisk flertal er klar til at forbyde mandatkøb",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/politisk-flertal-er-klar-til-forbyde-mandatkoeb",
+          "published_at": "2026-10-21T09:16:30.000000Z",
+          "content_hash": "sha256:f55074f5ac1db853c750f1e44501c398f9da4a7736729200fa38401417be28c4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11029611",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Lex Løkke: Moderaterne skulle tænke sig om i nogle timer, men støtter nu også forbud mod mandatkøb",
+          "url": "https://politiken.dk/danmark/politik/art11029611/Moderaterne-skulle-t%C3%A6nke-sig-om-i-nogle-timer-men-st%C3%B8tter-nu-ogs%C3%A5-forbud-mod-mandatk%C3%B8b",
+          "published_at": "2026-10-21T10:46:39.000000Z",
+          "content_hash": "sha256:356e5fc27be73307a4eb97a84312482671b3357e480efcb95332b1e32a13f0e6",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c7c2d247-1126-5800-b649-076a7c42148b",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Politisk flertal er klar til at forbyde mandatkøb efter Løkke-tilbud",
+          "url": "https://www.berlingske.dk/politik/politisk-flertal-er-klar-til-at-forbyde-mandatkoeb-efter-loekke-tilbud",
+          "published_at": "2026-10-21T13:00:49.000000Z",
+          "content_hash": "sha256:9a6207123f8ba4fd5acd9dc82d68ef2848a5131a025a52bab11fbda456db806b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "police-union-rep-baton-defence",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "Officers who hit photographers were treated unfairly, their union representative says",
+        "body": {},
+        "lede": {
+          "text": "The union representative for police officers who hit two press photographers with batons at a demonstration on Saturday says the officers have been treated unfairly; politicians reject the argument.",
+          "sources": [
+            "berlingske",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a6006227-a6b9-52fa-836f-60ec5505df9a",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Politifolk slog to fotografer med knipler. Nu bryder deres tillidsmand tavsheden: »Betjentene har fået en unfair behandling«",
+          "url": "https://www.berlingske.dk/indland/politifolk-slog-to-fotografer-med-knipler-nu-bryder-deres-tillidsmand-tavsheden-betjentene-har-faaet-en-unfair-behandling",
+          "published_at": "2026-10-21T04:09:29.000000Z",
+          "content_hash": "sha256:64f03c4105ca3cea8ac81ef3835bb610e777c6f72657e0c0f11ab39684e4a2a8",
+          "primary": true
+        },
+        {
+          "source": "politiken",
+          "source_id": "11029483",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Politikere afviser betjentes kritik: »Jeg køber ikke argumentet«",
+          "url": "https://politiken.dk/kultur/medier/art11029483/Politikere-afviser-betjentes-kritik-%C2%BBJeg-k%C3%B8ber-ikke-argumentet%C2%AB",
+          "published_at": "2026-10-21T18:20:18.000000Z",
+          "content_hash": "sha256:17f1d5fae2565aa33fc8ba124120dae4c81cbd7d767f6f5d553ac5beffbe199b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "tesla-spacex-merger-talks",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Musk confirms Tesla and SpaceX are discussing a merger",
+        "body": {},
+        "lede": {
+          "text": "Elon Musk, chief executive of both Tesla and SpaceX, said on Tuesday that special committees of independent board members at the two companies are discussing a merger, though no terms have been agreed.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "bbc",
+            "ft"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "956b122e-eb19-4447-b3e9-87c2842fa484",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Fusion mellem Tesla og SpaceX skal drøftes",
+          "url": "https://www.kristeligt-dagblad.dk/fusion-mellem-tesla-og-spacex-skal-droeftes",
+          "published_at": "2026-10-21T07:01:58.000000Z",
+          "content_hash": "sha256:43bba50655d3fde0b27b28725bb65dc4aa2251200dc2a3290026606e40c16f3e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/investor/spacex-og-tesla-diskuterer-fusion",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "SpaceX og Tesla diskuterer fusion",
+          "url": "https://borsen.dk/nyheder/investor/spacex-og-tesla-diskuterer-fusion",
+          "published_at": "2026-10-21T04:18:00.000000Z",
+          "content_hash": "sha256:86d4f5ed4b7bf528171aff7bd7747860d342694f77bd4a66a158c2ece1cb407d",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/business/2026-10-21-snart-kan-verdens-rigeste-mand-faa-noget-endnu-stoerre-at-vise-frem",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Snart kan verdens rigeste mand få noget endnu større at vise frem",
+          "url": "https://nyheder.tv2.dk/business/2026-10-21-snart-kan-verdens-rigeste-mand-faa-noget-endnu-stoerre-at-vise-frem",
+          "published_at": "2026-10-21T13:30:24.000000Z",
+          "content_hash": "sha256:82eae1650823d7e5363429e6fd1a0a422fc5c76744d1ccb1745ef959f08b16ad",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmlyl09xjke4o",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Elon Musk confirms he is considering merging Tesla and SpaceX",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyl09xjke4o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-21T08:42:49.000000Z",
+          "content_hash": "sha256:07484ac9df1cbb3f38e0cc4f0655e53ebff129d754840f0f28e0e2ba06a16494",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "f2a2a578-5a2e-42ff-b4c9-8bafff271b37",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "SpaceX and Tesla boards explore potential merger",
+          "url": "https://www.ft.com/content/f2a2a578-5a2e-42ff-b4c9-8bafff271b37",
+          "published_at": "2026-10-21T01:49:39.000000Z",
+          "content_hash": "sha256:220b028634264aafae86687c9cae818b9c341b5d66561cb7b39615b422094998",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "energinet-grid-answers-november",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Energy",
+      "copy": {
+        "headline": "Several hundred waiting to join Denmark's power grid will get answers in November",
+        "body": {},
+        "lede": {
+          "text": "Energinet, the state-owned operator of Denmark's power grid, will tell several hundred power users and producers in November whether they can connect, but says full access looks difficult for batteries and data centres.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "jp",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "41b40426-eae0-4f56-b5e3-c5560c682866",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Ansøgere får snart besked på om de tilsluttes elnettet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/elforbrugere-faar-snart-besked-paa-om-de-tilsluttes-elnettet",
+          "published_at": "2026-10-21T08:22:12.000000Z",
+          "content_hash": "sha256:1727bdcab946edb9cd3d3fd3df22e306e199d71cdb77bf8e3b43db75b0004f90",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19756834",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Energinet genåbner elnettet: Men der er langt fra plads til alle",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19756834/energinet-genaabner-elnettet-men-der-er-langt-fra-plads-til-alle/",
+          "published_at": "2026-10-21T14:35:00.000000Z",
+          "content_hash": "sha256:7ce88ebabde69779094565a152ef76be56afd8d239807c21b05a0a8ea5010b0c",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/baeredygtig/energinet-flere-hundrede-virksomheder-far-svar-pa-eltilsutning-i-november",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Energinet: “Flere hundrede” virksomheder får svar på eltilsutning i november",
+          "url": "https://borsen.dk/nyheder/baeredygtig/energinet-flere-hundrede-virksomheder-far-svar-pa-eltilsutning-i-november",
+          "published_at": "2026-10-21T08:26:55.000000Z",
+          "content_hash": "sha256:35d5a47485019f82fb25b0e91e4faa9c5f9eb5a3c6f22058f754e2f551ee375f",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15237969/?publisherId=10304728&lang=da",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Energinet gør klar til prioriteret kapacitetstildeling og tager nye virkemidler i brug",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15237969/energinet-gor-klar-til-prioriteret-kapacitetstildeling-og-tager-nye-virkemidler-i-brug?lang=da",
+          "published_at": "2026-10-21T08:00:29.000000Z",
+          "content_hash": "sha256:37309ff9e6cb3563cdb120483cd577609550fd80d629ca8f77792bd140ed3a4c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "magasin-goodie-breach",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Department store Magasin warns customers after intruders get into its IT systems",
+        "body": {},
+        "lede": {
+          "text": "Intruders got into some IT systems at Magasin, a Danish department store chain, which warns that members of its Goodie customer club may have had names, addresses and past purchases compromised, but not credit card details.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ea0728d9-ccec-4cd3-8799-8889edf78ce6",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Uvedkommende har fået adgang til dele af Magasins it-systemer",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/uvedkommende-har-faaet-adgang-til-dele-af-magasins-it-systemer",
+          "published_at": "2026-10-21T05:08:46.000000Z",
+          "content_hash": "sha256:4178adfc139173f946da31aeb7413addb6b25da298388de31a44930a08e12e5c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:12803d1a-af81-44c0-af75-8cf016094785",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Magasin advarer kunder om muligt sikkerhedsbrud: Uvedkommende har fået adgang til visse it-systemer",
+          "url": "https://www.dr.dk/nyheder/indland/magasin-advarer-kunder-om-muligt-sikkerhedsbrud-uvedkommende-har-faaet-adgang-til-visse-it-systemer",
+          "published_at": "2026-10-21T04:35:36.000000Z",
+          "content_hash": "sha256:551bc580bdd388f96999f3465afdf70b194a3593f90a9079b045584e9639ebf0",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/magasin-ramt-af-sikkerhedsbrud",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Magasin ramt af sikkerhedsbrud",
+          "url": "https://borsen.dk/nyheder/virksomheder/magasin-ramt-af-sikkerhedsbrud",
+          "published_at": "2026-10-21T05:38:37.000000Z",
+          "content_hash": "sha256:0a0b5bccbfcf4323f4d24464f2a11c58bab5e3187dccbcd6bd64baa7f068c77a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "spotify-deletes-75-million-ai-tracks",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Spotify deletes more than 75 million AI-generated tracks",
+        "body": {},
+        "lede": {
+          "text": "Spotify, the music-streaming service, says it has deleted more than 75 million tracks it calls 'AI slop and spam', and this year removed 50 million AI-made tracks from its playlists and recommendations.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "35612726-9773-42dd-9509-2fe7480f8e4b",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Spotify har slettet 75 millioner AI-genererede sange",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/spotify-har-slettet-75-millioner-ai-genererede-sange",
+          "published_at": "2026-10-21T11:07:18.000000Z",
+          "content_hash": "sha256:80ed1d00b7cf2c0a2e8632397f57da579ad43235dcff1963e860fb974a5528ce",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:aab5e7e9-fbb8-4155-b52c-a8e6ac964193",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Spotify har slettet 75 millioner AI-genererede sange",
+          "url": "https://www.dr.dk/nyheder/kultur/spotify-har-slettet-75-millioner-ai-genererede-sange",
+          "published_at": "2026-10-21T12:15:51.000000Z",
+          "content_hash": "sha256:e66a8eb43af9f7e92b20942eee49c225d6724d802811cf12b10cc697490a1553",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:64f38ef4-caad-5d9a-838a-61fed43164b3",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Spotify har slettet 75 millioner AI-genererede sange",
+          "url": "https://www.berlingske.dk/business/spotify-har-slettet-75-millioner-ai-genererede-sange",
+          "published_at": "2026-10-21T11:51:47.000000Z",
+          "content_hash": "sha256:39f29d83456d6e4741fa511379132b94e08ac5f78a529bb499fff991884ff48d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "employment-up-3600-august",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Danish employment rises by 3,600 in August",
+        "body": {},
+        "lede": {
+          "text": "The number of employees in Denmark rose by 3,600 in August and by 29,638 over twelve months, according to figures from Danmarks Statistik, the national statistics office, published on Wednesday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "645d9bde-4688-46ee-aefb-5a2d2dc038b9",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Beskæftigelsen er vokset med næsten 30.000 på et år",
+          "url": "https://www.kristeligt-dagblad.dk/beskaeftigelsen-steg-med-3600-personer-i-august",
+          "published_at": "2026-10-21T06:09:36.000000Z",
+          "content_hash": "sha256:24c6ac06c4789eb83f152df3c4ac133756a84199cdecc174bf6cd77d1a6e2b8f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11029359",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Beskæftigelsen steg med 3.600 personer i august",
+          "url": "https://politiken.dk/danmark/art11029359/Besk%C3%A6ftigelsen-steg-med-3.600-personer-i-august",
+          "published_at": "2026-10-21T06:20:00.000000Z",
+          "content_hash": "sha256:bb4981229d771e87766d97f3de80e180e5edeb78158f071d4f7a964fece0de6b",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/dansk-beskaeftigelse-imponerer",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Dansk beskæftigelse imponerer",
+          "url": "https://borsen.dk/nyheder/okonomi/dansk-beskaeftigelse-imponerer",
+          "published_at": "2026-10-21T08:01:08.000000Z",
+          "content_hash": "sha256:2a2cc74b6334c305e277e236899a362923098aeca0dcdca7cca2e41aae6dbc97",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nets-loses-competition-case",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Nets loses court case over abuse of its market dominance",
+        "body": {},
+        "lede": {
+          "text": "Nets, a payment company, lost its court bid on Wednesday to overturn a 2018 competition council ruling that it abused its dominant market position from 2012 to 2016; it is weighing an appeal.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6d983fc4-96df-4080-8777-9e99139cbc0b",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Nets taber sag om misbrug af markedsposition",
+          "url": "https://www.kristeligt-dagblad.dk/nets-taber-sag-om-misbrug-af-markedsposition",
+          "published_at": "2026-10-21T08:24:46.000000Z",
+          "content_hash": "sha256:5dbad95bf6f9fece7f4e916f8bc00aecc8f94151d0612ea768401a6dc8710a1d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:fb51e5f0-d17b-5e76-ba86-55b4366498b1",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Nets taber sag om misbrug af markedsposition",
+          "url": "https://www.berlingske.dk/indland/nets-taber-sag-om-misbrug-af-markedsposition",
+          "published_at": "2026-10-21T08:57:46.000000Z",
+          "content_hash": "sha256:34c550c5bd53e2f0fe71a92db82aeed7d2e971edd8747f0722852ea045ca6cde",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "dsv-best-day-since-2008",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "DSV shares head for their best day since 2008 after quarterly results",
+        "body": {},
+        "lede": {
+          "text": "Shares in DSV, the transport group, rose more than 13 per cent by midday on Wednesday, on course for their best day since 2008, after quarterly profit rose to more than 3 billion kroner.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7dcb7ace-349b-4adc-9149-3488bf713815",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "DSV har kurs mod sin bedste børsdag siden 2008",
+          "url": "https://www.kristeligt-dagblad.dk/dsv-har-kurs-mod-sin-bedste-boersdag-siden-2009",
+          "published_at": "2026-10-21T09:57:16.000000Z",
+          "content_hash": "sha256:142e0b833522da99abebc7697e96f6f03ecf0d45ed0b012e42c8b872aef45dd4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "38dfa865-35a7-4557-a087-3535749c123f",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Transport til vands og i luften hjælper DSV med at vokse",
+          "url": "https://www.kristeligt-dagblad.dk/transportgiganten-dsv-loefter-omsaetning-og-overskud",
+          "published_at": "2026-10-21T05:42:06.000000Z",
+          "content_hash": "sha256:2534571a0b377748f1e5c45df24eb3bd4fd538a03d8f57d540b16bc79dbfc539",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/dsv-praeciserer-forventninger-aktien-stiger-stort",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "DSV præciserer forventninger – aktien stiger stort",
+          "url": "https://borsen.dk/nyheder/virksomheder/dsv-praeciserer-forventninger-aktien-stiger-stort",
+          "published_at": "2026-10-21T05:35:20.000000Z",
+          "content_hash": "sha256:a87501e74eac79fddfa1e74270e7bf62abd195660439b33b25b82a1726223d75",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19757014",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "DSV har tabt et helt års fremskridt: Nu vil Jens Lund vinde det tabte tilbage",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19757014/dsv-har-tabt-et-helt-aars-fremskridt-nu-vil-jens-lund-vinde-det-tabte-tilbage/",
+          "published_at": "2026-10-21T16:00:00.000000Z",
+          "content_hash": "sha256:e158cf347b547e6385ab3658d6e29870075ca5af2f115a53b24a5d217d60d7a3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "meta-new-mexico-25-billion",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Meta ordered to pay 25 billion dollars to New Mexico",
+        "body": {},
+        "lede": {
+          "text": "A court in the American state of New Mexico ordered Meta, Facebook's owner, to pay 25 billion dollars for misleading users about their data after Cambridge Analytica, a British consulting firm, secretly harvested it.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "bbc",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8d671987-350a-4e63-b361-3c17a1ca8ffc",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Meta dømt til at betale 25 milliarder dollar til delstat",
+          "url": "https://www.kristeligt-dagblad.dk/udland/meta-doemt-til-betale-25-milliarder-dollar-til-delstat",
+          "published_at": "2026-10-21T18:07:11.000000Z",
+          "content_hash": "sha256:09637efb9c841ef98185bf694bb2957e14a41507525eb2b3520303194d671708",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:7f66faf1-ccfe-5714-8792-5ba5363080db",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Meta dømt til at betale 25 milliarder dollar til delstat",
+          "url": "https://www.berlingske.dk/internationalt/meta-doemt-til-at-betale-25-milliarder-dollar-til-delstat",
+          "published_at": "2026-10-21T22:56:49.000000Z",
+          "content_hash": "sha256:41a2136250b9dc68e3a69fbab3b1e464049c79bd222e6d3b2f174015bf04fd1a",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:b0ac936d-054f-4015-9e90-0e23a58e5174",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Meta får milliardbøde af New Mexico",
+          "url": "https://www.dr.dk/nyheder/seneste/meta-faar-milliardboede-af-new-mexico",
+          "published_at": "2026-10-21T18:05:57.000000Z",
+          "content_hash": "sha256:7968ab1dc76d84f150bcf4eea588841e7e0f1115995786ed42cd8011a90102e4",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cqdr8zxrr3dxo",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Meta fined $25bn for 'lies' over user data privacy",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr8zxrr3dxo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-21T21:49:07.000000Z",
+          "content_hash": "sha256:4ec61b85ec27c9046e62dad3fb44647eef60e640c137aab84e6f4010891869c1",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/technology/2026/oct/21/meta-fined-new-mexico-data-privacy-case",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Meta ordered to pay $25bn to New Mexico in Cambridge Analytica data-privacy case",
+          "url": "https://www.theguardian.com/technology/2026/oct/21/meta-fined-new-mexico-data-privacy-case",
+          "published_at": "2026-10-21T23:33:34.000000Z",
+          "content_hash": "sha256:bc257d4ae9653ed26eab89ef6882577dece026a38289a71745329021c421d588",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/21/technology/meta-penalty-new-mexico.html",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Meta Ordered to Pay $25 Billion Over Cambridge Analytica Privacy Violations",
+          "url": "https://www.nytimes.com/2026/10/21/technology/meta-penalty-new-mexico.html",
+          "published_at": "2026-10-21T22:57:53.000000Z",
+          "content_hash": "sha256:1bf18454e735af9cfcd9efa4f5a75292ad6d560e72290d3fdabb3028147a05e1",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0003995362",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "Meta Ordered to Pay $25 Billion to New Mexico in Data-Privacy Case",
+          "url": "https://www.wsj.com/tech/meta-ordered-to-pay-25-billion-to-new-mexico-in-data-privacy-case-dea99fdd",
+          "published_at": "2026-10-21T21:37:00.000000Z",
+          "content_hash": "sha256:b0535bd813a4640f4d03a81e79c21b46434c6ff944a464f294be42b3f7ee188c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "afd-plan-abolish-eu-parliament",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "German far-right party wants to abolish the European Parliament",
+        "body": {},
+        "lede": {
+          "text": "Alternative für Deutschland, a far-right German party, proposed on Wednesday to abolish the European Parliament and cut the EU's budget, though it wants to stay in the EU and keep the euro.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ee97832a-2f2b-464a-b9ce-2ac2ac2fc3e2",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "AfD vil nedlægge EU-Parlamentet og begrænse EU's budget",
+          "url": "https://www.kristeligt-dagblad.dk/udland/afd-vil-nedlaegge-eu-parlamentet-og-begraense-eus-budget",
+          "published_at": "2026-10-21T17:09:51.000000Z",
+          "content_hash": "sha256:084ac3f5f1208ed5665a7cd57a18b7d8f6669d155d8a6a8689fc1f9d7f24e11f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:59968ea0-af12-50a9-8eff-c7397b4612dd",
+          "input_id": "export-2026-10-22-0330",
+          "original_title": "AfD vil nedlægge EU-Parlamentet og begrænse EU's budget",
+          "url": "https://www.berlingske.dk/internationalt/afd-vil-nedlaegge-eu-parlamentet-og-begraense-eus-budget",
+          "published_at": "2026-10-21T17:12:46.000000Z",
+          "content_hash": "sha256:b3b65b8937fe28519d377a0b5471a0de2121b4925ba5b74cdd05b16d7ead1722",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "witkoff-putin-hubbard-freed",
+      "fire-point-750-million-loan",
+      "dyhr-six-months-prison",
+      "unep-1-5-degrees-exceeded",
+      "mydefence-suspects-free-goods-post",
+      "musk-ordered-starshield-limit",
+      "gade-would-have-been-expelled",
+      "venstre-outside-budget-deal",
+      "mandate-buying-ban-majority",
+      "police-union-rep-baton-defence",
+      "tesla-spacex-merger-talks",
+      "energinet-grid-answers-november",
+      "magasin-goodie-breach",
+      "spotify-deletes-75-million-ai-tracks",
+      "employment-up-3600-august",
+      "nets-loses-competition-case",
+      "dsv-best-day-since-2008",
+      "meta-new-mexico-25-billion",
+      "afd-plan-abolish-eu-parliament"
+    ]
+  }
+}
