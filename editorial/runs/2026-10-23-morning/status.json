@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-10-23-morning",
+ "cutoff_at": "2026-10-23T03:30:00.000000Z",
+ "started_at": "2026-10-23T03:30:00.416462Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-10-23T03:30:00.820773Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-10-23T03:30:00.821170Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-10-23T03:30:01.092828Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-10-23T03:16:01.443133Z",
+   "age_minutes": 14.0
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-10-23T03:30:29.475082Z",
+   "articles": 3998,
+   "feeds": 132,
+   "failed_feeds": 6
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-10-23T03:30:29.690983Z",
+   "editions": [
+    "2026-10-22-morning",
+    "2026-10-21-morning",
+    "2026-10-20-morning",
+    "2026-10-19-morning",
+    "2026-10-18-morning",
+    "2026-10-17-morning",
+    "2026-10-16-morning",
+    "2026-10-15-morning",
+    "2026-10-14-morning",
+    "2026-10-13-morning",
+    "2026-10-12-morning",
+    "2026-10-11-morning",
+    "2026-10-10-morning",
+    "2026-10-09-morning"
+   ],
+   "threads": 19,
+   "next_edition_number": 18
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-10-23T03:36:06.659972Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 336.7,
+    "session_id": "d48aa155-2403-409d-9e7a-84a06a0156ec",
+    "num_turns": 62,
+    "duration_ms": 335662,
+    "total_cost_usd": 5.737018399999999,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "Edition 2026-10-23-morning has its full desk record and is ready for the runner. `check-clusters` and `score` both ran clean, and the desk wrote no copy.\n\n**The page:** 24 stories, which is the 24-story limit: a lead, five secondaries and 18 briefs.\n- **Lead:** Denmark buys long-range missiles. Seven scoring publishers carried it, more than any other story. The ranking had it 9th; the eight above it were small follow-ups to existing story threads, ranked high for continuing them.\n- **Secondaries:**\n  - long queues at Copenhagen Airport\n  - the minister's new cybersecurity recovery plan\n  - leaked Novo files ranking Danish doctors and nurses\n  - consumer confidence at minus 17.2\n  - MP Jacob Harris's planned meeting with Russia's ambassador\n- **Briefs:** follow-ups to yesterday's PHP lead are kept to briefs. Four briefs came from outside the budget so the page has foreign and business news: Russian strikes after the Witkoff meeting, Trump's BBC deposition, Iran's attacks on ships, and Danske Bank's 106 job cuts. Without them the Denmark section would have held 17 of the top 24.\n- **Dropped:** Gade naming Søren Pind as a possible Venstre leader (ranked 5th) comes from the same interviews as yesterday's story. Aula reopening (8th) adds little. Two smaller stories were cut for space, and the crisis-staff meeting was already covered.\n- **Validator:** it split one DR handball live blog off a cluster. That was right, and the cluster wasn't selected anyway.\n- **Coverage note:** 126 of 132 feeds at 17 publishers were polled. All six Washington Post feeds failed, and the note says so.\n\n`NOTES.md` flags one tuning question: the weight given to continuing a thread is beating breadth. A story only two outlets carried ranked above the seven-outlet lead.\n\nFiles are in `editorial/runs/2026-10-23-morning/`:\n- `clusters.json`\n- `clusters-checked.json`\n- `ranking.json`\n- `selection.json`\n- `NOTES.md`",
+    "auth": "token"
+   },
+   "stories": 24
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-10-23T03:38:26.352056Z",
+   "stories": 24,
+   "sessions": 24,
+   "cost_usd": 4.4225,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-10-23T03:47:39.376578Z",
+   "rounds": 2,
+   "struck": 4,
+   "send_back": [
+    "venstre-denies-gade-expulsion-plan",
+    "brondby-workshop-killing-13-years",
+    "dylan-horsens-mixed-reviews",
+    "df-pakistani-citizenship-post"
+   ],
+   "fallen": [
+    "dog-law-majority-for-change"
+   ],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-10-23T03:47:39.628757Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-10-23T03:47:50.100071Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-10-23T03:47:50.265609Z",
+   "activated": true,
+   "web_stories": 24
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-10-23T03:47:50.271814Z",
+   "touched": 8,
+   "total": 23
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-10-23T03:47:53.514480Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-10-23T03:47:53.525472Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-10-23-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:f1d7969164b8f0af85def4fc52d7e1a9f145f36c8dca1329bcae90985b6a1ff5",
+   "path": "n/2026-10-23-morning/"
+  },
+  "receipt": {
+   "sequence": 18,
+   "manifest_sha256": "sha256:f1d7969164b8f0af85def4fc52d7e1a9f145f36c8dca1329bcae90985b6a1ff5",
+   "web_story_ids": [
+    "denmark-buys-long-range-missiles",
+    "cph-airport-security-queues",
+    "bech-nielsen-cyber-recovery-plan",
+    "novo-ranked-health-professionals",
+    "consumer-confidence-minus-17",
+    "harris-to-meet-russian-ambassador",
+    "venstre-denies-gade-expulsion-plan",
+    "openai-tools-found-php-flaws",
+    "php-28000-danish-sites-unpatched",
+    "aarhus-university-hacker-attack",
+    "police-chief-meets-press-unions",
+    "denmark-us-shipbuilding-agreement",
+    "russian-embassy-tax-bill-750000",
+    "brondby-workshop-killing-13-years",
+    "salling-51-crisis-stores",
+    "dmi-storm-gusts-sunday",
+    "shamonda-virus-first-human-case",
+    "russia-ukraine-strikes-after-witkoff",
+    "trump-bbc-deposition-order",
+    "iran-guard-attacks-gulf-ships",
+    "danske-bank-cuts-106-jobs",
+    "dog-law-majority-for-change",
+    "dylan-horsens-mixed-reviews",
+    "df-pakistani-citizenship-post"
+   ]
+  }
+ },
+ "updated_at": "2026-10-23T03:47:53.525665Z",
+ "elapsed_s": 1073.1
+}
