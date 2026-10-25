@@ -1,0 +1,176 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-10-25-morning",
+ "cutoff_at": "2026-10-25T04:30:00.000000Z",
+ "started_at": "2026-10-25T04:30:00.332452Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-10-25T04:30:00.792371Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-10-25T04:30:00.792816Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-10-25T04:30:01.058801Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-10-25T04:28:31.514309Z",
+   "age_minutes": 1.5
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-10-25T04:30:28.986447Z",
+   "articles": 3190,
+   "feeds": 132,
+   "failed_feeds": 6
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-10-25T04:30:29.222010Z",
+   "editions": [
+    "2026-10-24-morning",
+    "2026-10-23-morning",
+    "2026-10-22-morning",
+    "2026-10-21-morning",
+    "2026-10-20-morning",
+    "2026-10-19-morning",
+    "2026-10-18-morning",
+    "2026-10-17-morning",
+    "2026-10-16-morning",
+    "2026-10-15-morning",
+    "2026-10-14-morning",
+    "2026-10-13-morning",
+    "2026-10-12-morning",
+    "2026-10-11-morning"
+   ],
+   "threads": 19,
+   "next_edition_number": 20
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-10-25T04:37:01.988808Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 392.5,
+    "session_id": "ace429ca-7ea4-4026-9651-53fc6ccced19",
+    "num_turns": 50,
+    "duration_ms": 391153,
+    "total_cost_usd": 4.092414000000001,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "The desk work for the 2026-10-25-morning edition is done and all five files are in the run directory: `clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json` and `NOTES.md`. The runner takes it from here; I wrote no copy.\n\n**Clustering.** I made 71 event clusters. A subagent attached foreign outlets to 22 of them. `check-clusters` removed, split and dissolved nothing.\n\n**Selection.** The edition has 22 stories against a limit of 24:\n\n- **Lead:** the storm, with ferries cancelled and the Great Belt and Øresund bridges at risk of closing overnight. The scorer ranked it fifth. I put it above the two cyber follow-ups ranked higher because it affects every reader this morning.\n- **Secondaries:**\n  - Inger Støjberg reaching for city and suburban voters at her Danmarksdemokraterne party congress.\n  - Claus Hjort Frederiksen calling for Venstre to expel MPs who vote against the party line.\n  - The breach at telecom company 3, which may have exposed up to 400,000 customers.\n  - France's Saturday marches, with 135 arrested. This one was ranked 49th because world stories score lower, but five Danish outlets carried it.\n  - Elon Musk saying he limited Ukraine's Starlink use because of offensive drone strikes.\n- **Briefs:** 16, nine Danish and seven world. They include the Eagle's Nest fire, Trump suing Alaska, and Brazil and Serbia voting today.\n\n**Left out, with reasons in `selection.json`:**\n- Several eligible items:\n  - The winter-time train stop, which happened before the paper arrives.\n  - Weekend airport queues, with nothing new since the 23rd and 24th.\n  - Venstre's board meeting, which hasn't happened yet; the Hjort story covers it.\n  - The criticism of the University of Copenhagen's handling of the cyberattack: one outlet, and the cyber thread already has two items today.\n- The Wadden Sea 3.2-metre water-level warning: the scorer didn't mark it as covered, but yesterday's brief carried the same figure.\n\n**Coverage note.** 126 of 132 feeds at 17 publishers polled. All six Washington Post feeds failed, and the note says so.\n\n**One loose end, also in `NOTES.md`.** The France secondary lists all nine foreign articles the subagent attached. I couldn't check which outlet each comes from, so there may be more than one per outlet; the writer can use fewer.",
+    "auth": "token"
+   },
+   "stories": 22
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-10-25T04:39:17.667814Z",
+   "stories": 22,
+   "sessions": 22,
+   "cost_usd": 4.2018,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-10-25T04:45:12.302942Z",
+   "rounds": 2,
+   "struck": 7,
+   "send_back": [
+    "supreme-court-president-stojberg-row"
+   ],
+   "fallen": [
+    "first-stealthing-charge"
+   ],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-10-25T04:45:12.560287Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-10-25T04:45:23.096424Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-10-25T04:45:23.289087Z",
+   "activated": true,
+   "web_stories": 22
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-10-25T04:45:23.295291Z",
+   "touched": 7,
+   "total": 24
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-10-25T04:45:26.250797Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-10-25T04:45:26.276207Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-10-25-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:86641a3a5d6f50bd1871b1c995e5a84e0d422cf1ea832bb7bcd62d934ae1b041",
+   "path": "n/2026-10-25-morning/"
+  },
+  "receipt": {
+   "sequence": 20,
+   "manifest_sha256": "sha256:86641a3a5d6f50bd1871b1c995e5a84e0d422cf1ea832bb7bcd62d934ae1b041",
+   "web_story_ids": [
+    "storm-cancels-ferries-bridges-at-risk",
+    "stojberg-congress-suburban-voters",
+    "hjort-wants-rebel-mps-expelled",
+    "three-telecom-400000-customers-exposed",
+    "france-410000-march-135-arrested",
+    "musk-starlink-offensive-drone-limit",
+    "authority-websites-online-again",
+    "stojberg-fuel-tax-emergency-package",
+    "supreme-court-president-stojberg-row",
+    "musician-released-pistol-ketamine",
+    "aarosund-marina-fire-closed",
+    "windy-sunday-cheapest-power",
+    "knaek-cancer-135-million-2026",
+    "ruc-pace-dismissal-criticised",
+    "first-stealthing-charge",
+    "ukraine-says-starlink-stable",
+    "eagles-nest-fire-arson-arrest",
+    "trump-sues-alaska-ballot-names",
+    "brazil-lula-bolsonaro-runoff-vote",
+    "serbia-votes-vucic-students",
+    "israel-shuts-west-bank-crossings-election",
+    "storm-luise-europe-power-cuts"
+   ]
+  }
+ },
+ "updated_at": "2026-10-25T04:45:26.276361Z",
+ "elapsed_s": 925.9
+}

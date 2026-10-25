@@ -1,0 +1,2554 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-10-25-morning",
+    "number": 20,
+    "name": "Sunday edition",
+    "date": "2026-10-25",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-10-25T04:30:00.000000Z",
+    "generated_at": "2026-10-25T04:42:24.617351Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: Støjberg goes for the suburbs, Hjort's ultimatum to Venstre, 400,000 customers in the 3 breach"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-10-22T04:30:00.000000Z",
+    "checked_until": "2026-10-25T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.092348Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.262001Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.948771Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.987445Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.912254Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.160133Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.020930Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.192958Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.057498Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.227765Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.630941Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:38.085681Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.568168Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.899395Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.999991Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.772690Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.721390Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.357207Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.479933Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.512550Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.579051Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.451353Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.612875Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.486264Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.163630Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.108864Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.230684Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.376783Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.283191Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.054013Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.326496Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.432579Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.471354Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.849182Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.550226Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.596035Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.652558Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.697794Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.741259Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.788003Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.679592Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.014563Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.636156Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.053053Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.765650Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.809420Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.168728Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.253311Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.339743Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.205375Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.464492Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.587801Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.547833Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.294516Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.505837Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.381533Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.931280Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.894483Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.723600Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.091346Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.970814Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:38.700621Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:38.700907Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:38.701285Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:38.700702Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:38.700843Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:38.700774Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:38.300936Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:38.700435Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:38.700972Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.946538Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.768702Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.754341Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.689840Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.000784Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.861087Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.960443Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.913175Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.990160Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.713468Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:39.791977Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:40.603728Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:40.207737Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:39.668639Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:39.024734Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:40.927372Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:40.371871Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:39.968784Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:39.495219Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.901677Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.888877Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.861224Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.284643Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.284561Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.136898Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.386598Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:32.196032Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:32.866573Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:31.978778Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:32.710302Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:31.514309Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:33.603600Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:32.530416Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:32.385481Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:31.746172Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.277111Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.312271Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.360135Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.928126Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.111988Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.882221Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.060770Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.006458Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.410308Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.152212Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:34.968092Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:35.231112Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:36.673050Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:37.300449Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-25T04:28:41.014885Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-25T04:28:41.014711Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-25T04:28:41.015053Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-25T04:28:41.014804Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-25T04:28:41.014971Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-25T04:28:41.014560Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:41.254153Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:41.584153Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:41.474919Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:41.865249Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:41.649723Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:41.706632Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-25T04:28:41.075944Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 06:30 on 22 October and 05:30 on 25 October, Copenhagen time. 126 of 132 feeds at 17 publishers polled; the six Washington Post feeds failed."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-10-25-0430",
+      "sha256": "sha256:63671f9f6a400bad23f0e650989de8f905006c236a0fd84ddf60fe59a5aaee56"
+    }
+  ],
+  "stories": [
+    {
+      "id": "storm-cancels-ferries-bridges-at-risk",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Storm cancels ferries across Denmark and threatens bridge closures",
+        "body": {
+          "extended": [
+            {
+              "text": "A storm is cancelling ferry sailings across Denmark on Sunday, and two bridges were at risk of closing overnight. The Danish Meteorological Institute (DMI) warned of storm-force gusts in western Jutland from midnight until 06:00.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "jp"
+              ]
+            },
+            {
+              "text": "The Øresund Bridge, which links Copenhagen and Malmö, closes to traffic when the wind exceeds 25 metres a second. The forecast average sat right around that limit, and the bridge's website put the greatest risk between 05:00 and 09:00 on Sunday. The Great Belt Bridge, between Zealand and Funen, could close from 02:00 to 07:00, the Road Directorate warned.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Bornholmslinjen cancelled half its Sunday sailings between Rønne, on the Baltic island of Bornholm, and Ystad in Sweden. Scandlines halted the Rødby–Puttgarden crossing to Germany from 02:00 to 08:00. Color Line cancelled three Sunday sailings between Hirtshals, in northern Jutland, and Kristiansand and Larvik in Norway.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "DMI expects water up to 3.2 metres above normal in the Wadden Sea, off south-west Jutland, overnight into Monday. Fanølinjen warns that high water may cancel sailings between Esbjerg and Nordby, on Fanø, from Sunday afternoon to Monday morning.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "A storm is cancelling ferry sailings across Denmark on Sunday, and two bridges were at risk of closing overnight. The Danish Meteorological Institute (DMI) warned of storm-force gusts in western Jutland from midnight until 06:00.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "jp"
+              ]
+            },
+            {
+              "text": "The Øresund Bridge, which links Copenhagen and Malmö, closes when the wind exceeds 25 metres a second; its website put the greatest risk between 05:00 and 09:00 on Sunday. The Great Belt Bridge, between Zealand and Funen, could close from 02:00 to 07:00, the Road Directorate warned.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Bornholmslinjen cancelled half its Sunday sailings between Rønne, on Bornholm, and Ystad in Sweden. Scandlines halted the Rødby–Puttgarden crossing to Germany from 02:00 to 08:00.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "A storm is cancelling ferry sailings across Denmark on Sunday, including half of Bornholmslinjen's sailings between Rønne, on Bornholm, and Ystad in Sweden. The Øresund Bridge, which links Copenhagen and Malmö, is at greatest risk of closing between 05:00 and 09:00.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Storm cancels ferries across Denmark",
+        "deck": "The Øresund Bridge is most at risk of closing between 05:00 and 09:00; forecasters expect water up to 3.2 metres above normal in the Wadden Sea overnight into Monday."
+      },
+      "callouts": [
+        {
+          "kind": "timeline",
+          "title": "Sunday's warnings",
+          "rows": [
+            {
+              "date": "00:00–06:00",
+              "text": "DMI warns of storm-force gusts in western Jutland"
+            },
+            {
+              "date": "02:00–07:00",
+              "text": "Great Belt Bridge at risk of closing"
+            },
+            {
+              "date": "02:00–08:00",
+              "text": "No sailings between Rødby and Puttgarden"
+            },
+            {
+              "date": "05:00–09:00",
+              "text": "Greatest risk of the Øresund Bridge closing"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "85175be7-c7ba-4c3a-9b02-a995932b40a6",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Flere færgeafgange aflyses på grund af stormvejr",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/flere-faergeafgange-aflyses-paa-grund-af-stormvejr",
+          "published_at": "2026-10-24T18:19:30.000000Z",
+          "content_hash": "sha256:1724921c1dfd165cb4b5f96ced69eb43b44d8b133c6ad3ffda4b68318db24321",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1dad8837-d2f0-4958-9b48-bbf51b1b352e",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Stormvejr kan lukke Storebæltsbroen i flere timer",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/stormvejr-kan-lukke-storebaeltsbroen-i-flere-timer",
+          "published_at": "2026-10-24T14:01:30.000000Z",
+          "content_hash": "sha256:99b72881b27edba3f439bbb9b0f2349196f24de584fa933d6e089d56b4b7f0b3",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:39e2e78f-e33f-492f-ba7b-aceb63b69ad6",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Stormvejr risikerer at lukke Storebæltsbroen og Øresundsbroen i nat",
+          "url": "https://www.dr.dk/nyheder/vejret/stormvejr-risikerer-lukke-storebaeltsbroen-og-oeresundsbroen-i-nat",
+          "published_at": "2026-10-24T14:16:58.000000Z",
+          "content_hash": "sha256:025c76e4cb4f1224a90be3321b40b5447321417a6b3fc0518899098844a55301",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d40f515a-cb52-4c1c-804a-302d9217c6c6",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Stormstød, kraftig regn og forhøjet vandstand på vej mod Danmark",
+          "url": "https://www.dr.dk/nyheder/vejret/stormstoed-kraftig-regn-og-forhoejet-vandstand-paa-vej-mod-danmark",
+          "published_at": "2026-10-24T09:52:21.000000Z",
+          "content_hash": "sha256:8eba3615364deb39643581b559c97d4fefe4ad23c0400f789c6367717f30abfb",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19766376",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "DMI: Varsel om vindstød af stærk storm og forhøjet vandstand langs Vestkysten",
+          "url": "https://jyllands-posten.dk/nyhedsoverblik/ECE19766376/nyhedsoverblik/",
+          "published_at": "2026-10-24T04:14:00.000000Z",
+          "content_hash": "sha256:77b390df8564a70adf51b04874781a095c6cd23e63954c4a364d2d430be17d8b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "stojberg-congress-suburban-voters",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Støjberg wants her party to reach the suburbs as well as the countryside",
+        "body": {
+          "standard": [
+            {
+              "text": "Inger Støjberg, leader of Danmarksdemokraterne, a right-wing populist party, told its congress on Saturday that the party must widen its appeal beyond rural areas. It must be 'a party for those by the farm track, but also for those who live on the suburban street', she said.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske",
+                "jp"
+              ]
+            },
+            {
+              "text": "The party fell from 8.1 per cent in 2022 to 5.8 per cent at the general election in March, losing four seats. A poll by Voxmeter, a polling firm, had it unchanged on Monday, while Dansk Folkeparti, a nationalist party, stood at 11.7 per cent.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "'We have made many missteps,' says one of the party's grassroots quoted by TV 2.",
+              "sources": [
+                "tv2"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Inger Støjberg, leader of Danmarksdemokraterne, a right-wing populist party, said on Saturday that it must appeal to suburban voters as well as rural ones, after falling to 5.8 per cent at the general election in March.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Støjberg courts the suburbs",
+        "deck": "Inger Støjberg leads Danmarksdemokraterne, a right-wing populist party, which still polls at its March election result of 5.8 per cent; Dansk Folkeparti has risen to 11.7."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "72b37694-047a-41a3-9646-f92709fd5cbb",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Danmarksdemokraterne vil appellere til flere villaejere",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/danmarksdemokraterne-vil-appellere-til-flere-villaejere",
+          "published_at": "2026-10-24T09:26:30.000000Z",
+          "content_hash": "sha256:1c61281c933cdbe5cb8f78455f35c74743e5af418ea0bad4c0c4ce0dc1a693a7",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "19a00a84-065a-4fc8-be9c-060dea92e5cc",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Støjberg vil rykke Danmarksdemokraterne ind på villavejene",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/stoejberg-vil-rykke-danmarksdemokraterne-ind-paa-villavejene",
+          "published_at": "2026-10-24T13:30:02.000000Z",
+          "content_hash": "sha256:f2141e7e53a65a7b458ab2f35d7658865b76574213c451fe4535c5ee2145193f",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:42349ad4-26da-4ab1-b881-deeda6fc231b",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Inger Støjberg vil appellere til storbyvælgere: 'Det er gået meget op i jernmarker'",
+          "url": "https://www.dr.dk/nyheder/politik/inger-stoejberg-vil-appellere-til-storbyvaelgere-det-er-gaaet-meget-op-i-jernmarker",
+          "published_at": "2026-10-24T12:45:44.000000Z",
+          "content_hash": "sha256:b84c305527bc0a95ec61151b64832f41dcb494db0f5b3f926a0dd80a13f91d15",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:130d04af-3685-56ad-8c89-f0166c726c0d",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "I Herning satte Inger Støjberg jagten ind på storbyvælgerne. Men et ultimativt løfte kan spænde ben for partiet",
+          "url": "https://www.berlingske.dk/politik/i-herning-satte-inger-stoejberg-jagten-ind-paa-storbyvaelgerne-men-et-ultimativt-loefte-kan-spaende-ben-for-partiet",
+          "published_at": "2026-10-24T17:08:15.000000Z",
+          "content_hash": "sha256:0a5513d25832a4b38676ce3d0ca80f261a74f75f550558327e5892cfc38f91db",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/politik/2026-10-24-det-begynder-at-knage-i-stoejbergs-bagland-vi-har-lavet-mange-fodfejl-og-det-har-inger-ogsaa-faaet-at-vide",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Det begynder at knage i Støjbergs bagland: - Vi har lavet mange fodfejl, og det har Inger også fået at vide",
+          "url": "https://nyheder.tv2.dk/politik/2026-10-24-det-begynder-at-knage-i-stoejbergs-bagland-vi-har-lavet-mange-fodfejl-og-det-har-inger-ogsaa-faaet-at-vide",
+          "published_at": "2026-10-24T14:29:16.000000Z",
+          "content_hash": "sha256:93ced1830f7bfb5ad363b5ff9e5968e126f4698ee5a60ad0a31534ba1e32aba7",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19755731",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Inger Støjberg kom med en erkendelse og rækker ud efter en ny gruppe danskere",
+          "url": "https://jyllands-posten.dk/politik/ECE19755731/dfs-fremgang-er-en-del-af-dds-stagnering-hvordan-vil-stoejberg-faa-vaelgerne-tilbage-fra-sine-bedste-venner/",
+          "published_at": "2026-10-24T16:00:00.000000Z",
+          "content_hash": "sha256:ae6313809a69aae1cf95a15e1582663197fae0d205500d2a54110c6dbc953211",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "hjort-wants-rebel-mps-expelled",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Venstre veteran wants MPs who defy the party expelled",
+        "body": {
+          "standard": [
+            {
+              "text": "Claus Hjort Frederiksen, a former finance minister for Venstre, a liberal party, wants it to expel MPs who vote against its parliamentary group. The party's executive board must make clear that 'the quota for solo acts is used up', he wrote on Facebook on Saturday. The board, which has well over 100 members, meets on Sunday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Five Venstre MPs voted against a law setting quotas for farming's nitrogen emissions. One of them, Søren Gade, has since left the group over the leadership's farm policy.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Hjort Frederiksen tells DR that Troels Lund Poulsen, Venstre's leader, has been too lenient with the rebels.",
+              "sources": [
+                "dr"
+              ]
+            },
+            {
+              "text": "Venstre polled 6.8 per cent in a Voxmeter survey on Monday. It won 10.1 per cent at the election in March, its worst result ever.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Claus Hjort Frederiksen, a former finance minister for Venstre, a liberal party, wants it to expel MPs who vote against its parliamentary group. The party's executive board meets on Sunday. Five Venstre MPs voted against a law on farming's nitrogen emissions, and one of them, Søren Gade, has since left the group.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Venstre veteran calls for expulsions",
+        "deck": "The party's executive board meets on Sunday, a week after one rebel quit its parliamentary group."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "29e06ab1-c287-460d-9b62-500fd1cd8a80",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Claus Hjort vil ekskludere folketingsmedlemmer der stemmer mod gruppen",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/claus-hjort-vil-have-eksklusion-hvis-flere-gaar-imod-venstre-ledelsen",
+          "published_at": "2026-10-24T13:58:42.000000Z",
+          "content_hash": "sha256:95317cf2691d881955b38d95ffe787ab0444f3af51961694250676fc25647561",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ae64e1fe-df4b-4fb4-93a3-3520f8fcb7bd",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Troels Lund burde 'stramme bardunerne', mener Venstrekoryfæ",
+          "url": "https://www.dr.dk/nyheder/politik/troels-lund-burde-stramme-bardunerne-mener-venstrekoryfae",
+          "published_at": "2026-10-24T19:02:46.000000Z",
+          "content_hash": "sha256:120a13d07f8bfa7b77fd6a129232b0b53069063ef7d57df63a4e17b805d4520e",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:8c4b5293-acd7-5da5-9858-5a42a9ea78c1",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Claus Hjort vil ekskludere folketingsmedlemmer der stemmer mod gruppen",
+          "url": "https://www.berlingske.dk/politik/claus-hjort-vil-ekskludere-folketingsmedlemmer-der-stemmer-mod-gruppen",
+          "published_at": "2026-10-24T14:19:44.000000Z",
+          "content_hash": "sha256:0fd5f816d17d104297c8c2b7d8dc31748f3b66e00f3d682a4c38ecd7ecbe617e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "three-telecom-400000-customers-exposed",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Telecoms breach may have exposed the addresses of up to 400,000 customers",
+        "body": {
+          "standard": [
+            {
+              "text": "Outsiders may have had access to the names and addresses of up to 400,000 private customers of 3 Danmark, a telecoms company, the company said on Friday. It has blocked the access and says the breach most likely poses no risk to customers. On Saturday it said it did not yet know how many were affected.",
+              "sources": [
+                "via_ritzau",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Lisbeth Bech-Nielsen, the minister for civil security and preparedness, said the authorities were 'in close dialogue' with the company. 'We must get cyber security into a completely different gear,' she said. 3 Danmark says the breach is unrelated to the flaws found on Wednesday in PHP, a programming language widely used for websites.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Outsiders may have had access to the names and addresses of up to 400,000 private customers of 3 Danmark, a telecoms company, the company said on Friday. It has blocked the access; on Saturday it said it did not yet know how many were affected.",
+              "sources": [
+                "via_ritzau",
+                "kristeligt_dagblad"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Telecoms breach may hit up to 400,000 customers",
+        "deck": "3 Danmark has blocked the access but does not yet know how many customers were affected."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4743803f-5e42-4034-9a66-83ef3c177c07",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Minister følger sikkerhedsbrud hos teleselskab tæt",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/minister-foelger-sikkerhedsbrud-hos-teleselskab-taet",
+          "published_at": "2026-10-24T08:41:39.000000Z",
+          "content_hash": "sha256:de9400aaf05257eb90a436578af49b1c5be2f173e6027da6284e342c76ed8233",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15244429/?publisherId=13561616&lang=da",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "3 undersøger sikkerhedshændelse med kundeoplysninger",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15244429/3-undersoger-sikkerhedshaendelse-med-kundeoplysninger?lang=da",
+          "published_at": "2026-10-23T20:57:48.000000Z",
+          "content_hash": "sha256:aa7b2a6bbf64553425914d9d5634020c3aa7e80bf146f5c850049db4ad76c871",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "france-410000-march-135-arrested",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Almost 1,000 arrested as hundreds of thousands march across France",
+        "body": {
+          "standard": [
+            {
+              "text": "Almost 1,000 people were arrested in France on Saturday, and Laurent Nuñez, the interior minister, said the number could rise. His ministry counted 410,000 marchers nationwide, 110,000 of them in Paris; the CGT, a trade union that helped organise the protests, counted 800,000.",
+              "sources": [
+                "kristeligt_dagblad",
+                "bbc",
+                "guardian",
+                "nytimes"
+              ]
+            },
+            {
+              "text": "They marched against the high cost of living and for schoolchildren's demands for more teachers and repairs to dilapidated buildings.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Police used batons and tear gas in Paris, and tear gas in five other cities, including Lyon and Nantes. The government had deployed 70,000 police, 10,000 more than for the previous week's protests, which led to 2,700 arrests.",
+              "sources": [
+                "kristeligt_dagblad",
+                "ft"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Almost 1,000 people were arrested in France on Saturday as hundreds of thousands marched against the high cost of living. The Interior Ministry counted 410,000 marchers; the CGT, a trade union among the organisers, counted 800,000.",
+              "sources": [
+                "kristeligt_dagblad",
+                "bbc",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Almost 1,000 arrested in French protests",
+        "deck": "The government counted 410,000 marchers and organisers 800,000; police used tear gas in six cities."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4b554e5d-0c21-4ba8-8913-290d89012510",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Hundredtusindvis af demonstranter på gaden i Frankrig lørdag",
+          "url": "https://www.kristeligt-dagblad.dk/udland/hundredtusindvis-af-demonstranter-paa-gaden-i-frankrig-loerdag",
+          "published_at": "2026-10-24T16:57:30.000000Z",
+          "content_hash": "sha256:28661d161dab973ee24985ecddae7c6b7837111348349e4a84b02fb1808c919d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "29b72add-0ce7-450a-aa4b-3fb5c3ef1a1b",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "135 personer anholdt under franske protester",
+          "url": "https://www.kristeligt-dagblad.dk/udland/135-personer-anholdt-under-franske-protester",
+          "published_at": "2026-10-24T12:13:56.000000Z",
+          "content_hash": "sha256:2b6eb7f03d67de3235966d6b0bd7a9bb212181da6f23520a4380c1cda460cf38",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:5240efc4-d059-44bc-ba51-ef4dc0164a6f",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Frankrig ruster sig til endnu en dag med demonstrationer: Frygter angreb i går får det til at eskalere",
+          "url": "https://www.dr.dk/nyheder/udland/frankrig-ruster-sig-til-endnu-en-dag-med-demonstrationer-frygter-angreb-i-gaar-faar-det-til-eskalere",
+          "published_at": "2026-10-24T08:57:34.000000Z",
+          "content_hash": "sha256:a9c3e6d4fed62e29dddd602019fa63c7728306b99c6a0873bb3268f9dbe5af9d",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c95ynd587ynzo",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Almost 1,000 arrested as clashes follow another day of mass protests across France",
+          "url": "https://www.bbc.co.uk/news/articles/c95ynd587ynzo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-25T04:16:52.000000Z",
+          "content_hash": "sha256:070ba21ab7bd58a96f06992b9ccba2359201e11cb41907cc6a81989177ea56e6",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cm89zqw9lx1do",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Watch: BBC in Paris as police charge protesters and use tear gas during unrest",
+          "url": "https://www.bbc.co.uk/news/videos/cm89zqw9lx1do?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-24T19:37:35.000000Z",
+          "content_hash": "sha256:15268ada1212162e40c556089cd9b6ee91923618af5a7cf0cd380208a962857a",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "643b2bc6-2963-4759-82ae-03db082c71f7",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Hundreds of thousands protest in France in second weekend of mass demonstrations",
+          "url": "https://www.ft.com/content/643b2bc6-2963-4759-82ae-03db082c71f7",
+          "published_at": "2026-10-24T23:23:01.000000Z",
+          "content_hash": "sha256:d10819d1b6e4e4d5cddb5ca1257cbebed9e8a207b2ca7c9adeff7926e81541a2",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/live/2026/oct/24/france-demonstrations-police-macron-italy-albania-belgium-spain-ukraine-russia-europe-latest-news",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Hundreds of thousands march in France as protests take place across Europe – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/oct/24/france-demonstrations-police-macron-italy-albania-belgium-spain-ukraine-russia-europe-latest-news",
+          "published_at": "2026-10-24T20:22:18.000000Z",
+          "content_hash": "sha256:0beabce6723c1c9c56437024e48d1c754feaaf8d8dfa7f96802933394c2cb3e0",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/24/hundreds-of-thousands-march-across-france-in-protests-over-schools-and-policing",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Hundreds of thousands march across France in protests over schools and policing",
+          "url": "https://www.theguardian.com/world/2026/oct/24/hundreds-of-thousands-march-across-france-in-protests-over-schools-and-policing",
+          "published_at": "2026-10-24T17:54:41.000000Z",
+          "content_hash": "sha256:acfd428900f3846319347342cae86468e51f1091bb2d20297ce2d9f18dd7dc21",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/gallery/2026/oct/24/major-protests-in-paris-and-other-french-cities-in-challenge-to-emmanuel-macron",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Major protests in Paris and other French cities in challenge to Macron – in pictures",
+          "url": "https://www.theguardian.com/world/gallery/2026/oct/24/major-protests-in-paris-and-other-french-cities-in-challenge-to-emmanuel-macron",
+          "published_at": "2026-10-24T16:21:25.000000Z",
+          "content_hash": "sha256:9b82f667037a6e015b38d66c32b5cef179735900613ba53850328eb5e9f83953",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/24/world/europe/france-protests-unrest-clashes-police.html",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Unrest Erupts Again in France, but This Time, With Less Property Damage",
+          "url": "https://www.nytimes.com/2026/10/24/world/europe/france-protests-unrest-clashes-police.html",
+          "published_at": "2026-10-24T21:23:15.000000Z",
+          "content_hash": "sha256:d299e5b38676975cdd10ffa2af7f63bcd763e1a84a88ff9c7d27c9c0908e109d",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/live/2026/10/24/world/france-protests-riots",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "France Protest Updates: Hundreds of Thousands March Amid Heavy Security",
+          "url": "https://www.nytimes.com/live/2026/10/24/world/france-protests-riots",
+          "published_at": "2026-10-24T20:05:25.000000Z",
+          "content_hash": "sha256:4671902fad52fe2ef4d5e687dff1681a4bfaf1213c56a757d55b74e1a28a8531",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004004620",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Hundreds of Thousands Protest Across France as Clashes Erupt in Paris",
+          "url": "https://www.wsj.com/world/europe/france-girds-for-another-day-of-protest-after-widespread-violence-0504934c",
+          "published_at": "2026-10-24T19:22:00.000000Z",
+          "content_hash": "sha256:4a5c577ba4a171ecf93589429498c83ad31a82553d2bdfe0e717da2f6da2c73a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "musk-starlink-offensive-drone-limit",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Musk says SpaceX curbed Starlink because Ukraine used it for drone strikes",
+        "body": {
+          "standard": [
+            {
+              "text": "SpaceX restricted Ukraine's use of Starlink, its satellite network, last week because Ukraine's military used it for offensive drone strikes, Elon Musk, SpaceX's chief executive, wrote on X on Saturday. Using a civilian service 'for offensive drone strikes with the aim of killing people has never been allowed', he wrote. He added that if Starlink were switched off, Ukraine's front line would 'immediately collapse'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "nytimes"
+              ]
+            },
+            {
+              "text": "Ukraine had reported speed limits that let the system handle only objects moving at up to 160 kilometres an hour. Musk said SpaceX had no part in any limits on Starshield, a separate system controlled by the American government. On Saturday Volodymyr Zelensky, Ukraine's president, said both were back to normal speed.",
+              "sources": [
+                "kristeligt_dagblad",
+                "nytimes"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "SpaceX restricted Ukraine's use of Starlink, its satellite network, last week because Ukraine's military used it for offensive drone strikes, Elon Musk, SpaceX's chief executive, wrote on Saturday. Volodymyr Zelensky, Ukraine's president, said on Saturday that the service was back to normal speed.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "nytimes"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Musk explains Starlink curbs on Ukraine",
+        "deck": "Ukraine's president says the service is back to normal speed."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ba3bdd37-9cef-47d3-8449-afcf2145f697",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Musk lukkede smuthul: Ukraine brugte satellitnetværk til at dræbe",
+          "url": "https://www.kristeligt-dagblad.dk/udland/musk-lukkede-smuthul-ukraine-brugte-satellitnetvaerk-til-draebe",
+          "published_at": "2026-10-24T23:39:05.000000Z",
+          "content_hash": "sha256:6c3c60534682767234174179b468b257d54ae16c713201d3f99aec6315d37058",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:a9c21e33-ff70-43e5-be80-a2fc9b6d7239",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Elon Musk har begrænset Starlink i Ukraine: 'De brød vores betingelser'",
+          "url": "https://www.dr.dk/nyheder/udland/elon-musk-har-begraenset-starlink-i-ukraine-de-broed-vores-betingelser",
+          "published_at": "2026-10-25T04:00:00.000000Z",
+          "content_hash": "sha256:2571ca228459cfedaef966521caf8c2ffc0d525484b95c9d20615a2b7fd5392e",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/24/world/europe/ukraine-starshield-drone-speed.html",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Elon Musk Says Ukraine Violated Starlink’s Rules",
+          "url": "https://www.nytimes.com/2026/10/24/world/europe/ukraine-starshield-drone-speed.html",
+          "published_at": "2026-10-25T00:10:07.000000Z",
+          "content_hash": "sha256:36940d47c8f060a2ed13d978d87f4b7f281274527eb7019ef5535e7992fde171",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "authority-websites-online-again",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Government websites return after a precautionary shutdown",
+        "body": {},
+        "lede": {
+          "text": "Several public authorities' websites, shut on Friday as a precaution after suspicious activity at the provider that hosts them, were back on Saturday, though the Health and Church Ministry's still did not work.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5eb79006-51cd-40b0-8266-f703005c8084",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Myndigheders hjemmesider er oppe at køre igen efter nedlukning",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/myndigheders-hjemmesider-er-oppe-koere-igen-efter-nedlukning",
+          "published_at": "2026-10-24T17:28:14.000000Z",
+          "content_hash": "sha256:60e7a0936d175c6095596e349323b57a5cefef3ef846a6381856620848758ebc",
+          "primary": true,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "stojberg-fuel-tax-emergency-package",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Right-wing party makes fuel and gas tax cuts a budget demand",
+        "body": {},
+        "lede": {
+          "text": "Inger Støjberg, leader of Danmarksdemokraterne, a right-wing populist party, wants taxes on petrol, diesel and natural gas cut to the EU minimum until summer 2027, a decisive demand in budget talks.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "58d11922-500b-4180-b00f-a2d3efdc57cf",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Danmarksdemokraterne vil have akutpakke mod stigende udgifter",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/danmarksdemokraterne-vil-have-akutpakke-mod-stigende-udgifter",
+          "published_at": "2026-10-24T09:31:30.000000Z",
+          "content_hash": "sha256:c86e0a21eb1d457ef5d37aa13f80ba4354eb0e237d8fbc5649b7df43bd0f61f0",
+          "primary": true,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "supreme-court-president-stojberg-row",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Departing Supreme Court president says judges have become political actors",
+        "body": {},
+        "lede": {
+          "text": "Jens Peter Christensen, the Supreme Court's departing president, says judges have become political actors and faults Inger Støjberg's account of her impeachment conviction; she says she 'would do it again'.",
+          "sources": [
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:9c189711-bf4f-517b-b97a-89d7c4255855",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Præsidenten for Højesteret kaster håndgranat ind i debatten om udskældt domstol: Dommerne er blevet politiske aktører",
+          "url": "https://www.berlingske.dk/politik/praesidenten-for-hoejesteret-kaster-haandgranat-ind-i-debatten-om-udskaeldt-domstol-dommerne-er-blevet-politiske-aktoerer",
+          "published_at": "2026-10-24T04:55:04.000000Z",
+          "content_hash": "sha256:1900021d3a0602cf88a53568f40e141f02a0ff0d8185e4477737dd86a3f6213c",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:7255fb45-d9aa-5e40-b39f-7d443a946021",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Støjberg reagerer på markant kritik fra Højesterets præsident: »Jeg ville gøre det igen«",
+          "url": "https://www.berlingske.dk/politik/stoejberg-reagerer-paa-markant-kritik-fra-hoejesterets-praesident-jeg-ville-goere-det-igen",
+          "published_at": "2026-10-24T20:59:23.000000Z",
+          "content_hash": "sha256:41bcef986a5bccd485ee8fa1fbd540d58a2d9568f534208d0c9ca9759a155b95",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "musician-released-pistol-ketamine",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Well-known Danish musician freed in pistol case; three others held",
+        "body": {},
+        "lede": {
+          "text": "A well-known Danish musician was freed on Saturday for lack of evidence; three men arrested with him were remanded in custody over two pistols, a revolver and 843 grams of ketamine.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "10b722f5-e8c7-4981-bc68-f036daa2a21d",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Dansk musiker løsladt efter forhør i sag om pistol",
+          "url": "https://www.kristeligt-dagblad.dk/dansk-musiker-loesladt-efter-forhoer-i-sag-om-pistol",
+          "published_at": "2026-10-24T15:06:38.000000Z",
+          "content_hash": "sha256:5fb1e356926ab2fa97502bd1d54008e30cad6c0e0807567131c557b933e634a6",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1f03c366-fb0a-46b7-a8c7-eac08bfc3310",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Medie: Kendt musiker kræves fængslet i sag om pistol",
+          "url": "https://www.kristeligt-dagblad.dk/medie-kendt-musiker-kraeves-faengslet-i-sag-om-pistol",
+          "published_at": "2026-10-24T10:59:44.000000Z",
+          "content_hash": "sha256:f8543f83c1aa822bd5300f36ab1cbeef912ac0aaa28105852b5689d4445fb77b",
+          "primary": false,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "aarosund-marina-fire-closed",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Marina in southern Jutland stays closed after fire",
+        "body": {},
+        "lede": {
+          "text": "Police kept Aarøsund marina, at the mouth of Haderslev Fjord in southern Jutland, closed on Saturday after a fire on Friday evening burned several large boats and boathouses; nobody was hurt.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6354ad60-aed3-41fc-8c37-61e1fe1f8b13",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Havneområde er stadig spærret efter brand",
+          "url": "https://www.kristeligt-dagblad.dk/havneomraade-er-stadig-spaerret-efter-brand",
+          "published_at": "2026-10-24T08:12:09.000000Z",
+          "content_hash": "sha256:85d0b0cf7e98c40bf0078ce81419c90ef90430b61a7d7df98ee442bf3fc2dd67",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:00309023-d1bf-53ce-8eb8-7952c1566028",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Flere både og bygninger brænder på havn i Aarøsund",
+          "url": "https://www.berlingske.dk/indland/flere-baade-og-bygninger-braender-paa-havn-i-aaroesund",
+          "published_at": "2026-10-23T21:33:46.000000Z",
+          "content_hash": "sha256:b53841b8cc0b250de01f154b0dcb4aeeebda2c9d304cbc1cc9e23737beb15d9a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "windy-sunday-cheapest-power",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Prices",
+      "copy": {
+        "headline": "Today is one of the year's cheapest days for electricity",
+        "body": {},
+        "lede": {
+          "text": "Electricity will average about 10 øre a kilowatt-hour today, one of the year's cheapest days, a press release says; Norlys, an electricity company, credits strong wind.",
+          "sources": [
+            "via_ritzau",
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8c8ffe63-d2e7-4f1e-834e-a58f5db675b2",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Kraftig blæst presser elpriserne ned i weekenden",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/kraftig-blaest-presser-elpriserne-ned-i-weekenden",
+          "published_at": "2026-10-24T04:09:29.000000Z",
+          "content_hash": "sha256:924c83aad9ce27b70f92a52de542998e93d20f813516c80661bed88a4cef11c9",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15245023/?publisherId=13560063&lang=da",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Søndag bliver strømmen billig hele dagen",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15245023/sondag-bliver-strommen-billig-hele-dagen?lang=da",
+          "published_at": "2026-10-24T13:38:53.000000Z",
+          "content_hash": "sha256:5290d9570e91727ed9c5fa5e011a3a0544c83c819d0d049b5723b003b7ac3a85",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "knaek-cancer-135-million-2026",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "TV 2 cancer appeal raises more than 135 million kroner",
+        "body": {},
+        "lede": {
+          "text": "Knæk Cancer, a charity campaign run by TV 2 and the Danish Cancer Society, raised 135,277,630 kroner at its closing show on Saturday, slightly less than last year's 137,606,333 kroner.",
+          "sources": [
+            "kristeligt_dagblad",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5f5b4b2b-a976-4050-ab8d-7f24cbbb1938",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Knæk Cancer indsamler over 135 millioner kroner",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/knaek-cancer-indsamler-over-135-millioner-kroner",
+          "published_at": "2026-10-24T21:33:55.000000Z",
+          "content_hash": "sha256:0e69cb6a6903892ad1845770eed4915396f54e4a678a35b30b549dcac271b76c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15242995/?publisherId=2298764&lang=da",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Knæk Cancer samler 135.277.630 kroner ind",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15242995/knaek-cancer-samler-135277630-kroner-ind?lang=da",
+          "published_at": "2026-10-24T21:44:26.000000Z",
+          "content_hash": "sha256:9fd3ee3d45487a6c4963ca6cc94de13d3bfd867ce7deef209c4dff05dded4103",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ruc-pace-dismissal-criticised",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Roskilde University's dismissal of a professor prompts debate on academic freedom",
+        "body": {},
+        "lede": {
+          "text": "Roskilde University has dismissed a professor for what it calls 'unacceptable behaviour'; some see a curb on academic freedom for researchers who address the Gaza war, and the responsible minister is now involved.",
+          "sources": [
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a20d9a61-dee9-5bf7-b121-c08fa590f161",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Pludselig er professoren væk. Nu bliver der snakket om mobning, hekseproces, akademisk frihed og krigen i Gaza",
+          "url": "https://www.berlingske.dk/indland/pludselig-er-professoren-vaek-nu-bliver-der-snakket-om-mobning-hekseproces-akademisk-frihed-og-krigen-i-gaza",
+          "published_at": "2026-10-24T07:33:00.000000Z",
+          "content_hash": "sha256:6d3763c0a66bc2a1316e91ece948445b621d6a346e291110236f439f6311dd15",
+          "primary": true
+        },
+        {
+          "source": "politiken",
+          "source_id": "11032858",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "RUC-professor kalder ledelsen amatøragtig og »unødigt brutale« – men er uenig med sine kolleger på et afgørende punkt",
+          "url": "https://politiken.dk/danmark/art11032858/RUC-professor-kalder-ledelsen-amat%C3%B8ragtig-og-%C2%BBun%C3%B8digt-brutale%C2%AB-%E2%80%93-men-er-uenig-med-sine-kolleger-p%C3%A5-et-afg%C3%B8rende-punkt",
+          "published_at": "2026-10-24T05:27:40.000000Z",
+          "content_hash": "sha256:9eedc5b35ed1b13077c767e2d354ed08673983ea062c1405aa796e9786849409",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "first-stealthing-charge",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "First charge under Denmark's stealthing ban heads to court",
+        "body": {},
+        "lede": {
+          "text": "A 44-year-old man faces the first charge under Denmark's 2025 ban on stealthing, removing or not using a condom against a partner's demand, in a case before the Glostrup court west of Copenhagen.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e107b7d4-5b1a-4d14-a194-f9e03dd49add",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Første sag om kondomsnyd er på vej til retten",
+          "url": "https://www.kristeligt-dagblad.dk/foerste-sag-om-kondomsnyd-er-paa-vej-til-retten",
+          "published_at": "2026-10-24T04:45:02.000000Z",
+          "content_hash": "sha256:3cf5563d9bb2777193d2e82e5da15c481df56b6fc1d92aa1abf126e29cf33b06",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:398fa4d6-5f24-5a6d-adac-1003b05caa56",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "FAKTA: Stealthing er snyd med kondom",
+          "url": "https://www.berlingske.dk/indland/fakta-stealthing-er-snyd-med-kondom",
+          "published_at": "2026-10-24T04:45:48.000000Z",
+          "content_hash": "sha256:b8361f1a167803792854b5087f5958a38a6eb889f114c7dd28e1557978405e36",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ukraine-says-starlink-stable",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Ukraine says its military's Starlink connection is stable again",
+        "body": {},
+        "lede": {
+          "text": "Ukraine said on Saturday that its military's Starlink satellite connection was stable after 10 days of restrictions, but Elon Musk, whose company SpaceX owns Starlink, accused the military of violating the company's terms.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "wsj",
+            "bbc",
+            "ft"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d68a3328-a563-440e-9437-60d5c055fc89",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Ukraine melder om stabil forbindelse til vigtigt satellitsystem",
+          "url": "https://www.kristeligt-dagblad.dk/udland/ukraine-melder-om-stabil-forbindelse-til-vigtigt-satellitsystem",
+          "published_at": "2026-10-24T09:09:38.000000Z",
+          "content_hash": "sha256:b5261a24f1e797f7c9006a613b840dc9d13caa1e30de3732dec58c0a136310e8",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "bbc",
+          "source_id": "cwkg5md14j8go",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Ukraine says Starlink connection 'now stable' after network limits",
+          "url": "https://www.bbc.co.uk/news/articles/cwkg5md14j8go?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-24T12:12:40.000000Z",
+          "content_hash": "sha256:8979304932e4491dc4ab38b85c5db51815bae766aea0af16858a68da3c9f51b1",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "5b5592f4-c59d-4eb1-af78-078dc32fcab8",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Ukraine military says Starlink service restrictions have been lifted",
+          "url": "https://www.ft.com/content/5b5592f4-c59d-4eb1-af78-078dc32fcab8",
+          "published_at": "2026-10-24T21:30:37.000000Z",
+          "content_hash": "sha256:d8c56c58fc17cf0203e7b9e6cc94f071b9c8ca701e00d1840d15692bf62c7f10",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/24/ukraine-zelenskyy-military-starlink-satellite-connection-stable-after-restrictions",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Ukraine’s military says Starlink satellite connection stable after recent restrictions",
+          "url": "https://www.theguardian.com/world/2026/oct/24/ukraine-zelenskyy-military-starlink-satellite-connection-stable-after-restrictions",
+          "published_at": "2026-10-24T21:25:58.000000Z",
+          "content_hash": "sha256:3a5a0b2fa16203bf0f98729e880f1aefd8251988b27beba1e917858c3fecc267",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004004597",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Ukraine’s Military Starlink Is Working Again, Kyiv Says",
+          "url": "https://www.wsj.com/world/europe/ukraines-military-starlink-is-working-again-kyiv-says-7ad2617d",
+          "published_at": "2026-10-24T20:36:00.000000Z",
+          "content_hash": "sha256:52b628af11a295769a2ca09e8784097fce7afcf6c2a4caa94db35f21897c0c23",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "eagles-nest-fire-arson-arrest",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Man arrested after fire guts Hitler's Eagle's Nest",
+        "body": {},
+        "lede": {
+          "text": "Police have arrested a 33-year-old German man after a fire largely destroyed the Eagle's Nest, Hitler's former mountain retreat in Bavaria; they see no political motive.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "0e7beb6b-70ef-43bb-b63f-111bec6bb29c",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Hitlers gamle residens har store skader efter brand",
+          "url": "https://www.kristeligt-dagblad.dk/udland/hitlers-gamle-residens-har-store-skader-efter-brand",
+          "published_at": "2026-10-24T15:36:32.000000Z",
+          "content_hash": "sha256:9b0d4349eb48fc6dd9770742016ffa7b566689e7cdf8c38276c81a0b3711cb05",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d3cd12c4-f7b0-5b2f-88b5-543335e1cff6",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Hitlers berømte »Ørnerede« er brændt – motorcyklist anholdt",
+          "url": "https://www.berlingske.dk/internationalt/hitlers-beroemteoernerede-er-braendt--motorcyklist-anholdt",
+          "published_at": "2026-10-24T13:26:37.000000Z",
+          "content_hash": "sha256:f3cfdda52f11fa7640f4ab1ce22cb9c48fe81e78a4a2d32e0c6415e80c407457",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11034487",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Delstatsminister vil genopbygge 'Ørnereden' efter ødelæggende brand",
+          "url": "https://politiken.dk/internationalt/art11034487/Delstatsminister-vil-genopbygge-%C3%98rnereden-efter-%C3%B8del%C3%A6ggende-brand",
+          "published_at": "2026-10-24T15:40:29.000000Z",
+          "content_hash": "sha256:fb76e53cbbcd9018a5489ddaa8d1384fd7e7e489994019a4a4b940c1d80ba5a6",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:8b7a32db-44f8-46d9-babc-244882c32a4a",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Hitlers 'Ørnereden' brænder stadig: Har store skader",
+          "url": "https://www.dr.dk/nyheder/udland/hitlers-oernereden-braender-stadig-har-store-skader",
+          "published_at": "2026-10-24T08:04:02.000000Z",
+          "content_hash": "sha256:af4b252b450e76a31de2591f74ee3ed9d6448aa5e96ff22f9c5d0ce96795b9b4",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cq98z9xxy2n2o",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Fire engulfs Hitler's mountaintop Eagle's Nest retreat",
+          "url": "https://www.bbc.co.uk/news/videos/cq98z9xxy2n2o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-24T15:56:48.000000Z",
+          "content_hash": "sha256:6cec33d3ab4c87b517d4ad8c422efefcbda76821d1e721e680a23caa0f37cf5c",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cr93zwjw1k4qo",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Man arrested after fire at Hitler's mountaintop Eagle's Nest retreat",
+          "url": "https://www.bbc.co.uk/news/articles/cr93zwjw1k4qo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-24T15:21:44.000000Z",
+          "content_hash": "sha256:35501aa6f26947b83c450ac1378923371bc8253e690c9e2e3314f10641c173f5",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/24/blaze-engulfs-hitlers-eagles-nest-mountain-retreat-in-bavaria",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Suspect arrested over fire at Hitler’s ‘Eagle’s Nest’ retreat in Bavaria",
+          "url": "https://www.theguardian.com/world/2026/oct/24/blaze-engulfs-hitlers-eagles-nest-mountain-retreat-in-bavaria",
+          "published_at": "2026-10-24T14:28:15.000000Z",
+          "content_hash": "sha256:c58a283f1508bac254c5c8d3e2bf18fa965d67777d6fe965835a0ec0776bb099",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/24/world/europe/eagles-nest-fire-nazi-germany.html",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "‘Eagle’s Nest,’ Nazi-Era Guesthouse in German Alps, Is Gutted by Fire",
+          "url": "https://www.nytimes.com/2026/10/24/world/europe/eagles-nest-fire-nazi-germany.html",
+          "published_at": "2026-10-24T19:53:56.000000Z",
+          "content_hash": "sha256:ed955644a12b1f1850de779c01d432e39001a6019b5249e4049d2e09fbedb773",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-sues-alaska-ballot-names",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump says he ordered lawsuit to block Alaska's Senate result if the Republican loses",
+        "body": {},
+        "lede": {
+          "text": "The US Justice Department has sued to stop Alaska certifying its 3 November Senate result if Dan Sullivan, the Republican senator, loses, arguing that an independent named Daniel J. Sullivan could confuse voters.",
+          "sources": [
+            "kristeligt_dagblad",
+            "bbc",
+            "guardian",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "fc698ef8-a7b2-4a04-8895-15d76ce7a7e8",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Trump vil forhåndsblokere demokratisk valgsejr i Alaska",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-vil-forhaandsblokere-demokratisk-valgsejr-i-alaska",
+          "published_at": "2026-10-23T23:19:31.000000Z",
+          "content_hash": "sha256:db7ca3f660b0987230c80d1dce1b9a6757ee0fb4fe5d933a819e415789048f04",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c9b64a03-5931-57d0-a818-f08746b4a4dd",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Trump vil sagsøge Alaska, hvis demokrat vinder valget",
+          "url": "https://www.berlingske.dk/internationalt/trump-vil-sagsoege-alaska-hvis-demokrat-vinder-valget",
+          "published_at": "2026-10-24T08:44:40.000000Z",
+          "content_hash": "sha256:6d2cb7c42a2a4b6d700452665217a993b2e5a37fb3e0694c2c88e60cc449c10e",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/trump-vil-forhandsblokere-demokratisk-valgsejr-i-alaska",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Trump vil forhåndsblokere demokratisk valgsejr i Alaska",
+          "url": "https://borsen.dk/nyheder/udland/trump-vil-forhandsblokere-demokratisk-valgsejr-i-alaska",
+          "published_at": "2026-10-24T05:16:10.000000Z",
+          "content_hash": "sha256:dcea57de2ef3f23034171d53e19638339121f3f7505888c9166d2388ca3588e2",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:bec3e99e-7caa-447e-a269-52c0310289cf",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "To ens navne på stemmesedlen får Trump til at sagsøge Alaska - men kun hvis Republikanerne taber",
+          "url": "https://www.dr.dk/nyheder/udland/ens-navne-paa-stemmesedlen-faar-trump-til-sagsoege-alaska-men-kun-hvis-republikanerne-taber",
+          "published_at": "2026-10-24T03:55:04.000000Z",
+          "content_hash": "sha256:e7dce048f9e0f760898a635ef3c6b8d18f1dd106d9bcf7930f5a8d31f8aed6f5",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c678pv4krx37o",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Trump administration sues to block certification of upcoming Alaska election",
+          "url": "https://www.bbc.co.uk/news/articles/c678pv4krx37o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-23T18:49:14.000000Z",
+          "content_hash": "sha256:9930b8aa20e870e9d8bfb889fb6549439ec8ad9217d4c3b3ef3dbf8eb145e769",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "b68b8544-4ce9-45d4-b522-cd2f8150e4cc",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Trump moves to block certification of Alaska Senate election if Republican loses",
+          "url": "https://www.ft.com/content/b68b8544-4ce9-45d4-b522-cd2f8150e4cc",
+          "published_at": "2026-10-23T23:06:01.000000Z",
+          "content_hash": "sha256:edb901547548d6ed212e3e8efe373d74acd54993e8014967e59bf0f3cd24cb8e",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/oct/23/trump-doj-lawsuit-alaska-senate-dan-sullivan",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Trump says he ordered DoJ to file lawsuit to block Alaska Senate results certification",
+          "url": "https://www.theguardian.com/us-news/2026/oct/23/trump-doj-lawsuit-alaska-senate-dan-sullivan",
+          "published_at": "2026-10-23T19:46:51.000000Z",
+          "content_hash": "sha256:7e0e898751f9521512d8d07d5a8610fe31de9e04927fa2ba633b80195459ecf5",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/23/us/politics/justice-dept-alaska-senate-race-sullivan.html",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Trump Officials Seek Block on Alaska Senate Race Results if the Republican Dan Sullivan Loses",
+          "url": "https://www.nytimes.com/2026/10/23/us/politics/justice-dept-alaska-senate-race-sullivan.html",
+          "published_at": "2026-10-24T02:15:51.000000Z",
+          "content_hash": "sha256:234ccf9342d669e91774cf9205dde161cafdb57db8fda08b2cef780f9f51a52e",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/23/briefing/alaska-west-bank-melanoma.html",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "The Evening: D.O.J. Moves to Block Alaska Result if G.O.P. Loses",
+          "url": "https://www.nytimes.com/2026/10/23/briefing/alaska-west-bank-melanoma.html",
+          "published_at": "2026-10-24T00:44:32.000000Z",
+          "content_hash": "sha256:c27194acb26dc99c68c9a6b9a199aa821138a0f0e657a431a18cf80be6fe9c4c",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004002790",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "The Trump administration has asked a federal court in Alaska to prevent the certification of the state’s Senate results if the Republican candidate there loses",
+          "url": "https://www.wsj.com/politics/elections/justice-department-sues-to-block-alaska-senate-results-if-gop-candidate-loses-c2597f6c",
+          "published_at": "2026-10-24T02:35:00.000000Z",
+          "content_hash": "sha256:a7e11febb423f1e4f30b7caabcd5f86b653c4ad6c1da85076e448b9c6e91753b",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/24/us/politics/alaska-senate-election-trump-justice-department.html",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Alaska Election Gambit Shows Justice Dept. Has Bowed to Trump’s Demands",
+          "url": "https://www.nytimes.com/2026/10/24/us/politics/alaska-senate-election-trump-justice-department.html",
+          "published_at": "2026-10-24T19:21:11.000000Z",
+          "content_hash": "sha256:4b71de62b79ec51a483831a7cf4baac579e00d0faf915d6a26cec772d61ad80e",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/23/us/alaska-senate-doj-lawsuit-trump.html",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Why Legal Experts See the Justice Dept.’s Alaska Election Challenge as Dubious",
+          "url": "https://www.nytimes.com/2026/10/23/us/alaska-senate-doj-lawsuit-trump.html",
+          "published_at": "2026-10-23T23:22:42.000000Z",
+          "content_hash": "sha256:3374d4b3c2261885fc5f7978271932efba5afca8ba6864f67c9e022948f2a70c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "brazil-lula-bolsonaro-runoff-vote",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Brazil votes in a close run-off between Lula and Bolsonaro's son",
+        "body": {},
+        "lede": {
+          "text": "Brazilians vote today in a presidential run-off between Lula, the left-wing president, and Flávio Bolsonaro, a right-wing senator and son of the jailed former president; polls show a near tie.",
+          "sources": [
+            "kristeligt_dagblad",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "08038843-f02d-4b5b-b873-45e61939af47",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Måling viser lille føring til Bolsonaro dagen inden valg i Brasilien",
+          "url": "https://www.kristeligt-dagblad.dk/udland/maaling-viser-lille-foering-til-bolsonaro-dagen-inden-valg-i-brasilien",
+          "published_at": "2026-10-24T14:33:46.000000Z",
+          "content_hash": "sha256:67f275470ad68d18a7ce5c7d7b03d374b36d9f52806f9e044296f793d99ac8b9",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "628247de-0ec3-4ae5-bf11-0cf19c5a789a",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Lula og Bolsonaro samler tusindvis af støtter før valggyser",
+          "url": "https://www.kristeligt-dagblad.dk/udland/lula-og-bolsonaro-samler-tusindvis-af-stoetter-foer-valggyser",
+          "published_at": "2026-10-25T01:13:11.000000Z",
+          "content_hash": "sha256:55b5d54b2a39e6d929577ff7e590b3e465ae89073d304398f812f0dc01aefeec",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:6719f352-fdd2-4dda-b86d-cce2d30f1865",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Lula og Bolsonaro diskuterede økonomi og 'ni fingre' i sidste duel inden afgørende valg",
+          "url": "https://www.dr.dk/nyheder/udland/lula-og-bolsonaro-diskuterede-oekonomi-og-ni-fingre-i-sidste-duel-inden-afgoerende-valg",
+          "published_at": "2026-10-24T07:15:00.000000Z",
+          "content_hash": "sha256:aeac6578c3bed75ef69845a000d75ccc8ca573539fa463a472800276bab73a85",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19764905",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "En ny Bolsorano er favorit ved præsidentvalget i Brasilien: Vinder han, vil han løslade sin far",
+          "url": "https://jyllands-posten.dk/international/ECE19764905/familienavnet-skal-staa-sin-proeve-for-flavio-bolsonaro-ved-praesidentvalget/",
+          "published_at": "2026-10-24T12:00:00.000000Z",
+          "content_hash": "sha256:e77aee5c9d3a573c16f53b627203892b84e7eb5c4f6e66db244eee4feb54827a",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cxp8g21j4648o",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Voters in Brazil to choose between Lula and Bolsonaro's son",
+          "url": "https://www.bbc.co.uk/news/articles/cxp8g21j4648o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-24T23:50:02.000000Z",
+          "content_hash": "sha256:28910f7d5e36afa0f2805b872a2954baae5b235283fabbada421af0cd2e01503",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cm0e0del4jewo",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Who are the candidates in Brazil's presidential election?",
+          "url": "https://www.bbc.co.uk/news/videos/cm0e0del4jewo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-24T22:08:47.000000Z",
+          "content_hash": "sha256:0b046aeb6651230deb89ae830a448fb2eeb582518badf6feab6df2016271a148",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/23/world/americas/brazil-election-voters-lula-bolsonaro-minas-gerais.html",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "As Brazil Prepares for Election Runoff, a Town Offers Clues to Bolsonaro’s Rise",
+          "url": "https://www.nytimes.com/2026/10/23/world/americas/brazil-election-voters-lula-bolsonaro-minas-gerais.html",
+          "published_at": "2026-10-25T02:46:38.000000Z",
+          "content_hash": "sha256:d4b8dcac4a47299d415b71d5355ed789c505bd416bdd3f8bbbbd59e6e6e676ac",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "serbia-votes-vucic-students",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Serbia votes as students challenge Vučić's 12-year rule",
+        "body": {},
+        "lede": {
+          "text": "Serbians elect a parliament today, with Students Win, a movement grown from two years of anti-corruption protests, polling 44.5 per cent to 42.7 for the party of Aleksandar Vučić, the former president.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:56ce9a76-56cc-5082-9e0b-366a897dd11b",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "En hævngerrig mor væltede den serbiske regering. Nu venter et skæbnevalg",
+          "url": "https://www.berlingske.dk/internationalt/en-haevngerrig-mor-vaeltede-den-serbiske-regering-nu-venter-et-skaebnevalg",
+          "published_at": "2026-10-24T20:50:24.000000Z",
+          "content_hash": "sha256:330038a9f8a40764da6f691ce46f10f2bee6701326bcec8a9da4f1d769f2457f",
+          "primary": true
+        },
+        {
+          "source": "jp",
+          "source_id": "19760465",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Han har magten. De har gaderne. Nu ryster Serbien",
+          "url": "https://jyllands-posten.dk/international/ECE19760465/han-har-magten-de-har-gaderne-nu-ryster-serbien/",
+          "published_at": "2026-10-24T15:00:00.000000Z",
+          "content_hash": "sha256:936befcc09a2fc6b41602f9ad1ee67c6d8ea14df6722773b99f41d141491cdcb",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3702729c-8b74-48ff-872e-a66db3c2a3fc",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Serbiens studerende udgør største trussel mod Vučićs langvarige styre",
+          "url": "https://www.kristeligt-dagblad.dk/udland/serbiens-studerende-udgoer-stoerste-trussel-mod-vucics-langvarige-styre",
+          "published_at": "2026-10-22T12:30:02.000000Z",
+          "content_hash": "sha256:1f3d967a6f2080b88a23476fc3e697d6877b8132b8135837949c9dfc51442618",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "bbc",
+          "source_id": "cm1dwz311476o",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Student movement takes Serbia's Vučić to the wire in neck-and-neck election",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dwz311476o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-23T23:08:23.000000Z",
+          "content_hash": "sha256:6f8d47b6f577b426e2dd1bd3b8d43d856dd529aaec2c98ded19aad13737b21a5",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmq8n3v94ql3o",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Why a student protest movement is challenging 12 years of Vučić rule in Serbia",
+          "url": "https://www.bbc.co.uk/news/articles/cmq8n3v94ql3o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-23T06:26:25.000000Z",
+          "content_hash": "sha256:9e05257b49817c1eefc24ea111287db50a1a0d16c34c1435aa3f8dcff8e85118",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "575c54b3-b194-4338-930b-3f446da5044f",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Serbia’s Vučić faces tough election as fraud fears mount",
+          "url": "https://www.ft.com/content/575c54b3-b194-4338-930b-3f446da5044f",
+          "published_at": "2026-10-23T05:00:09.000000Z",
+          "content_hash": "sha256:35fbe51420e66f25beefdeeac697f27258f11073382758d402c7d286ec0db85d",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "26f97311-f72c-40a8-bc89-c46740f9cdc0",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Students seek to oust Serbia’s strongman in Sunday vote",
+          "url": "https://www.ft.com/content/26f97311-f72c-40a8-bc89-c46740f9cdc0",
+          "published_at": "2026-10-23T04:00:18.000000Z",
+          "content_hash": "sha256:b0bf5d760e0a5398690b8263ae62c0ae32e5d778ea2570e9a1321881d4d97a24",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/25/world/europe/serbia-election.html",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "What to Know as Serbia Votes for a New Parliament",
+          "url": "https://www.nytimes.com/2026/10/25/world/europe/serbia-election.html",
+          "published_at": "2026-10-25T04:01:22.000000Z",
+          "content_hash": "sha256:cd73d51f344f4882fd173f249bddaa65fc59f6400ccf515feac1f574a6af21fb",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/22/serbia-election-student-protests-explainer-key-issues",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "What is at stake in Serbia’s election? The key players, main issues and potential fallout",
+          "url": "https://www.theguardian.com/world/2026/oct/22/serbia-election-student-protests-explainer-key-issues",
+          "published_at": "2026-10-22T11:50:41.000000Z",
+          "content_hash": "sha256:4af8a7128c1895d518277866ff6180e3e243a0aea5c32836cd7a6a621357abb1",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/23/friday-briefing-how-a-leaderless-student-group-is-challenging-power-in-serbia",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Friday briefing: How a leaderless student group is challenging power in Serbia",
+          "url": "https://www.theguardian.com/world/2026/oct/23/friday-briefing-how-a-leaderless-student-group-is-challenging-power-in-serbia",
+          "published_at": "2026-10-23T05:43:19.000000Z",
+          "content_hash": "sha256:3e4c206e7c5b788614fa607a38db9260b35e3cf6d78feab6035f425d3c541865",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "israel-shuts-west-bank-crossings-election",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Israel closes all West Bank crossings for election day",
+        "body": {},
+        "lede": {
+          "text": "Israel's army will close all crossings from the West Bank into Israel for Tuesday's parliamentary election, after a shootout on Friday in which two Palestinians and two Israeli soldiers died.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c6ec65ca-229c-4617-9841-af270e3fc125",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Israel lukker alle grænseovergange til Vestbredden på valgdag",
+          "url": "https://www.kristeligt-dagblad.dk/udland/israel-lukker-alle-graenseovergange-til-vestbredden-paa-valgdag",
+          "published_at": "2026-10-25T01:56:51.000000Z",
+          "content_hash": "sha256:56bc245f3b5083ed3a1b4c99d602ddfd51699eeab6e0b07e002f5a641b346b07",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:171a55b0-61cd-54fb-b316-b7a038e19c3a",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Israel lukker alle grænseovergange til Vestbredden på valgdag",
+          "url": "https://www.berlingske.dk/internationalt/israel-lukker-alle-graenseovergange-til-vestbredden-paa-valgdag",
+          "published_at": "2026-10-25T03:34:48.000000Z",
+          "content_hash": "sha256:057b379f32017c1cbaec42a83d10ad13787e4b26360a2f8dfe150a6ded15ab77",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "storm-luise-europe-power-cuts",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Storm injures two in Germany and cuts power in France and England",
+        "body": {},
+        "lede": {
+          "text": "Storm Luise seriously injured two people in Germany on Friday and cut power to 161,000 households in north-western France and 10,000 homes in England; its remnants are heading for Denmark.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d84596c7-efe1-4e2f-a48a-23264fff4064",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Storm efterlader sårede og tusinder uden strøm i flere lande",
+          "url": "https://www.kristeligt-dagblad.dk/udland/stormen-austen-efterlader-saarede-og-tusinder-uden-stroem",
+          "published_at": "2026-10-24T10:38:32.000000Z",
+          "content_hash": "sha256:7f4e116594a9b816be8f444f47d62b2867ea3a6325443f3471c25b2e70dbe6b9",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:6e4679e6-7342-4dca-b088-b6369c9b119e",
+          "input_id": "export-2026-10-25-0430",
+          "original_title": "Flere lande har strømsvigt efter kraftig storm",
+          "url": "https://www.dr.dk/nyheder/udland/flere-lande-har-stroemsvigt-efter-kraftig-storm",
+          "published_at": "2026-10-24T11:46:15.000000Z",
+          "content_hash": "sha256:32e50f5fd8067a9454d7d07b2c057dd2185e6888627c4b3ff54256e565465fd2",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "stojberg-congress-suburban-voters",
+      "hjort-wants-rebel-mps-expelled",
+      "three-telecom-400000-customers-exposed",
+      "france-410000-march-135-arrested",
+      "musk-starlink-offensive-drone-limit",
+      "authority-websites-online-again",
+      "stojberg-fuel-tax-emergency-package",
+      "supreme-court-president-stojberg-row",
+      "musician-released-pistol-ketamine",
+      "aarosund-marina-fire-closed",
+      "windy-sunday-cheapest-power",
+      "knaek-cancer-135-million-2026",
+      "ruc-pace-dismissal-criticised",
+      "first-stealthing-charge",
+      "ukraine-says-starlink-stable",
+      "eagles-nest-fire-arson-arrest",
+      "trump-sues-alaska-ballot-names",
+      "brazil-lula-bolsonaro-runoff-vote",
+      "serbia-votes-vucic-students",
+      "israel-shuts-west-bank-crossings-election",
+      "storm-luise-europe-power-cuts"
+    ]
+  }
+}
