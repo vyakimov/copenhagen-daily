@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-10-28-morning",
+ "cutoff_at": "2026-10-28T04:30:00.000000Z",
+ "started_at": "2026-10-28T04:30:05.820518Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-10-28T04:30:06.246508Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-10-28T04:30:06.246874Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-10-28T04:30:06.536542Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-10-28T04:16:00.054424Z",
+   "age_minutes": 14.1
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-10-28T04:30:38.783677Z",
+   "articles": 3224,
+   "feeds": 132,
+   "failed_feeds": 6
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-10-28T04:30:38.972122Z",
+   "editions": [
+    "2026-10-27-morning",
+    "2026-10-26-morning",
+    "2026-10-25-morning",
+    "2026-10-24-morning",
+    "2026-10-23-morning",
+    "2026-10-22-morning",
+    "2026-10-21-morning",
+    "2026-10-20-morning",
+    "2026-10-19-morning",
+    "2026-10-18-morning",
+    "2026-10-17-morning",
+    "2026-10-16-morning",
+    "2026-10-15-morning",
+    "2026-10-14-morning"
+   ],
+   "threads": 20,
+   "next_edition_number": 23
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-10-28T04:35:47.116402Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 307.8,
+    "session_id": "23f846fa-a7d2-47a5-9244-3d97bda8b882",
+    "num_turns": 50,
+    "duration_ms": 306280,
+    "total_cost_usd": 4.449760400000001,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "The desk work for edition 2026-10-28-morning is finished and the runner can take over. The edition has 22 stories: one lead, four secondaries and 17 briefs. The cluster check passed and the ranking ran cleanly. No copy has been written or checked yet, and nothing is published.\n\n**Lead: Mette Frederiksen criticises the Nordic call to Putin.** Finland's president (Stubb) and Norway's prime minister (Støre) phoned Putin, and Frederiksen called the call uncoordinated. Seven Danish outlets and four foreign ones carried it. It ranked third. I led with it because Denmark is directly a party to the dispute.\n\n**Secondaries:**\n- Venstre expels Preben Bang Henriksen (ranked second, seven outlets).\n- Signe Munk resigns as minister because of stress, and Karina Lorentzen Dehnhardt replaces her.\n- Israel's exit polls show no clear winner. The lower weight for world news put this at rank 29; I brought it in because five Danish and six foreign outlets carried it, and the results are new since yesterday.\n- The University of Copenhagen says Monday's suspected second attack was not an attack. This ranked first, but I ran it as a secondary because it corrects yesterday's lead.\n\n**Diversity override:** 21 of the ranking's top 24 were in the Denmark section, most of them court cases. I swapped in six stories from outside the budget:\n- Rambøll cutting 400 managers\n- Norwegian laying off 123 staff at Copenhagen Airport\n- Flávio Bolsonaro arriving in the US\n- the RAF Fairford charges\n- the EU's Frontex proposal\n- Congo's Ebola cases passing 10,000\n\nEvery swap and rejection has its reason in `selection.json`.\n\n**Things the owner should know:**\n- **Feeds:** 126 of 132 feeds were polled. All six Washington Post feeds failed, and the coverage note says so.\n- **Clusters:** the validator dissolved the first Signe Munk and Putin-call clusters as too large. I trimmed duplicates and analysis pieces and the second check passed with no changes.\n- **Rigshospitalet brief:** it rests on DR alone. It runs because cancer doctors backing the fired surgeons are a new voice in yesterday's story.\n- **No culture today:** the stand-up championship was the only candidate and I judged it too thin.\n\nFiles are in `editorial/runs/2026-10-28-morning/`:\n- clusters.json\n- clusters-checked.json\n- ranking.json\n- selection.json\n- NOTES.md",
+    "auth": "token"
+   },
+   "stories": 22
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-10-28T04:37:38.571716Z",
+   "stories": 22,
+   "sessions": 22,
+   "cost_usd": 4.051,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-10-28T04:42:14.755278Z",
+   "rounds": 2,
+   "struck": 0,
+   "send_back": [
+    "abdi-kahn-acquitted-incitement"
+   ],
+   "fallen": [],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-10-28T04:42:15.019273Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-10-28T04:42:23.295074Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-10-28T04:42:23.476232Z",
+   "activated": true,
+   "web_stories": 22
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-10-28T04:42:23.481593Z",
+   "touched": 5,
+   "total": 25
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-10-28T04:42:26.594817Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-10-28T04:42:26.605863Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-10-28-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:dee79a60beddb74afdffad305f743cd391e0aca2a9681f1c983ab77bbb9fba3e",
+   "path": "n/2026-10-28-morning/"
+  },
+  "receipt": {
+   "sequence": 23,
+   "manifest_sha256": "sha256:dee79a60beddb74afdffad305f743cd391e0aca2a9681f1c983ab77bbb9fba3e",
+   "web_story_ids": [
+    "frederiksen-rebukes-nordic-putin-call",
+    "venstre-expels-preben-bang-henriksen",
+    "signe-munk-quits-lorentzen-in",
+    "israel-exit-polls-no-clear-winner",
+    "ku-suspected-attack-was-not-one",
+    "father-held-after-tv2-documentary",
+    "abdi-kahn-acquitted-incitement",
+    "engel-schmidt-pauses-triple-tax-cases",
+    "cancer-doctors-back-fired-surgeons",
+    "parties-back-turbo-chicken-ban",
+    "somalia-reeducation-sentence-upheld",
+    "hermes-employee-jailed-laundering",
+    "weibel-radars-for-poland",
+    "forest-law-biodiversity-equal-footing",
+    "new-citizens-convicted-less-often",
+    "svend-forkbeard-coin-136000",
+    "ramboll-cuts-400-managers",
+    "norwegian-cuts-123-at-kastrup",
+    "flavio-bolsonaro-lands-in-us",
+    "fairford-two-men-charged",
+    "frontex-30000-guards-proposed",
+    "congo-ebola-passes-10000"
+   ]
+  }
+ },
+ "updated_at": "2026-10-28T04:42:26.606029Z",
+ "elapsed_s": 740.8
+}
