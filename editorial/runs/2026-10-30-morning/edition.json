@@ -1,0 +1,2553 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-10-30-morning",
+    "number": 25,
+    "name": "Friday edition",
+    "date": "2026-10-30",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-10-30T04:30:00.000000Z",
+    "generated_at": "2026-10-30T04:41:59.260229Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: Venstre's revolt spreads, Lagarde leaves the ECB early, a new deal for family doctors"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-10-27T04:30:00.000000Z",
+    "checked_until": "2026-10-30T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.702181Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.819351Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.537732Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.571345Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.508716Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.733857Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.597815Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.762469Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.670827Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.790581Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.138488Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.571421Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.104535Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.348167Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.431151Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.284191Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.249160Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.006225Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.057614Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.319265Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.341203Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.281891Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.364610Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.305263Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.144305Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.139097Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.195827Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.314760Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.234090Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-30T04:24:58.138732Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.268067Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.402926Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.432695Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.753147Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.469419Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.507018Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.548214Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.591572Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.679524Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.726269Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.420796Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.697424Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.386930Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.780308Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.537483Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.567261Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.844358Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.922555Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.033504Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.876668Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.108068Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.219051Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.183220Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.957316Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.145999Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.070134Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.629596Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.599034Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.457772Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.811806Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.660437Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.599872Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.600151Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.600283Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.599940Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.600073Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.600007Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.599717Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.599809Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.600217Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.925284Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.773502Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.726223Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.658868Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.109823Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.851942Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.982620Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.888923Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.014244Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.683685Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:02.342762Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:02.880602Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:02.642502Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:02.248396Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:01.688813Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:03.143244Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:02.749531Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:02.528561Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:02.118017Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.503774Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.492430Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.468244Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.883675Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.847438Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.294092Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.416045Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:56.695302Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.178104Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:56.617580Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.092550Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:56.247410Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:57.572405Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:56.952449Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:56.855027Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:56.375813Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.090229Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.117831Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.160110Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.804360Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.991386Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.772164Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.951620Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.865703Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.251832Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.019210Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:58.833176Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:24:59.047850Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.349756Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:00.961116Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-30T04:25:03.238716Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-30T04:25:03.238548Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-30T04:25:03.238873Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-30T04:25:03.238639Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-30T04:25:03.238792Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-10-30T04:25:03.238448Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:03.393726Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:03.649259Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:03.569775Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:03.865653Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:03.707971Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:03.748055Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-10-30T04:25:03.259494Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 27 October and 05:30 on 30 October, Copenhagen time. 125 of 132 feeds at 17 publishers polled; Børsen's homepage feed and all six Washington Post feeds failed."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-10-30-0430",
+      "sha256": "sha256:d0d30cdfaa4128681dfb039db73e31859abdbd87b81d2bf4b3723274119c37a9"
+    }
+  ],
+  "stories": [
+    {
+      "id": "riget-turns-away-donor-livers",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Health",
+      "copy": {
+        "headline": "Health minister wants hospital to accept donor organs around the clock",
+        "body": {
+          "extended": [
+            {
+              "text": "Rigshospitalet, a university hospital in Copenhagen, turned away three livers for children and seven for adults over the past year for lack of capacity, according to Region Hovedstaden, the regional authority for the Copenhagen area. Its department is the only one in Denmark that transplants livers.",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2"
+              ]
+            },
+            {
+              "text": "The livers were offered through Scandiatransplant, the Nordic organ-sharing scheme. The hospital says organs are usually refused because the surgeon is busy with another transplant, and that it has never been staffed to transplant livers into children around the clock. Sundhedsmonitor, a news outlet, found that three big university hospitals in Sweden and Norway have never refused one for capacity.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Ida Auken, the health minister, said on Thursday that she was 'shaken'. She expects the hospital to be able, as a rule, to accept offered organs day and night, all year, and wants 'clear answers on what has happened to the affected patients'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Sundhedsstyrelsen, the national health authority, says the situation at the hospital, which recently fired three surgeons, affects liver transplants, pancreatic cancer surgery and pancreas transplants.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Rigshospitalet, a university hospital in Copenhagen, turned away three livers for children and seven for adults over the past year for lack of capacity, according to Region Hovedstaden, the regional authority for the Copenhagen area. Its department is the only one in Denmark that transplants livers.",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2"
+              ]
+            },
+            {
+              "text": "The hospital says organs are usually refused because the surgeon is busy with another transplant.",
+              "sources": [
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Ida Auken, the health minister, said on Thursday that she was 'shaken' and expects the hospital to be able, as a rule, to accept offered organs day and night, all year.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Sundhedsstyrelsen, the national health authority, says the situation at the hospital, which recently fired three surgeons, affects liver transplants, pancreatic cancer surgery and pancreas transplants.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Rigshospitalet, Denmark's only liver-transplant centre, turned away ten livers over the past year for lack of capacity, three of them for children. Ida Auken, the health minister, said on Thursday that she was 'shaken' and expects the hospital to accept offered organs around the clock.",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Copenhagen hospital turns away donor livers",
+        "deck": "Rigshospitalet, Denmark's only liver-transplant centre, turned away ten livers over the past year for lack of capacity, three of them meant for children."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "I am shaken that Rigshospitalet has turned away organs because of a lack of capacity.",
+          "attribution": "Ida Auken, health minister",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "How it unfolded",
+          "rows": [
+            {
+              "date": "Monday",
+              "text": "External review of the transplant department announced"
+            },
+            {
+              "date": "Thursday",
+              "text": "Ten livers turned away over the past year come to light"
+            },
+            {
+              "date": "Thursday",
+              "text": "Sundhedsstyrelsen calls an extraordinary meeting of its advisory committee"
+            },
+            {
+              "date": "Thursday evening",
+              "text": "Auken: hospital should accept organs around the clock"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3ae72d8b-01f6-4c75-9791-e01558ea9d48",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Rystet minister vil have Rigshospitalet til at modtage organer altid",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/rystet-minister-vil-have-rigshospitalet-til-modtage-organer-altid",
+          "published_at": "2026-10-29T17:51:19.000000Z",
+          "content_hash": "sha256:39f9fdb9b8852f45b85d4a769cf7aa9eb4db3897f370f65e6ed161927c23c802",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "82ecfcc0-0fdd-426e-bc6e-a2e3044209af",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Rigshospitalet afviser levere på grund af manglende kapacitet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/rigshospitalet-afviser-levere-paa-grund-af-manglende-kapacitet",
+          "published_at": "2026-10-29T06:47:00.000000Z",
+          "content_hash": "sha256:eb4fe44b64392e321c12f6c7150f932d7d93769d69e9d3e2c4067960fd142031",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c9577159-42a6-4002-b064-303e1efe3a3f",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Rystet minister vil have Rigshospitalet til at modtage organer altid",
+          "url": "https://www.dr.dk/nyheder/indland/rystet-minister-vil-have-rigshospitalet-til-modtage-organer-altid",
+          "published_at": "2026-10-29T18:53:56.000000Z",
+          "content_hash": "sha256:decaf9c59982375033de0d63736f5203cce220e305ad59db627d11440123070a",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-10-29-riget-afviser-leverdonationer-til-boern-paa-grund-af-manglende-kapacitet",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Riget afviser leverdonationer til børn på grund af manglende kapacitet",
+          "url": "https://nyheder.tv2.dk/samfund/2026-10-29-riget-afviser-leverdonationer-til-boern-paa-grund-af-manglende-kapacitet",
+          "published_at": "2026-10-29T05:25:45.000000Z",
+          "content_hash": "sha256:9ed5d924656f2c654aba5edd9754d1c3043f9acbc3f616d939732e4af8e66ab7",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c44cc365-c1c8-50f0-a155-c565ea9d6306",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Rystet minister vil have Rigshospitalet til at modtage organer altid",
+          "url": "https://www.berlingske.dk/politik/rystet-minister-vil-have-rigshospitalet-til-at-modtage-organer-altid",
+          "published_at": "2026-10-29T22:09:48.000000Z",
+          "content_hash": "sha256:76f7ec2956341b29b14f1a1c989ff8ef3dfd786da8d622439dfff7ff7c3d4d14",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "venstre-revolt-spreads-to-branches",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Venstre branch board resigns over an MP's expulsion",
+        "body": {
+          "standard": [
+            {
+              "text": "The board of the Aalborg Nord branch of Venstre, a liberal party, decided on Wednesday to resign. Its candidate, Preben Bang Henriksen, an MP since 2011, was expelled from the party's parliamentary group on Tuesday. The board members are staying in the party.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Henriksen was one of five Venstre MPs who voted against the party line on a law setting farmers' nitrogen quotas.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Members in other parts of the country have called for a new leader. Claus Rom, chairman of the Aabybro branch, told Jyllands-Posten that Troels Lund Poulsen, the party leader, is 'like Trump: if you will not vote for his whims, you are removed'. Sophie Løhde, the party's political spokesperson, says the unrest is over.",
+              "sources": [
+                "tv2",
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The board of the Aalborg Nord branch of Venstre, a liberal party, decided on Wednesday to resign after its candidate, Preben Bang Henriksen, was expelled from the party's parliamentary group. Members in other parts of the country have called for a new leader.",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Venstre branch board resigns",
+        "deck": "Members elsewhere call for a new party leader; the leadership says the unrest is over."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "670fdd84-6979-4970-af9e-09aa05d4690f",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Lokalformand i Venstre sammenligner Troels Lund Poulsen med Trump",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/lokalformand-i-venstre-sammenligner-troels-lund-poulsen-med-trump",
+          "published_at": "2026-10-29T05:51:42.000000Z",
+          "content_hash": "sha256:74cecea44d90ca9e2dce39659a5cb310cea71e816d8669e139fe50cc30c29c31",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/politik/2026-10-29-protester-over-preben-bangs-eksklusion-breder-sig-til-hele-landet",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Protester over Preben Bangs eksklusion breder sig til hele landet",
+          "url": "https://nyheder.tv2.dk/politik/2026-10-29-protester-over-preben-bangs-eksklusion-breder-sig-til-hele-landet",
+          "published_at": "2026-10-29T14:20:52.000000Z",
+          "content_hash": "sha256:d40c3e0875ea1e5814336b5b9d513b658440d0c2a3d7037a4655c28186f4b93c",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:24add5e3-bfcb-4a23-848e-7ccfad7c9861",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Nordjysk vrede efter eksklusion af Preben Bang: 'Jeg er led ved at være Venstre-mand lige nu'",
+          "url": "https://www.dr.dk/nyheder/politik/nordjysk-vrede-efter-eksklusion-af-preben-bang-jeg-er-led-ved-vaere-venstre-mand-lige-nu",
+          "published_at": "2026-10-29T16:08:49.000000Z",
+          "content_hash": "sha256:b373088d5196e7ae11046bd8d91317657dee545fffbcd8291dd132b7cbc542d2",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "51effbba-830a-4a54-87d3-7267d985399b",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "V-top har lagt intern uro bag sig og ser frem til at møde baglandet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/v-top-har-lagt-intern-uro-bag-sig-og-ser-frem-til-moede-baglandet",
+          "published_at": "2026-10-29T10:10:36.000000Z",
+          "content_hash": "sha256:1c37f1132c106625967515e4a8a9e0d3962e0aba259852ac20e850384e324cbd",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:cd4dded1-1a10-597b-9799-e7cccd4685bc",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Han er den mest magtfulde mand i Venstres nordjyske bagland: »Preben Bang valgte selv at blive ekskluderet«",
+          "url": "https://www.berlingske.dk/politik/han-er-den-mest-magtfulde-mand-i-venstres-nordjyske-bagland-preben-bang-valgte-selv-at-blive-ekskluderet",
+          "published_at": "2026-10-29T16:23:30.000000Z",
+          "content_hash": "sha256:24d03fe525b34093c172522a5670373edb6a5324db91b6cbd5da1f983ed5d21b",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19782019",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Valgforsker om krisen i Venstre: »Det kan få store konsekvenser«",
+          "url": "https://jyllands-posten.dk/politik/ECE19782019/valgforsker-advarer-intern-uro-i-venstre-kan-koste-stemmer-langt-ud-over-nordjylland/",
+          "published_at": "2026-10-29T13:09:48.000000Z",
+          "content_hash": "sha256:5472745e818cf26d6ca81d61ecde84f7362226174feb89c90402321d5e410eb5",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "health-authority-summons-riget",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Health",
+      "copy": {
+        "headline": "Health authority says surgeon sackings affect liver transplants and pancreatic cancer surgery",
+        "body": {
+          "standard": [
+            {
+              "text": "Sundhedsstyrelsen, the Danish Health Authority, says the turmoil at Rigshospitalet, in Copenhagen, affects three specialist services: liver transplants, pancreas transplants and pancreatic cancer surgery. It has called an extraordinary meeting of an advisory committee and wants a more detailed plan for liver transplants and pancreatic cancer.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The hospital recently fired three surgeons; two more have left. Only one surgeon on its staff has the skills for the 182 pancreatic cancer operations it performs a year, according to an account from Region Hovedstaden, the region that runs the hospital. The department is the only one in Denmark that transplants livers.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Kræftens Bekæmpelse, the Danish Cancer Society, called the situation 'strongly worrying'; in a statement it says the hospital needs help from other hospitals and new hires.",
+              "sources": [
+                "dr",
+                "via_ritzau"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Sundhedsstyrelsen, the Danish Health Authority, says the firing of three surgeons at Rigshospitalet, in Copenhagen, affects liver transplants, pancreas transplants and pancreatic cancer surgery. Only one surgeon there has the skills for the 182 pancreatic cancer operations it performs a year.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Sackings affect transplant surgery",
+        "deck": "One surgeon is left with the skills for 182 pancreatic cancer operations a year; the authority has called an extraordinary meeting."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "13fd05d7-47cc-4d34-ae5a-8aa6d9a0abac",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Styrelse: Tre specialfunktioner er påvirket af uro på Rigshospitalet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/styrelse-tre-specialfunktioner-er-paavirket-af-uro-paa-rigshospitalet",
+          "published_at": "2026-10-29T16:53:30.000000Z",
+          "content_hash": "sha256:29df2f04340668014819d8e70a7b13c122dfa01990b1c4e583b13a162469584d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:110ebfb1-36b2-412d-8949-949d93d0f69f",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Styrelse indkalder til ekstraordinært møde efter fyringer på Rigshospitalet",
+          "url": "https://www.dr.dk/nyheder/indland/styrelse-indkalder-til-ekstraordinaert-moede-efter-fyringer-paa-rigshospitalet",
+          "published_at": "2026-10-29T16:35:09.000000Z",
+          "content_hash": "sha256:a5f3e4b4a008a65756d7dc947370bc2d3b1e7892e39ac5f84b81072e3aa26087",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:eaaff345-5a99-4026-90b4-0f261906d16b",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Blot en enkelt kirurg til 182 operationer på Rigshospitalet: Stærkt bekymrende, siger Kræftens Bekæmpelse",
+          "url": "https://www.dr.dk/nyheder/indland/blot-en-enkelt-kirurg-til-182-operationer-paa-rigshospitalet-staerkt-bekymrede-siger-kraeftens",
+          "published_at": "2026-10-29T07:26:45.000000Z",
+          "content_hash": "sha256:2f87b490fd4ba914143c11122cee9ce6d49113c5d42a1e7142ce3c0dfa9c365f",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15255620/?publisherId=2700313&lang=da",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Kræftens Bekæmpelse: Alt for sårbar situation for kræftpatienter",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15255620/kraeftens-bekaempelse-alt-for-sarbar-situation-for-kraeftpatienter?lang=da",
+          "published_at": "2026-10-29T07:41:45.000000Z",
+          "content_hash": "sha256:0aac9b0530b825680f17a67d954341b468de26a95c7031dd9725f426d390704b",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:592b45ed-4086-597e-b306-00283b4ec95c",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Styrelse: Tre specialfunktioner er påvirket af uro på Rigshospitalet",
+          "url": "https://www.berlingske.dk/danmark/styrelse-tre-specialfunktioner-er-paavirket-af-uro-paa-rigshospitalet",
+          "published_at": "2026-10-29T17:07:45.000000Z",
+          "content_hash": "sha256:dcf505be02969ae43cffe3201836bbe46689d146ad353ba31d225c6611d2febb",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "gp-four-year-deal",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Health",
+      "copy": {
+        "headline": "GPs with sicker patients will be paid more under a four-year deal",
+        "body": {
+          "standard": [
+            {
+              "text": "Denmark's GPs and regions agreed a four-year deal on Thursday that pays clinics more per patient when their patients need more treatment. Now doctors are paid the same for healthy and very sick patients, and the sickest tend to live where GP coverage is poorest.",
+              "sources": [
+                "kristeligt_dagblad",
+                "altinget",
+                "dr"
+              ]
+            },
+            {
+              "text": "The deal adds 4.5 billion kroner over four years and takes effect at the new year, when patients will be able to book a short, ordinary, long or complex consultation.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Jørgen Skadborg, chairman of PLO, the GPs' organisation, said in a statement that the deal 'gives calm and security, so we can concentrate on the patients and develop our clinics'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Denmark's GPs and regions agreed a four-year deal on Thursday that adds 4.5 billion kroner to general practice and pays clinics more per patient when their patients need more treatment. It takes effect at the new year.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "altinget"
+              ]
+            }
+          ]
+        },
+        "headline_short": "GPs agree a four-year deal",
+        "deck": "The deal adds 4.5 billion kroner to general practice; by 2030 it will get 1.7 billion kroner a year more than now."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d90f7435-40ce-4d22-bb2e-72a1be73143c",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Ny aftale skal give læger mere tid til de mest syge patienter",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/ny-aftale-skal-give-laeger-mere-tid-til-de-mest-syge-patienter",
+          "published_at": "2026-10-29T11:00:01.000000Z",
+          "content_hash": "sha256:9ddb20153f4b175b1adceae1e345f585e8550d477c9b460c9695cb0f3b9aa7bb",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:90799479-1ac9-52f1-bbc1-d7392bafd10e",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Ny aftale skal give læger mere tid til de mest syge patienter",
+          "url": "https://www.berlingske.dk/politik/ny-aftale-skal-give-laeger-mere-tid-til-de-mest-syge-patienter",
+          "published_at": "2026-10-29T11:24:42.000000Z",
+          "content_hash": "sha256:c4f5c2769d39f2252688517f8b5ee50636e52513ccf6cb809957ae713c6e04da",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c4acdcc8-7086-4a13-b513-e748657789b5",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Ny aftale for almen praksis er på plads - tager hensyn til tidskrævende patienter",
+          "url": "https://www.dr.dk/nyheder/seneste/ny-aftale-almen-praksis-er-paa-plads-tager-hensyn-til-tidskraevende-patienter",
+          "published_at": "2026-10-29T11:31:29.000000Z",
+          "content_hash": "sha256:4db8645b2ebf018351adac357dd40223565ce114c62fcfa99a3e5c5c6f8f17e0",
+          "primary": false
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/sundhed/artikel/praktiserende-laeger-og-regionerne-er-enige-om-ny-overenskomst-efter-svaere-forhandlinger",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Praktiserende læger og regioner enige om ny overenskomst",
+          "url": "https://www.altinget.dk/sundhed/artikel/praktiserende-laeger-og-regionerne-er-enige-om-ny-overenskomst-efter-svaere-forhandlinger",
+          "published_at": "2026-10-29T10:00:00.000000Z",
+          "content_hash": "sha256:7ae6b246ba9a3bf8c92b725b56c00f933a4c9558d1ed666f6059a89a20d72861",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15257268/?publisherId=13561070&lang=da",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Ny fireårig aftale skal give bedre tid til patienterne og styrke almen praksis",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15257268/ny-firearig-aftale-skal-give-bedre-tid-til-patienterne-og-styrke-almen-praksis?lang=da",
+          "published_at": "2026-10-29T11:07:26.000000Z",
+          "content_hash": "sha256:351182e6caf6e122df34dfb5e010993f426b6a129905ce271f95905d2e09984f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lagarde-to-leave-ecb-in-february",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Christine Lagarde will leave the European Central Bank early",
+        "body": {
+          "standard": [
+            {
+              "text": "Christine Lagarde will step down as president of the European Central Bank on 7 February 2027, almost nine months before her term ends, the bank said on Thursday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen",
+                "nytimes"
+              ]
+            },
+            {
+              "text": "Lagarde said she was leaving to speak her mind, which the job's rules of neutrality prevented. Reuters has reported that she may be chosen to chair the World Economic Forum, which runs the annual Davos meeting, on 2 November.",
+              "sources": [
+                "guardian",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "EU leaders can now pick her successor before France's presidential election in April 2027, which polls suggest Marine Le Pen could win. Reuters names Klaas Knot and Pablo Hernández de Cos, former heads of the Dutch and Spanish central banks, as favourites.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "jp",
+                "wsj"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Christine Lagarde will step down as president of the European Central Bank on 7 February 2027, almost nine months early. EU leaders can now choose her successor before France's presidential election in April 2027.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Lagarde to leave the ECB early",
+        "deck": "She goes on 7 February; EU leaders can now choose her successor before France elects a president in April."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "32c5794e-bc5e-4862-9d69-eda1ea6e095b",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Christine Lagarde stopper som formand for ECB før tid",
+          "url": "https://www.kristeligt-dagblad.dk/udland/christine-lagarde-stopper-som-formand-i-ecb-foer-tid",
+          "published_at": "2026-10-29T10:23:42.000000Z",
+          "content_hash": "sha256:69fbbe88c633a5f98e686162bd60d434982fd183e82a742992c1137c8a3bb797",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:efcf691e-bb8c-5871-bad0-f781957a2f02",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Christine Lagarde stopper som formand for ECB før tid",
+          "url": "https://www.berlingske.dk/internationalt/christine-lagarde-stopper-som-formand-for-ecb-foer-tid",
+          "published_at": "2026-10-29T11:14:56.000000Z",
+          "content_hash": "sha256:623c216c7f6a901f2974510ba9472ac1a74a91d20f5863b77fb344cf177eff5a",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/lagarde-forlader-ecb-for-tid-storpolitisk-kabale-gar-i-gang",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Lagarde forlader ECB før tid – storpolitisk kabale går i gang",
+          "url": "https://borsen.dk/nyheder/okonomi/lagarde-forlader-ecb-for-tid-storpolitisk-kabale-gar-i-gang",
+          "published_at": "2026-10-29T10:06:51.000000Z",
+          "content_hash": "sha256:49ec714c721aea018ada30f3a55c194a92b007668cb36facf2814bb757c0d49e",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19782612",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Kampen om at blive ECB-chef er gået i gang: Tre navne er i spil",
+          "url": "https://jyllands-posten.dk/okonomi/ECE19782612/spillet-om-at-blive-ecbchef-er-gaaet-i-gang-tre-navne-er-i-spil/",
+          "published_at": "2026-10-29T14:12:18.000000Z",
+          "content_hash": "sha256:b6cb9a1eca44304642ed1937939368d9c57ed761d3cf5551b69ffbf57107065e",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "b9294b91-0eee-413b-bdde-0569f48539b9",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Christine Lagarde to step down as ECB president in February",
+          "url": "https://www.ft.com/content/b9294b91-0eee-413b-bdde-0569f48539b9",
+          "published_at": "2026-10-29T16:02:43.000000Z",
+          "content_hash": "sha256:b26439d127265cba4aaa7b2c020a8f6595712cc051fcaf096e67561377697c8b",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/oct/29/european-central-bank-chief-christine-lagarde-to-step-down-nine-months-early",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Europe’s central bank chief, Christine Lagarde, steps down for ‘freedom of speech’",
+          "url": "https://www.theguardian.com/world/2026/oct/29/european-central-bank-chief-christine-lagarde-to-step-down-nine-months-early",
+          "published_at": "2026-10-29T16:05:50.000000Z",
+          "content_hash": "sha256:f22b327c65595c141bcf357011b10a072b2e675d7bd175864dfef081e4c53c76",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/29/business/christine-lagarde-resigns-ecb.html",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Christine Lagarde to Step Down as President of European Central Bank",
+          "url": "https://www.nytimes.com/2026/10/29/business/christine-lagarde-resigns-ecb.html",
+          "published_at": "2026-10-29T17:19:02.000000Z",
+          "content_hash": "sha256:48c011eb9fb7d8260e0a7a2aa27b6782ad4fc4867b0954a4fd916382f4a60cd6",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004017896",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Christine Lagarde to Resign Early as ECB President",
+          "url": "https://www.wsj.com/world/europe/christine-lagarde-to-resign-early-as-ecb-president-2ad844e6",
+          "published_at": "2026-10-29T16:37:00.000000Z",
+          "content_hash": "sha256:e299713e1769a4a87500aedc2f18f98565b02a1e2b85da47523778fe6b89894c",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "c7c8c7b4-eab7-4ffc-a6bf-f4f79358aa00",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "ECB holds rates as Lagarde announces early departure",
+          "url": "https://www.ft.com/content/c7c8c7b4-eab7-4ffc-a6bf-f4f79358aa00",
+          "published_at": "2026-10-29T15:06:47.000000Z",
+          "content_hash": "sha256:1651d32366760959e0f28a8e7ea7f51ca3dd3f16d2070d31d5ea34912ba66f8b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "spain-crash-audio-train-told-to-go",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Audio shows Spanish train was cleared to run at normal speed before a crash that killed 69",
+        "body": {
+          "standard": [
+            {
+              "text": "Recordings published by El País, a Spanish newspaper, show the control centre in Madrid telling a high-speed train to resume at normal speed on Wednesday morning. Minutes later it hit a stationary train at 200 kilometres an hour near the town of Urda, in the Castilla-La Mancha region. By Thursday afternoon 69 people had died.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "berlingske",
+                "dr"
+              ]
+            },
+            {
+              "text": "El País writes that the order broke protocol, which limits trains to 40 kilometres an hour after a fault in the safety system, and that the centre had not checked that the track ahead was clear.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Pedro Sánchez, the prime minister, called it 'unacceptable' that Spain had suffered two serious rail accidents in a year.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Recordings published by El País, a Spanish newspaper, show the control centre in Madrid telling a high-speed train to resume at normal speed minutes before it hit a stationary train near the town of Urda on Wednesday. El País says the order broke protocol. By Thursday afternoon 69 people had died.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "berlingske",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Spanish crash train was told to run at normal speed",
+        "deck": "El País says protocol called for 40 kilometres an hour; Spain has begun three days of mourning."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "0175c92b-860d-4d70-af13-5489f5f68849",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Lydoptagelser afslører fatale fejl før dødelig togulykke i Spanien",
+          "url": "https://www.kristeligt-dagblad.dk/udland/lydoptagelser-afsloerer-fatale-fejl-foer-doedelig-togulykke-i-spanien",
+          "published_at": "2026-10-29T14:30:00.000000Z",
+          "content_hash": "sha256:ac23808026bb71b2a494a01c06a046ae82f29a16f9e863b41ae77ce8c7ff8c6f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d28547c9-8f34-58a0-8831-fe3660dbb872",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Kør, lød ordren. Så satte toget i gang med 200 kilometer i timen og kurs mod døden",
+          "url": "https://www.berlingske.dk/internationalt/koer-loed-ordren-saa-satte-toget-i-gang-med-200-kilometer-i-timen-og-kurs-mod-doeden",
+          "published_at": "2026-10-29T16:52:39.000000Z",
+          "content_hash": "sha256:5c06faed8ce6c63a22c4a656091d62c6d1343e4064e7a92268b504477225f09e",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19783545",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Lydoptagelser afslører fatale fejl før dødelig togulykke",
+          "url": "https://jyllands-posten.dk/international/europa/ECE19783545/lydoptagelser-afsloerer-fatale-fejl-foer-doedelig-togulykke/",
+          "published_at": "2026-10-29T14:32:00.000000Z",
+          "content_hash": "sha256:b79993db9a9a52be77ba8febdc9adb04411561a6ff83d77f5566947f84566182",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:674743be-03c6-4426-b673-951ff34bff87",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Hvordan endte to højhastighedstog med at køre sammen i Spanien?",
+          "url": "https://www.dr.dk/nyheder/udland/hvordan-endte-hoejhastighedstog-med-koere-sammen-i-spanien",
+          "published_at": "2026-10-29T15:16:00.000000Z",
+          "content_hash": "sha256:ae8c753d603f5ab4679d1828ab44591eec6761a7b9ef3161505acfbf70aa92fa",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6vgjeg0myzgo",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Watch: What leaked audio reveals about Spain train crash",
+          "url": "https://www.bbc.co.uk/news/videos/c6vgjeg0myzgo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-29T20:50:25.000000Z",
+          "content_hash": "sha256:1bec9f23ed225bb135d5cca2ccc3941c8fbe39aa3c6a6b067543f2d817085a72",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "written-danish-grades-fall-again",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Education",
+      "copy": {
+        "headline": "Written Danish grades in upper-secondary schools fall to a nine-year low",
+        "body": {},
+        "lede": {
+          "text": "Average exam grades in written Danish at stx, the general upper-secondary schools, fell from 6.8 in 2018 to 6.2 this year, the Education Ministry said on Thursday; the minister, Magnus Heunicke, points to AI.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9717a9a5-0d1e-4b18-b16b-45176a6d104f",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Resultater i skriftlig dansk tager nyt dyk i gymnasierne",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/resultater-i-skriftlig-dansk-tager-nyt-dyk-i-gymnasierne",
+          "published_at": "2026-10-29T09:54:30.000000Z",
+          "content_hash": "sha256:def37138b2286c6d07d1eb0ef73f69c39455b17bad21923d469a7069ce086dc2",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11040244",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Minister erkender, at »noget er gået helt galt« efter nye karaktertal og varsler hurtige ændringer",
+          "url": "https://politiken.dk/danmark/uddannelse/art11040244/Minister-erkender-at-%C2%BBnoget-er-g%C3%A5et-helt-galt%C2%AB-efter-nye-karaktertal-og-varsler-hurtige-%C3%A6ndringer",
+          "published_at": "2026-10-29T16:52:28.000000Z",
+          "content_hash": "sha256:2ac053dafcc588cd98153f5c4a052f47a04f0cb3bdfe3bb9e5eb0883a76e9404",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c0af0f28-37aa-4ec4-a374-1c63d7239f77",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Lærere og elever efterlyser bedre rammer for AI efter fald i dansk-karakterer",
+          "url": "https://www.dr.dk/nyheder/indland/laerere-og-elever-efterlyser-bedre-rammer-ai-efter-fald-i-dansk-karakterer",
+          "published_at": "2026-10-29T18:28:00.000000Z",
+          "content_hash": "sha256:b5e46e3d48570acdd17a8d17de73a02faa9e1a1b7641f702ba952f01256cdbe6",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15257592/?publisherId=13563190&lang=da",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Nye tal bekræfter bekymring: Eleverne bliver dårligere til at skrive",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15257592/nye-tal-bekraefter-bekymring-eleverne-bliver-darligere-til-at-skrive?lang=da",
+          "published_at": "2026-10-29T12:26:50.000000Z",
+          "content_hash": "sha256:3a8c13403c609f1b2834a352dcf3c49aab60a65ecb68b2928f6ed046c7a4ff5a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "pet-warns-ukrainians-in-denmark",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Danish intelligence warns Ukrainians of Russian recruitment for sabotage",
+        "body": {},
+        "lede": {
+          "text": "PET, Denmark's security and intelligence service, has published material in Ukrainian warning Ukrainians in Denmark that Russian intelligence may try to recruit them for sabotage, disguising tasks as journalism or market research.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d7c41cc8-3650-4ca2-9728-93f5f194f805",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "PET advarer ukrainere i Danmark om russisk udnyttelse",
+          "url": "https://www.kristeligt-dagblad.dk/pet-advarer-ukrainere-i-danmark-om-russisk-udnyttelse",
+          "published_at": "2026-10-29T10:53:36.000000Z",
+          "content_hash": "sha256:ad31451b2ae3147c8ad19086916916bad03ff45445cd5e3f1f3a114acfeca0d6",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ca468efb-1e93-4f38-b12f-662149f7dcaf",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "PET kommer med advarsel til ukrainere i Danmark",
+          "url": "https://www.dr.dk/nyheder/seneste/pet-kommer-med-advarsel-til-ukrainere-i-danmark",
+          "published_at": "2026-10-29T11:03:48.000000Z",
+          "content_hash": "sha256:1781737cf97df836095c08bde9b7efc611e6db785d6c2c67f67fada9ae521022",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "five-men-compensated-9-5-million",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Justice",
+      "copy": {
+        "headline": "Five acquitted men get 9.5 million kroner for years in custody",
+        "body": {},
+        "lede": {
+          "text": "A district court on Wednesday awarded 9.5 million kroner to five men who were sentenced to life for attempted murder in a gang case, then acquitted by the High Court.",
+          "sources": [
+            "kristeligt_dagblad",
+            "tv2",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5a9bff9a-34bf-40c5-9d5d-0b5c3bcdeb00",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Fem mænd får millionerstatninger for uberettiget fængsling",
+          "url": "https://www.kristeligt-dagblad.dk/fem-maend-faar-millionerstatninger-uberettiget-faengsling",
+          "published_at": "2026-10-29T10:46:06.000000Z",
+          "content_hash": "sha256:0b69ee0f7fa5face71a6471512189116d791383d2b6f0b5772dbfbded1aea37e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/krimi/2026-10-29-fem-maend-faar-millionerstatning-for-uberettiget-faengsling",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Fem mænd får millionerstatning for uberettiget fængsling",
+          "url": "https://nyheder.tv2.dk/krimi/2026-10-29-fem-maend-faar-millionerstatning-for-uberettiget-faengsling",
+          "published_at": "2026-10-29T10:41:28.000000Z",
+          "content_hash": "sha256:c9761cab0edce3f92fc3f010cba8e322d6a183f9f2bfcca876b90ef0888f6b6c",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:2ca8cee5-0acf-5abc-b32d-6f6ca72cfb3d",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Fem mænd får millionerstatninger for uberettiget fængsling",
+          "url": "https://www.berlingske.dk/indland/fem-maend-faar-millionerstatninger-for-uberettiget-faengsling",
+          "published_at": "2026-10-29T12:56:45.000000Z",
+          "content_hash": "sha256:b75c967f2103f8f3c003d4463c3876cc81ff12f8425766ef921f7a1c40d381e8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "business-crisis-organisation-founded",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Government and business groups set up an organisation for crisis preparedness",
+        "body": {},
+        "lede": {
+          "text": "The government and two business groups, Dansk Industri and Dansk Erhverv, are setting up an organisation to share knowledge, give warnings and coordinate across business before, during and after crises.",
+          "sources": [
+            "kristeligt_dagblad",
+            "altinget",
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "74a82a1e-0a5f-46d0-b929-75f093c3fb49",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Ny sikkerhedsorganisation for erhvervslivet er på vej",
+          "url": "https://www.kristeligt-dagblad.dk/ny-sikkerhedsorganisation-erhvervslivet-er-paa-vej",
+          "published_at": "2026-10-29T10:33:32.000000Z",
+          "content_hash": "sha256:f01050febd0dc0235345ee6059a4a098dbf3525bad9c5f1e9b2760ec0a7b8e5a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/forsvar/artikel/erhvervslivets-samfundssikkerhedsorganisation-ser-dagens-lys",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Erhvervslivets Samfundssikkerhedsorganisation ser dagens lys",
+          "url": "https://www.altinget.dk/forsvar/artikel/erhvervslivets-samfundssikkerhedsorganisation-ser-dagens-lys",
+          "published_at": "2026-10-30T03:00:00.000000Z",
+          "content_hash": "sha256:3045766b44c96b245134edfcdef8f19be7feff1feb8da380298190973f921fd4",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19781756",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "»Erhvervslivets bindeled«: Ny organisation ser dagens lys",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19781756/minister-opretter-erhvervslivets-krisestab-danske-virksomheder-skal-indgaa-i-forpligtende-samarbejde/",
+          "published_at": "2026-10-29T10:19:03.000000Z",
+          "content_hash": "sha256:ae1d06ff328be7967848b755ac86d70b392891d388a7a5fb6593e763e65f7256",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15256233/?publisherId=5524343&lang=da",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "DI roser regeringens planer om ny sikkerhedsorganisation med erhvervslivet",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15256233/di-roser-regeringens-planer-om-ny-sikkerhedsorganisation-med-erhvervslivet?lang=da",
+          "published_at": "2026-10-29T10:40:09.000000Z",
+          "content_hash": "sha256:7006c73845bdebea3d23b7584c092a300255eaaac801b5c608088df13cfa4cb3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "di-director-voice-cloned-fraud",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Criminals clone Danish business chief's voice in attempted fraud",
+        "body": {},
+        "lede": {
+          "text": "Criminals cloned the voice of Lars Sandahl Sørensen, head of Dansk Industri, a Danish business organisation, to ask a staff member at its South Korea office for a payment; no money was transferred.",
+          "sources": [
+            "kristeligt_dagblad",
+            "tv2",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "58c1d5d1-8a1b-4d67-bae3-7a0e717d61b8",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Medarbejder forsøgt svindlet med DI-direktørs stemme",
+          "url": "https://www.kristeligt-dagblad.dk/medarbejder-forsoegt-svindlet-med-di-direktoers-stemme",
+          "published_at": "2026-10-29T19:22:29.000000Z",
+          "content_hash": "sha256:f754e491dd55dbaae91efc7a8e0d615275af7c98d8c6d262f381821c29191ae3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-10-29-dansk-industris-direktoer-udsat-for-identitetstyveri",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Dansk Industris direktør udsat for identitetstyveri",
+          "url": "https://nyheder.tv2.dk/samfund/2026-10-29-dansk-industris-direktoer-udsat-for-identitetstyveri",
+          "published_at": "2026-10-29T18:17:25.000000Z",
+          "content_hash": "sha256:fe91adffdf337aea6a90b3272d9a3f9333ca57c0ea0d2c0692ae9a87c9cb9e15",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:824c8359-9b0a-459c-a5ae-81c875e2a3e2",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "DI-direktørs stemme brugt til svindelforsøg mod medarbejder",
+          "url": "https://www.dr.dk/nyheder/indland/di-direktoers-stemme-brugt-til-svindelforsoeg-mod-medarbejder",
+          "published_at": "2026-10-29T20:37:25.000000Z",
+          "content_hash": "sha256:c3d67b84062ee169167872ba752661dfc9935f939edfe9174babab470c63a4ce",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:2dcb0be3-f790-5db0-a56b-22b55e6c474b",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "DI-direktørens egen stemme misbrugt til avanceret identitetstyveri: »Det løber mig koldt ned ad ryggen«",
+          "url": "https://www.berlingske.dk/indland/di-direktoerens-egen-stemme-misbrugt-til-avanceret-identitetstyveri-det-loeber-mig-koldt-ned-ad-ryggen",
+          "published_at": "2026-10-29T21:39:55.000000Z",
+          "content_hash": "sha256:1e7b497c87463072893059f21c44abc60190541c240eaccdec839c25ae0cec19",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "holbaek-drops-data-centre",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Municipalities",
+      "copy": {
+        "headline": "Holbæk drops plans for a big data centre after protests",
+        "body": {},
+        "lede": {
+          "text": "Holbæk Municipality has withdrawn its support for a big planned data centre after protests and a residents' proposal, the latest Danish municipality to turn away from one.",
+          "sources": [
+            "dr",
+            "information",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ccddb508-331e-4aba-a9a4-322074d18a61",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Borgerprotester blev hørt - endnu en kommune vil droppe datacenter",
+          "url": "https://www.dr.dk/nyheder/indland/borgerprotester-blev-hoert-endnu-en-kommune-vil-droppe-datacenter",
+          "published_at": "2026-10-29T10:02:23.000000Z",
+          "content_hash": "sha256:4a4077b107ebae3cd0f93086aab65fe844d32b77230b7391685fb68f97c08001",
+          "primary": true
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-10-29-datacenter-moedte-stor-modstand-nu-er-det-fortid",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Datacenter mødte stor modstand – nu er det fortid",
+          "url": "https://nyheder.tv2.dk/samfund/2026-10-29-datacenter-moedte-stor-modstand-nu-er-det-fortid",
+          "published_at": "2026-10-29T12:14:57.000000Z",
+          "content_hash": "sha256:65ab6d72da7f220e5ea2f3e39e0ed5a826ffa9f44b98050eccd2fced1301b888",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "843688 at https://www.information.dk",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Datacenter-stop i Holbæk: Det nytter",
+          "url": "https://www.information.dk/indland/leder/2026/10/datacenter-stop-holbaek-nytter",
+          "published_at": "2026-10-29T13:51:13.000000Z",
+          "content_hash": "sha256:2b0100815162e9c9ff4c080f90ea9ec1aba8a6033d8296b6457602b5728d5c10",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11038195",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Rådhuset var fyldt til randen, da støtten til udskældt hyperskala-datacenter blev trukket",
+          "url": "https://politiken.dk/klima/art11038195/R%C3%A5dhuset-var-fyldt-til-randen-da-st%C3%B8tten-til-udsk%C3%A6ldt-hyperskala-datacenter-blev-trukket",
+          "published_at": "2026-10-29T05:42:14.000000Z",
+          "content_hash": "sha256:a0de1e5387e46df83852550b99afb7b137d3a8be1ef730dbeae41c09e9ccc90b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "britain-bids-for-danish-frigates",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "British shipbuilder prepares bid to sell Denmark frigates",
+        "body": {},
+        "lede": {
+          "text": "Babcock, a British shipbuilder, is preparing to compete with French rivals to sell Denmark new frigates, though the political process has stalled while the government weighs whether new frigates are the right investment.",
+          "sources": [
+            "jp",
+            "altinget"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "jp",
+          "source_id": "19730378",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Skarp konkurrence om Danmarks kommende fregat: Nu tilbyder briterne os en forlomme til højteknologisk krigsskib",
+          "url": "https://jyllands-posten.dk/international/ECE19730378/skarp-konkurrence-om-danmarks-kommende-fregat-nu-tilbyder-briterne-os-en-forlomme-til-hoejteknologisk-krigsskib/",
+          "published_at": "2026-10-29T12:35:23.000000Z",
+          "content_hash": "sha256:8b1196ad1503e00bb4672692e29b6e437139ba1d42ba55d01daefc67604d24a4",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:91cdd19e-c401-4686-80c5-53a17133403d",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Krigen i Ukraine har fået Storbritannien til smide deres mest slagkraftige krigsskib i skraldespanden og tænke helt nyt",
+          "url": "https://www.dr.dk/nyheder/indland/krigen-i-ukraine-har-faaet-storbritannien-til-smide-deres-mest-slagkraftige-krigsskib-i",
+          "published_at": "2026-10-29T19:29:00.000000Z",
+          "content_hash": "sha256:d32c0e92d3af0c5d39011f4bc2c865a8fc9b49f2b470660835fc6e1ab22c5d94",
+          "primary": false
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/forsvar/artikel/mens-regeringen-overvejer-om-de-skal-kaste-anker-fortsaetter-fregat-bejlere-for-fulde-sejl",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Regeringen har kastet anker, men fregat-bejlere fortsætter for fulde sejl",
+          "url": "https://www.altinget.dk/forsvar/artikel/mens-regeringen-overvejer-om-de-skal-kaste-anker-fortsaetter-fregat-bejlere-for-fulde-sejl",
+          "published_at": "2026-10-30T03:00:00.000000Z",
+          "content_hash": "sha256:9eb818f473b117a2047b73b941fa151b9171b59613957d06d3d372d26da7cb82",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "tv2-defends-alle-elsker-rasmus",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "TV 2 defends prank show accused of bullying a comedian",
+        "body": {},
+        "lede": {
+          "text": "TV 2 says Rasmus Wallbridge could have refused publication of a show in which 149 people spent four months making the comedian believe he would make his own feature film.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4586d1c1-c62d-4a6c-995e-d51a29d801a4",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "TV 2 forsvarer kritiseret prankprogram",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/tv-2-forsvarer-kritiseret-prankprogram",
+          "published_at": "2026-10-29T13:35:18.000000Z",
+          "content_hash": "sha256:007bf29a4a9477dc41f9481023800fb50dbff8a9bf7ee5fa2c0eed7f1462c68c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11041010",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "TV 2 forsvarer omstridt program efter anklager om mobning og psykisk manipulation",
+          "url": "https://politiken.dk/kultur/medier/art11041010/TV-2-forsvarer-omstridt-program-efter-anklager-om-mobning-og-psykisk-manipulation",
+          "published_at": "2026-10-29T14:12:59.000000Z",
+          "content_hash": "sha256:545791911172bcb13465535c08ed3e0e912a30c84e2f143683154b3e958b1e85",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:4012bf55-96b8-416b-a2ae-cc5426336b0e",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "TV 2-program vækker vrede: 'Jeg synes, det er mobning'",
+          "url": "https://www.dr.dk/nyheder/indland/tv-2-program-vaekker-vrede-jeg-synes-det-er-mobning",
+          "published_at": "2026-10-29T17:15:33.000000Z",
+          "content_hash": "sha256:87219f388bf20ed0567f20b85f539b1824363ebe2c57e58344be87b6067b4ffc",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:333bc6dd-0a7f-58f1-afc0-50a6cbc9d037",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "149 mennesker løj for Rasmus Wallbridge i fire måneder om hans livs chance: Nu kræver kolleger, at »psykisk tortur« får hovederne til at rulle",
+          "url": "https://www.berlingske.dk/skaerm/149-mennesker-loej-for-rasmus-wallbridge-i-fire-maaneder-om-hans-livs-chance-nu-kraever-kolleger-at-psykisk-tortur-faar-hovederne-til-at-rulle",
+          "published_at": "2026-10-29T12:43:14.000000Z",
+          "content_hash": "sha256:3e52a2c40b2a91dcd4d2d1ce8bbf9c41d5877201fa8f75bef043c1d68d2d4429",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "power-market-fraud-probe-reopened",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Prosecutors reopen dropped electricity-market manipulation case",
+        "body": {},
+        "lede": {
+          "text": "Prosecutors have decided to reopen the dropped investigation into an energy trading company accused of manipulating the electricity market for hundreds of millions of kroner, after a regulator complained.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c99ab449-652b-44a4-ade3-7bb71bec44a6",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Efterforskning genoptages i sag om millionsvindel på elmarkedet",
+          "url": "https://www.kristeligt-dagblad.dk/efterforskning-genoptages-i-sag-om-millionsvindel-paa-elmarkedet",
+          "published_at": "2026-10-29T16:16:26.000000Z",
+          "content_hash": "sha256:cf370387a65a9745b3e3160793eb75fdd66eacc14fa509be7e6006be88d8a17a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:5869e39d-872f-4bd6-aeac-69dd84ea4739",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Efterforskning i sag fra 2023 mod energihandlere skal genoptages",
+          "url": "https://www.dr.dk/nyheder/seneste/efterforskning-i-sag-fra-2023-mod-energihandlere-skal-genoptages",
+          "published_at": "2026-10-29T16:34:03.000000Z",
+          "content_hash": "sha256:863f935dc765d6e611c0e19294b5b1bfcdf95fc3bee055aabb9f0b416cdd471f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "island-ferries-25-million-fuel-aid",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Island ferries get 25 million kroner to cover high fuel prices",
+        "body": {},
+        "lede": {
+          "text": "The government and two supporting parties will give municipal island ferries 25 million kroner this year to offset high fuel prices; Samsø, an island in the Kattegat, gets just over six million.",
+          "sources": [
+            "kristeligt_dagblad",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2e44ba4e-4ca4-4935-a714-91a59ff4c324",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "25 millioner kroner skal give brændstofhjælp til ø-færger",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/25-millioner-kroner-skal-give-braendstofhjaelp-til-oe-faerger",
+          "published_at": "2026-10-29T09:34:28.000000Z",
+          "content_hash": "sha256:949c32157ca786025e111ae131c570a8cab3d07e2786a8e9578cd14c2fca60ca",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ed308c08-6b0d-4c7e-96d5-bda8a6472caf",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Økonomisk redningskrans skal redde pressede færger fra millionudgifter til brændstof",
+          "url": "https://www.dr.dk/nyheder/indland/oekonomisk-redningskrans-skal-redde-pressede-faerger-fra-millionudgifter-til-braendstof",
+          "published_at": "2026-10-29T09:15:00.000000Z",
+          "content_hash": "sha256:badffc611f0b191678de080057dbeecaec9ab1a44cbb65fdb9787f9261513e18",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15256427/?publisherId=5278762&lang=da",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Regeringen, Enhedslisten og Alternativet er klar med brændstofhjælp til de kommunale ø-færger",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15256427/regeringen-enhedslisten-og-alternativet-er-klar-med-braendstofhjaelp-til-de-kommunale-o-faerger?lang=da",
+          "published_at": "2026-10-29T09:16:12.000000Z",
+          "content_hash": "sha256:222c568dfa9ef2489b711e8c610aa691978a4d69572fd1dbbba733959c5ba46e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "property-tax-bills-delayed-again",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "One in three homeowners will not know next year's property tax until summer",
+        "body": {},
+        "lede": {
+          "text": "A new delay in property valuations means one in three homeowners will pay property tax from New Year without knowing the bill until early summer 2027; the rest learn theirs on 24 November.",
+          "sources": [
+            "politiken",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11040145",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Hver tredje boligejer skal betale boligskat efter nytår uden at kende regningen",
+          "url": "https://politiken.dk/danmark/art11040145/Hver-tredje-boligejer-skal-betale-boligskat-efter-nyt%C3%A5r-uden-at-kende-regningen",
+          "published_at": "2026-10-29T10:05:28.000000Z",
+          "content_hash": "sha256:926c38192f7f0a7f96557ed77dc703e57ce1cc74cf46664626d63615440b3689",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:12806b22-7127-57d8-b193-085cae63181f",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Ny forsinkelse: Tusindvis af boligejere kender først deres boligskat om et halvt år",
+          "url": "https://www.berlingske.dk/dine-penge/ny-forsinkelse-tusindvis-af-boligejere-kender-foerst-deres-boligskat-om-et-halvt-aar",
+          "published_at": "2026-10-29T10:17:16.000000Z",
+          "content_hash": "sha256:e92ac1556a86832a9e6650a7aae7b7de4510cda596b95757011907fec27c2b8f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "iss-unit-blamed-hong-kong-fire",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Report faults ISS unit over deadly Hong Kong fire",
+        "body": {},
+        "lede": {
+          "text": "An independent committee's report on the Hong Kong tower fire that killed 168 people in November 2025 criticises a subsidiary of ISS, the Danish services company, whose employee had switched off the fire alarms.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a7b3c77f-6b67-41f8-92fc-5fe7573100a6",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Selskab ejet af ISS spillede en rolle i dødsbrand i Hongkong",
+          "url": "https://www.kristeligt-dagblad.dk/selskab-ejet-af-iss-spillede-en-rolle-i-doedsbrand-i-hongkong",
+          "published_at": "2026-10-29T16:20:36.000000Z",
+          "content_hash": "sha256:de002f3b10db39e03562e235a8604f015e0a7088e17df4264fad9db5192c4f91",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:66405042-36a4-4b6c-a848-4fbe21bc32eb",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "1.200 siders rapport frigivet: Dansk gigant havde medansvar for historisk dødsbrand",
+          "url": "https://www.dr.dk/nyheder/penge/1-200-siders-rapport-frigivet-dansk-gigant-havde-medansvar-historisk-doedsbrand",
+          "published_at": "2026-10-29T14:21:15.000000Z",
+          "content_hash": "sha256:c5f78d1d42f56c756cd857df1a66c370477c392bd4361370b2e851428a96a89b",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/iss-aktien-dykker-efter-rapport-iss-far-del-af-skylden-i-dodsbrand",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "ISS-aktien dykker efter rapport: ISS får del af skylden i dødsbrand",
+          "url": "https://borsen.dk/nyheder/virksomheder/iss-aktien-dykker-efter-rapport-iss-far-del-af-skylden-i-dodsbrand",
+          "published_at": "2026-10-29T15:09:50.000000Z",
+          "content_hash": "sha256:4480eb35201418c77352ce195bfdfa14dbd57100c5162c3809a4cea5077b5674",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "putin-calls-nordic-call-reasonable",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Putin calls talks with Norway and Finland reasonable after Danish criticism",
+        "body": {},
+        "lede": {
+          "text": "Vladimir Putin, Russia's president, on Thursday called Tuesday's 90-minute phone call with the leaders of Norway and Finland reasonable, and said he wanted to restore ties with Europe.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b304a69a-0bc7-4400-9387-9464b7bbf883",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Putin kalder samtale med norsk og finsk leder rimelig efter kritik fra Mette F.",
+          "url": "https://www.kristeligt-dagblad.dk/udland/putin-kommenterer-samtale-og-vil-styrke-forbindelse-til-europaeiske-lande",
+          "published_at": "2026-10-29T18:18:00.000000Z",
+          "content_hash": "sha256:abb6a6e891cf714be82bfa64c5ea4de230869a423695fc3f75c0e80fe853c7ee",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:5ad15ec8-d043-509f-9508-c7dac128d7cb",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Putin kalder samtale med norsk og finsk leder rimelig efter kritik fra Mette F.",
+          "url": "https://www.berlingske.dk/internationalt/putin-kalder-samtale-med-norsk-og-finsk-leder-rimelig-efter-kritik-fra-mette-f",
+          "published_at": "2026-10-29T19:02:44.000000Z",
+          "content_hash": "sha256:66fa0653908708e9c321d83926f0ad37715b5513a2db2ab5db1bd77c0ac3e002",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "sweden-votes-on-thand-ringqvist",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Sweden's parliament to vote on Centre Party leader as prime minister",
+        "body": {},
+        "lede": {
+          "text": "Elisabeth Thand Ringqvist, the Centre Party's leader, faces a vote in Sweden's parliament on Tuesday on becoming prime minister; if she loses, Ulf Kristersson, the sitting prime minister, will explore forming a government.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "90ae52fe-04f5-4254-a6f4-219cc3a63d5f",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Sverige skal igen stemme om ny statsminister - Kristersson klar i kulissen",
+          "url": "https://www.kristeligt-dagblad.dk/udland/sverige-skal-stemme-om-midterleder-som-statsminister",
+          "published_at": "2026-10-29T14:49:00.000000Z",
+          "content_hash": "sha256:7f7bbfb1d2a348bf89fcc7d9775bb1e2bfa5c6b42c05e76d607e20efbb861e78",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:2a08bf5d-1cd9-4968-bd50-54286591d41b",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Sverige har stadig ikke fået en statsminister - nu skal ny kandidat prøves",
+          "url": "https://www.dr.dk/nyheder/udland/sverige-har-stadig-ikke-faaet-en-statsminister-nu-skal-ny-kandidat-proeves",
+          "published_at": "2026-10-29T14:40:04.000000Z",
+          "content_hash": "sha256:aef54d9ccdea0c520c631b3655a2d94f552d78fda04b2fb80e31d8b1bcd192bb",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/sverige-skal-igen-stemme-om-ny-statsminister-kristersson-klar-i-kulissen",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Sverige skal igen stemme om ny statsminister – Kristersson klar i kulissen",
+          "url": "https://borsen.dk/nyheder/udland/sverige-skal-igen-stemme-om-ny-statsminister-kristersson-klar-i-kulissen",
+          "published_at": "2026-10-29T15:53:13.000000Z",
+          "content_hash": "sha256:06f2a2923d3ddbf62a824a1191b6eaf6a095a901f86a26e9350878a29facd4be",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "israel-shin-bet-interference-probe",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Israel's election chief asks intelligence service to examine claims of foreign interference",
+        "body": {},
+        "lede": {
+          "text": "Noam Sohlberg, the judge who chairs Israel's election authority, has asked Shin Bet, the internal intelligence service, to examine claims of foreign funding in Tuesday's vote; Qatar calls them 'ridiculous and dangerous'.",
+          "sources": [
+            "kristeligt_dagblad",
+            "jp",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "da950fe1-8aeb-48cb-becb-9ced8b18d155",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Israelsk valgmyndighed vil have anklager om udenlandsk påvirkning undersøgt",
+          "url": "https://www.kristeligt-dagblad.dk/udland/israelsk-valgmyndighed-vil-have-anklager-om-udenlandsk-paavirkning-undersoegt",
+          "published_at": "2026-10-29T09:03:48.000000Z",
+          "content_hash": "sha256:b6482916498a4662e4002a2003af3da47c8c78f3632edfff468ed4ebb9643972",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b0c93b3d-7ca1-44b2-b298-ada26341c2da",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Qatar afviser anklager om indblanding i israelsk valg",
+          "url": "https://www.kristeligt-dagblad.dk/udland/qatar-afviser-anklager-om-indblanding-i-israelsk-valg",
+          "published_at": "2026-10-29T13:18:06.000000Z",
+          "content_hash": "sha256:db6795458835b90b2be2b4ec3790e2df8a950b30987f228e76313f0bc688a4b3",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19781736",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Israelsk valgmyndighed vil have anklager om udenlandsk påvirkning undersøgt",
+          "url": "https://jyllands-posten.dk/international/mideast/ECE19781736/israelsk-valgmyndighed-vil-have-anklager-om-udenlandsk-paavirkning-undersoegt/",
+          "published_at": "2026-10-29T10:11:44.000000Z",
+          "content_hash": "sha256:b43fad926f6b0784e595c8a3f766228257bfc749d5dd07cb089a9a4876ae0bd2",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/live/2026/oct/29/israel-election-results-live-updates-poll-netanyahu-eisenkot-bloc-coalition-latest-news",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Israel election results: Qatar says accusations of election interference in Israel ‘ridiculous and dangerous’ – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/oct/29/israel-election-results-live-updates-poll-netanyahu-eisenkot-bloc-coalition-latest-news",
+          "published_at": "2026-10-29T17:49:57.000000Z",
+          "content_hash": "sha256:bf72379a9d6279b516e4a0f5a6b03797b0bfc990629d47206afca1a7062368a1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "patrick-stewart-dies-at-86",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Obituary",
+      "copy": {
+        "headline": "Patrick Stewart, Star Trek's Captain Picard, dies at 86",
+        "body": {},
+        "lede": {
+          "text": "Patrick Stewart, the British actor known as Jean-Luc Picard in Star Trek and Professor Xavier in X-Men, died at his Los Angeles home on Wednesday, aged 86, after Alzheimer's and Lewy body dementia.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7fb2467b-a164-4375-9208-e9b4a0d9fbc4",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Skuespiller Patrick Stewart er død - 86 år",
+          "url": "https://www.kristeligt-dagblad.dk/udland/skuespiller-patrick-stewart-er-doed-86-aar",
+          "published_at": "2026-10-29T20:12:07.000000Z",
+          "content_hash": "sha256:bf9e03625e4f4404d3edca4d3c42d4158e90d101dbc0d61eb7f7e4f952314e26",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:94083661-de8d-4c01-81fa-8d210a64ce5d",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Star Trek-skuespiller Patrick Stewart er død i en alder af 86 år",
+          "url": "https://www.dr.dk/nyheder/kultur/star-trek-skuespiller-patrick-stewart-er-doed-i-en-alder-af-86-aar",
+          "published_at": "2026-10-29T20:00:34.000000Z",
+          "content_hash": "sha256:f9c5db5c52c76f93a32ad846c39fba25ed199079b683e8f1de9ef94ceb77a62f",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11041467",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Skuespiller Patrick Stewart er død",
+          "url": "https://politiken.dk/kultur/art11041467/Skuespiller-Patrick-Stewart-er-d%C3%B8d",
+          "published_at": "2026-10-29T20:13:24.000000Z",
+          "content_hash": "sha256:18dce242354a49cb5211e49e5a0ebe57b0070bf705718b859c2af2917ff614c3",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-10-29-skuespiller-patrick-stewart-er-doed",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Skuespiller Patrick Stewart er død",
+          "url": "https://nyheder.tv2.dk/samfund/2026-10-29-skuespiller-patrick-stewart-er-doed",
+          "published_at": "2026-10-29T20:25:40.000000Z",
+          "content_hash": "sha256:32a62cb54002335679a6238844e43d64fec7db5caf5660b2a367db72af2e2bf7",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "95ffe0ed-f879-4629-bba7-73f8a64b575e",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Actor Patrick Stewart dies aged 86",
+          "url": "https://www.ft.com/content/95ffe0ed-f879-4629-bba7-73f8a64b575e",
+          "published_at": "2026-10-29T23:09:21.000000Z",
+          "content_hash": "sha256:93f6debe584d8bfff1346b2afddc2aef6b63ec8e473d7635ef110ea48f7f2ac4",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/10/29/arts/television/patrick-stewart-dead.html",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Patrick Stewart, ‘Star Trek’ Captain and Professor X on ‘X-Men,’ Dies at 86",
+          "url": "https://www.nytimes.com/2026/10/29/arts/television/patrick-stewart-dead.html",
+          "published_at": "2026-10-29T22:20:51.000000Z",
+          "content_hash": "sha256:66a48dbd8349d126d08128253a77b83e5f28da4c6b73a66dd565b1a74e8086f2",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/culture/2026/oct/29/patrick-stewart-dead",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Patrick Stewart, Star Trek actor and acclaimed thespian, dies aged 86",
+          "url": "https://www.theguardian.com/culture/2026/oct/29/patrick-stewart-dead",
+          "published_at": "2026-10-29T21:02:36.000000Z",
+          "content_hash": "sha256:0a0c346cbb4f091c1fa36054e7a05817a28f0cb09cae22323dfc35817f4f0b66",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cye0l23lx15o",
+          "input_id": "export-2026-10-30-0430",
+          "original_title": "Sir Patrick Stewart: Actor who moved effortlessly between Star Trek and Shakespeare",
+          "url": "https://www.bbc.co.uk/news/articles/cye0l23lx15o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-10-30T03:57:06.000000Z",
+          "content_hash": "sha256:879e4fd2346f6a6d818c6ced65247a758cfd7301069405f75b91013979f6106f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "venstre-revolt-spreads-to-branches",
+      "health-authority-summons-riget",
+      "gp-four-year-deal",
+      "lagarde-to-leave-ecb-in-february",
+      "spain-crash-audio-train-told-to-go",
+      "written-danish-grades-fall-again",
+      "pet-warns-ukrainians-in-denmark",
+      "five-men-compensated-9-5-million",
+      "business-crisis-organisation-founded",
+      "di-director-voice-cloned-fraud",
+      "holbaek-drops-data-centre",
+      "britain-bids-for-danish-frigates",
+      "tv2-defends-alle-elsker-rasmus",
+      "power-market-fraud-probe-reopened",
+      "island-ferries-25-million-fuel-aid",
+      "property-tax-bills-delayed-again",
+      "iss-unit-blamed-hong-kong-fire",
+      "putin-calls-nordic-call-reasonable",
+      "sweden-votes-on-thand-ringqvist",
+      "israel-shin-bet-interference-probe",
+      "patrick-stewart-dies-at-86"
+    ]
+  }
+}
