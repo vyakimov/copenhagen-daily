@@ -1,0 +1,2411 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-03-morning",
+    "number": 29,
+    "name": "Tuesday edition",
+    "date": "2026-11-03",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-03T04:30:00.000000Z",
+    "generated_at": "2026-11-03T04:41:51.286728Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: Ecco cuts 2,400 jobs, a camera offer on Bornholm, America votes"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-10-31T04:30:00.000000Z",
+    "checked_until": "2026-11-03T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.392829Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.501137Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.225954Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.308406Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.196110Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.419563Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.333705Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.446787Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.364742Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.472599Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.863067Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.226198Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.772466Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.018566Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.150525Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.962901Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.931724Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.674599Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.729267Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.163239Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.183108Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.128777Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.205421Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.149494Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.152326Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.145399Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.199887Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.335679Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.232268Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.095389Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.260356Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.383225Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.407743Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.654031Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.438547Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.466969Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.500510Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.566116Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.602069Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.631691Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.258132Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.542818Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.225778Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.570030Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.364232Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.394703Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.626015Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.681699Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.782069Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.651123Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.846788Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.983933Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.915949Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.744698Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.884251Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.817609Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.453504Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.424837Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.334466Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.598865Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.483024Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.257571Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.257890Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.258034Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.257644Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.257814Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.257724Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.257424Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.257501Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.257967Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.895619Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.762585Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.724506Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.672543Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.061308Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.829994Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.950279Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.863851Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.981848Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.691691Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.939352Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:31.394196Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:31.181408Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.861387Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.347703Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:31.654046Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:31.270381Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:31.092691Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:30.749761Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.191876Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.183592Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.162474Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.583678Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.554837Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.356008Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.466067Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:25.889772Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.254939Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:25.837667Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.200810Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:25.562325Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.598335Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:26.073142Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:25.998023Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:25.666406Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.947952Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.976925Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.070034Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.698884Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.859154Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.670374Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.820627Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.781758Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:28.099967Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.885399Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.730128Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:27.912857Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.046480Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:29.634041Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-03T04:25:31.728760Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-03T04:25:31.728615Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-03T04:25:31.728882Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-03T04:25:31.728680Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-03T04:25:31.728820Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-03T04:25:31.728501Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:31.848601Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:32.062934Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:31.994930Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:32.260382Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:32.110646Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:32.144768Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-03T04:25:31.748363Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 31 October and 05:30 on 3 November. 126 of 132 feeds at 17 publishers polled; the six Washington Post feeds failed."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-03-0430",
+      "sha256": "sha256:9de827a461d33c70f1edf58d6be817397167e58845d1b07202244d3d795b625a"
+    }
+  ],
+  "stories": [
+    {
+      "id": "danfoss-fridges-hacked-across-europe",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Danfoss confirms its cooling systems are involved in hacks on Europe's supermarket freezers",
+        "body": {
+          "extended": [
+            {
+              "text": "Danfoss, a Danish industrial group, confirmed on Monday that its refrigeration control systems are involved in new hacking attacks in several European countries. They include older systems that were also hit in attacks in France three weeks earlier.",
+              "sources": [
+                "borsen"
+              ]
+            },
+            {
+              "text": "Hackers raised temperatures in shop fridges and freezers to as high as 55 degrees Celsius, and food worth millions of kroner must be thrown out. Chains in Sweden, Belgium, Luxembourg, Ireland and Estonia were hit; DR counts at least eight countries. Who is behind the attacks is unknown.",
+              "sources": [
+                "borsen",
+                "ft",
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "In Denmark five companies had their cooling and freezing systems attacked on Monday, according to Styrelsen for Samfundssikkerhed, the agency for societal security. 'The companies have managed quite quickly to get rid of the hackers, so we have not seen major breakdowns,' Morten Bro, a head of office at the agency, told TV 2.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Dansk Industri, a business lobby, had earlier named three: a food producer, a caterer and a biotech firm. The Danish retailers Coop and Salling Group deny they were targeted.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Danfoss, a Danish industrial group, confirmed on Monday that its refrigeration control systems are involved in new hacking attacks in several European countries. They include older systems that were also hit in attacks in France three weeks earlier.",
+              "sources": [
+                "borsen"
+              ]
+            },
+            {
+              "text": "Hackers raised temperatures in shop fridges and freezers to as high as 55 degrees Celsius, and food worth millions of kroner must be thrown out. Chains in Sweden, Belgium, Luxembourg, Ireland and Estonia were hit. Who is behind the attacks is unknown.",
+              "sources": [
+                "borsen",
+                "ft",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "In Denmark five companies had their cooling and freezing systems attacked on Monday, according to Styrelsen for Samfundssikkerhed, the agency for societal security. 'We have not seen major breakdowns,' Morten Bro, a head of office at the agency, told TV 2.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Danfoss, a Danish industrial group, confirmed on Monday that its refrigeration control systems are involved in hacking attacks that heated supermarket freezers to as high as 55 degrees Celsius in several European countries. In Denmark five companies were attacked but quickly got rid of the hackers, according to Styrelsen for Samfundssikkerhed, the agency for societal security.",
+              "sources": [
+                "borsen",
+                "ft",
+                "kristeligt_dagblad"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Hackers heat Europe's supermarket freezers",
+        "deck": "The Danish industrial group's older systems were also hit in France; five Danish companies were attacked on Monday."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "We have not seen major breakdowns.",
+          "attribution": "Morten Bro, head of office at Styrelsen for Samfundssikkerhed",
+          "attribution_source": "kristeligt_dagblad"
+        }
+      ],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/danfoss-bekraefter-kolesystemer-angrebet-i-flere-lande",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Danfoss bekræfter: Kølesystemer angrebet i flere lande",
+          "url": "https://borsen.dk/nyheder/virksomheder/danfoss-bekraefter-kolesystemer-angrebet-i-flere-lande",
+          "published_at": "2026-11-02T13:03:27.000000Z",
+          "content_hash": "sha256:0dcc20bf9bc898f697fe73177a1472ad69606cf87b8fc9520d4c21950866beee",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "22cbfa9e-43f9-420c-acca-f8967c57ba67",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Flere europæiske supermarkeder ramt af hackerangreb",
+          "url": "https://www.kristeligt-dagblad.dk/udland/flere-europaeiske-supermarkeder-ramt-af-hackerangreb",
+          "published_at": "2026-11-02T12:29:43.000000Z",
+          "content_hash": "sha256:f2683f5e6dcb257b68d10b566ca69d11e6187713e0c3356ee63bbe490a1f2267",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:3986eff1-7666-4158-b7dd-069dab3b4567",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Det ved vi om hackerangreb på europæiske supermarkeder",
+          "url": "https://www.dr.dk/nyheder/udland/det-ved-vi-om-hackerangreb-paa-europaeiske-supermarkeder",
+          "published_at": "2026-11-02T15:47:51.000000Z",
+          "content_hash": "sha256:611912f82e16882b0ff8d48dd2982abbf284579be022c612e60d2aa3a6903c03",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:69b5be4c-b509-5208-8921-bd42701118e4",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Frysere og køleskabe hacket i flere europæiske supermarkeder",
+          "url": "https://www.berlingske.dk/internationalt/frysere-og-koeleskabe-hacket-i-flere-europaeiske-supermarkeder",
+          "published_at": "2026-11-02T11:59:46.000000Z",
+          "content_hash": "sha256:b91f0970940b3d4660a4a53b1c4c9c238fb1b76515ebb4cee4a152fee95619b7",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/supermarkeder-i-sverige-ramt-af-hackere-frysere-er-55-grader-varme",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Supermarkeder i Sverige ramt af hackere: Frysere er 55 grader varme",
+          "url": "https://borsen.dk/nyheder/udland/supermarkeder-i-sverige-ramt-af-hackere-frysere-er-55-grader-varme",
+          "published_at": "2026-11-02T10:21:30.000000Z",
+          "content_hash": "sha256:698a82dcba8c8deb08444467c31a83714e5021b3070a857d5dfdf49b3a72e73b",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "58f5c597-45dc-44f9-b002-d7e9a22ec535",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Fem danske virksomheder har været ramt af cyberangreb mod kølesystemer",
+          "url": "https://www.kristeligt-dagblad.dk/dansk-industri-bringer-advarsel-efter-nye-tilfaelde-af-cyberangreb-i-danmark",
+          "published_at": "2026-11-02T19:43:48.000000Z",
+          "content_hash": "sha256:f413ef35632cf0e2f988930a7ccf5850b056f5c7e79eb9a99f04c60feab9b7eb",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "bbc",
+          "source_id": "cq1kd1nee80eo",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Shop freezers in seven European countries hit by cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/cq1kd1nee80eo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-02T17:38:11.000000Z",
+          "content_hash": "sha256:056ddf26e60100fa5c775e7492f07ddfbd286a7bb79f947b8a31f8e7207dd045",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmwyvrgk9p0ro",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "'All this food is now useless': Piles of rubbish after shop freezers hit by cyber-attack",
+          "url": "https://www.bbc.co.uk/news/videos/cmwyvrgk9p0ro?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-02T17:34:58.000000Z",
+          "content_hash": "sha256:403ffb60e0bc8f2fa215859770ccf06166211ba341f785491cf7353ccda018ac",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "2526056c-c616-4116-94b1-ac278da21cca",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "European supermarket freezers overheat in fresh cyber attack",
+          "url": "https://www.ft.com/content/2526056c-c616-4116-94b1-ac278da21cca",
+          "published_at": "2026-11-02T16:20:35.000000Z",
+          "content_hash": "sha256:ef03f3933fc907a9e9131babdfe8c78ae3264737c0a258aa0aee223abac4bee7",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/02/supermarket-freezers-across-europe-hit-by-second-suspected-cyber-attack",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Shop fridges and freezers across Europe hit by fresh suspected cyber-attack",
+          "url": "https://www.theguardian.com/world/2026/nov/02/supermarket-freezers-across-europe-hit-by-second-suspected-cyber-attack",
+          "published_at": "2026-11-02T16:39:20.000000Z",
+          "content_hash": "sha256:84f0db51eec443ceebb5e15d03d0689eb4a3c452094000966f010d2216d9818f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "tv2-names-rasmus-investigators",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "TV 2 orders an internal inquiry into a show that fooled a comedian for four months",
+        "body": {
+          "standard": [
+            {
+              "text": "TV 2, a state-owned Danish broadcaster, has asked its viewers' editor and legal department to investigate 'Alle elsker Rasmus' ('Everyone loves Rasmus'), which it pulled five days after the premiere. Anne Engdal Stig Christensen, the chief executive, told Ritzau on Monday that the criticism was justified and the findings would go to the board as quickly as possible.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr"
+              ]
+            },
+            {
+              "text": "For the programme, made with Drive Studios, a production company, 149 people spent four months fooling Rasmus Wallbridge, a comedian, into believing he was making his own feature film.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Stina Ørregaard Andersen, a Kristeligt Dagblad leader writer, assumes the legal department was already involved in the show: 'They should of course have chosen an external investigator.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "TV 2, a state-owned Danish broadcaster, has asked its viewers' editor and legal department to investigate 'Alle elsker Rasmus', a programme in which 149 people spent four months fooling Rasmus Wallbridge, a comedian, into believing he was making his own feature film.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "TV 2 opens an inquiry into its hoax show",
+        "deck": "Its viewers' editor and lawyers will run it; a Kristeligt Dagblad leader writer says an outsider should have."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "53f0b820-3e4a-4f14-8888-76edf7ceb0ca",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "TV 2's seerredaktør og jurister skal undersøge Alle elsker Rasmus",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/tv-2s-seerredaktoer-og-juridiske-afdeling-skal-undersoege-alle-elsker-rasmus",
+          "published_at": "2026-11-02T15:40:11.000000Z",
+          "content_hash": "sha256:429e5da621e77392ea6a86d46295e22ce22196d70aed43bb028be66aa4a8bd7a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:8dba8571-c821-5a8d-89a5-ffc45e3e0897",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "TV 2's seerredaktør og jurister skal undersøge Alle elsker Rasmus",
+          "url": "https://www.berlingske.dk/danmark/tv-2s-seerredaktoer-og-jurister-skal-undersoege-alle-elsker-rasmus",
+          "published_at": "2026-11-02T16:10:47.000000Z",
+          "content_hash": "sha256:2c1be495f47021e4650654eb07c337e0317bbf3ba38304b630aa4954a8840525",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:9cc07376-2e31-40c7-ab64-4247e6fd8b98",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "TV 2's interne kontrollant og juraafdeling skal undersøge 'Alle elsker Rasmus'",
+          "url": "https://www.dr.dk/nyheder/seneste/tv-2-s-interne-kontrollant-og-juraafdeling-skal-undersoege-alle-elsker-rasmus",
+          "published_at": "2026-11-02T15:52:42.000000Z",
+          "content_hash": "sha256:4e260683bc746641e36ac9689259ad0ca6f0d5d851acdd921889157967dff369",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "942ebda7-feed-404d-9a74-ec39000f06e8",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Produktion bag TV 2-fupprogram erkender at være gået for langt",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/produktion-bag-tv-2-fupprogram-erkender-vaere-gaaet-langt",
+          "published_at": "2026-11-02T11:32:51.000000Z",
+          "content_hash": "sha256:cd9f05511294588fb94a62a260263bc7b3dea3511704c63e3fcd92ee988dcc08",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c3418a4b-bb9f-45eb-8843-ce0b705ce76c",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Produktionsselskab bag 'Alle elsker Rasmus' har givet en 'uforbeholden undskyldning'",
+          "url": "https://www.dr.dk/nyheder/indland/produktionsselskab-bag-alle-elsker-rasmus-har-givet-en-uforbeholden-undskyldning",
+          "published_at": "2026-11-02T11:50:42.000000Z",
+          "content_hash": "sha256:929cce524d97bf6371022632193c7e13e3d1ea62c0512b92761f6042452509ce",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:f04cc7c6-5631-4521-bc4d-ebbe3e35e523",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Malte Ebert trækker sang fra 'Alle elsker Rasmus' tilbage",
+          "url": "https://www.dr.dk/nyheder/seneste/malte-ebert-traekker-sang-fra-alle-elsker-rasmus-tilbage",
+          "published_at": "2026-11-02T16:44:54.000000Z",
+          "content_hash": "sha256:c8a68ed8ef0e97788e836eb62a6b2758936bed025e2802a6b33c6206cdd743f8",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "97b3e788-c76d-4894-a1b6-bef8a283f758",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Avisledere kritiserer TV 2 for svigt i tilblivelsen af fupprogram",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/avisledere-kritiserer-tv-2-svigt-i-tilblivelsen-af-fupprogram",
+          "published_at": "2026-11-03T01:46:44.000000Z",
+          "content_hash": "sha256:9087b9d116c1be3454600d367d2a1c2e114445e02ec2836fdc43c48923836178",
+          "primary": false,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "us-midterms-voting-day",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Americans vote in midterms that polls say will cost Republicans the House",
+        "body": {
+          "standard": [
+            {
+              "text": "Americans vote on Tuesday for the whole House of Representatives and a third of the Senate. Republicans hold both chambers, 53 to 47 in the Senate and 218 to 214 in the House. Polls say Democrats will almost certainly win the House and have a good chance in the Senate, which would limit Donald Trump's ability to pass his policies.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken"
+              ]
+            },
+            {
+              "text": "Morten Høyrup, Berlingske's American correspondent, calls the new figures 'a gigantic Democratic blue tsunami'.",
+              "sources": [
+                "berlingske"
+              ]
+            },
+            {
+              "text": "On Monday evening the US Supreme Court refused a request from Trump's administration to keep about 20,000 postal ballots in California out of the count. Trump says he will accept the results 'if the election is held honestly'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Americans vote on Tuesday for the whole House of Representatives and a third of the Senate, both held by Republicans. Polls say Democrats will almost certainly win the House.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken"
+              ]
+            }
+          ]
+        },
+        "headline_short": "America votes in its midterms",
+        "deck": "The US Supreme Court refused on Monday to set aside about 20,000 postal ballots in California."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "dc99666e-e296-45d8-b23c-b893fdf49d36",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Midtvejsvalget kan give et hint om fremtiden for Trumps Maga-bevægelse",
+          "url": "https://www.kristeligt-dagblad.dk/udland/midtvejsvalget-kan-give-et-hint-om-fremtiden-trumps-maga-bevaegelse",
+          "published_at": "2026-11-02T12:00:01.000000Z",
+          "content_hash": "sha256:fcd392545345f2021bcd1e68e63584305d86ef533801a3f96ecbcce43bbfc0d0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11036564",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Time for time: Her er de vigtigste tidspunkter, når USA går til midtvejsvalg",
+          "url": "https://politiken.dk/internationalt/art11036564/Her-er-de-vigtigste-tidspunkter-n%C3%A5r-USA-g%C3%A5r-til-midtvejsvalg",
+          "published_at": "2026-11-02T13:14:30.000000Z",
+          "content_hash": "sha256:472fef45fc82e13859f39b828684284f66e42921efae58961276ec22926fec6e",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:84133bbd-d2a3-550d-87f5-40c28f77f42d",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "USA-korrespondent om nye tal: »En gigantisk demokratisk blå tsunami«",
+          "url": "https://www.berlingske.dk/internationalt/usa-korrespondent-om-nye-tal-en-gigantisk-demokratisk-blaa-tsunami",
+          "published_at": "2026-11-02T07:14:55.000000Z",
+          "content_hash": "sha256:05c007a1dad4f76018a901aca365085d1d258903ea380176f86becf0d582882b",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19792083",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Trumps store mareridt: Ny måling peger på, at hans modstandere vil sejre",
+          "url": "https://jyllands-posten.dk/international/usa/ECE19792083/ny-stormaaling-peger-paa-at-trumps-modstandere-sejrer-ved-en-blaa-tsunami/",
+          "published_at": "2026-11-02T17:00:00.000000Z",
+          "content_hash": "sha256:67a9553e9816fce3b0912f8f8c65c257f92e543089023419fe8e9340a553bd35",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "91f7abba-5900-407c-82da-68b396a8ecb9",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "USA's højesteret afviser anmodning om at tilsidesætte brevstemmer",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trumps-regering-gaar-til-hoejesteret-faa-brevstemmer-tilsidesat",
+          "published_at": "2026-11-02T22:12:16.000000Z",
+          "content_hash": "sha256:3531f4b0158676c4ced10db5a17ab843128c6e8f32a351917f5a87adb3380d5e",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "economist",
+          "source_id": "d5de7b5b-23ee-4c76-ae1a-e3d59f818217",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "As voters head to the polls, Democrats bet that discontent will power their victory",
+          "url": "https://www.economist.com/united-states/2026/11/02/as-voters-head-to-the-polls-democrats-bet-that-discontent-will-power-their-victory",
+          "published_at": "2026-11-02T21:53:54.000000Z",
+          "content_hash": "sha256:34fa0c8708d421b52bd5e97afb02841673e8d0b46c31e239154bcce1c1372718",
+          "primary": false
+        },
+        {
+          "source": "economist",
+          "source_id": "d12499c4-df7d-438c-b19c-970231c98d4b",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Off to the races: our American-midterms preview",
+          "url": "https://www.economist.com/podcasts/2026/11/02/off-to-the-races-our-american-midterms-preview",
+          "published_at": "2026-11-02T10:56:34.000000Z",
+          "content_hash": "sha256:5697a1385096a9b0fc5e86d93e2fd3654d65a75bdcf22e340770eec67dc20e88",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ecco-cuts-2400-jobs",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Ecco closes two factories and cuts more than 2,400 jobs",
+        "body": {
+          "standard": [
+            {
+              "text": "Ecco, the shoemaker from southern Jutland, will close its factories in Portugal and Vietnam, which employ 650 and 1,400 people. It will also cut 400 jobs in global and regional functions by the end of the year, 80 of them in Denmark.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "jp",
+                "tv2"
+              ]
+            },
+            {
+              "text": "The Toosbuy family, which owns Ecco, is adding 50 million euros. The company lost 179 million kroner in its latest accounts, after 280 million the year before; sales fell to 10.5 billion kroner from 11 billion. Thomas Gøgsig, the chief executive, left with immediate effect in late October.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "jp"
+              ]
+            },
+            {
+              "text": "A professor of management accounting quoted by Jyllands-Posten says Ecco looks under heavy financial pressure.",
+              "sources": [
+                "jp"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Ecco, the shoemaker from southern Jutland, will close its factories in Portugal and Vietnam and cut 400 other jobs, 80 of them in Denmark; more than 2,400 people lose their jobs. The Toosbuy family, which owns Ecco, is adding 50 million euros.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "jp",
+                "tv2"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Ecco cuts more than 2,400 jobs",
+        "deck": "The family that owns the shoemaker adds 50 million euros; 80 jobs go in Denmark."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "431a4498-3d80-420d-9912-2f205c04e5ad",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Ecco lukker to fabrikker: Mere end 2400 mister jobbet",
+          "url": "https://www.kristeligt-dagblad.dk/ecco-lukker-fabrikker-mere-end-2400-mister-jobbet",
+          "published_at": "2026-11-02T12:12:31.000000Z",
+          "content_hash": "sha256:520fe0e762a130fe6ae7ef12e615b02c8459a7f326279d992cbd9ee0adf34500",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/ecco-fyrer-over-2400-ansatte-og-lukker-fabrikker",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Ecco fyrer over 2400 ansatte og lukker fabrikker",
+          "url": "https://borsen.dk/nyheder/virksomheder/ecco-fyrer-over-2400-ansatte-og-lukker-fabrikker",
+          "published_at": "2026-11-02T12:20:31.000000Z",
+          "content_hash": "sha256:4ab862513ac1cc8c91b225f54a1907b62c98628903bf5adabd61d42fe9b184e9",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19792898",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Ecco skærer til og tilføjer ny kapital: Fremstår »meget økonomisk presset«",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19792898/ecco-skaerer-til-og-tilfoejer-ny-kapital-fremstaar-meget-oekonomisk-presset/",
+          "published_at": "2026-11-02T19:20:00.000000Z",
+          "content_hash": "sha256:48d7b57edec985fb20ea0194ab53d35261777aae2d36d3e0b5cf33b10948a980",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/business/2026-11-02-ecco-lukker-to-fabrikker-2400-mister-jobbet",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Ecco lukker to fabrikker – 2400 mister jobbet",
+          "url": "https://nyheder.tv2.dk/business/2026-11-02-ecco-lukker-to-fabrikker-2400-mister-jobbet",
+          "published_at": "2026-11-02T12:54:51.000000Z",
+          "content_hash": "sha256:144c03f6ef7edc8d4c0e2121a82ccfd5af84dc5706a3ed244917deef80aa5c2e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "bornholm-camera-offer-pet",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Bornholm",
+      "copy": {
+        "headline": "Bornholm hotel owner alerts intelligence service over a firm's offer to film the Baltic",
+        "body": {
+          "standard": [
+            {
+              "text": "Jannie Buch Thorborg contacted PET, Denmark's security and intelligence service, after a company asked to film ships in the Baltic Sea from a hotel in Gudhjem, a town on the Danish island of Bornholm. The company gave the fight against illegal fishing and sea pollution among its reasons.",
+              "sources": [
+                "berlingske",
+                "tv2",
+                "jp"
+              ]
+            },
+            {
+              "text": "Several hotels with a sea view have had similar approaches. Jyllands-Posten calls the company Israeli-owned; DR says it appears to be a civilian Israeli business.",
+              "sources": [
+                "dr",
+                "jp"
+              ]
+            },
+            {
+              "text": "The firm wanted a camera on the roof of a man DR names only as Kjeld, who said: 'It seems suspicious.'",
+              "sources": [
+                "dr"
+              ]
+            },
+            {
+              "text": "PET has warned Danes to contact the authorities if they are offered payment for photography or observation work.",
+              "sources": [
+                "berlingske"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Jannie Buch Thorborg contacted PET, Denmark's security and intelligence service, after a company that appears to be Israeli asked to film ships in the Baltic Sea from a hotel in Gudhjem, a town on the Danish island of Bornholm.",
+              "sources": [
+                "berlingske",
+                "tv2",
+                "dr"
+              ]
+            },
+            {
+              "text": "PET has warned Danes to contact the authorities if they are offered payment for photography or observation work.",
+              "sources": [
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Offer to film the Baltic alarms Bornholm hotels",
+        "deck": "The company said its cameras would fight illegal fishing and sea pollution; it appears to be Israeli."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "jp",
+          "source_id": "19791667",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Mystisk tilbud om kamera på Bornholm fik hotelejer til at slå alarm til PET",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19791667/mystisk-tilbud-om-kamera-paa-bornholm-fik-hotelejer-til-at-slaa-alarm-til-pet/",
+          "published_at": "2026-11-02T14:59:34.000000Z",
+          "content_hash": "sha256:ee945416eb588b1b8cd003236bedd370c4823bd9c7b7763f7348392080838fa3",
+          "primary": true
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/krimi/2026-11-02-mystisk-firma-ville-filme-skibe-i-oestersoeen-fra-bornholmsk-hotel",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Mystisk firma ville filme skibe i Østersøen fra bornholmsk hotel",
+          "url": "https://nyheder.tv2.dk/krimi/2026-11-02-mystisk-firma-ville-filme-skibe-i-oestersoeen-fra-bornholmsk-hotel",
+          "published_at": "2026-11-02T10:03:32.000000Z",
+          "content_hash": "sha256:cb185132c3f81b197877882edfb019c1437332a72996ebd68717a5862edcbaf8",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:a032cdbb-0db6-4352-a52b-0c804ddf00ff",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Mystisk firma vil sætte kamera op på Kjelds tag: 'Det virker suspekt'",
+          "url": "https://www.dr.dk/nyheder/indland/mystisk-firma-vil-saette-kamera-op-paa-kjelds-tag-det-virker-suspekt",
+          "published_at": "2026-11-02T18:50:00.000000Z",
+          "content_hash": "sha256:299d3543ab647c83474adc612838a68e6fcf18de86172acefca98f03a185d347",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f433618f-153b-57b4-a9fa-3ec5df76f3e7",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Jannie Buch Thorborg modtog besynderlig henvendelse om at filme Østersøen fra hotel i Gudhjem. Så kontaktede hun PET",
+          "url": "https://www.berlingske.dk/indland/jannie-buch-thorborg-modtog-besynderlig-henvendelse-om-at-filme-oestersoeen-fra-hotel-i-gudhjem-saa-kontaktede-hun-pet",
+          "published_at": "2026-11-02T19:41:16.000000Z",
+          "content_hash": "sha256:f8c6eb6239ec39ccb38d572d2764e01bce96261fa05ba5a79fd4565373e2f174",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "us-strikes-iran-qeshm-island",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "US strikes Iranian island in the Strait of Hormuz",
+        "body": {},
+        "lede": {
+          "text": "The United States struck Qeshm, an Iranian island in the Strait of Hormuz, on Monday, according to unnamed American officials, who called the limited strikes defensive, on the eve of Tuesday's midterm elections.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "nytimes",
+            "ft",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4b54fe71-86d1-49cd-8131-87fc1fa42324",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Medier: USA har angrebet iransk ø i Hormuzstrædet",
+          "url": "https://www.kristeligt-dagblad.dk/udland/medie-usa-har-angrebet-iransk-oe-i-hormuzstraedet",
+          "published_at": "2026-11-03T00:59:32.000000Z",
+          "content_hash": "sha256:47824671228338d865d66dbdd7f7f7911998bd09844959c6a7271b94439c2bca",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b03f1c2b-e06c-519f-8070-54177e83f154",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Medier: USA har angrebet iransk ø i Hormuzstrædet",
+          "url": "https://www.berlingske.dk/internationalt/medier-usa-har-angrebet-iransk-oe-i-hormuzstraedet",
+          "published_at": "2026-11-03T02:27:48.000000Z",
+          "content_hash": "sha256:f75116e3a02bcb7445735da6216d2ac76670276d44cf2e2a2228481fe08004f9",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "ebeaca62-8958-459a-be9d-d3d39e441a53",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "US strikes Iran’s Qeshm Island on eve of election",
+          "url": "https://www.ft.com/content/ebeaca62-8958-459a-be9d-d3d39e441a53",
+          "published_at": "2026-11-03T04:11:51.000000Z",
+          "content_hash": "sha256:5bf7b583f7027aace47ecec7d5fe2b402c307e531122b0f2e7c036fcf4a2e14e",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/02/us/politics/us-military-strike-defensive-iran.html",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "U.S. Military Strikes Iran’s Qeshm Island in What U.S. Officials Call a Defensive Measure",
+          "url": "https://www.nytimes.com/2026/11/02/us/politics/us-military-strike-defensive-iran.html",
+          "published_at": "2026-11-03T04:10:38.000000Z",
+          "content_hash": "sha256:0b554767b1a6824bfb3ea9ce4fbd737e227fc78d38f39d4c68183a7b108b7479",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/03/us-strikes-irans-qeshm-island",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "US reportedly strikes Iran’s Qeshm Island as Vance voices optimism about a deal",
+          "url": "https://www.theguardian.com/world/2026/nov/03/us-strikes-irans-qeshm-island",
+          "published_at": "2026-11-03T03:18:36.000000Z",
+          "content_hash": "sha256:a4e48f0427d2736ff7a0d13f4a23683f9e7ef1f65a94d95a863812a010832c1d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "abu-dhabi-talks-10-11-november",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "US to hold first Russia-Ukraine talks since February in Abu Dhabi",
+        "body": {},
+        "lede": {
+          "text": "Ukrainian, Russian and American negotiators will meet in Abu Dhabi on 10 and 11 November to discuss post-war security and ending the war, Steve Witkoff, the American envoy, said on X.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "ft"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "777d94dd-ac1c-4d5f-9b84-874e84732ecb",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "USA skal næste uge mægle mellem Rusland og Ukraine i Abu Dhabi",
+          "url": "https://www.kristeligt-dagblad.dk/udland/usa-skal-naeste-uge-maegle-mellem-rusland-og-ukraine-i-abu-dhabi",
+          "published_at": "2026-11-02T23:41:58.000000Z",
+          "content_hash": "sha256:3beb551dc066f5ab608bbdf5dbcafba36b8129a9c25a865e382f7d534a955cd5",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:5c1870ec-55b9-5fc6-9053-1ed604507297",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "USA skal næste uge mægle mellem Rusland og Ukraine i Abu Dhabi",
+          "url": "https://www.berlingske.dk/internationalt/usa-skal-naeste-uge-maegle-mellem-rusland-og-ukraine-i-abu-dhabi",
+          "published_at": "2026-11-03T00:06:49.000000Z",
+          "content_hash": "sha256:f5a452490761b13eeb9962de3af4de30b6b6d69d537fabe3d1909aaec1c7b918",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/03/ukraine-war-briefing-us-to-mediate-talks-with-kyiv-and-moscow-in-abu-dhabi-next-week-says-witkoff",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Ukraine war briefing: US to mediate talks with Kyiv and Moscow in Abu Dhabi next week, says Witkoff",
+          "url": "https://www.theguardian.com/world/2026/nov/03/ukraine-war-briefing-us-to-mediate-talks-with-kyiv-and-moscow-in-abu-dhabi-next-week-says-witkoff",
+          "published_at": "2026-11-03T02:00:38.000000Z",
+          "content_hash": "sha256:3213406264a4c6f92eac2294a7049be1e3858da5939eac6cbbab183b2930c7c9",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "cb91f234-85af-4686-9cc5-6f6189e0304c",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "US to hold first talks with Russia and Ukraine since February",
+          "url": "https://www.ft.com/content/cb91f234-85af-4686-9cc5-6f6189e0304c",
+          "published_at": "2026-11-03T00:35:42.000000Z",
+          "content_hash": "sha256:c73670fc12a20ea17c3efcda491930b70f31791257e07f0c65c890fece73a92b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "komysjuvakha-attacks-kill-24",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Russian bombing kills at least 26 at a Ukrainian aid centre",
+        "body": {},
+        "lede": {
+          "text": "Russian bombs killed at least 26 people at an aid centre in Komyshuvakha, a village in Ukraine's south-eastern Zaporizhzhia region, on Monday, Ukrainian officials say, after a six-day ceasefire in the Kherson region expired.",
+          "sources": [
+            "guardian",
+            "bbc",
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "970ed05c-ba90-4f3c-b22a-e8dc523e67c0",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Ukraine: Mindst 24 er dræbt i russiske angreb på frontlinjeby",
+          "url": "https://www.kristeligt-dagblad.dk/udland/zelenskyj-mindst-18-er-draebt-i-russiske-angreb-paa-landsby",
+          "published_at": "2026-11-02T17:34:03.000000Z",
+          "content_hash": "sha256:f7575b9e2bbe219ee10c021e580283424b44fe0dc35a138bf79ece730a096339",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:162cf32d-1db2-5b9c-8c54-64ecf3160f33",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Ukraine: Mindst 24 er dræbt i russiske angreb på frontlinjeby",
+          "url": "https://www.berlingske.dk/internationalt/ukraine-mindst-24-er-draebt-i-russiske-angreb-paa-frontlinjeby",
+          "published_at": "2026-11-02T18:23:43.000000Z",
+          "content_hash": "sha256:3e2a5fa44a8d7fb92a979461ea06918eeb94a14afc6c7b3678c96316b99210ec",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cjy56dndlyz0o",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Russian bombing kills 26 people at Ukraine aid centre, Kyiv says",
+          "url": "https://www.bbc.co.uk/news/articles/cjy56dndlyz0o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-03T01:56:27.000000Z",
+          "content_hash": "sha256:15f7482c44453be942101425d987164fa6c04ff181e5e3f75df1348f1f7702d8",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/03/russia-bombs-ukrainian-aid-centre-komyshuvakha",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Russian bombing of Ukrainian aid centre kills at least 26, Kyiv says",
+          "url": "https://www.theguardian.com/world/2026/nov/03/russia-bombs-ukrainian-aid-centre-komyshuvakha",
+          "published_at": "2026-11-03T01:13:52.000000Z",
+          "content_hash": "sha256:91ce2dd1cb492d829db64c7e561c37f4d79a8f2d316a578f606adb3a70bf5336",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-says-we-have-greenland-now",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump says 'we have Greenland now' and thanks Denmark for a deal",
+        "body": {},
+        "lede": {
+          "text": "In a speech on Monday, the eve of America's midterm elections, Donald Trump thanked Denmark for the agreement reached and said 'we have Greenland now'; what he means is unclear.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "fc7f06cc-ddb3-49cd-9e6b-9e9a5755af2a",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Trump kalder midtvejsvalg det vigtigste i en menneskealder",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-kalder-midtvejsvalg-det-vigtigste-i-en-menneskealder",
+          "published_at": "2026-11-02T19:58:54.000000Z",
+          "content_hash": "sha256:042325b9be564d06b9af2980fff7288404e16ba422ff3772fc3d8e23b704ce61",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:f9159ebb-66ff-4da4-a4c9-f5ced1d1b1c6",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Donald Trump takker Danmark i tale: 'Vi har også Grønland nu. Vi har lavet en god aftale'",
+          "url": "https://www.dr.dk/nyheder/udland/valg-i-usa/midtvejsvalg-i-usa?focusId=12761963",
+          "published_at": "2026-11-02T21:07:24.000000Z",
+          "content_hash": "sha256:b3867f03b6e40cd3624dc4b0a838330169cba729858e642398a391f68c247a06",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4861d5a5-b6e7-5977-9037-133263acb918",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Trump kalder midtvejsvalg det vigtigste i en menneskealder",
+          "url": "https://www.berlingske.dk/internationalt/trump-kalder-midtvejsvalg-det-vigtigste-i-en-menneskealder",
+          "published_at": "2026-11-02T21:04:42.000000Z",
+          "content_hash": "sha256:1f5f213bdf366de93e0d015714829c5f4df1abf84c468b07d871272f276fe73a",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6m2dg0d7e8ko",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Trump targets midterm voters with final campaign speech at Reflecting Pool",
+          "url": "https://www.bbc.co.uk/news/videos/c6m2dg0d7e8ko?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-02T23:02:09.000000Z",
+          "content_hash": "sha256:84dda3a89fb0779104327086d574493bd3f8bb90b266c41249cd8059604f7f83",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "6ec53c14-0186-4b58-86db-cf200131680f",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "‘A massive piece of pool’: Trump talks algae and grass in final midterm push",
+          "url": "https://www.ft.com/content/6ec53c14-0186-4b58-86db-cf200131680f",
+          "published_at": "2026-11-02T22:45:26.000000Z",
+          "content_hash": "sha256:43c6cdef8a7250b23ca4b9f8930a74648fcd7f0566f4f736a81557399c021593",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "henrik-dahl-dies-at-62",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Obituary",
+      "copy": {
+        "headline": "Henrik Dahl, a former Danish TV consumer host, dies at 62",
+        "body": {},
+        "lede": {
+          "text": "Henrik Dahl, who hosted consumer programmes on DR, the Danish public broadcaster, has died at 62 after a long illness, his former wife, Camilla Emborg, told Ekstra Bladet, a tabloid newspaper.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3be75b13-b4d3-4fea-b0fc-0df4a09cf71d",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Tidligere DR-vært Henrik Dahl er død",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/tidligere-dr-vaert-henrik-dahl-er-doed",
+          "published_at": "2026-11-02T08:26:35.000000Z",
+          "content_hash": "sha256:fdb9acede405ba5c30735babfcf82478269b93a26a4173fa17d7aff69ba128c2",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:0796b494-838a-54f8-8f23-711db80aad22",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Tidligere DR-vært Henrik Dahl er død",
+          "url": "https://www.berlingske.dk/danmark/tidligere-dr-vaert-henrik-dahl-er-doed",
+          "published_at": "2026-11-02T08:54:47.000000Z",
+          "content_hash": "sha256:1f6d53f3537b66c97a155bb5b57dd537552b59703fcece37d9be6db9789baeb6",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "pelicot-wins-danner-prize",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Gisèle Pelicot receives Danish prize for her stand against sexual violence",
+        "body": {},
+        "lede": {
+          "text": "Gisèle Pelicot, whose ex-husband was jailed for 20 years in 2024 for orchestrating her rape by other men, has been awarded the honorary prize of Danner, a Danish organisation for women exposed to violence.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f48dddcf-0558-459f-a7b7-db70e8ba8b7a",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Gisèle Pelicot modtager Danners Ærespris for fokus på seksualiseret vold",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/gisele-pelicot-modtager-danners-aerespris-fokus-paa-seksualiseret-vold",
+          "published_at": "2026-11-02T17:52:31.000000Z",
+          "content_hash": "sha256:301cb836eecb869954147ec2f4b4a3a33c6c223bcaadf8e5f299656358355ec1",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:3622d17c-7bdd-537f-b529-5922eb466a9d",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Gisèle Pelicot modtager Danners Ærespris for fokus på seksualiseret vold",
+          "url": "https://www.berlingske.dk/danmark/gisele-pelicot-modtager-danners-aerespris-for-fokus-paa-seksualiseret-vold",
+          "published_at": "2026-11-02T22:25:46.000000Z",
+          "content_hash": "sha256:b4401304b08835cf3356602b1160e604c013256c419af97f17caf4153bf8b1de",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15265407/?publisherId=13568117&lang=da",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Gisèle Pelicot modtager Danners Ærespris 2026",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15265407/gisele-pelicot-modtager-danners-aerespris-2026?lang=da",
+          "published_at": "2026-11-02T17:30:00.000000Z",
+          "content_hash": "sha256:6644e56023de85f2ba0cadef58ce855a44867cbb7f09f362b1ec5bde46d1bf5d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "great-belt-ferry-ports-readied",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Old Great Belt ferry ports to be readied in case the bridge closes",
+        "body": {},
+        "lede": {
+          "text": "Ferry ports at Halsskov on Zealand and Knudshoved on Funen, unused since 1998, are to be readied in case the Great Belt Bridge, which links the two islands, is closed for long.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1834dece-d1e3-4a04-bea7-0c04aa1287ee",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Tidligere færgehavne tages i brug hvis Storebæltsbroen sættes ud af spillet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/tidligere-faergehavne-tages-i-brug-hvis-storebaeltsbroen-saettes-ud-af-spillet",
+          "published_at": "2026-11-02T14:43:05.000000Z",
+          "content_hash": "sha256:f5cefb2a07001fbfff1251f426fff3a094f9288f032fa7d2088cf28f11ced33a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:498ed24c-b2f6-5894-839b-148b63c7dc79",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Tidligere færgehavne tages i brug hvis Storebæltsbroen sættes ud af spillet",
+          "url": "https://www.berlingske.dk/danmark/tidligere-faergehavne-tages-i-brug-hvis-storebaeltsbroen-saettes-ud-af-spillet",
+          "published_at": "2026-11-02T14:57:45.000000Z",
+          "content_hash": "sha256:b934be04eb3ee231dcd1d3dc3ca4dc7a2e03d09a93ddd2157d9bef8727104775",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:39a08d9e-d863-470e-ab10-065436a893e0",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Havne ved Storebælt skal opgraderes som led i et styrket beredskab",
+          "url": "https://www.dr.dk/nyheder/seneste/havne-ved-storebaelt-skal-opgraderes-som-led-i-et-styrket-beredskab",
+          "published_at": "2026-11-02T14:29:20.000000Z",
+          "content_hash": "sha256:ab43a95bf76ad8de286018c6a65528244d8a4030c247c7d368812fb5859c7a4e",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15263908/?publisherId=13559443&lang=da",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Sund & Bælt udbyder opgradering af færgehavne ved Storebælt",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15263908/sund-and-baelt-udbyder-opgradering-af-faergehavne-ved-storebaelt?lang=da",
+          "published_at": "2026-11-02T12:14:46.000000Z",
+          "content_hash": "sha256:e23d770d4586c8a74e7f68196a3039f282d16895818f7ef6b635c8ccb987bdcb",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "energinet-16-billion-grid-plan",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Grid builder seeks approval for 15.8 billion kroner expansion in Jutland",
+        "body": {},
+        "lede": {
+          "text": "Energinet, which builds the core of Denmark's power grid, has approved a 15.8 billion kroner expansion between central Jutland and Vendsyssel, the northernmost part of Jutland, and asked the energy ministry to sign off.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c122ae17-a58a-4721-968e-4eab85d06754",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Energinet vil udbygge elnettet for knap 16 milliarder kroner",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/energinet-vil-udbygge-elnettet-knap-16-milliarder-kroner",
+          "published_at": "2026-11-02T05:47:55.000000Z",
+          "content_hash": "sha256:337fad6632d96c0975739f4ef0dd821b18e988027387133dc8aba8497b6520ce",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:99a938ed-3f18-5f21-a1d7-084aef7adde8",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Energinet vil udbygge elnettet for knap 16 milliarder kroner",
+          "url": "https://www.berlingske.dk/danmark/energinet-vil-udbygge-elnettet-for-knap-16-milliarder-kroner",
+          "published_at": "2026-11-02T06:04:45.000000Z",
+          "content_hash": "sha256:841367c93ab12d9671c800a2a40525a47770613a916c1b79746752f274daf337",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15262109/?publisherId=10304728&lang=da",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Energinet udbygger elnettet mellem Midtjylland og Vendsyssel for 15,8 mia. kr.",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15262109/energinet-udbygger-elnettet-mellem-midtjylland-og-vendsyssel-for-158-mia-kr?lang=da",
+          "published_at": "2026-11-02T05:08:19.000000Z",
+          "content_hash": "sha256:006af4aa07ff964af87706c8c1f76c1cda9426af7bedd28f546feaea19bf80a2",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "pram-with-baby-taken-osterbro",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Baby monitor gives away man who took pram with sleeping child",
+        "body": {},
+        "lede": {
+          "text": "Copenhagen Police arrested a 37-year-old Lithuanian man on Monday for moving a pram with a sleeping child about 350 metres; he is charged with deprivation of liberty.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ffcee23d-f397-44be-a94e-8605f3540b34",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Babyalarm afslørede stjålet barnevogn med sovende barn",
+          "url": "https://www.kristeligt-dagblad.dk/mand-anholdt-fjerne-barnevogn-med-sovende-barn",
+          "published_at": "2026-11-02T17:25:13.000000Z",
+          "content_hash": "sha256:005e7f022e71dcdc5e3c784e9c6bd8e6664d91a7c304a230d870c83794c0f68b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:126d3269-965b-550a-bc3a-875c06821307",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Babyalarm afslørede stjålet barnevogn med sovende barn",
+          "url": "https://www.berlingske.dk/indland/babyalarm-afsloerede-stjaalet-barnevogn-med-sovende-barn",
+          "published_at": "2026-11-02T18:10:45.000000Z",
+          "content_hash": "sha256:c60c018b041e8aac08602e5408679e145f19952af72ecc2ea17e6a38b053cc21",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:32a8c48a-c9d0-4d8c-8b5d-e8d02523141a",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Litauisk mand tog barnevogn med barn i på Østerbro",
+          "url": "https://www.dr.dk/nyheder/seneste/litauisk-mand-tog-barnevogn-med-barn-i-paa-oesterbro",
+          "published_at": "2026-11-02T19:44:49.000000Z",
+          "content_hash": "sha256:444abe112ee92e6855849b499948b74c01101afb6f49cd273fad00078bb0ff94",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "liver-patients-reassured-riget",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Liver patients' group says the transplant unit has enough staff",
+        "body": {},
+        "lede": {
+          "text": "The head of a liver patients' association says a meeting on Monday convinced her that Rigshospitalet, the only Danish hospital doing liver transplants, has enough capacity.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a8de795f-b10f-4466-a6c3-807c6c58f7ce",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Leversyges formand er tryg ved transplantationer på Rigshospitalet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/leversyges-formand-er-tryg-ved-transplantationer-paa-rigshospitalet",
+          "published_at": "2026-11-02T13:01:15.000000Z",
+          "content_hash": "sha256:0eb5798a08ebbb797a717ea3641cc4f8333b32474a6956ab4df328548619ea68",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:df105127-c951-59b3-9f1f-4c989958143d",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Leversyges formand er tryg ved transplantationer på Rigshospitalet",
+          "url": "https://www.berlingske.dk/danmark/leversyges-formand-er-tryg-ved-transplantationer-paa-rigshospitalet",
+          "published_at": "2026-11-02T13:04:42.000000Z",
+          "content_hash": "sha256:959659cd53c21eb35f07e1f1794009a5a58d49d17467636117e71083a8a9e022",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:fe85316a-c308-4491-8612-4b70a3919657",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Patientforening betrygget efter møde med afdeling for levertransplantationer",
+          "url": "https://www.dr.dk/nyheder/seneste/patientforening-betrygget-efter-moede-med-afdeling-levertransplantationer",
+          "published_at": "2026-11-02T13:19:09.000000Z",
+          "content_hash": "sha256:3b80c346aba0b9a466b178b7f538a48a90087eb1aeb5a7b683f142a06cf1bcc9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "aarhus-cancer-probe-dropped-again",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Prosecutors again drop Aarhus cancer waiting-time case",
+        "body": {},
+        "lede": {
+          "text": "Prosecutors have again dropped the case over more than 300 patients who waited too long for cancer surgery at Aarhus University Hospital, saying on Monday there was not enough evidence to charge anyone.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "220a7178-ce9b-43e3-a5bd-994059bbb5c2",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Statsadvokat stopper igen sag om ventetider for kræftpatienter i Aarhus",
+          "url": "https://www.kristeligt-dagblad.dk/statsadvokat-stopper-igen-sag-om-ventetider-kraeftpatienter-i-aarhus",
+          "published_at": "2026-11-02T12:05:07.000000Z",
+          "content_hash": "sha256:aa7e0f18f18b7827a5eef8761b128ab12e2c65c45d6eae8ae03a37816e83562e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:f1a9c619-761e-4d44-9ad8-6b4501f4a407",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Kræftsyge Pia vil placere ansvar efter skandalesag: Nu er endnu en afgørelse truffet",
+          "url": "https://www.dr.dk/nyheder/indland/kraeftsyge-pia-vil-placere-ansvar-efter-skandalesag-nu-er-endnu-en-afgoerelse-truffet",
+          "published_at": "2026-11-02T14:25:00.000000Z",
+          "content_hash": "sha256:870b941113b9c4d0769ee7419c299a4ca411842e2e75d3a9ccc5c68136b6d3b9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "copenhagen-kiosks-21-of-22-faulted",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "Inspectors find cheating or faults at 21 of 22 Copenhagen kiosks",
+        "body": {},
+        "lede": {
+          "text": "Authorities inspecting 22 Copenhagen kiosks on 6 October found cheating or faults at 21, turned up 1,050 illegal nicotine products and shut one shop on the spot, the Taxation Ministry says.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3aae194d-2ae6-4b71-972a-fd9d54b9fac9",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Myndigheder finder snyd og fejl i 21 ud af 22 københavnske kiosker",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/myndigheder-finder-snyd-og-fejl-i-21-ud-af-22-koebenhavnske-kiosker",
+          "published_at": "2026-11-02T05:00:01.000000Z",
+          "content_hash": "sha256:a3ea2264976d85ec694e2bdc259b5a9c03975d809697701952804105342da40a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ec7316b9-f29c-450f-afa1-e7eec0c3549b",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Københavnske kiosker snyder i stor stil: 'En pilrådden kultur'",
+          "url": "https://www.dr.dk/nyheder/indland/koebenhavnske-kiosker-snyder-i-stor-stil-en-pilraadden-kultur",
+          "published_at": "2026-11-02T06:52:39.000000Z",
+          "content_hash": "sha256:f90a48a3a70c88d0540e4a7d42ec108771fed440ad77d14373662039166311b9",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:00e063c2-a810-57ed-b37a-bede89154fa6",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Myndigheder finder snyd og fejl i 21 ud af 22 københavnske kiosker",
+          "url": "https://www.berlingske.dk/danmark/myndigheder-finder-snyd-og-fejl-i-21-ud-af-22-koebenhavnske-kiosker",
+          "published_at": "2026-11-02T07:06:47.000000Z",
+          "content_hash": "sha256:be94d3f82e1f1461da5d34e468d17363f2dc8411ad8e3de669845892342227bb",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "hoiby-custody-not-extended",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Court refuses to extend detention of Norwegian queen's son",
+        "body": {},
+        "lede": {
+          "text": "An Oslo court refused on Monday to extend the detention of Marius Borg Høiby, the Norwegian queen's son, sentenced to four years for crimes including two rapes; prosecutors are appealing.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "88acc30f-61ce-485e-864b-3ac0013892fa",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Byret vil løslade Marius Høiby - anklagere anker",
+          "url": "https://www.kristeligt-dagblad.dk/udland/byret-vil-loeslade-marius-hoeiby-fra-varetaegtsfaengsling",
+          "published_at": "2026-11-02T16:16:07.000000Z",
+          "content_hash": "sha256:733211674b1f6b88a27596d7d4c996093fa379215fcf306b587173c097162419",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11045400",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Byret vil løslade Marius Høiby fra varetægtsfængsling",
+          "url": "https://politiken.dk/internationalt/art11045400/Byret-vil-l%C3%B8slade-Marius-H%C3%B8iby-fra-varet%C3%A6gtsf%C3%A6ngsling",
+          "published_at": "2026-11-02T16:20:21.000000Z",
+          "content_hash": "sha256:1307a8f5dc09289c9fdb856c78b9a101bc1c83da7ce5c65bc9f141e1c0636f5b",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c8e8d585-5a28-4a75-83ea-20c9bc5ab74b",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Byretten i Oslo forlænger ikke varetægtsfængsling af Marius Borg Høiby",
+          "url": "https://www.dr.dk/nyheder/seneste/byretten-i-oslo-forlaenger-ikke-varetaegtsfaengsling-af-marius-borg-hoeiby",
+          "published_at": "2026-11-02T16:22:55.000000Z",
+          "content_hash": "sha256:7096bfca533117c28010e283009079940050630adf5b49fe25d3f74818817d74",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "alert-apps-hacked-false-nuclear-alarm",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Hacked alert apps send false nuclear warnings in Ukraine and Russia",
+        "body": {},
+        "lede": {
+          "text": "A cyberattack on official air-raid alert apps in Ukraine and Russia sent false warnings of nuclear attack and radiation; neither government has confirmed who was responsible.",
+          "sources": [
+            "jp",
+            "dr",
+            "berlingske",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "jp",
+          "source_id": "19791859",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Ekspert finder angreb mod ukrainsk livslinje særligt kynisk: »Det er et lag af svineri oven på det svineri, der er i forvejen«",
+          "url": "https://jyllands-posten.dk/international/ECE19791859/militaeranalytiker-om-angreb-paa-ukrainsk-luftalarmsapp-et-forsoeg-paa-at-undergrave-tilliden-til-livsvigtig-varsling/",
+          "published_at": "2026-11-02T16:10:57.000000Z",
+          "content_hash": "sha256:a3d5ece0772bf816bc301657bc242b58c0d0fee83beec971770e3e99c30f443b",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:4e95c570-b317-4274-9006-f6a5ed89b217",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Pludselig tikkede falske advarsler om atomfare ind på ukrainernes telefoner",
+          "url": "https://www.dr.dk/nyheder/udland/pludselig-tikkede-falske-advarsler-om-atomfare-ind-paa-ukrainernes-telefoner",
+          "published_at": "2026-11-02T14:30:00.000000Z",
+          "content_hash": "sha256:3786fcb8176ffe707a3b9cba0778b316c88b18135e9f5ca20ea630fb678f7dae",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:eb241931-09df-540d-9368-dd54ca4c0942",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Ukraines luftvåben melder luftalarmsapp midlertidigt hacket",
+          "url": "https://www.berlingske.dk/internationalt/ukraines-luftvaaben-melder-luftalarmsapp-midlertidigt-hacket",
+          "published_at": "2026-11-02T00:11:44.000000Z",
+          "content_hash": "sha256:cba76fbc21c8494bf34443c8c1104756b0eb20577956c0b1a3ce9adaf6e5b13c",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:2b3aed14-4923-5cd6-a216-8f5d770e0e0a",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Rusland melder katastrofeministeriums app ramt af cyberangreb",
+          "url": "https://www.berlingske.dk/internationalt/rusland-melder-katastrofeministeriums-app-ramt-af-cyberangreb",
+          "published_at": "2026-11-02T02:00:44.000000Z",
+          "content_hash": "sha256:cc74ad6b8c72f3a20dc49bf2f12506ae4d7908d9c883704525d2caa6cdf425f5",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c51kdy1ew7zvo",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Fake nuclear warnings issued after Ukrainian and Russian air alert apps hacked",
+          "url": "https://www.bbc.co.uk/news/articles/c51kdy1ew7zvo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-02T14:35:01.000000Z",
+          "content_hash": "sha256:c523a5e7a05253ccfd08c4f6838fab23848ecf9069858f29870439628fcea25a",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "crq5n6204g20o",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "What we know about the alert app hack in Ukraine and Russia",
+          "url": "https://www.bbc.co.uk/news/videos/crq5n6204g20o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-02T14:24:25.000000Z",
+          "content_hash": "sha256:11a646dce097e407fe2e7ee738e3f7c450c9c8d42b573d956f2f838ef5314ddd",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "coloplast-lowers-2030-targets",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Coloplast cuts its growth target to 2030",
+        "body": {},
+        "lede": {
+          "text": "Coloplast, a maker of ostomy bags and catheters, cut its growth target to 5 to 7 per cent a year until 2030, from 7 to 8, citing subsidy changes, health reforms and inflation.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f101b347-b841-4e47-b303-ae63412523f8",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Coloplast fremlægger svagere prognose frem mod 2030",
+          "url": "https://www.kristeligt-dagblad.dk/coloplast-fremlaegger-svagere-prognose-frem-mod-2030",
+          "published_at": "2026-11-02T20:36:04.000000Z",
+          "content_hash": "sha256:3393e5c5c2725875f8b318e7141c94f1ed2ef4764bc59d43e46f31f25099278b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/coloplast-saenker-vaekstmal-frem-mod-2030",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Coloplast sænker vækstmål frem mod 2030",
+          "url": "https://borsen.dk/nyheder/virksomheder/coloplast-saenker-vaekstmal-frem-mod-2030",
+          "published_at": "2026-11-02T16:36:48.000000Z",
+          "content_hash": "sha256:d091f702a216748daef9cc6c8cc02de576e30087b8f2529f4e9e602381d8dbba",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/coloplasts-amerikanske-notering-dykker",
+          "input_id": "export-2026-11-03-0430",
+          "original_title": "Coloplast's amerikanske notering dykker",
+          "url": "https://borsen.dk/nyheder/udland/coloplasts-amerikanske-notering-dykker",
+          "published_at": "2026-11-02T19:26:37.000000Z",
+          "content_hash": "sha256:3ec6454fef0041ba59f3098b406b31deb77a500af3ef7bebefd3f5102f3ab328",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "tv2-names-rasmus-investigators",
+      "us-midterms-voting-day",
+      "ecco-cuts-2400-jobs",
+      "bornholm-camera-offer-pet",
+      "us-strikes-iran-qeshm-island",
+      "abu-dhabi-talks-10-11-november",
+      "komysjuvakha-attacks-kill-24",
+      "trump-says-we-have-greenland-now",
+      "henrik-dahl-dies-at-62",
+      "pelicot-wins-danner-prize",
+      "great-belt-ferry-ports-readied",
+      "energinet-16-billion-grid-plan",
+      "pram-with-baby-taken-osterbro",
+      "liver-patients-reassured-riget",
+      "aarhus-cancer-probe-dropped-again",
+      "copenhagen-kiosks-21-of-22-faulted",
+      "hoiby-custody-not-extended",
+      "alert-apps-hacked-false-nuclear-alarm",
+      "coloplast-lowers-2030-targets"
+    ]
+  }
+}
