@@ -1,0 +1,2352 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-05-morning",
+    "number": 31,
+    "name": "Thursday edition",
+    "date": "2026-11-05",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-05T04:30:00.000000Z",
+    "generated_at": "2026-11-05T04:43:55.071992Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: students walk out over grant cuts, Vance blames the Iran war, the hydrogen pipeline clears its test"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-11-02T04:30:00.000000Z",
+    "checked_until": "2026-11-05T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.429323Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.573265Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.309695Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.343476Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.226465Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.458639Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.369666Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.487117Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.399717Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.543678Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.857507Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.241554Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.820255Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.016317Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.161470Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.958973Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.923662Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.705179Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.755319Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.119614Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.143125Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.079663Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.166464Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.104545Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.063861Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.058922Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.112460Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.257761Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.148912Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.000187Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.179882Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.303144Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.330469Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.593232Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.364083Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.397663Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.435239Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.499898Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.539737Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.570375Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.275239Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.551577Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.187311Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.582129Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.345224Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.378634Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.643375Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.738359Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.807539Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.673109Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.873519Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.009982Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.975477Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.772042Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.908120Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.842599Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.441768Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.411172Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.313091Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.614436Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.519128Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.760671Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.760969Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.761119Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.760751Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.760897Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.760815Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.317210Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.760514Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.761041Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.789301Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.655877Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.609577Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.545556Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.963154Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.724471Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.844707Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.759039Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.877567Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.576007Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:03.458970Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:03.917247Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:03.712664Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:03.382073Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:02.864803Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:04.189911Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:03.800997Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:03.613524Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:03.269112Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.221568Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.211175Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.188058Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.630669Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.600086Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.194597Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.318143Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:57.707731Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.088499Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:57.653350Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.030108Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:57.378160Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:58.456482Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:57.913263Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:57.833377Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:57.485393Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.890754Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.973041Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.011881Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.638046Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.796864Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.609301Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.756572Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.717041Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:00.046667Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.826688Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.665065Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:15:59.852661Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.071313Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:01.665323Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-05T04:16:04.267003Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-05T04:16:04.266827Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-05T04:16:04.267162Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-05T04:16:04.266916Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-05T04:16:04.267075Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-05T04:16:04.266694Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:04.404149Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:04.656376Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:04.581078Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:04.845855Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:04.706594Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:04.740115Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-05T04:16:04.286082Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 2 November and 05:30 on 5 November 2026, Copenhagen time. 132 feeds at 17 publishers polled; the six Washington Post feeds failed, so no Washington Post article was read."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-05-0430",
+      "sha256": "sha256:a1fca62db067ddfd03bd6e4a4df083e342d25b3d571d6d62e7e16bb8e2765931"
+    }
+  ],
+  "stories": [
+    {
+      "id": "novo-lifts-2026-sales-outlook-pill",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Novo Nordisk raises its sales forecast on strong weight-loss pill sales",
+        "body": {
+          "extended": [
+            {
+              "text": "Novo Nordisk, the Danish drugmaker, raised its sales forecast for 2026 on Wednesday. It now expects sales between 2 per cent below and 2 per cent above last year's, up from a 6 per cent fall to no growth.",
+              "sources": [
+                "borsen",
+                "kristeligt_dagblad",
+                "dr",
+                "politiken",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The Wegovy pill, a weight-loss drug, sold 5.4 billion kroner in the third quarter; analysts had expected 4.6 billion. Total sales rose 4 per cent in local currencies to 79.2 billion kroner, and profit was 16.7 billion after write-downs on a failed heart-drug project and on production.",
+              "sources": [
+                "borsen",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The pill was on sale in four countries at the quarter's end and is now in eight; Novo expects 20 by the summer holidays.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Karsten Munk Knudsen, the finance director, told Ritzau that 80 per cent of patients who start on a pill choose Wegovy. 'We have a competitive advantage in the pill segment,' he said.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The finance director is stepping down, and the shares rose while Novo met analysts.",
+              "sources": [
+                "borsen"
+              ]
+            },
+            {
+              "text": "Søren Linding, a Jyllands-Posten commentator, writes that the fall in sales has stopped but the loss of market share to Novo's chief rival has not.",
+              "sources": [
+                "jp"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Novo Nordisk, the Danish drugmaker, raised its sales forecast for 2026 on Wednesday. It now expects sales between 2 per cent below and 2 per cent above last year's, up from a 6 per cent fall to no growth.",
+              "sources": [
+                "borsen",
+                "kristeligt_dagblad",
+                "dr",
+                "politiken",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The Wegovy pill, a weight-loss drug, sold 5.4 billion kroner in the third quarter; analysts had expected 4.6 billion. Total sales rose 4 per cent in local currencies to 79.2 billion kroner.",
+              "sources": [
+                "borsen",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Karsten Munk Knudsen, the finance director, told Ritzau that 80 per cent of patients who start on a pill choose Wegovy.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The finance director is stepping down, and the shares rose while Novo met analysts.",
+              "sources": [
+                "borsen"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Novo Nordisk, the Danish drugmaker, raised its 2026 sales forecast on Wednesday and now expects sales between 2 per cent below and 2 per cent above last year's. Its Wegovy weight-loss pill sold 5.4 billion kroner in the third quarter, against analysts' 4.6 billion.",
+              "sources": [
+                "borsen",
+                "kristeligt_dagblad"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Novo raises its sales forecast",
+        "deck": "The Wegovy pill sold 5.4 billion kroner in the quarter, against analysts' 4.6 billion; the finance director is stepping down."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "We have a competitive advantage in the pill segment.",
+          "attribution": "Karsten Munk Knudsen, finance director of Novo Nordisk",
+          "attribution_source": "kristeligt_dagblad"
+        }
+      ],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/novo-opjusterer-og-finansdirektor-stopper-aktien-stiger-under-mode-med-analytikere",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Novo opjusterer, og finansdirektør stopper – aktien stiger under møde med analytikere",
+          "url": "https://borsen.dk/nyheder/virksomheder/novo-opjusterer-og-finansdirektor-stopper-aktien-stiger-under-mode-med-analytikere",
+          "published_at": "2026-11-04T06:16:59.000000Z",
+          "content_hash": "sha256:8c20e66aff040ef0c86902d4f4199ac49190aa97f0150c379cc94e3785b00f07",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c1413efb-70a4-4ce3-a316-16e201c60505",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Novo løfter prognosen for salget i 2026",
+          "url": "https://www.kristeligt-dagblad.dk/novo-loefter-prognosen-salget-i-2026",
+          "published_at": "2026-11-04T06:46:28.000000Z",
+          "content_hash": "sha256:1d26abe05b9cc9d0416a3acb12d3c8a6ec283a4a7b8d28213539d7abe02d4c65",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c7a7443f-0cfa-494b-b98b-37ec5df4241f",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Wegovy-pillen har overpræsteret for Novo",
+          "url": "https://www.kristeligt-dagblad.dk/wegovy-pillen-har-overpraesteret-novo",
+          "published_at": "2026-11-04T10:53:17.000000Z",
+          "content_hash": "sha256:a68e3cb1c854bbb8b4cb2b73224e22026b666da6bbe1a68d893b96f3fb1964d8",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7fe4bfe3-8076-4aa3-916f-7d5dbab1c6d2",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Nyt regnskab: Novo tør igen skrue op for forventningerne",
+          "url": "https://www.dr.dk/nyheder/penge/nyt-regnskab-novo-toer-igen-skrue-op-forventningerne",
+          "published_at": "2026-11-04T06:42:56.000000Z",
+          "content_hash": "sha256:ba440d45b0923fefb16bcf9190c9edbebfa81df2bd2b6021f16f06215e4af9d2",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11047070",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Stærkt pille-salg får Novo til at hæve forventningerne til årets omsætning",
+          "url": "https://politiken.dk/danmark/oekonomi/virksomheder/art11047070/St%C3%A6rkt-pille-salg-f%C3%A5r-Novo-til-at-h%C3%A6ve-forventningerne-til-%C3%A5rets-oms%C3%A6tning",
+          "published_at": "2026-11-04T06:54:29.000000Z",
+          "content_hash": "sha256:bcd1042f2c8513c896f9ef6dbb910d306677202e07e087a49edb845d677d0e73",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d3b4d096-2e18-5f22-a75a-299970d25dfc",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Novo løfter prognosen for salget i 2026",
+          "url": "https://www.berlingske.dk/business/novo-loefter-prognosen-for-salget-i-2026",
+          "published_at": "2026-11-04T07:07:44.000000Z",
+          "content_hash": "sha256:ac14a79f2b1133a94e677eea2bb6bf9fc0ead9c9d0d527b3b26a2a64c1a8cebb",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19799991",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Søren Linding: Novo har stoppet blødningen. Men ikke tabet til ærkerivalen",
+          "url": "https://jyllands-posten.dk/kommentar/ECE19799991/soeren-linding-hvornaar-stopper-novos-tab-af-markedsandele/",
+          "published_at": "2026-11-04T12:10:00.000000Z",
+          "content_hash": "sha256:14a4eafe4a32f30060d4d805c44993e2af89effd36fc5e864a6727789d4223bd",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "6dbbb7d2-54d2-4bad-adf8-3db5b757488b",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Novo sales boosted by Wegovy weight-loss pill",
+          "url": "https://www.ft.com/content/6dbbb7d2-54d2-4bad-adf8-3db5b757488b",
+          "published_at": "2026-11-04T09:01:48.000000Z",
+          "content_hash": "sha256:b44e6fffb967f4eb5713ba54109ccddd83056d312dd3a5955cd021a8420be810",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004032593",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Novo Nordisk Lifts Guidance as Rollout of Wegovy Weight-Loss Pill Continues",
+          "url": "https://www.wsj.com/health/pharma/novo-nordisk-lifts-guidance-as-rollout-of-wegovy-weight-loss-pill-continues-1f748068",
+          "published_at": "2026-11-04T08:41:00.000000Z",
+          "content_hash": "sha256:581282b3185cccefc2577a6fd7847e42152aca99bdadf31797416dd0d64dc0b1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "pupils-strike-against-su-cuts",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Education",
+      "copy": {
+        "headline": "40,000 pupils walk out of class over cuts to student grants",
+        "body": {
+          "standard": [
+            {
+              "text": "About 40,000 pupils at 57 upper-secondary schools walked out of class on Wednesday over the government's plan to cut SU, the state education grant, according to Danske Gymnasieelevers Sammenslutning, a union of upper-secondary pupils. At some schools pupils blocked classrooms so that lessons could not go ahead.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen"
+              ]
+            },
+            {
+              "text": "The plan, part of a budget bill that also adds money for defence, would end the grant for students living at home whose parents together earn more than 710,077 kroner a year. About 81,000 young people would be hit.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Demonstrators outside Christiansborg, the parliament building, accused politicians of breaking a promise and aimed most of their anger at SF, a left-wing party, and Radikale Venstre, a social-liberal party.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "politiken"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "About 40,000 pupils at 57 upper-secondary schools walked out of class on Wednesday, according to Danske Gymnasieelevers Sammenslutning, a union of upper-secondary pupils. They oppose a government plan to end SU, the state education grant, for about 81,000 students living at home with well-paid parents.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Pupils strike over grant cuts",
+        "deck": "About 10,000 were expected at a march on parliament in Copenhagen."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f62c43a1-f054-4014-abde-309ba7590700",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Studerende samles foran Christiansborg i protest mod SU-besparelser",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/studerende-samles-foran-christiansborg-i-protest-mod-su-besparelser",
+          "published_at": "2026-11-04T12:41:39.000000Z",
+          "content_hash": "sha256:838799e3c1b840adfb0fa28832e724295f8ffec3a2def0e1e9640c7efb264079",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a5bd5452-653e-5985-bbc9-df3eb1038d0e",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Studerende samles foran Christiansborg i protest mod SU-besparelser",
+          "url": "https://www.berlingske.dk/danmark/studerende-samles-foran-christiansborg-i-protest-mod-su-besparelser",
+          "published_at": "2026-11-04T16:13:49.000000Z",
+          "content_hash": "sha256:c5101bba419eb448cd99cd9dfe4e63afadff4e187c03105ecb7087ff93ac22b4",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:0ad4e7dc-ac04-40fc-961c-83f92a0ec6ef",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Til demonstration tordnede de mod løftebrud: Tænk jer om en ekstra gang",
+          "url": "https://www.dr.dk/nyheder/politik/til-demonstration-tordnede-de-mod-loeftebrud-taenk-jer-om-en-ekstra-gang",
+          "published_at": "2026-11-04T18:47:02.000000Z",
+          "content_hash": "sha256:603aad41f48839c17d36f9001df81d888791ff9ef5eb53aefe22636a640f7fe1",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11045731",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Vrede unge demonstranter: »De røvrender os jo. Især SF og de radikale«",
+          "url": "https://politiken.dk/danmark/art11045731/Vrede-unge-demonstranter-%C2%BBDe-r%C3%B8vrender-os-jo.-Is%C3%A6r-SF-og-de-radikale%C2%AB",
+          "published_at": "2026-11-04T17:05:00.000000Z",
+          "content_hash": "sha256:6e4152388fb59d8a74faabd555f8ebd31baf5f227c7efad0a4c036899010067a",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/elever-demonstrerer-mod-su-forringelser-vi-er-unge-ikke-millionaerer",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Elever demonstrerer mod SU-forringelser: “Vi er unge – ikke millionærer”",
+          "url": "https://borsen.dk/nyheder/politik/elever-demonstrerer-mod-su-forringelser-vi-er-unge-ikke-millionaerer",
+          "published_at": "2026-11-04T13:58:57.000000Z",
+          "content_hash": "sha256:dcda622fde9739dbc4e0bef844684abc50d6fc22a7ab20c447dfe5fcae014e61",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "vance-says-iran-war-lost-midterms",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Vance blames the Iran war for the Republicans' midterm defeat",
+        "body": {
+          "standard": [
+            {
+              "text": "J.D. Vance, America's vice-president, wrote on X on Wednesday that the war in Iran cost the Republicans Tuesday's midterm elections, in which they lost both the Senate and the House of Representatives to the Democrats. 'Everyone knows why we lost,' he wrote.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "dr"
+              ]
+            },
+            {
+              "text": "Donald Trump conceded on election night that the war was 'part of it', but maintains that acting against Iran was the right decision.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The Washington Post calls Vance's post a 'sharp break' with Trump; the New York Times writes that Vance spoke with Trump's apparent approval. Most observers see Vance as a possible presidential candidate in 2028.",
+              "sources": [
+                "kristeligt_dagblad",
+                "nytimes"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "J.D. Vance, America's vice-president, wrote on Wednesday that the war in Iran cost the Republicans the midterm elections, in which they lost both houses of Congress. Donald Trump has conceded the war was 'part of it'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Vance blames the Iran war for defeat",
+        "deck": "Republicans lost both houses of Congress; Donald Trump still says the war was the right decision."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3ec82560-2411-4538-84f6-9298d8f6a8f5",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "J.D. Vance: Iran-krigen er årsag til vores valgnederlag",
+          "url": "https://www.kristeligt-dagblad.dk/udland/jd-vance-iran-krigen-er-aarsag-til-vores-valgnederlag",
+          "published_at": "2026-11-04T16:16:13.000000Z",
+          "content_hash": "sha256:9c24ae382258e9ecec8117005b376f9a9b6f0853fac1b8f210847bb7504cb80e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11048199",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Ekspert: Bemærkelsesværdigt, at der kun går få timer, inden en af Trumps egne lægger afstand",
+          "url": "https://politiken.dk/internationalt/art11048199/Ekspert-Bem%C3%A6rkelsesv%C3%A6rdigt-at-der-kun-g%C3%A5r-f%C3%A5-timer-inden-en-af-Trumps-egne-l%C3%A6gger-afstand",
+          "published_at": "2026-11-04T21:24:46.000000Z",
+          "content_hash": "sha256:94bd78df50dd6c76da0ecc53b2137bdf1355625bea186d1470f4aa63957189b0",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:4b11eb82-5276-4165-9a19-de6dedab03f2",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "J.D. Vance: Vi tabte på grund af Iran-krigen",
+          "url": "https://www.dr.dk/nyheder/udland/valg-i-usa/midtvejsvalg-i-usa?focusId=12775215",
+          "published_at": "2026-11-04T18:24:08.000000Z",
+          "content_hash": "sha256:6594fd398c75459e0ee10f8d9f80d960b3154272723da4eb2580df6d8db0a3e3",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "crz98zqkz7z0o",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Vance walks Trump tightrope with scathing election critique blaming Iran war",
+          "url": "https://www.bbc.co.uk/news/articles/crz98zqkz7z0o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-05T03:47:56.000000Z",
+          "content_hash": "sha256:0055d51ee03025422c7ef8435bb55d2cff7d76d5c25ec901819dc92f9a3e46f0",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "6bc8be51-5bd8-468c-bd3c-82bbc2866ba1",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Vance blames Iran war for crushing Republican midterms defeat",
+          "url": "https://www.ft.com/content/6bc8be51-5bd8-468c-bd3c-82bbc2866ba1",
+          "published_at": "2026-11-04T21:34:58.000000Z",
+          "content_hash": "sha256:062668794fed22e7343d7e7ca63b05fb3e2f6f536cfd921b900fe2aef8b5e587",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/04/jd-vance-iran-war-midterms-election",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "JD Vance says US war on Iran is ‘real reason’ Republicans lost midterm elections",
+          "url": "https://www.theguardian.com/us-news/2026/nov/04/jd-vance-iran-war-midterms-election",
+          "published_at": "2026-11-04T17:15:33.000000Z",
+          "content_hash": "sha256:8369fb48ca15d0561f8b4c4fdef8cec6b521740449491e847fcc18fbdc3fa402",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/04/us/politics/vance-iran-war-midterms-trump.html",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Vance, in Break With Trump, Blames Iran War for Republicans’ 2026 Midterm Losses",
+          "url": "https://www.nytimes.com/2026/11/04/us/politics/vance-iran-war-midterms-trump.html",
+          "published_at": "2026-11-04T23:26:48.000000Z",
+          "content_hash": "sha256:7f3a323429c40b3dea097b2b0fc6369f6847bb3966a83dabc941f09fc20c0e47",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004035176",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Vice President JD Vance blamed the war in Iran for the Republicans’ stunning midterms losses and issued a rare public rebuke of the ongoing military campaign his boss still supports",
+          "url": "https://www.wsj.com/politics/policy/vances-break-with-trump-on-iran-follows-weeks-of-handwringing-over-war-6b43c90c",
+          "published_at": "2026-11-04T22:31:00.000000Z",
+          "content_hash": "sha256:ee0962aa932d8e995dd93c39ddf9ccbe231cda56cfe76939571d529480d2a351",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "french-blood-banks-cooling-hack",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "Hackers raise temperatures in French blood banks' cold stores",
+        "body": {
+          "standard": [
+            {
+              "text": "Hackers raised temperature and defrosting thresholds to 'very high levels' at three cold stores of EFS, France's national blood service, on Monday, EFS said. Alarms let staff step in before any stored blood was damaged.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            },
+            {
+              "text": "The attack was aimed at the operators of the blood banks' cooling systems, not at the banks themselves. A press release names one as Coolworld, a refrigeration supplier, and says the attackers are reported to have changed freezer settings from about -30°C to 110°C.",
+              "sources": [
+                "dr",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "French authorities have opened an investigation. The same day, hackers took over the cooling systems of supermarkets in eight countries and spoiled tonnes of food.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Hackers raised temperatures at three cold stores of EFS, France's national blood service, on Monday. Alarms let staff step in before any blood was damaged, and French authorities have opened an investigation.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "French blood banks hacked",
+        "deck": "Alarms let technicians step in before any blood was spoiled; supermarkets in eight countries were hit the same day."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6570d618-45ae-401e-9ca4-df0c1f6108be",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Blodbanker ramt af cyberangreb i Frankrig",
+          "url": "https://www.kristeligt-dagblad.dk/udland/blodbanker-ramt-af-cyberangreb-i-frankrig",
+          "published_at": "2026-11-04T13:44:37.000000Z",
+          "content_hash": "sha256:d5f95a82eaf400654596a719b94f63f1fc02620bbccc3eec25a3d2288b724cee",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d44f52b5-e4f7-40ea-8d94-612fcbe82146",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Teknikere handlede hurtigt, da franske blodbanker blev forsøgt angrebet af hackere",
+          "url": "https://www.dr.dk/nyheder/udland/teknikere-handlede-hurtigt-da-franske-blodbanker-blev-forsoegt-angrebet-af-hackere",
+          "published_at": "2026-11-04T18:00:00.000000Z",
+          "content_hash": "sha256:41ee115ed87196c74fea509f212bd67428ce63f74d77a4d46f37505d7fa6c8a7",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15270321/?publisherId=13567919&lang=da",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Cyberangreb truer blodplasmaforsyninger i Frankrig.",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15270321/cyberangreb-truer-blodplasmaforsyninger-i-frankrig?lang=da",
+          "published_at": "2026-11-04T13:45:12.000000Z",
+          "content_hash": "sha256:9e1a2bb2f8d61b171030cc154d8dcb3e049139d5d39604b2cb1257e08c9166f2",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c8vgxyvz6y9ro",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "French blood storage impacted by freezer hacks as theories swirl about culprits",
+          "url": "https://www.bbc.co.uk/news/articles/c8vgxyvz6y9ro?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-04T16:26:15.000000Z",
+          "content_hash": "sha256:5146207491a7ec85b2ffc6651a3d94fcec3c1bb3cf5d1dac07f543a7f4ff3bfe",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/technology/2026/nov/04/france-national-blood-service-hack-cyber-attack-europe",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "French blood banks hacked in latest cyber-attack on Europe",
+          "url": "https://www.theguardian.com/technology/2026/nov/04/france-national-blood-service-hack-cyber-attack-europe",
+          "published_at": "2026-11-04T13:22:28.000000Z",
+          "content_hash": "sha256:a375fdd4d118cacd1dc8aca1ae03033cbc15011e3eaa84df23bd4101400756f1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "hydrogen-pipeline-bookings-met",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Energy",
+      "copy": {
+        "headline": "Danish firms book enough space in a hydrogen pipeline to Germany",
+        "body": {
+          "standard": [
+            {
+              "text": "Danish companies have booked 0.557 GW of capacity in a planned hydrogen pipeline to Germany. That is more than the 0.5 GW the Folketing, Denmark's parliament, set as a condition in September, when it agreed more state support for the project. Energinet, the state-owned operator of Denmark's gas and electricity grids, announced the figure on Wednesday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "The 133 km pipeline is to run from Esbjerg, a port city in West Jutland, to German factories that will use hydrogen made with renewable energy. The bookings are not binding: companies can cancel them until 31 December 2027.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp"
+              ]
+            },
+            {
+              "text": "Politicians quoted by Jyllands-Posten fear the project will cost Danish taxpayers billions of kroner.",
+              "sources": [
+                "jp"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Danish companies have booked 0.557 GW of capacity in a planned hydrogen pipeline to Germany, beating the 0.5 GW the Folketing, Denmark's parliament, required. The bookings can be cancelled until 31 December 2027.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Hydrogen pipeline passes its booking test",
+        "deck": "Bookings of 0.557 GW beat parliament's condition of 0.5 GW, but companies can cancel them until the end of 2027."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "93be5048-ccd8-4362-9e5d-5552281ce8eb",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Danske virksomheder indfrier bookingkrav til nyt brintrør",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/danske-virksomheder-indfrier-bookingkrav-til-nyt-brintroer",
+          "published_at": "2026-11-04T11:55:47.000000Z",
+          "content_hash": "sha256:51bcde6a1ae7f6fdbdb4d130e236e67c4ccd42e0616bc0beb100b0e0837d8935",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/baeredygtig/brintbranche-forpligter-sig-klar-til-at-eksportere-til-tyskland",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Brintbranche forpligter sig: Klar til at eksportere til Tyskland",
+          "url": "https://borsen.dk/nyheder/baeredygtig/brintbranche-forpligter-sig-klar-til-at-eksportere-til-tyskland",
+          "published_at": "2026-11-04T12:00:59.000000Z",
+          "content_hash": "sha256:685a8848662371e76b009acb946ee6a62a991c5b8ca9d9977e8198dce7a6151e",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19801972",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Brintrør rykker tættere på: Politikere frygter en milliardlussing til danskerne",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19801972/brintroer-rykker-taettere-paa-politikere-frygter-en-milliardlussing-til-danskerne/",
+          "published_at": "2026-11-04T16:21:24.000000Z",
+          "content_hash": "sha256:3c776e27d9eacf153a8c5f2112f4e8784df133a25262274d3323ab841c6dab06",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15269877/?publisherId=13560944&lang=da",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Hydrogen Denmark: Nu kommer brintrøret",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15269877/hydrogen-denmark-nu-kommer-brintroret?lang=da",
+          "published_at": "2026-11-04T11:39:01.000000Z",
+          "content_hash": "sha256:828f4c4f736054f5f8634ffb41fd7aed59f12dba64cb289ef843ad04208f5dc6",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15263367/?publisherId=10304728&lang=da",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Bookinger i brintrøret overstiger kravet på 0,5 GW",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15263367/bookinger-i-brintroret-overstiger-kravet-pa-05-gw?lang=da",
+          "published_at": "2026-11-04T11:27:31.000000Z",
+          "content_hash": "sha256:a7aa7e821f9644bef8dabc5f7ffbcd02cd2892b087cd33206f6b68902525f106",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "dmi-pilot-details-stolen",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Intruders take data on 5,000 pilots from Denmark's weather institute",
+        "body": {},
+        "lede": {
+          "text": "Intruders downloaded the names, email addresses, nationalities and pilot certificate numbers of about 5,000 pilots using Northavimet, a Nordic weather portal, in a breach at the Danish Meteorological Institute on 22 October.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "cf51d419-bb74-4b69-9e27-71f1bd404369",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "5000 piloter fik stjålet personoplysninger i databrud hos DMI",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/5000-piloter-fik-stjaalet-personoplysninger-i-databrud-hos-dmi",
+          "published_at": "2026-11-04T17:46:25.000000Z",
+          "content_hash": "sha256:62dd3bb922bc3d9276da942f7995ab63dc53d53c9854ae5a8a9afc4afb75e9f3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d412042a-560f-4bcd-bb49-e552ff50fa64",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "DMI melder om databrud",
+          "url": "https://www.dr.dk/nyheder/seneste/dmi-melder-om-databrud",
+          "published_at": "2026-11-04T18:12:17.000000Z",
+          "content_hash": "sha256:d1072f47b5d6d4607073fcc5a6765a36df9364d974a0f944cf6f79d643dfb792",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "rigshospitalet-gets-two-more-weeks",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Health",
+      "copy": {
+        "headline": "Copenhagen hospital gets two more weeks to report on its liver-transplant unit",
+        "body": {},
+        "lede": {
+          "text": "Rigshospitalet, Copenhagen's university hospital, now has until 19 November to tell Sundhedsstyrelsen, the national health authority, how Denmark's only liver-transplant department will cope after firings and resignations among its surgeons.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b7422d96-989f-4b01-b477-0fd0a081abff",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Rigshospitalet får to uger mere til redegørelse efter uro",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/rigshospitalet-faar-uger-mere-til-redegoerelse-efter-uro",
+          "published_at": "2026-11-04T06:14:20.000000Z",
+          "content_hash": "sha256:61ca8e7741b77e36ff2375f4da6442fb02bab50f40c9565583e6ceab14ac655b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d5939f00-a591-4799-858f-4e56f33cc785",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Rigshospitalet får udskudt svarfrist i sag om fyringer",
+          "url": "https://www.dr.dk/nyheder/seneste/rigshospitalet-faar-udskudt-svarfrist-i-sag-om-fyringer",
+          "published_at": "2026-11-03T20:47:49.000000Z",
+          "content_hash": "sha256:44c5d5ffab130cfd79ab9a3ccc460917bd6826cc53622f7ce76d3243e2e3a305",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "great-belt-bridge-lifted-84-times",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Great Belt Bridge will be lifted 84 times for a 232 million kroner renovation",
+        "body": {},
+        "lede": {
+          "text": "The Great Belt Bridge, which links Zealand and Funen, will be lifted 84 times from April 2027, one span at a time, to renovate the western section's bearings for 232 million kroner.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "679f9eee-d12b-4269-a666-26a191e7ed49",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Storebæltsbroen løftes 84 gange under renovering til 232 millioner kroner",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/storebaeltsbroen-loeftes-84-gange-under-renovering-til-232-millioner-kroner",
+          "published_at": "2026-11-04T08:59:24.000000Z",
+          "content_hash": "sha256:fe6250fe2e25d1f675a2e66def09f75585438c79941fcd7b62cf23cddd143fce",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:73fb297e-db07-4360-ae6e-85e8ee0465da",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Storebæltsbroen skal løftes 84 gange i kæmpe renovering",
+          "url": "https://www.dr.dk/nyheder/indland/storebaeltsbroen-skal-loeftes-84-gange-i-kaempe-renovering",
+          "published_at": "2026-11-04T14:30:00.000000Z",
+          "content_hash": "sha256:817c78791360da83fe602735971d22cb83743c2a79927d5da6e153076b8dd1bc",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15267688/?publisherId=13559443&lang=da",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Storebæltsbroen skal løftes 84 gange i historisk renoveringsprojekt",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15267688/storebaeltsbroen-skal-loftes-84-gange-i-historisk-renoveringsprojekt?lang=da",
+          "published_at": "2026-11-04T08:00:00.000000Z",
+          "content_hash": "sha256:aa9a140138dfb51f3a0ea72e2d89c081638fe5760cbd6e13aae9634c6ec41b85",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "citizenship-language-test-loophole",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Majority in parliament wants a stricter Danish-language rule for citizenship",
+        "body": {},
+        "lede": {
+          "text": "A majority in the Folketing, Denmark's parliament, including parties in the government, wants the language requirement for citizenship tightened after Jyllands-Posten found that it can be met without speaking Danish.",
+          "sources": [
+            "kristeligt_dagblad",
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7c2451d7-e167-4ed6-a02f-b9e6d7f475d8",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Flertal vil gøre det sværere at blive statsborger efter kritik af sprogprøver",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/flertal-vil-goere-det-svaerere-blive-statsborger-efter-kritik-af-sprogproever",
+          "published_at": "2026-11-04T09:08:52.000000Z",
+          "content_hash": "sha256:531f6e620981f2c053b511c2cfef1fb795da65623be7c6e488828a25d95c2538",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19791021",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Selv de røde partier måber over nyt hul i udlændingeloven: »Jeg forstår det simpelthen ikke«",
+          "url": "https://jyllands-posten.dk/indland/ECE19791021/flertal-vil-goere-det-svaerere-at-blive-statsborger-efter-jpafsloering-det-er-bekymrende-og-skraemmende/",
+          "published_at": "2026-11-04T04:00:00.000000Z",
+          "content_hash": "sha256:33e1c7f70e88d6cdef8f4eff7885f5fbb09a8ceedb044821f1893a04a68167e8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "frederiksen-skips-cop31",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Climate",
+      "copy": {
+        "headline": "Frederiksen skips the climate summit for a second year running",
+        "body": {},
+        "lede": {
+          "text": "Mette Frederiksen, the prime minister, will skip COP31, the climate summit in the Turkish city of Antalya, for a second year running; Samira Nawa, the climate minister, attends but cannot join the leaders' talks.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "68abf703-d0b7-4a02-9bfc-f19329cddcb7",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Statsministeren fravælger at deltage i klimatopmødet COP31",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/statsministeren-fravaelger-deltage-i-klimatopmoedet-cop31",
+          "published_at": "2026-11-04T09:46:52.000000Z",
+          "content_hash": "sha256:bcd67c3c1ab084b08218025eb646592f9b749d876a246db4054be6474a4b03e4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:1b1d1ac4-42c4-49d3-96d3-984840e6602b",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Statsministeren fravælger klimatopmøde for andet år i træk",
+          "url": "https://www.dr.dk/nyheder/viden/klima/statsministeren-fravaelger-klimatopmoede-andet-aar-i-traek",
+          "published_at": "2026-11-04T10:18:11.000000Z",
+          "content_hash": "sha256:15e1aa8658ddf8d703bb9031d15cd6473f8c5795a4134e32f2839b77a5942f83",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "supreme-court-acquits-viborg-clerks",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Justice",
+      "copy": {
+        "headline": "Supreme Court clears two council workers who snooped on residents' records",
+        "body": {},
+        "lede": {
+          "text": "The Supreme Court ruled on Wednesday that two former employees of Viborg Municipality who looked up residents' records more than 300 times out of curiosity did not commit criminal abuse of office.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "917c8f34-0dda-433a-9d6a-f6766ea2b3e5",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Højesteret frifinder kvinder efter snagen i kommunalt system",
+          "url": "https://www.kristeligt-dagblad.dk/hoejesteret-frifinder-kvinder-efter-snagen-i-kommunalt-system",
+          "published_at": "2026-11-04T11:20:21.000000Z",
+          "content_hash": "sha256:56149dd2ea1f461ef0233f1d815da21db1e3ebcce7d932c8c275b262b0cffb5f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e48ea655-0b2b-461f-bed7-241b56f49e75",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Kvinders uberettigede kig i sagssystem var ikke strafbare",
+          "url": "https://www.kristeligt-dagblad.dk/kvinders-uberettigede-kig-i-sagssystem-var-ikke-strafbare",
+          "published_at": "2026-11-04T14:30:01.000000Z",
+          "content_hash": "sha256:f329bc0eed113bb16db69c6b3f1ab382ef82d0419e3b5c285fb3e33356bf90c1",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7bb6d017-484a-425d-ac1f-3ce1e55eca45",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Højesteret frifinder kvinder for snagen i datasystem",
+          "url": "https://www.dr.dk/nyheder/indland/hoejesteret-frifinder-kvinder-snagen-i-datasystem",
+          "published_at": "2026-11-04T11:48:17.000000Z",
+          "content_hash": "sha256:29fcc0e5aeb5c8cfedede4027aa0a31c9f3451d8a373f464387664c4652caa9d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "skodstrup-blast-pair-remanded",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Man and woman remanded for attempted murder over explosion at family home",
+        "body": {},
+        "lede": {
+          "text": "A man and a woman, both 35, were remanded in custody on Wednesday, charged with attempted murder over a September explosion at a family home near Skødstrup, in East Jutland, which injured nobody.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "daf2eb89-6fbd-48cf-8d58-4d5f17b7a490",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Mand og kvinde sigtet for forsøg på manddrab efter eksplosion",
+          "url": "https://www.kristeligt-dagblad.dk/mand-og-kvinde-sigtet-forsoeg-paa-manddrab-efter-eksplosion",
+          "published_at": "2026-11-04T08:28:02.000000Z",
+          "content_hash": "sha256:03478981d5dd42bb2e0ba248846a3ff06bb22a1bb6b5e696d3719808ad7a192e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:8afd37e5-15bc-5882-8d93-7734e2ac76bf",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Mand og kvinde varetægtsfængslet for drabsforsøg efter eksplosion",
+          "url": "https://www.berlingske.dk/indland/mand-og-kvinde-varetaegtsfaengslet-for-drabsforsoeg-efter-eksplosion",
+          "published_at": "2026-11-04T14:44:51.000000Z",
+          "content_hash": "sha256:42e512ce451b2b687cbd3f99601434dfe200259f5f8a82e0c91a32fc979b980e",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7a3e82f0-5c8a-4eab-a392-24743bc47536",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "To varetægtsfængslet efter eksplosion ved Skødstrup",
+          "url": "https://www.dr.dk/nyheder/seneste/varetaegtsfaengslet-efter-eksplosion-ved-skoedstrup",
+          "published_at": "2026-11-04T15:21:30.000000Z",
+          "content_hash": "sha256:a4cc62d41dfd7a2646b7a37e60ffb12493eb3cb427253bfc044101f18640d035",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "kierkegaard-library-stays-in-denmark",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "University of Copenhagen buys rare Kierkegaard collection, keeping it in Denmark",
+        "body": {},
+        "lede": {
+          "text": "The University of Copenhagen has bought 85 works by Søren Kierkegaard, the Danish philosopher, from a private collection for just under 10 million kroner, keeping them from sale abroad.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "dfcf88cf-c615-4b18-a1fb-51b9a60f080e",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Kierkegaard-samling reddet fra at blive solgt til udlandet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/kierkegaard-samling-reddet-fra-blive-solgt-til-udlandet",
+          "published_at": "2026-11-04T20:25:49.000000Z",
+          "content_hash": "sha256:519b18f5fe1573c38cef43b47376b4a8851fec14e02299a1353fe1ff777dbec3",
+          "primary": true,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "c25-highest-close-since-2024",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Markets",
+      "copy": {
+        "headline": "Danish shares close at their highest level in two years",
+        "body": {},
+        "lede": {
+          "text": "C25, Denmark's leading share index, rose 1.82 per cent on Wednesday to close at 2,026.62, its highest since September 2024 and just short of its record of 2,039.66.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "991ec2b7-e964-49d5-965f-340bd76b41d4",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Det danske C25-indeks lukker i højeste niveau i to år",
+          "url": "https://www.kristeligt-dagblad.dk/det-danske-c25-indeks-lukker-i-hoejeste-niveau-i-aar",
+          "published_at": "2026-11-04T16:18:59.000000Z",
+          "content_hash": "sha256:f178f942f4b640d8d25ee9587f472717581caec18848d05af44e0bbed68f3789",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/marketreports/c25-indekset-runder-milepael-efter-vild-optur-her-er-aktierne-i-fokus",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "C25-indekset runder milepæl efter vild optur: Her er aktierne i fokus",
+          "url": "https://borsen.dk/nyheder/marketreports/c25-indekset-runder-milepael-efter-vild-optur-her-er-aktierne-i-fokus",
+          "published_at": "2026-11-04T16:06:59.000000Z",
+          "content_hash": "sha256:1ad60c6148aa20bd345af5b16b5e05a7ddf58f0fd01f85d6ff5c25d4baf300bd",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "farmers-cool-on-troels-lund",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Farmers doubt Venstre's leader as the party's ties to agriculture cool",
+        "body": {},
+        "lede": {
+          "text": "Troels Lund Poulsen, leader of Venstre, a party with historic ties to farming, drew less applause than another party leader at a farmers' meeting, where Venstre farmers asked about the party's new course.",
+          "sources": [
+            "dr",
+            "jp",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ef9e772a-1333-4980-8fae-b029dffd98dc",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Venstres historiske bånd til landbruget er under pres: Tvivler på Troels Lund som formand",
+          "url": "https://www.dr.dk/nyheder/politik/venstres-historiske-baand-til-landbruget-er-under-pres-tvivler-paa-troels-lund-som-formand",
+          "published_at": "2026-11-04T17:30:00.000000Z",
+          "content_hash": "sha256:697f18ac11f14e0823904d1ca49f80c95f8afb6338c06588fafd92aa5f7829d3",
+          "primary": true
+        },
+        {
+          "source": "jp",
+          "source_id": "19799003",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Til landbrugsmøde trak en partileder flere klapsalver end de andre. Det var ikke Troels Lund",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19799003/til-landbrugsmoede-trak-en-partileder-flere-klapsalver-end-de-andre-det-var-ikke-troels-lund/",
+          "published_at": "2026-11-04T18:26:12.000000Z",
+          "content_hash": "sha256:9186e30fb71e1bf1d8c853892a8224d65ae702fc280b3c0d1e6c116da701b23c",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11045840",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Da landmændene sang et digt fra besættelsen var budskabet ikke til at misforstå",
+          "url": "https://politiken.dk/danmark/politik/art11045840/Da-landm%C3%A6ndene-sang-et-digt-fra-bes%C3%A6ttelsen-var-budskabet-ikke-til-at-misforst%C3%A5",
+          "published_at": "2026-11-04T18:48:40.000000Z",
+          "content_hash": "sha256:0910bc9d82cfa68e39f9eec1ee3c7f88dd90d52e70ec5ff35f20bfb50949591a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lauritz-founders-settle-20-million",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Lauritz.com's former management agrees to pay up to 20 million kroner",
+        "body": {},
+        "lede": {
+          "text": "The former management of Lauritz.com, a bankrupt online auction house, will pay up to 20 million kroner to settle a claim of 26.6 million kroner from the bankruptcy estate.",
+          "sources": [
+            "kristeligt_dagblad",
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e86f7176-b6b1-4a1f-8986-6e053e752352",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Tidligere Lauritz-ledelse betaler 20 millioner kroner i forlig med konkursbo",
+          "url": "https://www.kristeligt-dagblad.dk/tidligere-lauritz-ledelse-betaler-20-millioner-kroner-i-forlig-med-konkursbo",
+          "published_at": "2026-11-04T15:36:39.000000Z",
+          "content_hash": "sha256:e2912b3322086dcf820e52bf3cac1830547ab7a3016ad3b38f5e9f105f04571b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19801943",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Konkursboet Lauritz.com hiver 20 mio. kr. ind i forlig fra tidligere ledelse",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19801943/konkursboet-lauritzcom-hiver-20-mio-kr-ind-i-forlig-fra-tidligere-ledelse/",
+          "published_at": "2026-11-04T15:09:02.000000Z",
+          "content_hash": "sha256:8f53a2e5419383e4abfbc1b7c9c89083a6ba0a1013668c24b8b91c0498aee52b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "mike-johnson-quits-as-gop-leader",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Mike Johnson will not lead House Republicans after midterm defeat",
+        "body": {},
+        "lede": {
+          "text": "Mike Johnson, speaker of the US House of Representatives, will not stay on as the Republicans' leader in the House after his party lost both chambers of Congress in Tuesday's midterms, a spokesperson confirmed.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "567e2799-2fa6-4780-903d-4fe478210528",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Kilder: Mike Johnson fortsætter ikke som Republikanernes leder",
+          "url": "https://www.kristeligt-dagblad.dk/udland/kilder-mike-johnson-fortsaetter-ikke-som-republikanernes-leder",
+          "published_at": "2026-11-04T15:38:41.000000Z",
+          "content_hash": "sha256:c6607d38f7292ebd249748674d61aac2f6873b403846da8198153941ed78c974",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/medier-mike-johnson-traekker-sig-som-republikansk-leder-i-kongressen",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Medier: Mike Johnson trækker sig som republikansk leder i Kongressen",
+          "url": "https://borsen.dk/nyheder/udland/medier-mike-johnson-traekker-sig-som-republikansk-leder-i-kongressen",
+          "published_at": "2026-11-04T15:42:26.000000Z",
+          "content_hash": "sha256:733d747d7c1c239579fb3398d9231bc074e4f922f7c38f3a602b1f8b23d8f0d3",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:69a02b14-217d-5d77-966f-94f04a91ec2a",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Mike Johnson fortsætter ikke som Republikanernes leder",
+          "url": "https://www.berlingske.dk/internationalt/mike-johnson-fortsaetter-ikke-som-republikanernes-leder",
+          "published_at": "2026-11-04T23:16:46.000000Z",
+          "content_hash": "sha256:fde7eb67a0e0b2bbbd242e7649cf647476e5241a2d1a9971033e8bfa57e16d4b",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/04/mike-johnson-house-leadership",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Mike Johnson says he will not pursue House minority leader role – reports",
+          "url": "https://www.theguardian.com/us-news/2026/nov/04/mike-johnson-house-leadership",
+          "published_at": "2026-11-04T17:08:29.000000Z",
+          "content_hash": "sha256:c45dad4513c50d48b353b112ae30783a858a84579ae223b659071da0e64488b9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "joshua-wong-jailed-ten-years",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Hong Kong democracy activist Joshua Wong is jailed for 10 more years",
+        "body": {},
+        "lede": {
+          "text": "A Hong Kong court jailed Joshua Wong, the teenage face of the city's 2014 pro-democracy protests, for 10 more years for colluding with foreign forces; he had been due out in January.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "wsj"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2032d429-9fe7-4ccc-a13b-5410674e048f",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Demokratiforkæmper i Hongkong idømmes ti års fængsel",
+          "url": "https://www.kristeligt-dagblad.dk/udland/demokratiforkaemper-i-hongkong-idoemmes-ti-aars-faengsel",
+          "published_at": "2026-11-05T03:19:14.000000Z",
+          "content_hash": "sha256:b59da1144ae251aa04eb1ef6834fb3a8fc483b3557dede5c51a07bec2a068d95",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "bbc",
+          "source_id": "cwp9g3rlp8jlo",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Joshua Wong, face of Hong Kong's pro-democracy protests, jailed for 10 years",
+          "url": "https://www.bbc.co.uk/news/articles/cwp9g3rlp8jlo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-05T03:56:16.000000Z",
+          "content_hash": "sha256:3627ef0648399f7c6874065d668248e10eb8cab9fcbcc8710bf1b8061230f6f4",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/05/hong-kong-joshua-wong-sentenced-national-security-case",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Hong Kong pro-democracy activist Joshua Wong sentenced to 10 years in prison in national security case",
+          "url": "https://www.theguardian.com/world/2026/nov/05/hong-kong-joshua-wong-sentenced-national-security-case",
+          "published_at": "2026-11-05T04:04:49.000000Z",
+          "content_hash": "sha256:da8369edd48771dae040eea79d9496b20b9b36bdc775b3f9887b857f46668c6a",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/04/world/asia/joshua-wong-hong-kong-sentenced.html",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Joshua Wong, Hong Kong Democracy Activist, Is Sentenced to 10 Years in Prison",
+          "url": "https://www.nytimes.com/2026/11/04/world/asia/joshua-wong-hong-kong-sentenced.html",
+          "published_at": "2026-11-05T03:19:46.000000Z",
+          "content_hash": "sha256:31de021b8a34f04017b3de2dea584397a5b6fb2ca54daeb9b8955c58cd697da7",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004036137",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Hong Kong Extends Jailed Activist Joshua Wong’s Prison Term by 10 Years",
+          "url": "https://www.wsj.com/world/china/hong-kong-extends-jailed-activist-joshua-wongs-prison-term-by-10-years-6a9d9370",
+          "published_at": "2026-11-05T03:54:00.000000Z",
+          "content_hash": "sha256:30e54b8889bf1da1f3c4aa105257a4fc55aef2f97aff5462b17607df3b972897",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "alchemist-third-worlds-50-best",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Copenhagen's Alchemist ranks third among the world's best restaurants",
+        "body": {},
+        "lede": {
+          "text": "Alchemist, a Copenhagen restaurant, came third in the 50 Best Restaurants ranking announced early on Thursday, up from fifth last year; Spain's Asador Etxebarri came first and Kadeau, also in Copenhagen, eighth.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "aada8a3b-d610-4959-ab46-2a4f82247de6",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Spansk restaurant kåret til verdens bedste - Alchemist får tredjeplads",
+          "url": "https://www.kristeligt-dagblad.dk/udland/spansk-restaurant-kaaret-til-verdens-bedste-alchemist-faar-tredjeplads",
+          "published_at": "2026-11-05T03:29:46.000000Z",
+          "content_hash": "sha256:70b6d7a5f24a50ca09bbb8d7ff8ec9f42b986997036232340314d62fe015cd6b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:6947a6f5-b35b-4960-bd18-412bf989c90d",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "To danske restauranter i top 10 over bedste i verden",
+          "url": "https://www.dr.dk/nyheder/seneste/danske-restauranter-i-top-10-over-bedste-i-verden",
+          "published_at": "2026-11-05T03:14:41.000000Z",
+          "content_hash": "sha256:0e3229bb13096fc86c0a326fa51b99d075f637c76293e21974fd27ae59af24e4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "eurozone-inflation-four-per-cent",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Eurozone inflation rises to 4 per cent, double the central bank's target",
+        "body": {},
+        "lede": {
+          "text": "Eurozone inflation rose to 4 per cent in October, its highest in more than three years and double the European Central Bank's target, according to preliminary figures from Eurostat, the EU's statistics agency.",
+          "sources": [
+            "kristeligt_dagblad",
+            "wsj",
+            "ft"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7454a29a-38eb-415a-af21-c6b5b609f45c",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Inflationen i eurozonen stiger til det dobbelte af målsætning",
+          "url": "https://www.kristeligt-dagblad.dk/inflationen-i-eurozonen-stiger-til-det-dobbelte-af-maalsaetning",
+          "published_at": "2026-11-04T10:43:53.000000Z",
+          "content_hash": "sha256:921eb046539b5b8584bb7485c16b209d8fdc8be3e3f5a1af690f02ca4b23df16",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/inflation-rammer-4-pct-i-europa",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Inflation rammer 4 pct. i Europa",
+          "url": "https://borsen.dk/nyheder/okonomi/inflation-rammer-4-pct-i-europa",
+          "published_at": "2026-11-04T10:15:08.000000Z",
+          "content_hash": "sha256:24987c2ec78981fb02f1c609bc1fc62ee980e36cc6a0dc54a7be55e42ea75c07",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "23cedd6f-e550-4869-aee1-e0ec10ae7e51",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Eurozone inflation rises to 4% in October",
+          "url": "https://www.ft.com/content/23cedd6f-e550-4869-aee1-e0ec10ae7e51",
+          "published_at": "2026-11-04T10:25:26.000000Z",
+          "content_hash": "sha256:e6c29dfccc030d14df3db19f2d0ff6e55bd55591fb465d7a34b091ba07fdded9",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "a3da6c3a-4ab3-413c-bbeb-490d7cde34dc",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "October inflation in the Eurozone keeps ECB on course for another tightening",
+          "url": "https://www.ft.com/content/a3da6c3a-4ab3-413c-bbeb-490d7cde34dc",
+          "published_at": "2026-11-04T11:25:47.000000Z",
+          "content_hash": "sha256:9cca815c2e71a8c2ad21a49d927a0f02ff0e17424fbe3b15e9bdf96bfd3d2e13",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004033057",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Eurozone Inflation Rises to 4%, Driven by Energy Costs",
+          "url": "https://www.wsj.com/economy/global/eurozone-inflation-climbs-again-driven-by-energy-costs-0adbaef3",
+          "published_at": "2026-11-04T12:22:00.000000Z",
+          "content_hash": "sha256:a162884c2e4b5eec54ece2c4d8fb6637b875d7bdb40915ad709a02561d1b1270",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "herbert-blomstedt-dies-99",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Obituary",
+      "copy": {
+        "headline": "Conductor Herbert Blomstedt dies aged 99",
+        "body": {},
+        "lede": {
+          "text": "Herbert Blomstedt, the Swedish conductor who was the DR Symphony Orchestra's first chief conductor from 1967 to 1976, has died aged 99; he gave his last concert in May, in San Francisco.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "86b6e5b3-bdcd-4b37-b0e1-37e33465c5c4",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Den verdensberømte dirigent Herbert Blomstedt er død - 99 år",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/den-verdensberoemte-dirigent-herbert-blomstedt-er-doed",
+          "published_at": "2026-11-04T18:53:00.000000Z",
+          "content_hash": "sha256:01f84b48e2b6a796a41371b441586bd4e0d434fc371d3c2495ac464abc827d44",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:28ec7cd3-4e1d-4be4-a217-9df6e75adea5",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Verdens ældste dirigent var et 'mirakel'. Nu er han død",
+          "url": "https://www.dr.dk/nyheder/udland/verdens-aeldste-dirigent-var-et-mirakel-nu-er-han-doed",
+          "published_at": "2026-11-04T19:25:21.000000Z",
+          "content_hash": "sha256:55aa6511976c74fb5e457cec93af20fafce847acecb4f28611678ac8590eb73c",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/music/2026/nov/04/herbert-blomstedt-renowned-conductor-with-a-seven-decade-career-dies-aged-99",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Herbert Blomstedt, renowned conductor with a seven-decade career, dies aged 99",
+          "url": "https://www.theguardian.com/music/2026/nov/04/herbert-blomstedt-renowned-conductor-with-a-seven-decade-career-dies-aged-99",
+          "published_at": "2026-11-04T16:54:44.000000Z",
+          "content_hash": "sha256:99c5152583ca1a7d9f1daf84d665c0948d26d6824fce9914fcc7cbe54043464c",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/04/arts/music/herbert-blomstedt-dead.html",
+          "input_id": "export-2026-11-05-0430",
+          "original_title": "Herbert Blomstedt, Low-Key, Long-Performing Maestro, Dies at 99",
+          "url": "https://www.nytimes.com/2026/11/04/arts/music/herbert-blomstedt-dead.html",
+          "published_at": "2026-11-04T17:35:57.000000Z",
+          "content_hash": "sha256:fc450be94dc92393229af3fe0891ed38a99d30089d307d7daeb6549ae678aa91",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "pupils-strike-against-su-cuts",
+      "vance-says-iran-war-lost-midterms",
+      "french-blood-banks-cooling-hack",
+      "hydrogen-pipeline-bookings-met",
+      "dmi-pilot-details-stolen",
+      "rigshospitalet-gets-two-more-weeks",
+      "great-belt-bridge-lifted-84-times",
+      "citizenship-language-test-loophole",
+      "frederiksen-skips-cop31",
+      "supreme-court-acquits-viborg-clerks",
+      "skodstrup-blast-pair-remanded",
+      "kierkegaard-library-stays-in-denmark",
+      "c25-highest-close-since-2024",
+      "farmers-cool-on-troels-lund",
+      "lauritz-founders-settle-20-million",
+      "mike-johnson-quits-as-gop-leader",
+      "joshua-wong-jailed-ten-years",
+      "alchemist-third-worlds-50-best",
+      "eurozone-inflation-four-per-cent",
+      "herbert-blomstedt-dies-99"
+    ]
+  }
+}
