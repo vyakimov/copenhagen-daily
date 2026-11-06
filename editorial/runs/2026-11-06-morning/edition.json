@@ -1,0 +1,2820 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-06-morning",
+    "number": 32,
+    "name": "Friday edition",
+    "date": "2026-11-06",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-06T04:30:00.000000Z",
+    "generated_at": "2026-11-06T04:43:51.345446Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: Wall Street's AI sell-off, a billionaire buys Aarhus Airport's buildings, America's bigger consulate in Nuuk"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-11-03T04:30:00.000000Z",
+    "checked_until": "2026-11-06T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.468324Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.594857Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.295210Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.374953Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.260706Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.500605Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.404142Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.531799Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.437034Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.560502Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.853853Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.324145Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.810622Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.084189Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.178227Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.025819Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.987277Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.713510Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.779626Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.983855Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.011494Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.943451Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.036744Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.968309Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.784719Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.779088Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.842249Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.995653Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.881696Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.715061Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.914780Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.051943Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.082769Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.398784Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.126823Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.163870Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.210426Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.293013Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.337989Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.374099Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.107228Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.469715Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.062930Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.507056Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.237682Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.275367Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.577418Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.651379Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.780508Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.611902Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.860946Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.029741Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.938772Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.738623Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.900467Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.824662Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.347702Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.314462Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.200354Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.544284Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:49.383728Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.890187Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.890478Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.890636Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.890267Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.890412Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.890340Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.400057Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.890031Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.890571Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.478174Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.321414Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.279081Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.125160Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.672728Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.405810Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.544357Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.441348Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.577699Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.158038Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:52.646491Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:53.156704Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:52.934424Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:52.564280Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:51.973326Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:53.455774Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:53.029897Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:52.826838Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:52.431373Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.255928Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.244576Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.219218Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.663179Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.663028Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:46.732786Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:46.859372Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:46.235521Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:46.627344Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:46.163666Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:46.558424Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:45.883593Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:47.021491Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:46.440316Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:46.361781Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:45.985491Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.738706Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.772202Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.872028Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.455307Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.641621Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.418688Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.597532Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.554848Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.907932Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.670990Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.488551Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:48.698978Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.094838Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:50.668381Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-06T04:17:53.542082Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-06T04:17:53.541904Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-06T04:17:53.542263Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-06T04:17:53.541990Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-06T04:17:53.542185Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-06T04:17:53.541759Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:53.702657Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:53.965109Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:53.884982Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:54.176873Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:54.020949Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:54.056549Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-06T04:17:53.561518Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 3 November and 05:30 on 6 November, Copenhagen time. 126 of 132 feeds at 17 publishers polled; the Washington Post's six feeds failed."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-06-0430",
+      "sha256": "sha256:d9f5bd44fe1aa0f9a0842901c6c8ab594f14a65593900d4ede11a8f46bb88a56"
+    }
+  ],
+  "stories": [
+    {
+      "id": "bomb-threats-hit-ten-flights-nov6",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Hoax bomb threats disrupt dozens of flights across Europe",
+        "body": {
+          "extended": [
+            {
+              "text": "Hoax bomb threats disrupted flights across Europe on Thursday, for the second time in a week. The BBC counts at least 21 flights affected; the Guardian counts at least 34. Britain's government calls it a 'malicious hoax threat'.",
+              "sources": [
+                "bbc",
+                "guardian",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "In Copenhagen, police and the armed forces' bomb-disposal service searched two planes after a threat and found nothing suspicious. Their operation ended at about 10:30, and the airport kept running normally. Another plane from Copenhagen was one of two to land in Sofia, Bulgaria's capital, after threats.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "An Aer Lingus flight from Dublin to Rome, with 151 passengers and six crew, was diverted to Évreux, an air base in France. Rome's main airport received an emailed threat purporting to come from a fringe Russian ultranationalist group.",
+              "sources": [
+                "kristeligt_dagblad",
+                "wsj"
+              ]
+            },
+            {
+              "text": "Jeppe Bruus, the defence minister, would not link the threats directly, but told DR: 'We see a pattern.' Russia, he says, is stepping up its hybrid attacks on Europe, hostile pressure that mixes military and non-military means.",
+              "sources": [
+                "borsen"
+              ]
+            },
+            {
+              "text": "Rasmus Dahlberg, a crisis researcher, tells Jyllands-Posten that answering false alarm after false alarm can itself become dangerous.",
+              "sources": [
+                "jp"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Hoax bomb threats disrupted flights across Europe on Thursday, for the second time in a week. The BBC counts at least 21 flights affected; the Guardian counts at least 34.",
+              "sources": [
+                "bbc",
+                "guardian",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "In Copenhagen, police and the armed forces' bomb-disposal service searched two planes after a threat and found nothing suspicious. The airport kept running normally.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "An Aer Lingus flight from Dublin to Rome, with 151 passengers and six crew, was diverted to Évreux, an air base in France.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Jeppe Bruus, the defence minister, would not link the threats directly, but told DR: 'We see a pattern.' Russia, he says, is stepping up its hybrid attacks on Europe, hostile pressure that mixes military and non-military means.",
+              "sources": [
+                "borsen"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Hoax bomb threats disrupted dozens of flights across Europe on Thursday, for the second time in a week. In Copenhagen, police and bomb-disposal experts searched two planes and found nothing suspicious.",
+              "sources": [
+                "guardian",
+                "bbc",
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Bomb threats disrupt European flights",
+        "deck": "Bomb-disposal experts find nothing on two planes at Copenhagen Airport; the defence minister sees a pattern."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "We see a pattern.",
+          "attribution": "Jeppe Bruus, defence minister",
+          "attribution_source": "borsen"
+        },
+        {
+          "kind": "timeline",
+          "title": "How it unfolded",
+          "rows": [
+            {
+              "date": "Tuesday",
+              "text": "Threats hit flights across Europe, two of them bound for Warsaw"
+            },
+            {
+              "date": "Thursday morning",
+              "text": "Aer Lingus flight from Dublin to Rome diverted to Évreux in France"
+            },
+            {
+              "date": "10:30",
+              "text": "Copenhagen police end their search of two planes, finding nothing"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a6f56cfe-1ca2-4cf7-8ed7-c627792be20f",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Passagerfly på vej til europæiske destinationer ramt af bombetrusler",
+          "url": "https://www.kristeligt-dagblad.dk/udland/passagerfly-paa-vej-til-rom-omdirigeret-til-frankrig-efter-bombetrussel",
+          "published_at": "2026-11-05T09:13:20.000000Z",
+          "content_hash": "sha256:be70684cc8fc021880c4ac6a68cbf0d46ebb6745e6708aa1cac389b343ad19cb",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "866ea753-d9fb-499d-9353-bd332cfe0d95",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Bomberyddere finder intet mistænkeligt efter trussel mod to fly",
+          "url": "https://www.kristeligt-dagblad.dk/bomberyddere-i-koebenhavns-lufthavn-efter-anmeldelse",
+          "published_at": "2026-11-05T08:48:32.000000Z",
+          "content_hash": "sha256:e31db3de753fe156adc0065d822365e28dda4c8b975fa2b1c2ce829bf803fc04",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:98263683-1582-41cf-aaf4-db1e81fe0027",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "To fly i Københavns Lufthavn undersøgt af politi og bomberyddere",
+          "url": "https://www.dr.dk/nyheder/indland/bomberyddere-var-aktion-i-koebenhavns-lufthavn-i-morges-efter-anmeldelse",
+          "published_at": "2026-11-05T08:45:08.000000Z",
+          "content_hash": "sha256:02a7716cdb26e3170cb0b6ea4e025421efe72b68c45361f54f4eca2465014089",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/flere-fly-pa-vej-til-europaeiske-destinationer-ramt-af-bombetrusler",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Flere fly på vej til europæiske destinationer ramt af bombetrusler",
+          "url": "https://borsen.dk/nyheder/udland/flere-fly-pa-vej-til-europaeiske-destinationer-ramt-af-bombetrusler",
+          "published_at": "2026-11-05T10:25:44.000000Z",
+          "content_hash": "sha256:d40fc45d297b27e73cd479773cd6ed763330cd7f2fd6fb049068a9d077805c61",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/samfund/jeppe-bruus-efter-trusler-mod-fly-vi-ser-et-monster",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Jeppe Bruus efter trusler mod fly: “Vi ser et mønster”",
+          "url": "https://borsen.dk/nyheder/samfund/jeppe-bruus-efter-trusler-mod-fly-vi-ser-et-monster",
+          "published_at": "2026-11-05T18:11:12.000000Z",
+          "content_hash": "sha256:235b6cbc71df76015f25486bdd850b318a8911be65848db029a9e69e28331e8a",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11048950",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Bombetrusler mod fly: »Det usædvanlige her er omfanget og spredningen«",
+          "url": "https://politiken.dk/danmark/art11048950/Bombetrusler-mod-fly-%C2%BBDet-us%C3%A6dvanlige-her-er-omfanget-og-spredningen%C2%AB",
+          "published_at": "2026-11-05T18:38:07.000000Z",
+          "content_hash": "sha256:725fdbe1668cd8ccf35fcb3bf36d61f11e652c439da242e443692232a7e8b836",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19806027",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Bombetruslerne hagler ned over flytrafikken: Kriseforsker ser én mulig forklaring",
+          "url": "https://jyllands-posten.dk/international/europa/ECE19806027/kriseforsker-om-bombetrusler-vores-styrke-kan-vendes-mod-os-som-saarbarhed-og-svaghed/",
+          "published_at": "2026-11-05T16:00:00.000000Z",
+          "content_hash": "sha256:ae426256e2a83b24592b7724fdfcb39f6e14afaa63502c521d3fcaf207a329c6",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:1fa9711d-f478-52b6-bdef-df684b0e7a35",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "OVERBLIK: Stribe af fly ramt af bombetrusler i Europa",
+          "url": "https://www.berlingske.dk/internationalt/overblik-stribe-af-fly-ramt-af-bombetrusler-i-europa",
+          "published_at": "2026-11-05T13:50:55.000000Z",
+          "content_hash": "sha256:b1f1b06c06b1bb0d8de80c0f2a46594a773058729a730bec74a514042fb0bd2d",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmpqg08nz3pqo",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Hoax bomb threats target European airlines and airports for second time in a week",
+          "url": "https://www.bbc.co.uk/news/articles/cmpqg08nz3pqo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-05T17:39:48.000000Z",
+          "content_hash": "sha256:7a760673013a0b4534589da969af9a0a80409bbe95ed6af55e5adf5beb42d00a",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "e2eb8161-7620-494b-9905-4271164d0e4c",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Bomb threats issued against at least 20 more European flights",
+          "url": "https://www.ft.com/content/e2eb8161-7620-494b-9905-4271164d0e4c",
+          "published_at": "2026-11-05T14:34:26.000000Z",
+          "content_hash": "sha256:4249e40809ca62aaa40b27c401e32e6a7202603c1b472b3735caff47672c4c95",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004037074",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Bomb Threats Cause Diverted Flights, Emergency Landings Across Europe",
+          "url": "https://www.wsj.com/business/airlines/flights-across-europe-diverted-after-bomb-threats-2e860a9c",
+          "published_at": "2026-11-05T15:53:00.000000Z",
+          "content_hash": "sha256:7ed92a7c663c747eb8caa992b81112318d4ec98b36c97db1571da33cef492c95",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/05/bomb-threats-disrupt-flights-across-europe-and-renew-hybrid-warfare-fears",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Bomb threats disrupt dozens of flights across Europe, raising hybrid war fears",
+          "url": "https://www.theguardian.com/world/2026/nov/05/bomb-threats-disrupt-flights-across-europe-and-renew-hybrid-warfare-fears",
+          "published_at": "2026-11-05T18:17:36.000000Z",
+          "content_hash": "sha256:d6e9739767c7313cdf7aa3c3e86377d282e466b805bf79cfa75b33b0439c1d4d",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/05/world/europe/bomb-threats-airline-passengers.html",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Bomb Threats Disrupt European Flights and Rattle Passengers",
+          "url": "https://www.nytimes.com/2026/11/05/world/europe/bomb-threats-airline-passengers.html",
+          "published_at": "2026-11-05T19:39:19.000000Z",
+          "content_hash": "sha256:c8b1a3c2a4499f09801d0dd43cab6bac8958155e844ce25c369044a82dc26eb8",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/05/world/europe/bomb-threats-europe-flights-airlines.html",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "What to Know About the Bomb Threats Disrupting Flights in Europe",
+          "url": "https://www.nytimes.com/2026/11/05/world/europe/bomb-threats-europe-flights-airlines.html",
+          "published_at": "2026-11-05T20:38:38.000000Z",
+          "content_hash": "sha256:44d64b231634ef24d389e1eb8afb50d3da04f5b70f9aa491f242f5425684cad2",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "pro-russian-groups-claim-fridge-hacks",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Pro-Russian hackers claim attacks on supermarket fridges across Europe",
+        "body": {
+          "standard": [
+            {
+              "text": "Two pro-Russian hacker groups claimed on Thursday to be behind cyberattacks on supermarket refrigeration systems across Europe, attacks that turned display cases up to 50 degrees. Styrelsen for Samfundssikkerhed, Denmark's civil-security agency, says in a statement that it can neither confirm nor deny that the groups played a role, and warns that similar attacks could hit Denmark.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "The groups also claim, on a Telegram channel seen by DR, to have hacked cooling systems from Danfoss, a Danish multinational company, which told Berlingske it sees 'no indications of a successful attack'.",
+              "sources": [
+                "dr",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "A Danish expert quoted by Jyllands-Posten finds the claim credible; a chief consultant at Dansk Industri, an employers' organisation, doubts it, speaking to DR.",
+              "sources": [
+                "jp",
+                "dr"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Two pro-Russian hacker groups claimed on Thursday to be behind cyberattacks on supermarket refrigeration systems across Europe, including systems from Danfoss, a Danish multinational company. Danfoss sees no sign of a successful attack, and Styrelsen for Samfundssikkerhed, Denmark's civil-security agency, says it is too early to tell whether the groups played a role.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Pro-Russian hackers claim fridge attacks",
+        "deck": "Danfoss, a Danish multinational the hackers name, sees no sign of a successful attack; Danish authorities cannot confirm the claim."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9e4a600a-b7b1-4d17-aa5a-963fd2045c3b",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Pro-russiske hackere tager skylden for cyberangreb mod kølesystemer",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/pro-russiske-hackere-tager-skylden-cyberangreb-mod-koelesystemer",
+          "published_at": "2026-11-05T09:44:00.000000Z",
+          "content_hash": "sha256:58070d838b61c11b036c5ed7902b0d74ce677467ae140ff49bb69dd9c73cf4df",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7a0af4be-d6a6-4f45-843d-d1cf3e225683",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Pro-russiske hackergrupper tager skylden for omfattende hacking af køleskabe og kølediske",
+          "url": "https://www.dr.dk/verificerer/pro-russiske-hackergrupper-tager-ansvaret-omfattende-hacking-af-koeleskabe-og-koelediske",
+          "published_at": "2026-11-05T09:28:00.000000Z",
+          "content_hash": "sha256:c473a7f088450bf30c6345a6f9e262c03dd54556a86456ba663a8c2ee2b38838",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19804253",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Hackere skruede kølediske op på 50 grader. Nu tager to russiske grupper ansvaret og giver ofrene skylden",
+          "url": "https://jyllands-posten.dk/international/europa/ECE19804253/russiske-grupper-tager-ansvar-for-hackerangreb-der-ramte-koelediske-i-hele-europa/",
+          "published_at": "2026-11-05T09:41:31.000000Z",
+          "content_hash": "sha256:16b054baf08b688ae5bbef8496c84ddb542e8b193b05fb9bad9653cf05a1a2f8",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f6dae319-7f5b-56f9-a1d3-9bc7bc286953",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Danfoss er bekendt med hackergruppers påstande. Men der er »ingen indikationer på et vellykket angreb«",
+          "url": "https://www.berlingske.dk/business/danfoss-er-bekendt-med-hackergruppers-paastande-men-der-er-ingen-indikationer-paa-et-vellykket-angreb",
+          "published_at": "2026-11-05T12:38:30.000000Z",
+          "content_hash": "sha256:7fec6e5c75e5a68071cdca463c21168620d2f245fe1d7ed411d71d188816ac8b",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:06e91cda-4c20-4fa4-9ab1-76d0d6d5e265",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Pro-russiske grupper tager skylden for hackerangreb - men var det rent faktisk dem, der stod bag?",
+          "url": "https://www.dr.dk/verificerer/pro-russiske-grupper-tager-skylden-hackerangreb-men-var-det-rent-faktisk-dem-der-stod-bag",
+          "published_at": "2026-11-05T20:30:00.000000Z",
+          "content_hash": "sha256:4d52ac12d177af315ea635869b06bd72bf8d58fb1505a3c92014052e8ba17bee",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15271704/?publisherId=13562509&lang=da",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Styrelsen for Samfundssikkerhed er opmærksom på, at pro-russiske hackergrupper tager ansvar for cyberangreb",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15271704/styrelsen-for-samfundssikkerhed-er-opmaerksom-pa-at-pro-russiske-hackergrupper-tager-ansvar-for-cyberangreb?lang=da",
+          "published_at": "2026-11-05T09:32:15.000000Z",
+          "content_hash": "sha256:1ae2112430ec8b8458a752b83bedf6ce03d025bee03820717825ac817a16198c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nasdaq-falls-five-per-cent-ai-fears",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Markets",
+      "copy": {
+        "headline": "Nasdaq falls 5.5 per cent on fears that Democrats will curb AI data centres",
+        "body": {
+          "standard": [
+            {
+              "text": "The Nasdaq, a tech-heavy share index in New York, fell 5.5 per cent on Thursday, its biggest fall since Donald Trump's tariffs of April 2025. Investors fear that the Democrats, who won Tuesday's midterm elections, will slow the building of data centres for artificial intelligence.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Chipmakers fell hardest: by 17:00 Danish time Nvidia was down nine per cent and AMD and Micron about 17 per cent. Many of the candidates elected to Congress have promised to curb data centres, for instance with temporary bans on new ones.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Trump wrote on Truth Social, his own social network, that the stock market 'had one of the worst days in history' because of the election result.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The Nasdaq, a tech-heavy share index in New York, fell 5.5 per cent on Thursday, its biggest fall since April 2025. Investors fear that the Democrats, who won Tuesday's midterm elections, will slow the building of data centres for artificial intelligence. Chipmakers fell hardest.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Nasdaq falls 5.5 per cent",
+        "deck": "Chipmakers fell hardest; Trump blames the Democrats."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b5e3be7a-742c-4f1a-989f-8b2abdff1aff",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Modstand mod AI-datacentre får Nasdaq til at falde fem procent",
+          "url": "https://www.kristeligt-dagblad.dk/udland/modstand-mod-ai-datacentre-faar-nasdaq-til-falde-fem-procent",
+          "published_at": "2026-11-05T16:12:35.000000Z",
+          "content_hash": "sha256:fde7924a48f868c6e07f63017766059e6d1dbd6a5131ed910eba99d4144d5ca2",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "857c633e-d8f2-4ee2-8fb0-6546baa3fc41",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Trump giver Demokraternes sejr skylden for aktiers dyk",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-giver-demokraternes-sejr-skylden-aktiers-dyk",
+          "published_at": "2026-11-06T00:19:51.000000Z",
+          "content_hash": "sha256:60b8dd25c2385911fc77988a5f40c9fad7381e0e4b2a6bd06e4aa42287a5463a",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/investor/investorer-reagerer-pa-massive-kursfald-ai-boomet-har-lidt-et-knaek",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Investorer reagerer på massive kursfald: “AI-boomet har lidt et knæk”",
+          "url": "https://borsen.dk/nyheder/investor/investorer-reagerer-pa-massive-kursfald-ai-boomet-har-lidt-et-knaek",
+          "published_at": "2026-11-05T20:07:27.000000Z",
+          "content_hash": "sha256:6b05ad7c95c0d1a7d590fba3571535900c137342e37bec668bf04146307e9109",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-europa-blodbad-blandt-chipaktierne-efter-amerikansk-uro",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Aktier i Europa: Blodbad blandt chipaktierne efter amerikansk uro",
+          "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-europa-blodbad-blandt-chipaktierne-efter-amerikansk-uro",
+          "published_at": "2026-11-05T17:32:07.000000Z",
+          "content_hash": "sha256:74a756d6501ca0d7918ed650962567c1e81f672c86fd5b2a0a9b5fe1df68ae8e",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:7789dc6d-3289-53b7-939d-fb5015209af3",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "16.000 milliarder kroner er væk – historisk blodbad i aktiemarkedet",
+          "url": "https://www.berlingske.dk/oekonomi/16000-milliarder-kroner-er-vaek--historisk-blodbad-i-aktiemarkedet",
+          "published_at": "2026-11-05T22:03:25.000000Z",
+          "content_hash": "sha256:32c5e989e40bd5ade8d1679579149847f5753d550199d0958ed5c67be5a97f09",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:a84baab7-f7d8-41e0-9ccf-4f1b37aeb115",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Amerikansk frygt punkterede danske aktier",
+          "url": "https://www.dr.dk/nyheder/penge/amerikansk-frygt-punkterede-danske-aktier",
+          "published_at": "2026-11-05T17:00:53.000000Z",
+          "content_hash": "sha256:2c751f5b2f65c85a279904496136dece60f71b4ed96f729466eec3a1fe98e062",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11049908",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Ai-aktier i skudlinjen: Nasdaq falder fem procent",
+          "url": "https://politiken.dk/viden/art11049908/Ai-aktier-i-skudlinjen-Nasdaq-falder-fem-procent",
+          "published_at": "2026-11-05T17:46:14.000000Z",
+          "content_hash": "sha256:8709d69512f866bf250b259ac2bf10b1d9b9a442500ce941e9e994e4aa66995b",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmn04705rd8jo",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Global tech stocks plunge as US midterms add to AI slowdown fears",
+          "url": "https://www.bbc.co.uk/news/articles/cmn04705rd8jo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-06T02:57:24.000000Z",
+          "content_hash": "sha256:0b668ef45126d340e0f34c32006cc8ac3d92c14bd08596669524314e6c1becb6",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "3d079b3d-580d-400b-bf9c-56af6a08f60f",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Wall Street sheds $3.2tn as tech-heavy Nasdaq plunges",
+          "url": "https://www.ft.com/content/3d079b3d-580d-400b-bf9c-56af6a08f60f",
+          "published_at": "2026-11-05T22:41:52.000000Z",
+          "content_hash": "sha256:ff41ba0762b806309cf781ca1d6fd1882d6dc974e4e29f287c55a2de634a7652",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/business/2026/nov/05/nasdaq-heading-for-worst-day-in-18-months-as-wall-street-sustains-widespread-losses",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Nasdaq sees worst day in 18 months as investors bet on AI slowdown after Democrats’ election triumph",
+          "url": "https://www.theguardian.com/business/2026/nov/05/nasdaq-heading-for-worst-day-in-18-months-as-wall-street-sustains-widespread-losses",
+          "published_at": "2026-11-05T21:23:18.000000Z",
+          "content_hash": "sha256:e46a56585f6d0365f10d170248a67eda713a2f997aeeb64f35a06213dde46bf2",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004038799",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Wall Street Gets $2.5 Trillion AI Reality Check With Historic Rout of Tech Stocks",
+          "url": "https://www.wsj.com/finance/stocks/wall-street-gets-2-5-trillion-ai-reality-check-with-historic-rout-of-tech-stocks-93985d7c",
+          "published_at": "2026-11-05T21:41:00.000000Z",
+          "content_hash": "sha256:a7de0396e19ca8f798716d016f959be160a4b6f0fd0a76b32cf6eb0a13a4a97f",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004038277",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "U.S. Stocks Slide as AI Rally Hits a Wall",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-ai-rally-hits-a-wall-ec689f1e",
+          "published_at": "2026-11-05T21:51:00.000000Z",
+          "content_hash": "sha256:cd9507e07fb95ad8feebc6aea63d578c7eca0b85cf9f98523b05e700abd73986",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/05/business/stocks-midterms-artificial-intelligence.html",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Stocks Erase Post-Midterm Elections Rally, Dragged Down by Tech",
+          "url": "https://www.nytimes.com/2026/11/05/business/stocks-midterms-artificial-intelligence.html",
+          "published_at": "2026-11-06T00:48:29.000000Z",
+          "content_hash": "sha256:9db89b033a3ddd01210441298d7a78814136e969d049a6695751fafb39c19c8b",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "7c6ceb4f-d7b1-49ec-9047-0e2e4cd2615c",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Global stocks tumble as Democratic midterm sweep sparks AI rout",
+          "url": "https://www.ft.com/content/7c6ceb4f-d7b1-49ec-9047-0e2e4cd2615c",
+          "published_at": "2026-11-05T16:59:34.000000Z",
+          "content_hash": "sha256:eb0640bf55f1dab65928cf5914261355e70f19d5c3532db51abf5449cbb710e2",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "heartland-buys-aarhus-airport-buildings",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Billionaire buys struggling Aarhus Airport's buildings for 90 million kroner",
+        "body": {
+          "standard": [
+            {
+              "text": "Aarhus Airport, in east Jutland, is selling its terminal, hotel, parking areas and part of its land for 90 million kroner to Heartland, a company backed by Anders Holch Povlsen, the owner of Bestseller, a clothing company. The airport will rent the buildings back and run them as before.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "borsen",
+                "berlingske",
+                "jp"
+              ]
+            },
+            {
+              "text": "Aarhus Municipality will turn its 200 million kroner loan from 2019, and about 90 million in interest, into shares, leaving it with 90 per cent of the airport.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Anders Winnerskjold, the mayor of Aarhus, said in a statement that the deal means 'we do not have to spend more taxpayers' money on Aarhus Airport'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Aarhus Airport, in east Jutland, is selling its terminal, hotel and parking for 90 million kroner to Heartland, a company backed by Anders Holch Povlsen, the owner of Bestseller, a clothing company, and will rent them back. Aarhus Municipality turns its 200 million kroner loan into shares.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Aarhus Airport sells its buildings",
+        "deck": "The airport will rent them back; Aarhus Municipality turns its loan into shares."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d13232b4-7eef-4622-a25c-9dcba7731b63",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Kriseramt lufthavn i Aarhus sælger bygninger til Bestseller-ejer",
+          "url": "https://www.kristeligt-dagblad.dk/kriseramt-lufthavn-i-aarhus-saelger-bygninger-til-bestseller-ejer",
+          "published_at": "2026-11-05T08:22:20.000000Z",
+          "content_hash": "sha256:994e2e685a403af4c2ccd5d5acd142ac6c323788e292fff800071e9dbbd00401",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19804319",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Formand efter handel med Holch Povlsen: Lufthavn står i en »helt anderledes stærk situation«",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19804319/formand-efter-handel-med-holch-povlsen-aarhus-airport-staar-i-en-helt-anderledes-staerk-situation/",
+          "published_at": "2026-11-05T14:00:00.000000Z",
+          "content_hash": "sha256:86c96680b859f4850eee0eed9e9cceb5db3fabb7f88e24b75c9ecfc111a91359",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19805606",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Borgmester om lufthavnsmillioner: »Pengene er tabt«",
+          "url": "https://jyllands-posten.dk/samfund/ECE19805606/borgmester-om-lufthavnsmillioner-pengene-er-tabt/",
+          "published_at": "2026-11-05T12:49:30.000000Z",
+          "content_hash": "sha256:b1bd782751fa7b21b8f2ad82b35468e7964c4ae69d695990088413b07ac25afe",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:1fd600e3-4dec-4a4b-8df8-d4acba7ac8dd",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Milliardær redder lukningstruet lufthavn i 11. time i kæmpe handel",
+          "url": "https://www.dr.dk/nyheder/indland/milliardaer-redder-lukningstruet-lufthavn-i-11-time-i-kaempe-handel",
+          "published_at": "2026-11-05T08:34:14.000000Z",
+          "content_hash": "sha256:cb0e1bad8af4d3d1ad77bac4777a934df0001032762db78b830d2853daa196be",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:1262d48e-2542-5848-a36e-cb5dba5d02ad",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Milliardær redder Aarhus Lufthavn i kæmpe handel",
+          "url": "https://www.berlingske.dk/virksomheder/milliardaer-redder-aarhus-lufthavn-i-kaempe-handel",
+          "published_at": "2026-11-05T11:07:35.000000Z",
+          "content_hash": "sha256:881792b8505f641c2f81d98abbcfd6acf04b2ab1e07b3e87386e934ac38b8c68",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/bestseller-ejer-kober-sig-ind-i-aarhus-lufthavn",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Bestseller-ejer køber sig ind i Aarhus Lufthavn",
+          "url": "https://borsen.dk/nyheder/virksomheder/bestseller-ejer-kober-sig-ind-i-aarhus-lufthavn",
+          "published_at": "2026-11-05T09:08:22.000000Z",
+          "content_hash": "sha256:cbaedab7bd959ed4590f2bbc830a065f8b55e20e99b8b6c007967c4a659ff2aa",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15269038/?publisherId=13560494&lang=da",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Aarhus Airport sælger bygninger og arealer til Heartland",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15269038/aarhus-airport-saelger-bygninger-og-arealer-til-heartland?lang=da",
+          "published_at": "2026-11-05T08:00:00.000000Z",
+          "content_hash": "sha256:b06803b4890d818ba77a57dba3d8ebbec34a202b1a44913ac4664e8e415d0c1b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "us-plans-bigger-nuuk-consulate",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "America plans to more than quadruple its consulate staff in Greenland",
+        "body": {
+          "standard": [
+            {
+              "text": "The United States plans to enlarge its consulate in Nuuk, Greenland's capital, and has set aside between 167 and 214 million kroner for the work, according to a State Department market survey seen by Politiken. The 2,784-square-metre consulate is to house about 17 staff, more than four times as many as in recent years.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Rasmus Sinding Søndergaard, a senior researcher at the Danish Institute for International Studies, told Politiken it could become a 'shadow embassy'. The EU's office there has four staff; Canada has one.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken"
+              ]
+            },
+            {
+              "text": "Most of the new premises, which the consulate moved into this year, have stood empty. Donald Trump has said repeatedly that the United States wants control of Greenland.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The United States has set aside between 167 and 214 million kroner to enlarge its consulate in Nuuk, Greenland's capital, to about 17 staff, more than four times as many as in recent years, according to a State Department market survey seen by Politiken.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "America plans a bigger consulate in Greenland",
+        "deck": "The EU has four staff in Greenland's capital and Canada one; a Danish researcher says the American consulate could become a 'shadow embassy'."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f66884bc-c46f-4617-a056-04240b8424e4",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "USA planlægger markant udvidelse af konsulat i Grønland",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/usa-planlaegger-markant-udvidelse-af-konsulat-i-groenland",
+          "published_at": "2026-11-06T00:16:05.000000Z",
+          "content_hash": "sha256:e15f59a1701e078eda0451911743ae1b7554e8d39c1700ecea050d04d39e68d0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11040159",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "USA har store planer i Grønland: Tre etager i Nuuk kan blive »en skyggeambassade«",
+          "url": "https://politiken.dk/danmark/art11040159/USA-har-store-planer-i-Gr%C3%B8nland-Tre-etager-i-Nuuk-kan-blive-%C2%BBen-skyggeambassade%C2%AB",
+          "published_at": "2026-11-05T20:34:38.000000Z",
+          "content_hash": "sha256:c951b3519af0ca9952a6132f20e4a5b8bb6918f159aeabed96b6290f66a41eed",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:9e591973-30bb-551c-aa38-0e9c92b6ad65",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "USA planlægger markant udvidelse af konsulat i Grønland",
+          "url": "https://www.berlingske.dk/politik/usa-planlaegger-markant-udvidelse-af-konsulat-i-groenland",
+          "published_at": "2026-11-06T00:16:49.000000Z",
+          "content_hash": "sha256:41768393db432ef19e6da9c156871bc55d9650bacf258b1a02837f27ecd6a046",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "criminal-register-800-more-deleted",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Police find about 800 more rulings deleted from Denmark's criminal register",
+        "body": {},
+        "lede": {
+          "text": "About 800 more rulings are believed to have been deleted from Denmark's central criminal register, Rigspolitiet, the national police, said in a statement on Thursday; an extensive deletion error first became public in September.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "politiken",
+            "jp",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e759fb40-caa4-41ed-8e0e-e879898acf5a",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "800 afgørelser meldes slettet i kriminalregistret",
+          "url": "https://www.kristeligt-dagblad.dk/800-afgoerelser-meldes-slettet-i-kriminalregistret",
+          "published_at": "2026-11-05T16:39:03.000000Z",
+          "content_hash": "sha256:51a8c8c1a3be91b50f314906ebcf555945efdcb297e150a01a200e7565eaac8e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:6988aea9-a8fd-42b0-b125-2dcde10c558d",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "800 afgørelser er slettet i kriminalregister, oplyser Rigspolitiet",
+          "url": "https://www.dr.dk/nyheder/indland/800-afgoerelser-er-slettet-i-kriminalregister-oplyser-rigspolitiet",
+          "published_at": "2026-11-05T16:42:16.000000Z",
+          "content_hash": "sha256:b8ef0faa0a1e6dce01170141586d0580bd65966b9ed1cbe2c85e7a22bf4ada60",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19806838",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Ny fejl opdaget: 800 afgørelser er blevet slettet i kriminalregistret",
+          "url": "https://jyllands-posten.dk/indland/ECE19806838/ny-fejl-opdaget-800-afgoerelser-er-blevet-slettet-i-kriminalregistret/",
+          "published_at": "2026-11-05T16:37:50.000000Z",
+          "content_hash": "sha256:0a66f9ae25fa21939ed1e6f7e7866559afb05e6f86250fb6d737902aae454dab",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11049903",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Ny fejl: 800 afgørelser er slettet i kriminalregistret",
+          "url": "https://politiken.dk/danmark/art11049903/Ny-fejl-800-afg%C3%B8relser-er-slettet-i-kriminalregistret",
+          "published_at": "2026-11-05T16:42:55.000000Z",
+          "content_hash": "sha256:88d9881dad31da8893d5e138cc068d855d3b246102f6f8511a2d3792cd6ffe0e",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:45dd7fd3-874f-5d09-b068-64d1d82dcb8b",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Yderligere 800 afgørelser meldes slettet i kriminalregistret",
+          "url": "https://www.berlingske.dk/indland/yderligere-800-afgoerelser-meldes-slettet-i-kriminalregistret",
+          "published_at": "2026-11-05T17:48:44.000000Z",
+          "content_hash": "sha256:a4cadba0bf62d7567a0b9b511d69ebed0cd31edcd17cf7685b636d444b64b00f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "government-weighs-df-tax-deal",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Government parties weigh a tax deal with nationalists that would split the right",
+        "body": {},
+        "lede": {
+          "text": "Several government parties are tempted to meet the demand of Dansk Folkeparti, a nationalist party, for cheaper petrol and diesel in return for a tax deal that would split the right-wing bloc, Berlingske reports.",
+          "sources": [
+            "berlingske",
+            "information"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:7585250e-7d8a-5a87-959b-5050b9ed3cc0",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Bombe i skatteforhandlingerne: Mulig aftale med DF splitter både regeringen og blå blok",
+          "url": "https://www.berlingske.dk/politik/bombe-i-skatteforhandlingerne-mulig-aftale-med-df-splitter-baade-regeringen-og-blaa-blok",
+          "published_at": "2026-11-05T09:43:55.000000Z",
+          "content_hash": "sha256:2debba631f66c50ba8a6bc5093ec0ee0cc6d99c1820fb1603ffa01344e013d67",
+          "primary": true
+        },
+        {
+          "source": "information",
+          "source_id": "843867 at https://www.information.dk",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Messerschmidt giver regeringen en dyr vej til flertal",
+          "url": "https://www.information.dk/indland/2026/11/messerschmidt-giver-regeringen-dyr-vej-flertal",
+          "published_at": "2026-11-05T08:41:51.000000Z",
+          "content_hash": "sha256:91429678d58e6c669e29c1e68b9f194a24605d964b0c8f6a187b17f78c3238f9",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:aab03ce8-3343-42bb-b712-cb6bdc515dab",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Magtens Morgenbrief: Er Messerschmidt regeringens lokkedue?",
+          "url": "https://www.dr.dk/nyheder/politik/magtens-morgenbrief-er-messerschmidt-regeringens-lokkedue",
+          "published_at": "2026-11-05T04:30:00.000000Z",
+          "content_hash": "sha256:2a6735fbe2f948fd509cbdf7aa30c281356b24a4327314aa030f86dd012ba81d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "bech-nielsen-false-nuclear-alert-kyiv",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Danish minister shelters from a false nuclear alert in Kyiv",
+        "body": {},
+        "lede": {
+          "text": "Lisbeth Bech-Nielsen, the minister for civil security and emergency preparedness, took shelter beneath her Kyiv hotel on Sunday evening after a hacked Ukrainian warning app sent a false nuclear alert.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4fe232e2-2580-48f6-a7e4-759505bb2700",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Dansk minister søgte beskyttelse under falsk atomalarm i Ukraine",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/dansk-minister-soegte-beskyttelse-under-falsk-atomalarm-i-ukraine",
+          "published_at": "2026-11-05T07:38:26.000000Z",
+          "content_hash": "sha256:f43326fe3575ba584585fec4234c32e6bf656802934272ecc4bae72ceef9a59a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:0671d4ec-c9cd-5005-93a6-7231c992cc07",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Dansk minister søgte beskyttelse under falsk atomalarm i Ukraine",
+          "url": "https://www.berlingske.dk/politik/dansk-minister-soegte-beskyttelse-under-falsk-atomalarm-i-ukraine",
+          "published_at": "2026-11-05T08:16:46.000000Z",
+          "content_hash": "sha256:4e3f8dc03de9a8cc5b2b12ff38e89da00fc4964ffe418efa51e48480cb0d9037",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "martin-johannes-larsen-drops-tv2-show",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Comedian quits as host of TV 2's New Year's show after criticism of hoax programme",
+        "body": {},
+        "lede": {
+          "text": "Martin Johannes Larsen, a comedian and TV presenter, quit as host of TV 2's New Year's show on Thursday, having faced criticism over 'Alle elsker Rasmus', a hoax programme TV 2 has withdrawn.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "politiken",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "af71aaf6-f34b-433d-b6d8-5dceaa316ade",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Martin Johannes Larsen trækker sig som vært fra nytårsshow efter TV 2-fup",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/martin-johannes-larsen-traekker-sig-som-vaert-fra-nytaarsshow-efter-tv-2-fup",
+          "published_at": "2026-11-05T11:08:40.000000Z",
+          "content_hash": "sha256:4ddf1aa4d97e9075424a3a3f89dc0a0f154208d36869c5952c12cba40b8ecb16",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:50941389-d456-46af-8f9d-12370a9873e7",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Martin Johannes Larsen trækker sig som vært på TV 2-program",
+          "url": "https://www.dr.dk/nyheder/kultur/martin-johannes-larsen-traekker-sig-som-vaert-paa-tv-2-program",
+          "published_at": "2026-11-05T11:12:34.000000Z",
+          "content_hash": "sha256:499baa4d38cbfff4c4897045be21a81d703e384d5b220eb739febae4b246692d",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:6ecfd0cc-cfe7-5e85-9c92-0a04f381701e",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Martin Johannes Larsen trækker sig som vært fra nytårsshow efter TV 2-fup",
+          "url": "https://www.berlingske.dk/danmark/martin-johannes-larsen-traekker-sig-som-vaert-fra-nytaarsshow-efter-tv-2-fup",
+          "published_at": "2026-11-05T11:45:52.000000Z",
+          "content_hash": "sha256:e7355172ac0fcd5b76771bd696996c459f6a2c6416631967949d9fc356912bc6",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11048911",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Efter skandaleprogram: Martin Johannes Larsen trækker sig som vært på TV 2-program",
+          "url": "https://politiken.dk/kultur/medier/art11048911/Efter-skandaleprogram-Martin-Johannes-Larsen-tr%C3%A6kker-sig-som-v%C3%A6rt-p%C3%A5-TV-2-program",
+          "published_at": "2026-11-05T11:07:01.000000Z",
+          "content_hash": "sha256:0a93f87e5bc78e766e8ed6c2a125419f1da53ecce8727196d9872cb025c3491f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "maersk-profit-triples-shares-fall",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Mærsk shares fall more than 10 per cent although profit nearly triples",
+        "body": {},
+        "lede": {
+          "text": "Mærsk, the Danish shipping group, nearly tripled its third-quarter profit after tax to just over three billion dollars and raised its full-year forecast, but its shares fell more than 10 per cent on Thursday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr",
+            "ft"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b777e90f-170e-4c46-b3d9-d20ab0247443",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Mærsk har næsten tredoblet sit milliardoverskud",
+          "url": "https://www.kristeligt-dagblad.dk/maersk-har-naesten-tredoblet-sit-milliardoverskud",
+          "published_at": "2026-11-05T07:09:00.000000Z",
+          "content_hash": "sha256:24a592d3a4df1b06307fc1714c283b41fe502fcbf03d05be1901637e0ab17103",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "96b5ddbf-431e-4d5c-af0e-434ab7159682",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Mærsk falder tungt på børsen trods milliardoverskud og opjustering",
+          "url": "https://www.kristeligt-dagblad.dk/maersk-falder-tungt-paa-boersen-trods-milliardoverskud-og-opjustering",
+          "published_at": "2026-11-05T08:29:42.000000Z",
+          "content_hash": "sha256:c15a18a48a2ae4e4e80c150de8163e9d78487ac533f95c709f7cb3aa33fa8c3f",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d64231fa-af49-4a63-a64d-c01658f350ac",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Mærsk-aktien faldt ti procent: Direktøren revser analytikere",
+          "url": "https://www.dr.dk/nyheder/penge/maersk-aktien-faldt-ti-procent-direktoeren-revser-analytikere",
+          "published_at": "2026-11-05T13:10:00.000000Z",
+          "content_hash": "sha256:8be063ea9501611337b0877d220ea0ba7a3ecba52bdb4c2628709fa8432385b9",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/efter-tre-opjusteringer-maersk-topchef-ser-fortsat-medvind-i-2027",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Efter tre opjusteringer: Mærsk-topchef ser fortsat medvind i 2027",
+          "url": "https://borsen.dk/nyheder/virksomheder/efter-tre-opjusteringer-maersk-topchef-ser-fortsat-medvind-i-2027",
+          "published_at": "2026-11-05T15:44:16.000000Z",
+          "content_hash": "sha256:97662d15a1d8581122f28ca30324b1ae04ae5a8dc069821628cf1c39fc82a2ee",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:db575d5f-4a79-5af0-b67b-d2277b278a10",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Mærsk falder tungt på børsen trods milliardoverskud og opjustering",
+          "url": "https://www.berlingske.dk/business/maersk-falder-tungt-paa-boersen-trods-milliardoverskud-og-opjustering",
+          "published_at": "2026-11-05T08:47:45.000000Z",
+          "content_hash": "sha256:d68474ec6e447e45ef3aa2a717e9d7f9db61f4d1eb329880ed1732191f46fc11",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "5a074bde-e1cc-4c93-957d-8d1c951b0cbb",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Maersk shares fall despite improved outlook on surging data centre demand",
+          "url": "https://www.ft.com/content/5a074bde-e1cc-4c93-957d-8d1c951b0cbb",
+          "published_at": "2026-11-05T09:03:16.000000Z",
+          "content_hash": "sha256:62950e6e2c836976ed910417f6af81915efcab0578bcec45eb0af4b84c36b771",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004036667",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Maersk Shares Tumble After Earnings, Guidance Disappoint",
+          "url": "https://www.wsj.com/business/logistics/maersk-raises-guidance-again-on-higher-freight-rates-and-resilient-demand-12a571b0",
+          "published_at": "2026-11-05T09:41:00.000000Z",
+          "content_hash": "sha256:b13ae6082fa8eb444a0b1ccce62912a22a599a2d6cf0850048f4e908343bd958",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "seaplane-may-fly-until-june-2027",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "Aarhus seaplane may keep flying from Copenhagen until June 2027",
+        "body": {},
+        "lede": {
+          "text": "Copenhagen's city council decided on Thursday to extend the Aarhus seaplane's temporary environmental permit to the end of June 2027, giving its operator time to find a new harbour base.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c21e54fb-ea18-4015-b5b4-11d6f5404649",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Vandflyveren får foreløbig lov til at flyve frem til sommeren 2027",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/vandflyveren-faar-foreloebig-lov-til-flyve-frem-til-sommeren-2027",
+          "published_at": "2026-11-05T19:05:47.000000Z",
+          "content_hash": "sha256:be49638363da474db0ea7281f20f23ddf152370ae1d54369a23c0b97c1f5e666",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:11cfcf7c-e333-4554-9ad1-7396eeb981a9",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Med håb om ny placering og eldrevne fly i fremtiden får vandflyveren lov fortsat at lande og lette i København",
+          "url": "https://www.dr.dk/nyheder/indland/med-haab-om-ny-placering-og-eldrevne-fly-i-fremtiden-faar-vandflyveren-lov-fortsat-lande-og-lette-i",
+          "published_at": "2026-11-05T18:21:36.000000Z",
+          "content_hash": "sha256:f79512e9d297791b5a12716e53b1c7f929e64be6951034fa85bdb75b4fe2c7c4",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:aac170e0-ffca-53da-9e71-04925b721b94",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Vandflyveren får foreløbig lov til at flyve frem til sommeren 2027",
+          "url": "https://www.berlingske.dk/danmark/vandflyveren-faar-foreloebig-lov-til-at-flyve-frem-til-sommeren-2027",
+          "published_at": "2026-11-05T19:45:43.000000Z",
+          "content_hash": "sha256:28132e18d9ebd31ec835407414a6f0012a5d1c675a4639d55a03106e117f5329",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19782832",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Jyske toppolitikere presser på for løsning: »Det handler om sammenhængskraften i Danmark«",
+          "url": "https://jyllands-posten.dk/indland/ECE19782832/udsigt-til-lukning-af-vandflyverrute-bekymrer-der-er-ofte-laengere-fra-koebenhavn-til-aarhus-end-omvendt/",
+          "published_at": "2026-11-05T14:28:22.000000Z",
+          "content_hash": "sha256:700cc0f1d4942a484ad8dff82baa8966668a0f940fa2e468b79bf9ed2567b538",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "four-convicted-aarhus-axe-killing",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "High Court convicts four men of murder over Aarhus knife and axe attack",
+        "body": {},
+        "lede": {
+          "text": "The High Court on Thursday convicted four men of murdering a 19-year-old they attacked with knives and an axe in Aarhus in December 2024, and sentenced them to between 8 and 12 years.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "jp",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7d928aad-bc85-4bcf-9596-75c9057ec5d7",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Teenager blev dræbt af fire maskerede unge med knive og økse",
+          "url": "https://www.kristeligt-dagblad.dk/teenager-blev-draebt-af-fire-maskerede-unge-med-knive-og-oekse",
+          "published_at": "2026-11-05T09:00:14.000000Z",
+          "content_hash": "sha256:d068325286652fe5d9a6efaa86da46442b117994872ccc8d8967a333a9b657ae",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19804341",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Teenager blev dræbt af fire maskerede unge med knive og økse",
+          "url": "https://jyllands-posten.dk/indland/ECE19804341/teenager-blev-draebt-af-fire-maskerede-unge-med-knive-og-oekse/",
+          "published_at": "2026-11-05T11:03:01.000000Z",
+          "content_hash": "sha256:4d3dd158a09c693eda8c8dd2b1435bfbf0ce85a8c8ce66eb1a18356bee600b53",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:367fb410-343f-5ed5-af92-e3345a736926",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Teenager blev dræbt af fire maskerede unge med knive og økse",
+          "url": "https://www.berlingske.dk/indland/teenager-blev-draebt-af-fire-maskerede-unge-med-knive-og-oekse",
+          "published_at": "2026-11-05T19:07:49.000000Z",
+          "content_hash": "sha256:7a9db65cdc59aa8c5cb19e96e4dbf0c235e49fc09b28c59ff02eb6258b427efe",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:e7a7f0e7-9646-4d56-8d16-b5f668bd4990",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Landsret skærper straf: Fire dømt for drab på 19-årig",
+          "url": "https://www.dr.dk/nyheder/seneste/fire-doemt-drab-paa-19-aarig-de-faar-i-alt-44-aars-faengsel",
+          "published_at": "2026-11-05T14:48:04.000000Z",
+          "content_hash": "sha256:c59b974f9c642f048f10bcf0c82053fc524247ba2c78cc51c37205517c29ae59",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "climate-council-no-2035-strategy",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Climate",
+      "copy": {
+        "headline": "Klimarådet: government has no clear plan to meet its 2035 climate target",
+        "body": {},
+        "lede": {
+          "text": "Klimarådet, the climate council, said on Thursday that the government lacks a clear strategy to cut emissions 85 per cent by 2035; projections point to 80 per cent, leaving 4.3 million tonnes to cut.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a681b6ab-ac96-4a05-bcdc-84800e0ceaf4",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Klimarådet efterlyser strategi fra regeringen for at opnå 2035-målet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/klimaraadet-efterlyser-strategi-fra-regeringen-opnaa-2035-maalet",
+          "published_at": "2026-11-05T11:00:01.000000Z",
+          "content_hash": "sha256:e86aae63052c086af34e7203a9ff4d63a3abddab1604a977e9992dbd2491b44f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "information",
+          "source_id": "843873 at https://www.information.dk",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Klimapolitikken mangler stadig at blive til virkelighed. En »hasteopgave«, kalder Klimarådet det",
+          "url": "https://www.information.dk/indland/2026/11/klimapolitikken-mangler-stadig-virkelighed-hasteopgave-kalder-klimaraadet",
+          "published_at": "2026-11-05T10:25:51.000000Z",
+          "content_hash": "sha256:1a9889a612c6bf412ff07d775a2558d392ca8333e109e665d4bd806a27e3500e",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:8b64a69e-f0c8-55e5-8f6c-b076225efe57",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Klimarådet efterlyser strategi fra regeringen for at opnå 2035-målet",
+          "url": "https://www.berlingske.dk/politik/klimaraadet-efterlyser-strategi-fra-regeringen-for-at-opnaa-2035-maalet",
+          "published_at": "2026-11-05T11:00:45.000000Z",
+          "content_hash": "sha256:94d64804aeec53d241a34aff065179e7eddaff463146c5ab3cc9998a78aeb8ad",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15269732/?publisherId=13559626&lang=da",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Klimarådet: Implementering af klimapolitikken er en hasteopgave",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15269732/klimaradet-implementering-af-klimapolitikken-er-en-hasteopgave?lang=da",
+          "published_at": "2026-11-05T11:00:00.000000Z",
+          "content_hash": "sha256:070cb0a833a074bde4f2a4ab6771fafc00ef82444478df6231b7aba6f06ad7d8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "greenland-iud-314-compensated",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Denmark compensates 314 Greenlandic women fitted with IUDs without consent",
+        "body": {},
+        "lede": {
+          "text": "Patienterstatningen, the body handling the claims, has awarded 300,000 kroner each to 314 Greenlandic women fitted with IUDs without consent between 1960 and 1991, and rejected 14 of more than 1,000 applications.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "474f1392-3c26-4dbd-9123-efb2739916fc",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "14 grønlandske kvinder har fået afslag på godtgørelse i spiralsag",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/14-groenlandske-kvinder-har-faaet-afslag-paa-godtgoerelse-i-spiralsag",
+          "published_at": "2026-11-05T05:46:00.000000Z",
+          "content_hash": "sha256:2467ad252d00beaa473817708166d11aa961decfe2edb1f86bcb4392208bd123",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:53f5c4b5-e29e-5a70-ae04-9b6b0cda1a83",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "14 grønlandske kvinder har fået afslag på godtgørelse i spiralsag",
+          "url": "https://www.berlingske.dk/danmark/14-groenlandske-kvinder-har-faaet-afslag-paa-godtgoerelse-i-spiralsag",
+          "published_at": "2026-11-05T06:00:45.000000Z",
+          "content_hash": "sha256:fcb42e69653dc6b8a6fda64c6622a5a63c2b5b57f5f258f292d3283bf35bcc7a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lower-valuations-30000-flats",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Bill would lower property valuations for 30,000 flats",
+        "body": {},
+        "lede": {
+          "text": "Jakob Engel-Schmidt, the tax and growth minister, will propose a bill to lower property valuations for just under 30,100 owner-occupied flats in 31 municipalities by using local rather than regional price trends.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3ae1a127-abab-400d-b027-7b9f3dafdd39",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "30.000 ejerlejligheder skal have lavere ejendomsvurdering",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/30000-ejerlejligheder-skal-have-lavere-ejendomsvurdering",
+          "published_at": "2026-11-05T05:00:02.000000Z",
+          "content_hash": "sha256:8ec34ce080d67f300e2e964c4c2908891e02cb05b6b9cc9443c0c5841e2f1790",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:8542ab74-586f-59b2-804e-eb78936ed07f",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "30.000 ejerlejligheder skal have lavere ejendomsvurdering",
+          "url": "https://www.berlingske.dk/politik/30000-ejerlejligheder-skal-have-lavere-ejendomsvurdering",
+          "published_at": "2026-11-05T05:02:46.000000Z",
+          "content_hash": "sha256:641c975df4af7f3471985a3021007905fa4dcded8ff8c972c9c00e86eab8d92e",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/ejendomme/30000-ejerlejligheder-skal-have-lavere-ejendomsvurdering",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "30.000 ejerlejligheder skal have lavere ejendomsvurdering",
+          "url": "https://borsen.dk/nyheder/ejendomme/30000-ejerlejligheder-skal-have-lavere-ejendomsvurdering",
+          "published_at": "2026-11-05T05:18:58.000000Z",
+          "content_hash": "sha256:ce801e065a600eb8bcc0047ba267b1cbfc219d9716eba0d823e63c07060a44e4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "france-new-day-of-protests-nov5",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "Hundreds of thousands march in France as unions strike over the cost of living",
+        "body": {},
+        "lede": {
+          "text": "The interior ministry put Thursday's turnout across France at 600,000, and unions said far more, as teachers, hospital staff and rail workers struck over the cost of living and cuts to public services.",
+          "sources": [
+            "bbc",
+            "guardian",
+            "ft",
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "50406743-4449-42e6-85a7-7aabbda03726",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Op til 700.000 ventes på gaden i ny bølge af protester i Frankrig",
+          "url": "https://www.kristeligt-dagblad.dk/udland/op-til-700000-ventes-paa-gaden-i-ny-boelge-af-protester-i-frankrig",
+          "published_at": "2026-11-05T07:33:22.000000Z",
+          "content_hash": "sha256:7d6d6f5936696658aeb70316def4726ff45a0cf6c52846e7c6b1644fc61596e2",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/frankrigs-kaos-fortsaetter-250000-pa-gaderne",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Frankrigs kaos fortsætter: 250.000 på gaderne",
+          "url": "https://borsen.dk/nyheder/udland/frankrigs-kaos-fortsaetter-250000-pa-gaderne",
+          "published_at": "2026-11-05T14:51:02.000000Z",
+          "content_hash": "sha256:4d7e82a76bf809a94ab4c7b9413081e439b3f723ff76ed8e79a2eebced710632",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "ckx2qzv835pgo",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "French protests see numbers surge as unions join strikes over high cost of living",
+          "url": "https://www.bbc.co.uk/news/articles/ckx2qzv835pgo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-05T17:59:53.000000Z",
+          "content_hash": "sha256:862a075a1273126733c21cecc84c4985f9b0ca3d5fe10bd702c15fae608c8e58",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "5ddd52f0-adb8-41d6-9a06-a680daa2e427",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Nearly 600,000 join latest protests in France",
+          "url": "https://www.ft.com/content/5ddd52f0-adb8-41d6-9a06-a680daa2e427",
+          "published_at": "2026-11-05T22:09:37.000000Z",
+          "content_hash": "sha256:bff42a55c9b7b0d8a5695902932595344b07e7803fd76e30bb8b0011d4fad73e",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/05/protesters-france-march-strikes-education-cost-of-living",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Protesters march in cities across France as unions stage general strike",
+          "url": "https://www.theguardian.com/world/2026/nov/05/protesters-france-march-strikes-education-cost-of-living",
+          "published_at": "2026-11-05T17:21:45.000000Z",
+          "content_hash": "sha256:4c1ce80b55379bf103cdafca92cf8387e4b57f7c47a4488c7b483dbb694efc80",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/05/world/europe/france-protests-general-strike.html",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "After Barricades, Riots and Protests, French Workers Go on Strike",
+          "url": "https://www.nytimes.com/2026/11/05/world/europe/france-protests-general-strike.html",
+          "published_at": "2026-11-05T19:03:51.000000Z",
+          "content_hash": "sha256:5cf4020c26faa95c5d4b97a73f0ff4fdef4e44fe8d02f14e72f662e8d914fd43",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "sweden-six-months-border-checks",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Sweden extends border checks for six months, citing Russia",
+        "body": {},
+        "lede": {
+          "text": "Sweden will keep checks at its borders for six more months from 12 November, citing Russia's invasion of Ukraine and hostile actors operating inside Schengen, Europe's passport-free travel area.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6de16dc1-b45e-4c94-8428-b6066e6da3b2",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Ruslands krigsførelse får Sverige til at forlænge grænsekontrol",
+          "url": "https://www.kristeligt-dagblad.dk/udland/ruslands-krigsfoerelse-faar-sverige-til-forlaenge-graensekontrol",
+          "published_at": "2026-11-05T12:58:33.000000Z",
+          "content_hash": "sha256:d84bc5f985460a96e879573204d4fa436b5da6173c83ba481a537386fe0e67f9",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:dec75b33-c37f-53e6-9788-73557a4df00a",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Ruslands krigsførelse får Sverige til at forlænge grænsekontrol",
+          "url": "https://www.berlingske.dk/internationalt/ruslands-krigsfoerelse-faar-sverige-til-at-forlaenge-graensekontrol",
+          "published_at": "2026-11-05T13:47:44.000000Z",
+          "content_hash": "sha256:b42d5e426f989b09c9581934c44c5a6f7797eb2c8bcad7dfcf6c35a7cf3b2e59",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "finland-convicts-cable-saboteurs",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Finnish court jails two seamen for damaging undersea cables",
+        "body": {},
+        "lede": {
+          "text": "A Finnish court jailed a Russian ship captain for three years and six months, and an Azerbaijani crew member for two years and ten months, for damaging undersea cables in the Gulf of Finland.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d6c7105c-153a-42f7-8868-d388c06c7f8d",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "To personer er kendt skyldige i kabelsabotage i Finland",
+          "url": "https://www.kristeligt-dagblad.dk/udland/russere-er-kendt-skyldige-i-kabelsabotage-i-finland",
+          "published_at": "2026-11-05T08:58:04.000000Z",
+          "content_hash": "sha256:190b1259ac971f264433b1fa9b07c4910932076cb0e10c24629c98eb3227f5d4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:a4e645b6-110b-40c7-a30d-a4e9eba045a2",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Finsk domstol kender kaptajn og besætningsmedlem skyldig i sag om kabelsabotage",
+          "url": "https://www.dr.dk/nyheder/seneste/finsk-domstol-kender-kaptajn-og-besaetningsmedlem-skyldig-i-sag-om-kabelsabotage",
+          "published_at": "2026-11-05T10:02:01.000000Z",
+          "content_hash": "sha256:1bf142f5c9bf28b5061602ac520c8f96614833f2ee2718e30940c6e6764491e9",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:191a718f-36ca-569f-94e0-dabe37d4db92",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "To personer er kendt skyldige i kabelsabotage i Finland",
+          "url": "https://www.berlingske.dk/internationalt/to-personer-er-kendt-skyldige-i-kabelsabotage-i-finland",
+          "published_at": "2026-11-05T09:28:45.000000Z",
+          "content_hash": "sha256:482db6149ebfdf972967a03cbf9a4adea6fb5a599491b326e44752665809f5b4",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/05/world/europe/finland-fitburg-russia-ship-baltic-cables-sabotage.html",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Finland Sends 2 Men to Prison for Damaging Undersea Cable in Baltic Sea",
+          "url": "https://www.nytimes.com/2026/11/05/world/europe/finland-fitburg-russia-ship-baltic-cables-sabotage.html",
+          "published_at": "2026-11-05T21:34:35.000000Z",
+          "content_hash": "sha256:06a2f5c9e7cdfef93215924e55344e46834c0f5c6515b942325413ebffd43c35",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-meets-dmitriev-ukraine-deal",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump says Ukraine deal is close after meeting Russian envoy",
+        "body": {},
+        "lede": {
+          "text": "Donald Trump met Kirill Dmitriev, a special Russian envoy, at the White House on Thursday and said a deal on Ukraine that 'might involve all of Europe' was close.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4ec809cb-1552-47c6-a294-c5f14f45df8d",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Trump holder møde med Rusland og taler om Europas rolle i Ukraine",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-holder-moede-med-rusland-og-taler-om-europas-rolle-i-ukraine",
+          "published_at": "2026-11-05T22:00:17.000000Z",
+          "content_hash": "sha256:fea51f69cf1e31c8ee83528f9d7fc6f307dcb9048f5fffee6121b3974db811ba",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:27bf3b94-a361-4376-89c0-7942c47f8b47",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Trump efter møde med udsending fra Rusland: Stor aftale på vej",
+          "url": "https://www.dr.dk/nyheder/udland/trump-har-moedtes-med-ruslands-saerlige-udsending-stor-aftale-paa-vej",
+          "published_at": "2026-11-05T23:34:00.000000Z",
+          "content_hash": "sha256:d18e1394fc6dbb9186d46af8a690473700cc49b4f7014ab9f640d0a2ee7a2bba",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:111e9e59-67e2-5803-b80a-0f793afd87b1",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Trump holder møde med Rusland og taler om Europas rolle i Ukraine",
+          "url": "https://www.berlingske.dk/internationalt/trump-holder-moede-med-rusland-og-taler-om-europas-rolle-i-ukraine",
+          "published_at": "2026-11-05T22:55:47.000000Z",
+          "content_hash": "sha256:2b5f04d218f2b560ab7da5f17874fc0445b96fd0f9e966cbf6c9e7d77c4ce40e",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/05/us/politics/trump-russian-official-ukraine-peace-deal.html",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Trump Says He Met With a Senior Russian Official on a Ukraine Peace Deal",
+          "url": "https://www.nytimes.com/2026/11/05/us/politics/trump-russian-official-ukraine-peace-deal.html",
+          "published_at": "2026-11-05T23:47:35.000000Z",
+          "content_hash": "sha256:76e2dbc28d8dbb8386228a067643b34fe82cc8b65d4732a630f064672c9315bb",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "raam-gives-eisenkot-majority",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Israel's largest Arab party backs former army chief as prime minister",
+        "body": {},
+        "lede": {
+          "text": "Ra'am, Israel's largest Arab party, backed Gadi Eisenkot, a former army chief, as prime minister on Thursday, giving him 67 of 120 lawmakers; Isaac Herzog, the president, decides on Sunday who tries first.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "274489e7-6a30-4728-b3a1-bd6f7b36dffd",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Israels største arabiske parti støtter eks-hærchef",
+          "url": "https://www.kristeligt-dagblad.dk/udland/israels-stoerste-arabiske-parti-stoetter-eks-haerchef",
+          "published_at": "2026-11-05T14:39:25.000000Z",
+          "content_hash": "sha256:a9016944f9694ebb5ba9bfd134b8ac38b0e1bc6065160f52be96c2d3dd16d5c6",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b9140ad3-3ed4-57b9-b312-892aa44fd227",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Israels største arabiske parti støtter eks-hærchef",
+          "url": "https://www.berlingske.dk/internationalt/israels-stoerste-arabiske-parti-stoetter-eks-haerchef",
+          "published_at": "2026-11-05T20:13:43.000000Z",
+          "content_hash": "sha256:45f44179381c01d6144bea92b2829a19ba5416998c504926867231f6707edf17",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:e1ef82f9-c9d5-41b4-bc50-27f3baf96506",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Arabisk parti støtter eks-general i forsøget på at danne regering i Israel",
+          "url": "https://www.dr.dk/nyheder/seneste/arabisk-parti-stoetter-eks-general-i-forsoeget-paa-danne-regering-i-israel",
+          "published_at": "2026-11-05T15:24:52.000000Z",
+          "content_hash": "sha256:fbf28f143d9e7f7942281156713254f2a4eeafea87fd5a11f42d7b6753e35cd0",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/05/herzog-netanyahu-eisenkot-israel-election-decision",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Israel’s Herzog yet to decide on who should form government as Eisenkot secures significant backing",
+          "url": "https://www.theguardian.com/world/2026/nov/05/herzog-netanyahu-eisenkot-israel-election-decision",
+          "published_at": "2026-11-05T18:13:01.000000Z",
+          "content_hash": "sha256:9e1db0c5994e38a7848a2ec17e607ed5d51cc39a6a701ea0414a5397d14b5286",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "newsom-commutes-548-death-sentences",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "California's governor moves to commute all 548 death sentences",
+        "body": {},
+        "lede": {
+          "text": "Gavin Newsom, California's outgoing governor, said on Thursday he would commute all 548 of the state's death sentences to life without parole; about seven in ten need the state Supreme Court's approval.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d9436eab-3d3b-4e0d-8bca-ee2f8b62009b",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Californiens guvernør vil omstøde 548 dødsdomme til livstid",
+          "url": "https://www.kristeligt-dagblad.dk/udland/californiens-guvernoer-vil-omstoede-548-doedsdomme-til-livstid",
+          "published_at": "2026-11-05T20:42:49.000000Z",
+          "content_hash": "sha256:a3235989fa310f6b5511a5ad4d0fa1bc1eaa18f7cd985925de3fa6bcac0e4530",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:44ac6311-5fad-4a27-a33e-e2adbc6691ec",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "548 dødsdømte i Californien får ændret dom til livsvarigt fængsel",
+          "url": "https://www.dr.dk/nyheder/udland/548-doedsdoemte-i-californien-faar-aendret-dom-til-livsvarigt-faengsel",
+          "published_at": "2026-11-05T20:18:05.000000Z",
+          "content_hash": "sha256:3a299a1040ba044eb35ce3615491037670f91601b37081fa498f2a4934089788",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/udland/2026-11-05-californiens-guvernoer-vil-fjerne-alle-doedsdomme-ogsaa-for-de-vaerste-af-de-vaerste",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Californiens guvernør vil fjerne alle dødsdomme – også for de \"værste af de værste\"",
+          "url": "https://nyheder.tv2.dk/udland/2026-11-05-californiens-guvernoer-vil-fjerne-alle-doedsdomme-ogsaa-for-de-vaerste-af-de-vaerste",
+          "published_at": "2026-11-05T19:56:56.000000Z",
+          "content_hash": "sha256:968a730c40614b508e8cc5ad3f018f6c4c1912de9c6fb4f17905d695d961e524",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:04d60477-6a13-5f87-b714-9b3d24b471cd",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Californiens guvernør vil omstøde 548 dødsdomme til livstid",
+          "url": "https://www.berlingske.dk/internationalt/californiens-guvernoer-vil-omstoede-548-doedsdomme-til-livstid",
+          "published_at": "2026-11-05T20:44:47.000000Z",
+          "content_hash": "sha256:85cba801208ca85e97f3d2ce00220c1fdb28f94b9e571c93871c410c871177f7",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cqrkyyd2j8mvo",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "California governor commutes sentences for state's 548 death row inmates",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkyyd2j8mvo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-05T23:09:33.000000Z",
+          "content_hash": "sha256:01b0c401761c41aac25dc17889a80de4e1cd10294ab9c1e09e55d64147404865",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/05/gavin-newsom-commutes-death-sentences-california",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Gavin Newsom commutes more than 500 death sentences in California",
+          "url": "https://www.theguardian.com/us-news/2026/nov/05/gavin-newsom-commutes-death-sentences-california",
+          "published_at": "2026-11-05T20:44:57.000000Z",
+          "content_hash": "sha256:e46e240d26680f5428dea5055aa311b4062f7edad88fbf1a71aa9541ce26bd67",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/05/us/california-death-row-newsom-commutation.html",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Newsom Commutes the Sentences of California’s 548 Death Row Inmates",
+          "url": "https://www.nytimes.com/2026/11/05/us/california-death-row-newsom-commutation.html",
+          "published_at": "2026-11-06T00:44:34.000000Z",
+          "content_hash": "sha256:8a6ab2507174a07a7de6d215818b9eb9fe55989d017ecb85facda737ab9c7008",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "russell-brand-guilty-of-rape",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Russell Brand is found guilty of rape and sexual assault",
+        "body": {},
+        "lede": {
+          "text": "A London jury found Russell Brand, a British comedian and actor, guilty on Thursday of a 2009 rape and three sexual assaults but cleared him of two other rapes; sentencing is on Monday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "nytimes",
+            "dr",
+            "berlingske",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c66d9a03-999d-4d44-9571-3c7560475d6d",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Kendt britisk komiker og skuespiller er skyldig i voldtægt fra 2009",
+          "url": "https://www.kristeligt-dagblad.dk/udland/britisk-komiker-russell-brand-er-skyldig-i-voldtaegt-fra-2009",
+          "published_at": "2026-11-05T14:24:09.000000Z",
+          "content_hash": "sha256:f2f0ea4ff7ebb773856a37f266c3ba8bc784242ad6e21ce5f446ef527d3178ec",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:27a164c2-57b0-4ca3-8cfd-62b07a0a2009",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Russell Brand kendt skyldig i voldtægt fra 2009",
+          "url": "https://www.dr.dk/nyheder/udland/russell-brand-kendt-skyldig-i-voldtaegt-fra-2009",
+          "published_at": "2026-11-05T14:30:41.000000Z",
+          "content_hash": "sha256:9d4e1f12fbc0e14b766120bf22fee113d8470f52603b8e9fb073e062084152db",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f992132d-0840-5e80-ae7a-7abd728aae02",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Kendt britisk komiker og skuespiller er skyldig i voldtægt fra 2009",
+          "url": "https://www.berlingske.dk/internationalt/kendt-britisk-komiker-og-skuespiller-er-skyldig-i-voldtaegt-fra-2009",
+          "published_at": "2026-11-05T15:16:45.000000Z",
+          "content_hash": "sha256:0b62d3c09609a6d131df7637e1d462f500d3dc0afe5a1e858f84efa05b866226",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11049673",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Russell Brand kendes skyldig i voldtægt fra 2009",
+          "url": "https://politiken.dk/kultur/art11049673/Russell-Brand-kendes-skyldig-i-voldt%C3%A6gt-fra-2009",
+          "published_at": "2026-11-05T14:29:37.000000Z",
+          "content_hash": "sha256:c83cc7c0b929b1b109629ef1c8390adeafbf20569fdbeada9628e29e38bfc605",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "ckyvrze96y70o",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Russell Brand found guilty of rape and sexual assault",
+          "url": "https://www.bbc.co.uk/news/articles/ckyvrze96y70o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-06T02:21:20.000000Z",
+          "content_hash": "sha256:b2a2892255feb982f570215264bf4c770b578570ee444435205c50b3a2c5d622",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004037619",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Russell Brand Found Guilty of Rape, Sexual Assault Charges",
+          "url": "https://www.wsj.com/world/uk/russell-brand-guilty-verdict-02e0ad15",
+          "published_at": "2026-11-05T17:54:00.000000Z",
+          "content_hash": "sha256:5abee6c757d6368cb9b6d3f7898c9bc78f3f3906a7e5e015581f2f4cc7b4cf6a",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/05/arts/russell-brand-rape-sexual-assault-trial-verdict.html",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Russell Brand Is Found Guilty of Rape and Sexual Assault",
+          "url": "https://www.nytimes.com/2026/11/05/arts/russell-brand-rape-sexual-assault-trial-verdict.html",
+          "published_at": "2026-11-05T20:08:30.000000Z",
+          "content_hash": "sha256:cf563c17bf2b15de6222d7678119fb4b827b32687bc3cedce54956789be5b201",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/culture/2026/nov/05/russell-brand-found-guilty-rape-sexual-assault",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "Russell Brand faces ‘significant’ prison term for rape and sexual assault",
+          "url": "https://www.theguardian.com/culture/2026/nov/05/russell-brand-found-guilty-rape-sexual-assault",
+          "published_at": "2026-11-05T17:03:15.000000Z",
+          "content_hash": "sha256:7b9a824ba3e460f3b983bc2c15ca0615e7b04c046c613e74363167de101de5ed",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/article/russell-brand-trial-verdict.html",
+          "input_id": "export-2026-11-06-0430",
+          "original_title": "The Verdict in Russell Brand’s Rape and Sexual Assault Trial: What to Know",
+          "url": "https://www.nytimes.com/article/russell-brand-trial-verdict.html",
+          "published_at": "2026-11-05T15:41:59.000000Z",
+          "content_hash": "sha256:a12d0ba54f9019702359d9ccf10915740ed91310968e4058466e9a15d0338bdb",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "pro-russian-groups-claim-fridge-hacks",
+      "nasdaq-falls-five-per-cent-ai-fears",
+      "heartland-buys-aarhus-airport-buildings",
+      "us-plans-bigger-nuuk-consulate",
+      "criminal-register-800-more-deleted",
+      "government-weighs-df-tax-deal",
+      "bech-nielsen-false-nuclear-alert-kyiv",
+      "martin-johannes-larsen-drops-tv2-show",
+      "maersk-profit-triples-shares-fall",
+      "seaplane-may-fly-until-june-2027",
+      "four-convicted-aarhus-axe-killing",
+      "climate-council-no-2035-strategy",
+      "greenland-iud-314-compensated",
+      "lower-valuations-30000-flats",
+      "france-new-day-of-protests-nov5",
+      "sweden-six-months-border-checks",
+      "finland-convicts-cable-saboteurs",
+      "trump-meets-dmitriev-ukraine-deal",
+      "raam-gives-eisenkot-majority",
+      "newsom-commutes-548-death-sentences",
+      "russell-brand-guilty-of-rape"
+    ]
+  }
+}

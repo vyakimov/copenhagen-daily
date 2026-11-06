@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-11-06-morning",
+ "cutoff_at": "2026-11-06T04:30:00.000000Z",
+ "started_at": "2026-11-06T04:30:05.012476Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-11-06T04:30:05.292665Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-11-06T04:30:05.293024Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-11-06T04:30:05.622821Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-11-06T04:17:45.883593Z",
+   "age_minutes": 12.3
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-11-06T04:30:42.652936Z",
+   "articles": 4127,
+   "feeds": 132,
+   "failed_feeds": 6
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-11-06T04:30:42.878367Z",
+   "editions": [
+    "2026-11-05-morning",
+    "2026-11-04-morning",
+    "2026-11-03-morning",
+    "2026-11-02-morning",
+    "2026-11-01-morning",
+    "2026-10-31-morning",
+    "2026-10-30-morning",
+    "2026-10-29-morning",
+    "2026-10-28-morning",
+    "2026-10-27-morning",
+    "2026-10-26-morning",
+    "2026-10-25-morning",
+    "2026-10-24-morning",
+    "2026-10-23-morning"
+   ],
+   "threads": 21,
+   "next_edition_number": 32
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-11-06T04:37:13.164136Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 390.0,
+    "session_id": "c19fb00b-923b-47e6-bd69-07abbb7095b4",
+    "num_turns": 65,
+    "duration_ms": 388634,
+    "total_cost_usd": 5.536701399999999,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "The desk work for 2026-11-06-morning is finished and the runner can start the writing stage. Both tool steps ran cleanly, and the run directory now holds `clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json` and `NOTES.md`.\n\n**The edition:** 22 stories: one lead, four secondaries and 17 briefs. That is one brief more than the handbook's usual top of 16, and two under the 24-story limit.\n\n- **Lead: the second wave of bomb threats against flights (5 November).** The ranking put it third, but it had the widest coverage of the day: six Danish outlets and five foreign titles. It also reached Copenhagen Airport, where two planes were searched, and defence minister Jeppe Bruus gave Denmark's response.\n- **Secondaries:**\n  - Pro-Russian hacker groups claiming the supermarket refrigeration attacks. It ranked first but nobody has confirmed the claim, so it runs as a secondary.\n  - Wall Street's AI sell-off. I promoted it from 20th.\n  - Heartland buying Aarhus Airport's buildings.\n  - The planned expansion of the US consulate in Nuuk.\n- **Departures from the ranking:**\n  - The possible tax deal with the Danish People's Party ranked second but runs as a brief. It rests on Berlingske's sources, and the other two articles are commentary.\n  - The TV 2 \"Alle elsker Rasmus\" thread gets one brief: comedian Martin Johannes Larsen withdrawing as host of TV 2's New Year show. Two other items from that thread ranked 4th and 7th and are left out.\n  - Seven stories came in from outside the budget so the page is not almost all Danish incidents: Maersk's results, Sweden's border checks, the Finnish cable-sabotage verdict, Trump's meeting with Russian envoy Kirill Dmitriev, the Arab party Ra'am backing Gadi Eisenkot in Israel, Newsom's death-sentence commutations, and the Russell Brand verdict.\n  - Left out: a motorway death and a train breakdown, both routine.\n\n**Things to know:**\n- **Washington Post feeds failed:** all six of its 132 feeds failed. It is only a linked publisher, so no story lost eligibility, and the coverage note says so.\n- **Foreign-outlet attachments not spot-checked:** a subagent matched the foreign articles to the clusters, and I merged its matches without checking them. The validator only removed one Danish article, DR's headline-only 242, which I agree with. Its five matches for the Russian strike on a Ukrainian aid centre look the most doubtful, but that story isn't in the edition.\n- **Ranking skew:** the ranking filled 18 of its top 24 places from the Denmark section. Meanwhile it pushed widely covered world news out of the budget, because world stories are weighted 0.7. The log raises this as worth looking at.",
+    "auth": "token"
+   },
+   "stories": 22
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-11-06T04:39:18.254895Z",
+   "stories": 22,
+   "sessions": 22,
+   "cost_usd": 4.0873,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-11-06T04:48:17.365992Z",
+   "rounds": 2,
+   "struck": 0,
+   "send_back": [
+    "pro-russian-groups-claim-fridge-hacks"
+   ],
+   "fallen": [],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-11-06T04:48:17.591679Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-11-06T04:48:27.632298Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-11-06T04:48:27.826150Z",
+   "activated": true,
+   "web_stories": 22
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-11-06T04:48:27.832101Z",
+   "touched": 9,
+   "total": 32
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-11-06T04:48:31.035924Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-11-06T04:48:31.046108Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-11-06-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:4854eea1bde0f4a7ff4dc67fb22da8ae290338327d89963224b82f193415f110",
+   "path": "n/2026-11-06-morning/"
+  },
+  "receipt": {
+   "sequence": 32,
+   "manifest_sha256": "sha256:4854eea1bde0f4a7ff4dc67fb22da8ae290338327d89963224b82f193415f110",
+   "web_story_ids": [
+    "bomb-threats-hit-ten-flights-nov6",
+    "pro-russian-groups-claim-fridge-hacks",
+    "nasdaq-falls-five-per-cent-ai-fears",
+    "heartland-buys-aarhus-airport-buildings",
+    "us-plans-bigger-nuuk-consulate",
+    "criminal-register-800-more-deleted",
+    "government-weighs-df-tax-deal",
+    "bech-nielsen-false-nuclear-alert-kyiv",
+    "martin-johannes-larsen-drops-tv2-show",
+    "maersk-profit-triples-shares-fall",
+    "seaplane-may-fly-until-june-2027",
+    "four-convicted-aarhus-axe-killing",
+    "climate-council-no-2035-strategy",
+    "greenland-iud-314-compensated",
+    "lower-valuations-30000-flats",
+    "france-new-day-of-protests-nov5",
+    "sweden-six-months-border-checks",
+    "finland-convicts-cable-saboteurs",
+    "trump-meets-dmitriev-ukraine-deal",
+    "raam-gives-eisenkot-majority",
+    "newsom-commutes-548-death-sentences",
+    "russell-brand-guilty-of-rape"
+   ]
+  }
+ },
+ "updated_at": "2026-11-06T04:48:31.046268Z",
+ "elapsed_s": 1106.0
+}
