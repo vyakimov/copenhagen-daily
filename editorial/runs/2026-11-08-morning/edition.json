@@ -1,0 +1,2446 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-08-morning",
+    "number": 34,
+    "name": "Sunday edition",
+    "date": "2026-11-08",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-08T04:30:00.000000Z",
+    "generated_at": "2026-11-08T04:38:09.628358Z"
+  },
+  "presentation": {
+    "emphasis": "one_big_story",
+    "ear_right": "Inside: AI-written requests reach the ministries, data-centre protest near Køge, Eisenkot gets his mandate"
+  },
+  "coverage": {
+    "status": "complete",
+    "checked_from": "2026-11-05T04:30:00.000000Z",
+    "checked_until": "2026-11-08T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.445669Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.567238Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.279385Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.356314Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.247910Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.474557Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.384995Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.505585Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.413484Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.533633Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.808897Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.232328Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.768840Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.017251Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.098738Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.960877Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.922132Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.676375Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.729273Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.096409Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.119566Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.059006Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.144132Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.081467Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.002855Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.997886Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.055218Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.207575Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.091424Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.937297Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.122932Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.255362Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.285675Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.587312Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.323575Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.357190Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.398240Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.485066Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.527108Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.563119Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.204802Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.545107Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.165930Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.575462Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.333121Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.369152Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.638153Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.702478Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.807743Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.666826Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.877116Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.015700Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.946245Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.771482Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.910221Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.843740Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.432626Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.402788Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.298387Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.607282Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.466365Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.264525Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.264839Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.265000Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.264602Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.264757Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.264677Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.264365Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.264447Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.264921Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.728449Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.588226Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.539255Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.473807Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.901826Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.659546Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.783043Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.695087Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.814105Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.495741Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.911766Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.359534Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.155774Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.835775Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.343849Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.619317Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.240233Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.017009Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:50.712903Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.242896Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.229396Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.204801Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.628084Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.627920Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.144374Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.263230Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:45.701348Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.049556Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:45.641756Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:45.987839Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:45.383478Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:46.393468Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:45.883287Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:45.813555Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:45.477337Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.891053Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.917247Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.991905Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.638529Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.797274Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.605673Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.758880Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.718039Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:48.026507Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.827191Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.665956Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:47.852475Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.077139Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:49.633473Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.807431Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.730909Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.870768Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.764881Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.824170Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.711232Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:52.035339Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:52.286497Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:52.207315Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:52.474454Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:52.337089Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:52.370847Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-08T04:15:51.909459Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published in the 72 hours to 05:30 on 8 November, 3,435 articles in all. All 132 feeds at 17 publishers polled."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-08-0430",
+      "sha256": "sha256:d0070e3ca410d0ae35f6b842435d94ed70f24e5ad14d2d0d4f9935f008dbff72"
+    }
+  ],
+  "stories": [
+    {
+      "id": "krakow-square-shooting-six-dead",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "World",
+      "copy": {
+        "headline": "Gunman kills six in Kraków in what Poland calls a terrorist attack",
+        "body": {
+          "extended": [
+            {
+              "text": "A gunman killed six people and wounded 16 in Rynek Główny, the main square of Kraków's old town, on Saturday afternoon. Donald Tusk, Poland's prime minister, calls it a terrorist attack and has declared two days of national mourning, on Sunday and Monday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "tv2",
+                "guardian"
+              ]
+            },
+            {
+              "text": "The suspect, a 25-year-old Polish citizen, drove on to the square and fired at random with an automatic weapon. Police shot him three minutes after the alarm, says Marcin Kierwiński, the interior minister, and arrested him as he tried to flee. Three more bodies, two women and a man, were found at his home; Tusk says they are probably his close family.",
+              "sources": [
+                "guardian",
+                "bbc",
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The dead, four women and two men, include three Poles and a Briton; two are not yet identified. Among the wounded are the suspect, five foreigners and two police officers, one of them fighting for life. No Danes are reported hurt.",
+              "sources": [
+                "kristeligt_dagblad",
+                "bbc",
+                "tv2"
+              ]
+            },
+            {
+              "text": "Kierwiński says everything suggests the suspect is fascinated by far-right ideology and holds 'very, very radical views'. Tusk has urged politicians not to exploit the attack.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "ft"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "A gunman killed six people and wounded 16 in Rynek Główny, the main square of Kraków's old town, on Saturday afternoon. Donald Tusk, Poland's prime minister, calls it a terrorist attack and has declared two days of national mourning, on Sunday and Monday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "tv2",
+                "guardian"
+              ]
+            },
+            {
+              "text": "The suspect, a 25-year-old Polish citizen, fired at random with an automatic weapon before police shot and arrested him. Three more bodies were found at his home; Tusk says they are probably his close family.",
+              "sources": [
+                "guardian",
+                "bbc",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "A Briton is among the dead. Marcin Kierwiński, the interior minister, says the suspect is fascinated by far-right ideology and holds 'very, very radical views'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "bbc",
+                "dr"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "A gunman killed six people and wounded 16 in the main square of Kraków's old town on Saturday, and three more bodies were found at his home. Donald Tusk, Poland's prime minister, calls it a terrorist attack and has declared two days of national mourning.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "tv2"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Gunman kills six in Kraków",
+        "deck": "Three more people are found dead at the 25-year-old suspect's home; Poland's interior minister says he was fascinated by far-right ideology."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "Until now we in Poland have not had such drastic cases of terrorism.",
+          "attribution": "Donald Tusk, prime minister of Poland",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "How it unfolded",
+          "rows": [
+            {
+              "date": "Saturday",
+              "text": "Gunman opens fire in Kraków's main square"
+            },
+            {
+              "date": "Three minutes on",
+              "text": "Police shoot the suspect, the interior minister says"
+            },
+            {
+              "date": "Saturday evening",
+              "text": "Tusk: three found dead at the suspect's home"
+            },
+            {
+              "date": "Sunday and Monday",
+              "text": "National mourning in Poland"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:014f2089-9ff6-598b-8ea1-3264dce05da8",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Polen rystet af »terrorangreb«: Seks dræbt på populær turistplads – tre fundet døde i gerningsmandens hjem",
+          "url": "https://www.berlingske.dk/internationalt/polen-rystet-af-terrorangreb-seks-draebt-paa-populaer-turistplads--tre-fundet-doede-i-gerningsmandens-hjem",
+          "published_at": "2026-11-07T19:17:35.000000Z",
+          "content_hash": "sha256:60957ff2b6151d0f0003ae8c8d5682daff057fac2227a5f25f7f4ee39a8c5c46",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:bde6dc8b-4d3a-400c-9b0a-22724dae4e88",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Seks dræbt i skyderi i Polen: Mistænkt gerningsmand havde 'meget radikale holdninger'",
+          "url": "https://www.dr.dk/nyheder/udland/seks-draebt-i-skyderi-i-polen-mistaenkt-gerningsmand-havde-meget-radikale-holdninger",
+          "published_at": "2026-11-07T20:37:28.000000Z",
+          "content_hash": "sha256:c76a9037df2bd86f6fe9fd4ce1a811ee955c9ae2882dcfdb86c1d8e3d287f1bd",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/udland/2026-11-07-fem-draebt-i-skyderi-paa-centralt-torv-i-krakow",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Seks dræbt i terrorangreb i centrum af Krakow",
+          "url": "https://nyheder.tv2.dk/udland/2026-11-07-fem-draebt-i-skyderi-paa-centralt-torv-i-krakow",
+          "published_at": "2026-11-07T15:36:32.000000Z",
+          "content_hash": "sha256:48720c0ae118feb58b607a4ee4a9a3f17df4296a773a2af0ceeae9aa40da5563",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "dbcb7f34-12c1-458f-82d3-2db037bd3400",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Tre fundet døde hjemme hos gerningsmand bag Krakow-skud",
+          "url": "https://www.kristeligt-dagblad.dk/udland/tre-fundet-doede-hjemme-hos-gerningsmand-bag-krakow-skud",
+          "published_at": "2026-11-07T21:09:13.000000Z",
+          "content_hash": "sha256:9817d78d602d4177b8ab9b0db281456ac4be9846930a5807004805e3c5f0fbad",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7d94cb28-3108-45e1-a15b-84ed5b58f52d",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Polsk betjent kæmper for sit liv efter masseskyderi i Krakow",
+          "url": "https://www.kristeligt-dagblad.dk/udland/polsk-betjent-kaemper-sit-liv-efter-masseskyderi-i-krakow",
+          "published_at": "2026-11-08T01:22:07.000000Z",
+          "content_hash": "sha256:48ba8e2888fcd00b19f9e75b87ddda4bd7f1874aaea5e9e9f2f9deead0001f48",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4c8a9ec8-4c42-4387-888c-a45e2067d004",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Europæiske ledere sender tanker til Polen efter skyderi i Krakow",
+          "url": "https://www.kristeligt-dagblad.dk/udland/europaeiske-ledere-sender-tanker-til-polen-efter-skyderi-i-krakow",
+          "published_at": "2026-11-08T01:41:15.000000Z",
+          "content_hash": "sha256:08644cd2f07e5342069d0164eae59170dea2fee08bb57b13aaa26a058b05deae",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmd7q15drwgeo",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "What we know so far after Krakow gun attack",
+          "url": "https://www.bbc.co.uk/news/articles/cmd7q15drwgeo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-08T01:47:41.000000Z",
+          "content_hash": "sha256:a9f927f0af231b49b88486aeb8952635e2e81c65c49ee4b68e2d85706e4f12c8",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6n9r01d2709o",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Briton among six killed in 'far-right' shooting in Krakow",
+          "url": "https://www.bbc.co.uk/news/articles/c6n9r01d2709o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-08T00:55:17.000000Z",
+          "content_hash": "sha256:06fa2023c83c62dbbafacb1ef7ffad53550f494a481ecff6fc031283b74eba54",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/07/world/europe/krakow-poland-shooting.html",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "At Least 6 Dead in Poland After Gunman Opens Fire in Krakow, Police Say",
+          "url": "https://www.nytimes.com/2026/11/07/world/europe/krakow-poland-shooting.html",
+          "published_at": "2026-11-07T23:36:18.000000Z",
+          "content_hash": "sha256:d276098ed154f2b2cd0d98f5c58b4408e1c270763a5f9f1298e22d26fa768450",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/live/2026/nov/07/krakow-shooting-poland-latest-news-updates",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Kraków shooting latest updates: six killed and more than a dozen injured – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/nov/07/krakow-shooting-poland-latest-news-updates",
+          "published_at": "2026-11-07T22:32:41.000000Z",
+          "content_hash": "sha256:4840ba07acaa90f6a49b3bfb63b1991f2ffcdce49176ce6555042491b3a8b961",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004044381",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Six Dead in Shooting at Market Square in Poland",
+          "url": "https://www.wsj.com/world/europe/six-dead-in-shooting-at-market-square-in-poland-7ba72f7b",
+          "published_at": "2026-11-07T22:27:00.000000Z",
+          "content_hash": "sha256:c09ed5a9f1c114b4ad704b6a9af407a3c0de7c101716730dd0a97346b8a8d2c1",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "0fab9ede-4fa1-4f94-b23e-e32f07a6b7df",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Gunman kills six in Kraków shooting",
+          "url": "https://www.ft.com/content/0fab9ede-4fa1-4f94-b23e-e32f07a6b7df",
+          "published_at": "2026-11-07T22:00:14.000000Z",
+          "content_hash": "sha256:41ea4d99033a944b37b0489f058eb2e0e6847048866f5c797d86e70b4389b37e",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/07/krakow-poland-shooting-market-square-deaths-gunman",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Six dead after gunman opens fire in Kraków market square, with three more victims found at suspect’s home",
+          "url": "https://www.theguardian.com/world/2026/nov/07/krakow-poland-shooting-market-square-deaths-gunman",
+          "published_at": "2026-11-07T21:19:01.000000Z",
+          "content_hash": "sha256:54f057b05e134b26e59cfba33191ab67dd89d06d56af649a203f07fc83f0077e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ai-requests-reach-ministries",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Flood of apparently AI-written information requests reaches ministries",
+        "body": {
+          "standard": [
+            {
+              "text": "Ministries and government agencies have also received large numbers of freedom-of-information requests that appear to have been written with artificial intelligence. Schools, waterworks and private companies have had them too. The authorities are pursuing several leads.",
+              "sources": [
+                "dr",
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The Education Ministry has said that at least 50 institutions received many identical requests, all from the same sender. The state agency for societal security says it is too early to draw conclusions.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Jeppe Engell, a cybersecurity expert at Dansk Industri, a business organisation, tells Ritzau the requests may be pranks or harassment by people who are 'in no way actors who give cause for concern'. Jens Plesner of Danva, the trade body for water and wastewater utilities, told DR on Friday that when others in critical infrastructure report the same, 'it can be serious'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Ministries, government agencies, schools and waterworks have received large numbers of freedom-of-information requests that appear to have been written with artificial intelligence. The authorities are pursuing several leads. Jeppe Engell, a cybersecurity expert at Dansk Industri, a business organisation, tells Ritzau they may be pranks or harassment.",
+              "sources": [
+                "dr",
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Ministries hit by request flood",
+        "deck": "The authorities are pursuing several leads; a business lobby says the requests may be pranks."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "0ffb5aaf-8080-4970-8d57-f3f7b55dd0fa",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Erhvervsorganisation: AI-aktindsigtsanmodninger kan være drengestreger",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/erhvervsorganisation-ai-aktindsigtsanmodninger-kan-vaere-drengestreger",
+          "published_at": "2026-11-07T11:55:18.000000Z",
+          "content_hash": "sha256:007e032117633fa5eb42994b4f15b862890fe2c61a1629d6720b55d26a107540",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:8d0c6ee7-a204-45c3-aa71-c26ed72c3f5e",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Storm af anmodninger om aktindsigt har også ramt ministerier og styrelser",
+          "url": "https://www.dr.dk/nyheder/indland/storm-af-anmodninger-om-aktindsigt-har-ogsaa-ramt-ministerier-og-styrelser",
+          "published_at": "2026-11-07T14:06:38.000000Z",
+          "content_hash": "sha256:5ad0f0ea9b5e2741946a2cbe79c067b7c06f4d7217027688304826f5f614a55f",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:21193da1-7438-5e4b-b1c8-8b27f1610218",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Erhvervsorganisation: AI-aktindsigtsanmodninger kan være drengestreger",
+          "url": "https://www.berlingske.dk/danmark/erhvervsorganisation-ai-aktindsigtsanmodninger-kan-vaere-drengestreger",
+          "published_at": "2026-11-07T13:12:43.000000Z",
+          "content_hash": "sha256:ccf6766613cb7baf89f1657d2114805342f03c7588c702a2f9b2950b9aabbcbe",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "koege-data-centre-protest-nov7",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Danes join a European protest against data centres",
+        "body": {
+          "standard": [
+            {
+              "text": "Protesters were to gather on Saturday afternoon outside a Microsoft data centre at Lille Skensved, near Køge, a town south of Copenhagen. Stop Dirty Data Centres, the campaign behind it, also organised protests in Austria, Italy, the Netherlands and Finland.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Local opposition is already stopping projects. In October plans for a data centre at Bjæverskov, also near Køge, were dropped, and Greve Municipality, south of Copenhagen, abandoned a larger one. Residents fear noise, pollution and the centres' use of power and water. Lukas Grundtvig, a co-organiser, calls a data centre 'the neighbour from hell'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Martin Lidegaard, the business minister, says the government is drafting a national data-centre strategy.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Protesters were to gather on Saturday outside a Microsoft data centre near Køge, a town south of Copenhagen, as part of a campaign across Europe. Local opposition has already stopped two projects nearby since October. Martin Lidegaard, the business minister, says the government is drafting a national data-centre strategy.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Data centres draw protest",
+        "deck": "A demonstration was called outside a Microsoft data centre near Køge on Saturday; the government is drafting a national strategy."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b8a9b952-0b84-4c79-bc93-119f13f96ba1",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Demonstranter går lørdag i kamp mod danske datacentre",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/demonstranter-gaar-loerdag-i-kamp-mod-danske-datacentre",
+          "published_at": "2026-11-07T06:00:02.000000Z",
+          "content_hash": "sha256:cd7ea33c04192dc727f14134421ec41a54984b12ebad8331b667751cd1ee6057",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c06d5af9-b01f-53b4-b08a-a6349f48c3e1",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Demonstranter går lørdag i kamp mod danske datacentre",
+          "url": "https://www.berlingske.dk/danmark/demonstranter-gaar-loerdag-i-kamp-mod-danske-datacentre",
+          "published_at": "2026-11-07T06:01:51.000000Z",
+          "content_hash": "sha256:1d7c9a5f7722a76fc7a77e67f431cc2b6bbbae6261b4069d0299d7adf11c8646",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:reel:88047833-363c-49f5-8d66-b0ed8cbfbf01",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Datacentre møder modstand: 'Høster data på vores bekostning'",
+          "url": "https://www.dr.dk/nyheder/indland/reels/datacentre-moeder-modstand-hoester-data-paa-vores-bekostning",
+          "published_at": "2026-11-07T17:40:09.000000Z",
+          "content_hash": "sha256:101d38853e1e585db587fa7178e372b045312721f10cbe4ae94f3f1c140fb931",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "eisenkot-given-mandate-herzog",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Israel's president asks Netanyahu's rival to form a government",
+        "body": {
+          "standard": [
+            {
+              "text": "Isaac Herzog, Israel's president, on Saturday asked Gadi Eisenkot, a former military chief who leads the opposition, to try to form a government. Eisenkot has 28 days, with up to 14 more; if he fails, Benjamin Netanyahu, the prime minister, is likely to get the next chance.",
+              "sources": [
+                "kristeligt_dagblad",
+                "wapo",
+                "ft",
+                "guardian"
+              ]
+            },
+            {
+              "text": "The election on 27 October left neither bloc a majority in the Knesset, Israel's parliament: Netanyahu's Likud and the rest of the right won 53 of 120 seats, Eisenkot's bloc 48. The two Arab parties, with 19 seats, recommended Eisenkot, though he said during the campaign he would not work with them.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "bbc"
+              ]
+            },
+            {
+              "text": "If no government is formed within 100 days, a new election follows.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Isaac Herzog, Israel's president, on Saturday asked Gadi Eisenkot, the opposition leader, to try to form a government after an election that left neither bloc a majority. Eisenkot has up to 42 days; if he fails, Benjamin Netanyahu, the prime minister, is likely to get the next chance.",
+              "sources": [
+                "kristeligt_dagblad",
+                "wapo",
+                "bbc"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Eisenkot gets the first try at a government",
+        "deck": "Gadi Eisenkot, a former military chief, has up to 42 days; if he fails, Netanyahu is likely to get his chance."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "34affa41-40ce-417f-9f5d-ee618ecdf043",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Israels præsident beder Netanyahus rival danne regering",
+          "url": "https://www.kristeligt-dagblad.dk/udland/israels-praesident-beder-netanyahus-rival-danne-regering",
+          "published_at": "2026-11-07T19:40:48.000000Z",
+          "content_hash": "sha256:5723b6c3e943745a47963be392b4e83b424aca10b8d1610978c7c318203bf12d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:4b6ea91f-3029-47be-9aa4-416e01db70d4",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Netanyahus rival skal forsøge at danne regering i Israel",
+          "url": "https://www.dr.dk/nyheder/udland/netanyahus-rival-udpeget-til-danne-regering-i-israel",
+          "published_at": "2026-11-07T19:42:25.000000Z",
+          "content_hash": "sha256:43a28874f3dfcb7315d87bc70c9fd3b6421dbdbb2e375737dcb14864c88cb990",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d9e6250f-9a43-59d6-9d37-23cc109f2b2e",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Israels præsident beder Netanyahus rival danne regering",
+          "url": "https://www.berlingske.dk/internationalt/israels-praesident-beder-netanyahus-rival-danne-regering",
+          "published_at": "2026-11-07T20:56:49.000000Z",
+          "content_hash": "sha256:3b3882f039a592266bafcc38ad4eb3fa67e46796cb2951499f5919a279125d74",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/07/world/middleeast/israel-eisenkot-government.html",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Eisenkot, Netanyahu Rival and Opposition Leader, Tapped to Try to Form Government",
+          "url": "https://www.nytimes.com/2026/11/07/world/middleeast/israel-eisenkot-government.html",
+          "published_at": "2026-11-07T23:03:29.000000Z",
+          "content_hash": "sha256:d156ff02458e44872dad34043a22614e0cb740327e8ba9f417b99ff7dbb5f682",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmy8367lj5xlo",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Israel's president tasks opposition leader Eisenkot with forming government",
+          "url": "https://www.bbc.co.uk/news/articles/cmy8367lj5xlo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-07T22:19:59.000000Z",
+          "content_hash": "sha256:2cfde59d460bc9f665d53831c0fe4cc25e179cd45ba8771edf889930fc8e978d",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/11/07/israeli-president-taps-ex-general-eisenkot-opponent-netanyahu-form-government/",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Ex-military chief Gadi Eisenkot, opponent of Netanyahu, tapped to form government",
+          "url": "https://www.washingtonpost.com/world/2026/11/07/israeli-president-taps-ex-general-eisenkot-opponent-netanyahu-form-government/",
+          "published_at": "2026-11-07T22:18:09.000000Z",
+          "content_hash": "sha256:98e3f7685bdc2ef5679fb289d037decfef53e9fab43d96ad03befe199a3a483d",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "bf737648-b974-4f87-ba0b-958f2aff1163",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Israel’s president gives Gadi Eisenkot first chance at forming a government",
+          "url": "https://www.ft.com/content/bf737648-b974-4f87-ba0b-958f2aff1163",
+          "published_at": "2026-11-07T21:03:47.000000Z",
+          "content_hash": "sha256:c7743405c7affb57af591c2db23c9e45857931a52c9e37e60e091dc5cf6e51df",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004044403",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Netanyahu’s Challenger Tapped to Try to Form Israeli Government",
+          "url": "https://www.wsj.com/world/middle-east/netanyahus-challenger-tapped-to-try-to-form-israeli-government-583fd2da",
+          "published_at": "2026-11-07T21:01:00.000000Z",
+          "content_hash": "sha256:298507a4520e97b15247225dad53d0433b1fe19c4f8fab04ea10ef3493ff789a",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/07/israel-president-gadi-eisenkot-form-government",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Israel’s president picks Yashar leader Gadi Eisenkot to form government",
+          "url": "https://www.theguardian.com/world/2026/nov/07/israel-president-gadi-eisenkot-form-government",
+          "published_at": "2026-11-07T19:49:39.000000Z",
+          "content_hash": "sha256:ea423314255d2c005a1129eb2adcab783ea76092607645b00771be07752c38ce",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "parking-firms-told-register-rules",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Denmark tells parking firms to stop issuing fines digitally",
+        "body": {
+          "standard": [
+            {
+              "text": "Motorstyrelsen, the agency that runs Denmark's vehicle register, has written to parking companies setting out when they may look up car owners in it. They must issue a physical fine before sending a digital demand. Updated access agreements are being drawn up.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Fines sent digitally to owners traced through their number plates, the so-called invisible fines, have been illegal since 1 July 2025. Jakob Engel-Schmidt, the tax and growth minister, said access to the register 'is no free-for-all, and there will be consequences if you take shortcuts'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Two ministers made the same threat after the rules changed, but Motorstyrelsen told Jyllands-Posten in October that no company had lost access.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Motorstyrelsen, the agency that runs Denmark's vehicle register, has told parking companies they must issue a physical fine before sending a digital demand. Jakob Engel-Schmidt, the tax and growth minister, promised consequences for those who take shortcuts.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Parking firms warned over digital fines",
+        "deck": "The tax minister promises consequences; by October no company had lost its access to the car register."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4057a95c-3724-47da-9453-16d059b08336",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Engel-Schmidt gentager eks-ministres opsang til parkeringsselskaber",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/engel-schmidt-gentager-eks-ministres-opsang-til-parkeringsselskaber",
+          "published_at": "2026-11-07T13:36:12.000000Z",
+          "content_hash": "sha256:ff4e85f18e2d6c3c05a065818804e14903d2de09f5e55d3a7ae939df5e849ed3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:925a86d7-3aca-4353-a15d-a7061445fae8",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Ministre slår fast: Slut med 'usynlige' p-bøder",
+          "url": "https://www.dr.dk/nyheder/politik/ministre-slaar-fast-slut-med-usynlige-p-boeder",
+          "published_at": "2026-11-07T19:13:00.000000Z",
+          "content_hash": "sha256:ed0ff0f2fbe5991806ada56ced2b38a12ee7d559f310a6afcff76ae9f15b9521",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19810232",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Én styrelse med to ministre bag sig har sendt p-selskaberne et brev: »Jeg er hamrende forarget«",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19810232/en-styrelse-med-to-ministre-bag-sig-har-sendt-pselskaberne-et-brev-jeg-er-hamrende-forarget/",
+          "published_at": "2026-11-07T11:00:00.000000Z",
+          "content_hash": "sha256:8ac8a288265723f8bffafc32aacc4eec0f576fae068fb7e7f427b373b34030e2",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15273904/?publisherId=13562168&lang=da",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "P-selskaber sat på plads: Slut med usynlige opkrævninger",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15273904/p-selskaber-sat-pa-plads-slut-med-usynlige-opkraevninger?lang=da",
+          "published_at": "2026-11-07T11:18:51.000000Z",
+          "content_hash": "sha256:4544d97a3d5fe5e9bc2e61e25c4301b58218d5a70e5efeb2e72b15cd825c2e27",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "russian-hacking-suspect-freed-146-days",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Russian freed after 146 days in secret Danish hacking case",
+        "body": {},
+        "lede": {
+          "text": "Danish police freed Pavel Prozorov, a Russian businessman, after 146 days in custody in Spain and Denmark and dropped the hacking suspicion; he gave his 153,000 kroner compensation to Justitia, a think tank.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "19ac32fb-e85d-4496-a129-5545538daa72",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Russer blev løsladt efter 146 døgn i hemmelig dansk hackingsag",
+          "url": "https://www.kristeligt-dagblad.dk/russer-blev-loesladt-efter-146-doegn-i-hemmelig-dansk-hackingsag",
+          "published_at": "2026-11-07T06:00:02.000000Z",
+          "content_hash": "sha256:bd6967015e37be40d24abd4748b7e6017e5b607a60aa6e4eea449dbffbc62872",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:e241b352-263b-54b4-9b2d-7548bbe1d7bf",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Russer blev løsladt efter 146 døgn i hemmelig dansk hackingsag",
+          "url": "https://www.berlingske.dk/indland/russer-blev-loesladt-efter-146-doegn-i-hemmelig-dansk-hackingsag",
+          "published_at": "2026-11-07T06:02:00.000000Z",
+          "content_hash": "sha256:ac446612aec11dcbc2dddf195388c1f9693bcccb7e1f24e2b2855571a636697b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nyborg-discharge-under-control",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Police lift stay-indoors warning after discharge at Nyborg waste plant",
+        "body": {},
+        "lede": {
+          "text": "Police in Nyborg, a town on Funen, lifted their warning to stay indoors on Saturday evening after a discharge from the waste company NG Nordic came under control, saying it posed no danger.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "tv2"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ce8bca5e-adf7-44f3-ab77-9e8900611057",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Udslip i Nyborg er kommet under kontrol",
+          "url": "https://www.kristeligt-dagblad.dk/borgere-advares-om-roeg-i-nyborg",
+          "published_at": "2026-11-07T14:00:28.000000Z",
+          "content_hash": "sha256:114ba15a37d226a3ad3991412a9bc67b0f856adfe69828ca00f1309ba8a1558c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:accc0f63-3188-45ce-98f1-27532425a0b0",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Ophæver advarsel om lugtgener efter røg fra affaldsvirksomhed i Nyborg",
+          "url": "https://www.dr.dk/nyheder/seneste/advarer-om-roegudvikling-ved-ng-nordic-i-nyborg",
+          "published_at": "2026-11-07T14:05:20.000000Z",
+          "content_hash": "sha256:816560357cca5826d61ad748c65a09a83f0bb1451a7ff71e4f39fc8161aa99ac",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/krimi/2026-11-07-borgere-advares-om-roeg-i-nyborg",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Borgere blev advaret om udslip i Nyborg – situation under kontrol",
+          "url": "https://nyheder.tv2.dk/krimi/2026-11-07-borgere-advares-om-roeg-i-nyborg",
+          "published_at": "2026-11-07T14:50:59.000000Z",
+          "content_hash": "sha256:f0d2b843e5c9b51b91272d4be45fd11cfe091bf0690ada63c3ede67298cc608a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lithium-battery-fires-127-2025",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Small products with lithium batteries caused 127 fires in Denmark in 2025",
+        "body": {},
+        "lede": {
+          "text": "Danish fire services attended 127 fires in small products with lithium batteries in 2025, up from 30 in 2018, according to Beredskabsstyrelsen, the emergency management agency; just under one in four started during charging.",
+          "sources": [
+            "kristeligt_dagblad",
+            "tv2"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2807a988-a88c-4055-9440-087e5f763a52",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Opgørelse: 127 brande i mindre ting med lithiumbatterier på et år",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/opgoerelse-127-brande-i-mindre-ting-med-lithiumbatterier-paa-et-aar",
+          "published_at": "2026-11-07T07:37:52.000000Z",
+          "content_hash": "sha256:cec1cd173061ee99924473d10478ea1ec5b91ed5eee605fbe26b6405e73b796b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-07-batterier-i-hjemmet-foerte-til-127-brande-sidste-aar-opladning-er-den-store-synder",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Batterier førte til 127 brande sidste år – opladning er en stor synder",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-07-batterier-i-hjemmet-foerte-til-127-brande-sidste-aar-opladning-er-den-store-synder",
+          "published_at": "2026-11-07T12:00:56.000000Z",
+          "content_hash": "sha256:26d569f0f02010148cde84581f1c8015dbad0467b6a59951cf60ddde632343fd",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15259856/?publisherId=13560190&lang=da",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "127 brande på ét år: Alm. Brand advarer mod batterier i hverdagsprodukter",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15259856/127-brande-pa-et-ar-alm-brand-advarer-mod-batterier-i-hverdagsprodukter?lang=da",
+          "published_at": "2026-11-07T07:00:00.000000Z",
+          "content_hash": "sha256:fc05480489907125da9d823590b7a2645e8ad9ba9b1b2450b7a22e827d36c607",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "simba-prize-sondergaard-four-awards",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Streamer who set a Danish subscriber record wins four awards",
+        "body": {},
+        "lede": {
+          "text": "Rasmus Søndergaard, a streamer, won four of the 12 statuettes at the Simba Prize, awards for social media content, on Saturday, among them streamer and content creator of the year.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7c1ed2c2-61d2-4aa8-9529-db35b36d6219",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Streamer hædret for indhold der slog danmarksrekord",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/streamer-haedret-indhold-der-slog-danmarksrekord",
+          "published_at": "2026-11-07T20:57:45.000000Z",
+          "content_hash": "sha256:6a46acad29bd89ba9b24886d1c70bc3e4e30bb05d943bad607a8ec6b6321e91a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b9bb03c2-0050-5a24-87c3-16d9d47d5173",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Streamer hædret for indhold der slog danmarksrekord",
+          "url": "https://www.berlingske.dk/danmark/streamer-haedret-for-indhold-der-slog-danmarksrekord",
+          "published_at": "2026-11-07T21:20:43.000000Z",
+          "content_hash": "sha256:4f864082a9f560e9178a64d00fbc20e41bfadd09580d9850bd1e46bb6a0c0fb2",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "residential-care-rate-deal",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Welfare",
+      "copy": {
+        "headline": "Government and three parties agree new pricing model for residential care",
+        "body": {},
+        "lede": {
+          "text": "The government and three other parties have agreed a national pricing model for residential care, the Social Affairs Ministry said on Saturday, with 20 million kroner for social-care inspection from 2027 to 2030.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "288537b9-40e3-4e17-b8f3-a3e5b78ea64c",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Bred politisk aftale skal sikre bedre sammenhæng i botilbud",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/bred-politisk-aftale-skal-sikre-bedre-sammenhaeng-i-botilbud",
+          "published_at": "2026-11-07T13:08:08.000000Z",
+          "content_hash": "sha256:195f12f2586aac1753c7cfbf917c9c75cb5e78ddadc27eb157d10788b79df3cf",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:89a111fa-d308-503a-863b-6e55b75e274a",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Bred politisk aftale skal sikre bedre sammenhæng i botilbud",
+          "url": "https://www.berlingske.dk/politik/bred-politisk-aftale-skal-sikre-bedre-sammenhaeng-i-botilbud",
+          "published_at": "2026-11-07T13:43:45.000000Z",
+          "content_hash": "sha256:faf0dc95385a903d99a268863a986f0695158b37f60469d6d970d89e030fd63d",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15275053/?publisherId=13559771&lang=da",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "KL: Ny takstmodel er et vigtigt skridt på socialområdet",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15275053/kl-ny-takstmodel-er-et-vigtigt-skridt-pa-socialomradet?lang=da",
+          "published_at": "2026-11-07T12:43:49.000000Z",
+          "content_hash": "sha256:f4caa98d0e0a85ad460e3b835580199f90dcf8333821eb756910aea368815223",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15275122/?publisherId=13561380&lang=da",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Ny takstmodel skal følges op af krav til medarbejdernes uddannelse og vilkår",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15275122/ny-takstmodel-skal-folges-op-af-krav-til-medarbejdernes-uddannelse-og-vilkar?lang=da",
+          "published_at": "2026-11-07T13:25:42.000000Z",
+          "content_hash": "sha256:52f5d799097e7d5e28dd9969bdc721e01b459444b7232a1579073277447ed35b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "gronne-borgerlige-party-founded",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Former MP tries again with a green centre-right party",
+        "body": {},
+        "lede": {
+          "text": "Christian H. Hansen, a former Dansk Folkeparti MP, a nationalist party, has set up Grønne Borgerlige, a green centre-right party, which has 11 of the 20,387 voter declarations needed to stand for parliament.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "459c0a72-d676-4e01-b1c0-84a4f6b4862c",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Tidligere folketingsmedlem stifter igen et borgerligt grønt parti",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/tidligere-folketingsmedlem-stifter-igen-et-borgerligt-groent-parti",
+          "published_at": "2026-11-07T10:35:22.000000Z",
+          "content_hash": "sha256:be001250f35606e396e81270d0c49081dfde6baf5262cfbb808f4fefe0c68178",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4413cccb-69e5-52ee-a1e6-3640be3629cf",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Tidligere folketingsmedlem stifter igen et borgerligt grønt parti",
+          "url": "https://www.berlingske.dk/politik/tidligere-folketingsmedlem-stifter-igen-et-borgerligt-groent-parti",
+          "published_at": "2026-11-07T10:35:44.000000Z",
+          "content_hash": "sha256:bcca6492265582672ce5f4935eba9c292f48d9a58b12bfdfa6a748d0b91f7e58",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "prosecutor-appeals-custody-compensation",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Justice",
+      "copy": {
+        "headline": "Prosecutor appeals compensation for five men cleared after years in custody",
+        "body": {},
+        "lede": {
+          "text": "Copenhagen's state prosecutor has appealed more than 9.5 million kroner in compensation to five men held in custody for years before the High Court quashed their life sentences.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "14c3e842-2aa6-448f-95fb-bb06067bdb36",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Statsadvokat anker millionerstatning til frifundne mænd",
+          "url": "https://www.kristeligt-dagblad.dk/statsadvokat-anker-millionerstatning-til-frifundne-maend",
+          "published_at": "2026-11-07T07:00:02.000000Z",
+          "content_hash": "sha256:7c054323e97fa2fd55ace182907ab869fabd1751d621c3d478d00f2f6464eb86",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:8175262a-ce73-51a3-b013-f48db00d505d",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Statsadvokat anker millionerstatning til frifundne mænd",
+          "url": "https://www.berlingske.dk/indland/statsadvokat-anker-millionerstatning-til-frifundne-maend",
+          "published_at": "2026-11-07T07:02:47.000000Z",
+          "content_hash": "sha256:6df18246bbde5caa8dd5aa318836455aa6d559ac8880b60bdd9949dbf609c923",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "professors-fault-tv2-smajic-email",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Law professor says TV 2 pressed its documentary mole over her defence",
+        "body": {},
+        "lede": {
+          "text": "Jørn Vestergaard, a law professor, told Berlingske that TV 2, a Danish broadcaster, was trying to press Amira Smajic, the charged mole in its documentary, to choose a sympathetic defence lawyer; TV 2 denies it.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "196799c5-3ca5-4c68-8568-6f5486120bb2",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Professor kalder mail fra TV 2 til Amira Smajic for utilbørlig",
+          "url": "https://www.kristeligt-dagblad.dk/professor-kalder-mail-fra-tv-2-til-amira-utilboerlig",
+          "published_at": "2026-11-07T12:36:36.000000Z",
+          "content_hash": "sha256:47deba21921b0944a2c9d6be0bd26167bc93f0aac35a79bcae58cf2bbea13f1a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b676de16-3232-5128-8ac6-c6f1b75993e2",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Professor kalder mail fra TV 2 til Amira Smajic for utilbørlig",
+          "url": "https://www.berlingske.dk/indland/professor-kalder-mail-fra-tv-2-til-amira-smajic-for-utilboerlig",
+          "published_at": "2026-11-07T13:16:46.000000Z",
+          "content_hash": "sha256:03d67202e542fc8e2794a048098bf90ff075510750af6b595538152a7c9bf114",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-offers-dana-white-press-job",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump offers White House press secretary job to UFC boss",
+        "body": {},
+        "lede": {
+          "text": "Donald Trump said on Saturday he had offered the job of White House press secretary to Dana White, who runs the UFC, the world's biggest mixed martial arts promoter; White plans to meet him on Monday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "guardian",
+            "wapo"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e0fc1029-2c7a-46b9-811c-edae813465d5",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump tilbyder pressejob til kampsportsboss",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-tilbyder-pressejob-til-kampsportsboss",
+          "published_at": "2026-11-07T19:26:26.000000Z",
+          "content_hash": "sha256:d1ff2d6003ed12740c45805ed1bd94cb0e9863d7625fa2552b88298107ebe640",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:9e02e1e7-71dd-43f5-ba84-cb08e863ec0f",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump tilbyder UFC-boss jobbet som pressesekretær",
+          "url": "https://www.dr.dk/nyheder/udland/trump-tilbyder-ufc-boss-jobbet-som-pressesekretaer-tag-dine-venner-med",
+          "published_at": "2026-11-07T19:26:06.000000Z",
+          "content_hash": "sha256:490ce32aecacad2d1fc224f4eb4a95a915029b9bc4ed6d51d55ffcdc30f7bfd9",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/trump-foreslar-ufc-chef-som-pressesektretaer-i-det-hvide-hus",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump foreslår UFC-chef som pressesektretær i Det Hvide Hus",
+          "url": "https://borsen.dk/nyheder/udland/trump-foreslar-ufc-chef-som-pressesektretaer-i-det-hvide-hus",
+          "published_at": "2026-11-07T19:15:05.000000Z",
+          "content_hash": "sha256:647e88972de966eed6c634d84089868ec893f081cd0e82a4dfe81abfb11ab9ca",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:af632f73-eb0e-5074-a338-cc77a9e32347",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump tilbyder pressejob til kampsportsboss",
+          "url": "https://www.berlingske.dk/internationalt/trump-tilbyder-pressejob-til-kampsportsboss",
+          "published_at": "2026-11-08T00:00:44.000000Z",
+          "content_hash": "sha256:6e5ae3fc0b2cb8a5823130ce288632fcc38428371d5316c1ffef563b77ad74ee",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "52c3c7ac-f0ee-4b90-a2c8-68e76d120a79",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump asks UFC boss Dana White to be new press secretary",
+          "url": "https://www.ft.com/content/52c3c7ac-f0ee-4b90-a2c8-68e76d120a79",
+          "published_at": "2026-11-08T01:23:57.000000Z",
+          "content_hash": "sha256:d9507fb4ffc2a18b7ebb2125eb2e083d688fd0720dccc9a6594fc97d94b007a5",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cvze47p9jeexo",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "'Dana, please take the job!' - Trump asks UFC boss to be White House press secretary",
+          "url": "https://www.bbc.co.uk/news/articles/cvze47p9jeexo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-08T00:31:53.000000Z",
+          "content_hash": "sha256:5f5e2b846871878c1a0c1cf967e96e528ff6732cd22aea6e5a964e80954bc164",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/07/donald-trump-dana-white-press-secretary",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump says he asked Dana White, UFC boss, to be his new White House press secretary",
+          "url": "https://www.theguardian.com/us-news/2026/nov/07/donald-trump-dana-white-press-secretary",
+          "published_at": "2026-11-08T00:28:33.000000Z",
+          "content_hash": "sha256:247b855617349487789211e8ac1428f8683cd7efe7765a14814b19a7c874c5d7",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004044248",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "UFC CEO Dana White said plans to meet with President Trump on Monday to discuss the president’s offer to become the next White House press secretary",
+          "url": "https://www.wsj.com/politics/policy/ufc-chief-dana-white-to-meet-with-trump-to-discuss-press-secretary-job-af0cb2e4",
+          "published_at": "2026-11-08T00:16:00.000000Z",
+          "content_hash": "sha256:779adbad3a2b65509fe9ccb809880219b83d4d3be7a2efe7d24a8b0f99242255",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/11/07/ufc-dana-white-offered-white-house-press-secretary-role-trump-says/",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump says he offered White House press secretary role to UFC’s Dana White",
+          "url": "https://www.washingtonpost.com/politics/2026/11/07/ufc-dana-white-offered-white-house-press-secretary-role-trump-says/",
+          "published_at": "2026-11-08T00:08:30.000000Z",
+          "content_hash": "sha256:ad5a8e2cf3f678c663bd0c8e8f22ab4a32c85b4c3870e82acca87eb2e95b1ef1",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/07/us/politics/trump-dana-white-ufc-press-secretary.html",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump Asks Dana White of U.F.C. to Be His Press Secretary",
+          "url": "https://www.nytimes.com/2026/11/07/us/politics/trump-dana-white-ufc-press-secretary.html",
+          "published_at": "2026-11-07T21:07:34.000000Z",
+          "content_hash": "sha256:1888de1c4b0d7a98f879e0dcb922f6f8bfbe63dec265d8266d2f87deddc9efa9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-wants-democrats-investigated",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump orders Justice Department to investigate Democrats",
+        "body": {},
+        "lede": {
+          "text": "Donald Trump ordered the Justice Department on Saturday to investigate what he called Democratic threats and blackmail, offering no evidence; Democrats, who won both houses of Congress on Tuesday, plan to investigate his ministers.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "wapo"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "139b1216-c30f-47e2-9d56-b7e61723902a",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump beordrer Demokraterne undersøgt for trusler og afpresning",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-beordrer-demokraterne-undersoegt-trusler-og-afpresning",
+          "published_at": "2026-11-07T18:14:10.000000Z",
+          "content_hash": "sha256:2c0050a8d6df2766415c4234c1f161a4526e5c21f5fd1414a44ad078f0d14587",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:79f68ca8-d743-5a7e-b047-7f7a04fad5fa",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump beordrer Demokraterne undersøgt for trusler og afpresning",
+          "url": "https://www.berlingske.dk/internationalt/trump-beordrer-demokraterne-undersoegt-for-trusler-og-afpresning",
+          "published_at": "2026-11-07T20:12:45.000000Z",
+          "content_hash": "sha256:35638f3d2a7e30ccbb23606c561e32bc6cf17c425c7613e917cde76c7f823415",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/trump-beordrer-demokraterne-undersogt-for-trusler-og-afpresning",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump beordrer Demokraterne undersøgt for trusler og afpresning",
+          "url": "https://borsen.dk/nyheder/udland/trump-beordrer-demokraterne-undersogt-for-trusler-og-afpresning",
+          "published_at": "2026-11-07T18:44:56.000000Z",
+          "content_hash": "sha256:deb13b68507ba4894577f1d348bc2fac7cb2dc19ce390913a85e666dfc72f123",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/11/07/trump-calls-justice-department-investigate-democrats/",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Trump calls for Justice Department to investigate Democrats",
+          "url": "https://www.washingtonpost.com/politics/2026/11/07/trump-calls-justice-department-investigate-democrats/",
+          "published_at": "2026-11-07T19:00:00.000000Z",
+          "content_hash": "sha256:eefeb944dcb25ced99cc296925dee25bc6356e7c1b205d4be377c6c4c5f0ab3d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "us-reward-iran-nuclear-information",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "US offers up to 134 million kroner for information on Iran's nuclear programme",
+        "body": {},
+        "lede": {
+          "text": "The United States is offering up to 134 million kroner for information about plants and equipment linked to Iran's nuclear programme; Donald Trump has repeatedly raised the prospect of renewed strikes.",
+          "sources": [
+            "borsen",
+            "berlingske",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/usa-udlover-milliondusor-for-oplysninger-om-irans-atomprogram",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "USA udlover milliondusør for oplysninger om Irans atomprogram",
+          "url": "https://borsen.dk/nyheder/udland/usa-udlover-milliondusor-for-oplysninger-om-irans-atomprogram",
+          "published_at": "2026-11-07T06:18:32.000000Z",
+          "content_hash": "sha256:fefb27b7d9d1215d6493bd8b9adf973bdc6038facdd19aaa8b4a6e6349be2ab0",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:aea8873e-901a-5e0a-b9a7-b3d60d43c9d7",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "USA udlover milliondusør for oplysninger om Irans atomprogram",
+          "url": "https://www.berlingske.dk/internationalt/usa-udlover-milliondusoer-for-oplysninger-om-irans-atomprogram",
+          "published_at": "2026-11-07T01:12:46.000000Z",
+          "content_hash": "sha256:debfcd27c1adac6220936c3e8441e750ac87ca0fd7047a58f925d6bba6e6ea27",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6d091ev3p0jo",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "US offers $20m reward for information about Iran's nuclear programme",
+          "url": "https://www.bbc.co.uk/news/articles/c6d091ev3p0jo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-07T18:14:38.000000Z",
+          "content_hash": "sha256:7b1f6a46b81c672ddc6166738dfbd4961c3429c1b8e7961673fcf778a26937a7",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "kyiv-bridge-energy-hit-nov7",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Russian strikes hit Kyiv's power grid and a bridge over the Dnipro",
+        "body": {},
+        "lede": {
+          "text": "Russian drones and missiles hit energy plants and a bridge over the Dnipro in Kyiv overnight into Saturday; Volodymyr Zelenskyy, Ukraine's president, said the capital faces serious problems with power, water and heat.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "guardian",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "bc74b332-d12f-4520-8cc7-67dd9aa806c2",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Nye russiske angreb lægger pres på et vinterkoldt Ukraine",
+          "url": "https://www.kristeligt-dagblad.dk/udland/nye-russiske-angreb-laegger-pres-paa-et-vinterkoldt-ukraine",
+          "published_at": "2026-11-07T16:39:52.000000Z",
+          "content_hash": "sha256:df1558c76353f776975d956d7a3e22d0063096ef0984e8f00b02e1b21182fe87",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b07ecd8a-b6f1-51db-ac15-9f93932782b2",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Nye russiske angreb lægger pres på et vinterkoldt Ukraine",
+          "url": "https://www.berlingske.dk/internationalt/nye-russiske-angreb-laegger-pres-paa-et-vinterkoldt-ukraine",
+          "published_at": "2026-11-07T17:05:45.000000Z",
+          "content_hash": "sha256:86372889ea0676c7d6b4aa97961cb4124ff5f31260f57beea908335a8d9131e6",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/07/blackout-water-shortage-kyiv-russia-strike-ukraine-energy-grid",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Blackouts and water shortages in Kyiv after Russia strikes Ukraine’s energy grid",
+          "url": "https://www.theguardian.com/world/2026/nov/07/blackout-water-shortage-kyiv-russia-strike-ukraine-energy-grid",
+          "published_at": "2026-11-07T13:03:03.000000Z",
+          "content_hash": "sha256:6dc0bec3da30e3a9cdbfd60122ab8937b9ebe6293f10e20910d0b8689648263b",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cm4g1nq8158po",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Russian strikes wound nine and damage Ukraine's power network ahead of talks",
+          "url": "https://www.bbc.co.uk/news/articles/cm4g1nq8158po?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-07T12:49:36.000000Z",
+          "content_hash": "sha256:940a10e5f35030c244657bfc3f82d3b3801f42fe734305ab95b3b7fa97edb6ca",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "hoiby-attacked-at-skaugum-home",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Intruder pushes Norwegian queen's son in his home",
+        "body": {},
+        "lede": {
+          "text": "A man forced his way into Marius Borg Høiby's home on the Norwegian royal estate early on Friday and pushed him; the queen's son is in custody there while appealing a rape conviction.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a292ae1b-d187-4d1c-931c-b5655ed8c69f",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Marius Borg Høiby blev overfaldet i sit hjem fredag",
+          "url": "https://www.kristeligt-dagblad.dk/udland/marius-borg-hoeiby-blev-fredag-overfaldet-i-sit-hjem",
+          "published_at": "2026-11-07T15:52:12.000000Z",
+          "content_hash": "sha256:8287ac310dc2bc9c4902da74a16062e8811ba340f4a1aee693888db072901527",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:5646b72c-38c5-4159-9182-1a1018e92c97",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Mand overfaldt den varetægtsfængslede Marius Borg Høiby i hans hjem",
+          "url": "https://www.dr.dk/nyheder/udland/mand-overfaldt-den-varetaegtsfaengslede-marius-borg-hoeiby-i-hans-hjem",
+          "published_at": "2026-11-07T15:53:50.000000Z",
+          "content_hash": "sha256:8bd2c9c5dcdb6db60eb2b2158fdffaf22e5f9aa1882f295bf26e7e903404e0a8",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:6defa868-69c6-5548-9cda-be33f545b2db",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Marius Borg Høiby blev overfaldet i sit hjem fredag",
+          "url": "https://www.berlingske.dk/internationalt/marius-borg-hoeiby-blev-overfaldet-i-sit-hjem-fredag",
+          "published_at": "2026-11-07T16:37:46.000000Z",
+          "content_hash": "sha256:385eddc69618061535052059105dbc8c2008e6b5e2c8e36b2b79abf331278ca2",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "france-70000-police-fourth-saturday",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "France sends 70,000 police out for a fourth Saturday of protests",
+        "body": {},
+        "lede": {
+          "text": "France sent 70,000 police onto its streets on Saturday, the fourth Saturday running of protests over rising living costs and education, according to Laurent Nuñez, the interior minister.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8e8e19a3-e5df-4059-8fb0-f6dafe6c9377",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "70.000 betjente klar til nye franske demonstrationer",
+          "url": "https://www.kristeligt-dagblad.dk/udland/70000-betjente-klar-til-nye-franske-demonstrationer",
+          "published_at": "2026-11-07T08:49:42.000000Z",
+          "content_hash": "sha256:bae229fbee70d7c78882b31fbf258c874c5a836de876ea608f3f6925eafe37eb",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:9454f514-d13f-5284-a2b6-b5a19271b384",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "70.000 betjente klar til nye franske demonstrationer",
+          "url": "https://www.berlingske.dk/internationalt/70000-betjente-klar-til-nye-franske-demonstrationer",
+          "published_at": "2026-11-07T09:13:43.000000Z",
+          "content_hash": "sha256:7f7204aac30455f3be6ce35f49bdbb3d6608814496b8a81e52494d27ce645dc4",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:reel:b714addc-874e-4733-a8d0-8659dcb1cf94",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Demonstrationer i Frankrig fortsætter",
+          "url": "https://www.dr.dk/nyheder/udland/reels/demonstrationer-i-frankrig-fortsaetter",
+          "published_at": "2026-11-07T18:19:57.000000Z",
+          "content_hash": "sha256:68456d11b323c3f4c3662528830f9221300effb975f7eea0740163c62d18bb91",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/07/world/europe/france-fourth-saturday-protests.html",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Another Day of France’s Protests Unfurl During an Autumn of Discontent",
+          "url": "https://www.nytimes.com/2026/11/07/world/europe/france-fourth-saturday-protests.html",
+          "published_at": "2026-11-07T21:00:19.000000Z",
+          "content_hash": "sha256:610fcbfc1dee57791e84d26dc596b6aed5b99c252e896c4c43cf239ee5f8d835",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "pena-held-in-custody-paraguay",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Paraguay's ousted president is held in custody after a bank collapse",
+        "body": {},
+        "lede": {
+          "text": "A judge in Paraguay on Saturday ordered Santiago Peña, removed as president by the Senate on Friday, held in custody while prosecutors investigate his ties to Ueno Bank, a collapsed online bank.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b3b584ab-61e5-4977-b56b-8c2733d2bf67",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Ekspræsident varetægtsfængslet i Paraguay efter bankkollaps",
+          "url": "https://www.kristeligt-dagblad.dk/udland/ekspraesident-varetaegtsfaengslet-i-paraguay-efter-bankkollaps",
+          "published_at": "2026-11-08T03:27:23.000000Z",
+          "content_hash": "sha256:9401dc630c4d1eac6ef840e18704c7e6a0fa20db06a51b41bedce74fecc625dc",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a740ce4f-a490-57fd-9532-84350dcdb51e",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Ekspræsident varetægtsfængslet i Paraguay efter bankkollaps",
+          "url": "https://www.berlingske.dk/internationalt/ekspraesident-varetaegtsfaengslet-i-paraguay-efter-bankkollaps",
+          "published_at": "2026-11-08T03:28:47.000000Z",
+          "content_hash": "sha256:9e493f1690db3ac209d81b8735dcb38f80fd31a83630dec6a0b997e42fb68844",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ditlev-ironman-world-record-florida",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Sport",
+      "copy": {
+        "headline": "Danish triathlete sets two world records four weeks after collapsing",
+        "body": {},
+        "lede": {
+          "text": "Magnus Ditlev, a Danish triathlete, set two world records winning Ironman Florida on Saturday, four weeks after collapsing in the same place, and earned a place at next year's world championship in Hawaii.",
+          "sources": [
+            "politiken",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11052125",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Dansk jernmand smadrer verdensrekorden og tager revanche for kollaps",
+          "url": "https://politiken.dk/sport/art11052125/Dansk-jernmand-smadrer-verdensrekorden-og-tager-revanche-for-kollaps",
+          "published_at": "2026-11-07T19:52:59.000000Z",
+          "content_hash": "sha256:b8d2434d5fac695bbdc7c093f5ad97ab9402220f6561a5b2119ca62bc6c39284",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:19408d1f-4541-5dda-bce9-7fe62d22f46f",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Dansker rejser sig fra VM-skuffelse og sætter verdensrekord i ironman",
+          "url": "https://www.berlingske.dk/sport/dansker-rejser-sig-fra-vm-skuffelse-og-saetter-verdensrekord-i-ironman",
+          "published_at": "2026-11-07T21:35:48.000000Z",
+          "content_hash": "sha256:14f061e71e7fba064d51deefb533af297970768a2e210290737291919cb4fcf7",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:884bd6e5-63eb-4dee-92af-a41614443018",
+          "input_id": "export-2026-11-08-0430",
+          "original_title": "Dansker sætter verdensrekord i ironman",
+          "url": "https://www.dr.dk/sporten/dansker-saetter-verdensrekord-i-ironman",
+          "published_at": "2026-11-07T19:54:20.000000Z",
+          "content_hash": "sha256:f08622ca35a698587210ddb6d4c65431b44546aefb82550a4e6e034744eb1759",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "ai-requests-reach-ministries",
+      "koege-data-centre-protest-nov7",
+      "eisenkot-given-mandate-herzog",
+      "parking-firms-told-register-rules",
+      "russian-hacking-suspect-freed-146-days",
+      "nyborg-discharge-under-control",
+      "lithium-battery-fires-127-2025",
+      "simba-prize-sondergaard-four-awards",
+      "residential-care-rate-deal",
+      "gronne-borgerlige-party-founded",
+      "prosecutor-appeals-custody-compensation",
+      "professors-fault-tv2-smajic-email",
+      "trump-offers-dana-white-press-job",
+      "trump-wants-democrats-investigated",
+      "us-reward-iran-nuclear-information",
+      "kyiv-bridge-energy-hit-nov7",
+      "hoiby-attacked-at-skaugum-home",
+      "france-70000-police-fourth-saturday",
+      "pena-held-in-custody-paraguay",
+      "ditlev-ironman-world-record-florida"
+    ]
+  }
+}
