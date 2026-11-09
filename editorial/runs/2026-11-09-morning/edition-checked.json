@@ -1,0 +1,2334 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-09-morning",
+    "number": 35,
+    "name": "Monday edition",
+    "date": "2026-11-09",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-09T04:30:00.000000Z",
+    "generated_at": "2026-11-09T04:42:05.786478Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: Europe joins the Abu Dhabi talks, Nvidia investigates its chief, Klaus Kjellerup dies"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-11-06T04:30:00.000000Z",
+    "checked_until": "2026-11-09T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.844241Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.998662Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.720238Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.754843Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.691140Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.904797Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.782295Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.936310Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.813113Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.965139Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.341279Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.763675Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.299840Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.543759Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.633019Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.484194Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.446079Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.201606Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.260258Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.522298Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.547214Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.483570Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.571579Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.507455Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.386843Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.380138Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.443688Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.553570Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.480258Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.315436Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.511144Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.636664Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.666363Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.942825Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.704142Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.734552Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.774582Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.814476Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.885471Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.919201Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.631503Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.883958Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.592666Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.916974Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.743480Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.780655Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.019132Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.082099Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.157818Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.046082Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.266005Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.375130Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.339061Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.119547Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.302443Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.231094Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.815529Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "failed",
+        "last_checked_at": "2026-11-09T04:21:31.812455Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.676318Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.985668Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.850544Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.795534Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.795773Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.795890Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.795595Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.795713Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.795656Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.795403Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.795468Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.795829Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.087112Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.940801Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.936744Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.865622Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.233618Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.038211Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.148329Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.083074Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.182336Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.897994Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:34.480734Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:34.942608Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:34.748003Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:34.392096Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.882152Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.192357Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:34.827949Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:34.648041Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:34.274566Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.658091Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.638722Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.614906Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.060513Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.029196Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.498321Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.682196Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.038962Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.402766Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:28.978467Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.334981Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:28.665536Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.774279Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.233202Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:29.160106Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:28.769601Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.293051Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.325124Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.371061Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.997971Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.197026Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:30.961322Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.107581Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.061837Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.411158Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.226836Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.033462Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:31.251470Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:32.439189Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:33.117940Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.372144Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.299566Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.426182Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.329992Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.386459Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.281094Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.583235Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.818976Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.731821Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:36.010569Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.871332Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.907136Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-09T04:21:35.458135Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published in the 72 hours to 05:30 on 9 November, 2,729 articles. 131 of 132 feeds at 17 publishers polled; DR's sport feed failed."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-09-0430",
+      "sha256": "sha256:31b9d72a6ad40bafc838af4d0f65cb52eb3d20b0599ee53ca451b5e27090778f"
+    }
+  ],
+  "stories": [
+    {
+      "id": "electricity-week-highest-since-2022",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Prices",
+      "copy": {
+        "headline": "Calm, dark week drives Danish electricity prices to their highest since 2022",
+        "body": {
+          "extended": [
+            {
+              "text": "Calm, dark weather pushed electricity prices in the past week to their highest level since December 2022, says Norlys, an electricity company. The raw price, before tariffs, subscriptions and surcharges, averaged 1.8 kroner per kilowatt-hour in western Denmark and 2 kroner in the east.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr",
+                "borsen",
+                "jp",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "The cause is partly a dunkelflaute, a period when wind and solar power both produce little. With less from turbines and solar panels, gas-fired power stations must supply more, says Ellen Trolle, director of Norlys' energy business. The wars in Ukraine and the Middle East have helped push gas prices up.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "The weekly average was last higher in December 2022, at 2.9 kroner in both halves of the country. The 2022 peak, by Norlys' count, was 4.35 kroner for a week.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "'This week has shown how much the weather has come to matter for our electricity prices,' Trolle says. She suggests saving the dishwasher and car charging for cheaper hours.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "An energy analyst quoted by Jyllands-Posten says price swings have grown larger than before.",
+              "sources": [
+                "jp"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Calm, dark weather pushed electricity prices in the past week to their highest level since December 2022, says Norlys, an electricity company. The raw price, before tariffs, subscriptions and surcharges, averaged 1.8 kroner per kilowatt-hour in western Denmark and 2 kroner in the east.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr",
+                "borsen",
+                "jp",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "The cause is partly a dunkelflaute, a period when wind and solar power both produce little, so gas-fired power stations must supply more, says Ellen Trolle, director of Norlys' energy business. The wars in Ukraine and the Middle East have helped push gas prices up.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp"
+              ]
+            },
+            {
+              "text": "Prices are still well short of 2022, when the weekly average peaked at 4.35 kroner, according to Norlys.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Calm, dark weather with little wind or sun pushed electricity prices in the past week to their highest since December 2022, says Norlys, an electricity company. The raw price averaged 1.8 kroner per kilowatt-hour in western Denmark and 2 kroner in the east.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "borsen",
+                "via_ritzau"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Electricity prices highest in almost four years",
+        "deck": "Little wind and sun lifted the raw price to 2 kroner per kilowatt-hour in eastern Denmark, Norlys says."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "This week has shown how much the weather has come to matter for our electricity prices.",
+          "attribution": "Ellen Trolle, director of Norlys' energy business",
+          "attribution_source": "kristeligt_dagblad"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7f316bf1-6637-4ff2-b997-6661a374eb97",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Stille og mørkt vejr har givet de højeste elpriser i knap fire år",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/stille-og-moerkt-vejr-har-givet-de-hoejeste-elpriser-i-knap-fire-aar",
+          "published_at": "2026-11-08T05:57:03.000000Z",
+          "content_hash": "sha256:08ab369bdf6fe0fa24ad189de79cdb814fc198c690733120b8fe2e2221f8579f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:39eb7fbd-82eb-5953-9a27-12609c96a7bf",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Stille og mørkt vejr har givet de højeste elpriser i knap fire år",
+          "url": "https://www.berlingske.dk/danmark/stille-og-moerkt-vejr-har-givet-de-hoejeste-elpriser-i-knap-fire-aar",
+          "published_at": "2026-11-08T06:16:43.000000Z",
+          "content_hash": "sha256:95ed87ad876e016d28e6e5e03e1ded17548a8750ba46c846f3082703cc5a07bd",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:22f099a1-18fa-4551-b8bc-9d3f4939fa58",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Denne uges elpriser har været de højeste i knap fire år",
+          "url": "https://www.dr.dk/nyheder/penge/denne-uges-elpriser-har-vaeret-de-hoejeste-i-knap-fire-aar",
+          "published_at": "2026-11-08T06:08:16.000000Z",
+          "content_hash": "sha256:14c7c683f6835b38484d99b714345e95559806822b928587e2bf0210515f9d75",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/samfund/elprisen-nar-hojeste-niveau-i-fire-ar",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Elprisen når højeste niveau i fire år",
+          "url": "https://borsen.dk/nyheder/samfund/elprisen-nar-hojeste-niveau-i-fire-ar",
+          "published_at": "2026-11-08T07:09:19.000000Z",
+          "content_hash": "sha256:d035bb8538e81c2bc34676f5d9421e676e4121bbc1e5f5b7e5f5e15167f19bac",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19811978",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Vejret i den forløbne uge har ført til de højeste elpriser siden 2022",
+          "url": "https://jyllands-posten.dk/indland/ECE19811978/vejret-i-den-forloebne-uge-har-foert-til-de-hoejeste-elpriser-siden-2022/",
+          "published_at": "2026-11-08T20:00:00.000000Z",
+          "content_hash": "sha256:f85b083a02944d53e18a27bdc8fff1d58ffa29dbccd4b724f9babce832ee1bad",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15274543/?publisherId=13559467&lang=da",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Dyreste uge i knap fire år: Dunkelflaute pressede elprisen op",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15274543/dyreste-uge-i-knap-fire-ar-dunkelflaute-pressede-elprisen-op?lang=da",
+          "published_at": "2026-11-08T05:00:00.000000Z",
+          "content_hash": "sha256:7eec7d473ca310f2e7d5003bcb9d67fa7cffb031b4c2fe52505dda0dff1ccb94",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ak-techotel-hotel-guest-scam",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Hotel guests across Denmark get fake payment demands after a data leak",
+        "body": {
+          "standard": [
+            {
+              "text": "Guests booked at hotels across Denmark have received fake payment demands on WhatsApp after a data leak at the weekend at AK Techotel, a Danish company that runs the hotels' external booking systems. Outsiders got hold of guests' names, contact details and reservations.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "tv2"
+              ]
+            },
+            {
+              "text": "Guests are told their reservation has a problem and asked to pay to keep it, Martin Fuhlendorff, director of Hotel Tønderhus, told TV Syd, a regional broadcaster. Some were asked for card details.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Affected hotels include Schackenborg Slotskro and Hotel Koldingfjord in southern Jutland, Hotel Faaborg Fjord on Funen and Aalbæk Badehotel in North Jutland. AK Techotel says the leak appears to be limited to Denmark.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Guests booked at hotels across Denmark have received fake payment demands on WhatsApp after a data leak at the weekend at AK Techotel, a Danish company that runs the hotels' booking systems. Outsiders got hold of guests' names, contact details and reservations; the company says the leak appears to be limited to Denmark.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "tv2"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Hotel guests targeted after data leak",
+        "deck": "A breach at the company behind the hotels' booking systems exposed guests' names and contact details; one hotel tells guests to delete the messages and click nothing."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ba7839ab-a1da-4329-901e-b13c64dc3ff4",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Danske hotelgæster advares om svindelbeskeder efter datalæk",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/danske-hotelgaester-advares-om-svindelbeskeder-efter-datalaek",
+          "published_at": "2026-11-08T11:07:13.000000Z",
+          "content_hash": "sha256:a19f9829815cf83716831fb7ab8dbb96be2bfee207e0fe422b534fb8b9037f4e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:13566500-a200-4670-a903-1ccac2dc5294",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Datalæk: Hotelgæster blev bedt om at udlevere kortoplysninger",
+          "url": "https://www.dr.dk/nyheder/indland/datalaek-hotelgaester-blev-bedt-om-udlevere-kortoplysninger",
+          "published_at": "2026-11-08T12:09:00.000000Z",
+          "content_hash": "sha256:a0619301824e2191e3c9f878c9e7162cb37cdc26915f8abf0d3f60a5cfac101a",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-08-danske-hotelgaester-advares-om-svindelbeskeder-efter-datalaek",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Hoteller og turistattraktion ramt af datalæk – tager hændelse \"meget alvorligt\"",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-08-danske-hotelgaester-advares-om-svindelbeskeder-efter-datalaek",
+          "published_at": "2026-11-08T12:16:31.000000Z",
+          "content_hash": "sha256:e553edf997b3b8a5e06d729d0553fe68db55aa48bd68fd73183b1ade042777b1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "europe-joins-abu-dhabi-talks",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "France says Europe will join Ukraine-Russia talks in Abu Dhabi",
+        "body": {
+          "standard": [
+            {
+              "text": "Europeans will be 'strongly represented' when officials from Ukraine, Russia and America meet in Abu Dhabi, in the United Arab Emirates, on Tuesday and Wednesday, Jean-Noël Barrot, France's foreign minister, said on Sunday, according to Reuters. France will be there, he said, but he could not yet say who would represent it.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "The meeting has been planned for weeks; a European presence is new. Volodymyr Zelensky, Ukraine's president, has asked more than once for Europe to take part in negotiations. Whether other countries will send anyone is not known.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Denmark will not take part, the Foreign Ministry said in an email. Vladimir Medinsky, an adviser to Vladimir Putin, Russia's president, will again lead the Russian delegation.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Europe will take part when officials from Ukraine, Russia and America meet in Abu Dhabi on Tuesday and Wednesday, Jean-Noël Barrot, France's foreign minister, said on Sunday. Denmark will not.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Europe joins Ukraine talks",
+        "deck": "Denmark will not take part; Russia again sends Vladimir Medinsky, an adviser to Vladimir Putin, to lead its delegation."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "57c425a7-81d5-4c5b-b15a-bf6d4d07e1e3",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Europa skal deltage i møde mellem Ukraine og Rusland",
+          "url": "https://www.kristeligt-dagblad.dk/udland/europa-skal-deltage-i-moede-mellem-ukraine-og-rusland",
+          "published_at": "2026-11-08T11:53:00.000000Z",
+          "content_hash": "sha256:57aa55319a6707cd7a2e885861bbe210dc618f9c9d975ab7b139a3a5365d726e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c25eb168-17f4-469b-8cb4-025ce5119468",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Danmark deltager ikke ved Ukraine-samtaler i Abu Dhabi",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/danmark-deltager-ikke-ved-ukraine-samtaler-i-abu-dhabi",
+          "published_at": "2026-11-08T22:56:28.000000Z",
+          "content_hash": "sha256:8bfadac5b36a43991dc638103efab8dd4f7aff8e403cf95b8d466ac1eb35156d",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:a7ac4acf-e012-4c97-a2f2-94ffd78d4ced",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Europa deltager i møde mellem Ukraine og Rusland, siger udenrigsminister",
+          "url": "https://www.dr.dk/nyheder/seneste/europa-deltager-i-moede-mellem-ukraine-og-rusland-siger-udenrigsminister",
+          "published_at": "2026-11-08T12:04:38.000000Z",
+          "content_hash": "sha256:f8d1fa5f892bf8690a0cb01cb32a352be048a9ba87eb8a3a5dad7803a20d7f62",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nvidia-probes-huang-affair",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Nvidia investigates its chief executive's affair with a suspected Chinese spy",
+        "body": {
+          "standard": [
+            {
+              "text": "Nvidia, the American chipmaker, said on Sunday it will investigate whether Jensen Huang, its founder and chief executive, was the target of Chinese spying. He has admitted an affair with Alice Huang, a former executive at Megaspeed, a Singapore firm that bought 4.8 billion dollars of Nvidia chips in the past two years. American authorities have looked into whether Megaspeed helps the Chinese government obtain advanced chips banned from sale to China.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "dr",
+                "guardian"
+              ]
+            },
+            {
+              "text": "'I was unfaithful to my wife. My actions hurt her and our children. There is no excuse for what I did,' Jensen Huang wrote to staff. The board sees no reason to think American national security or Nvidia's secrets were compromised. He remains in charge during the investigation.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Nvidia, the American chipmaker, will investigate whether Jensen Huang, its chief executive, was the target of Chinese spying, after he admitted an affair with a former executive at Megaspeed, a Singapore firm that buys Nvidia chips. He remains in charge during the investigation.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Nvidia investigates its own boss",
+        "deck": "Jensen Huang admits the affair and stays in charge; the board sees no sign that secrets leaked."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "241f2792-64de-495e-8def-cce367738c6b",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Nvidia vil granske topchefs utroskab med mulig kinesisk spion",
+          "url": "https://www.kristeligt-dagblad.dk/udland/nvidia-vil-granske-topchefs-utroskab-med-mulig-kinesisk-spion",
+          "published_at": "2026-11-08T20:55:38.000000Z",
+          "content_hash": "sha256:557e765e0f76445adc1bb9dbd96a733eb1b9189328317fe2c177ac53c06ef268",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d4412c0d-a0ef-4d65-b771-f56dda492293",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Nvidia undersøger Jensen Huang efter historier om, at han har været 'mål for en fremmedmagts efterretningsindsats'",
+          "url": "https://www.dr.dk/nyheder/udland/nvidia-undersoeger-jensen-huang-efter-historier-om-han-har-vaeret-maal-en-fremmedmagts",
+          "published_at": "2026-11-08T20:47:02.000000Z",
+          "content_hash": "sha256:03b0089526fea8734dd03bd71c0a20017df7f322b16cfe71214f91fd2ea346da",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/medier-nvidia-topchef-indrommer-affaere-efter-mistanke-om-kinesisk-spionage",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Medier: Nvidia-topchef indrømmer affære efter mistanke om kinesisk spionage",
+          "url": "https://borsen.dk/nyheder/virksomheder/medier-nvidia-topchef-indrommer-affaere-efter-mistanke-om-kinesisk-spionage",
+          "published_at": "2026-11-08T20:28:12.000000Z",
+          "content_hash": "sha256:41e4ffb26d579deec6056233a08f0b7812e2cfdabe3bba5bb72c77e07a6529cb",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:3ee39f5c-3ed8-55c6-87e0-5e99c0dfd76b",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "NVIDIA undersøger topchef – indrømmer affære med mulig spion",
+          "url": "https://www.berlingske.dk/business/nvidia-undersoeger-topchef--indroemmer-affaere-med-mulig-spion",
+          "published_at": "2026-11-08T20:52:22.000000Z",
+          "content_hash": "sha256:3494bcb229bc0001607ee5902de5373709ce49f20c26099c8ff732c7ec6b4c48",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c3dxw10rjn9no",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Nvidia launches investigation into CEO's affair with suspected Chinese spy",
+          "url": "https://www.bbc.co.uk/news/articles/c3dxw10rjn9no?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-09T00:50:06.000000Z",
+          "content_hash": "sha256:5a0173079d065e7510373abaf5e82f607ce7f3c18a89640d5ed6b62df865995f",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/08/nvidia-jensen-huang-investigation",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Nvidia opens investigation after report CEO Jensen Huang was target of foreign intelligence",
+          "url": "https://www.theguardian.com/us-news/2026/nov/08/nvidia-jensen-huang-investigation",
+          "published_at": "2026-11-09T00:25:28.000000Z",
+          "content_hash": "sha256:02ebafd4f663b6eab75c821f77bbee076ea3ef1eb2eb536ce6b56e18b48b6db3",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/08/technology/nvidia-investigation-jensen-huang-china.html",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Nvidia Opens Investigation Into Jensen Huang’s Relationship With Chinese Spy",
+          "url": "https://www.nytimes.com/2026/11/08/technology/nvidia-investigation-jensen-huang-china.html",
+          "published_at": "2026-11-09T00:33:59.000000Z",
+          "content_hash": "sha256:8945c707f625b705ca454b1f8b9d210aaf8e457ebde6feaa942e323b830dbe9d",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/08/technology/nvidias-investigation-jensen-huang.html",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "What to Know About Nvidia’s Investigation of Its C.E.O.",
+          "url": "https://www.nytimes.com/2026/11/08/technology/nvidias-investigation-jensen-huang.html",
+          "published_at": "2026-11-09T00:21:21.000000Z",
+          "content_hash": "sha256:83de8c59a138cdc2cbaf898e5e527c8a844a0e4d29c985af62410904367a3c51",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/business/2026/11/08/nvidia-opens-investigation-into-ceo-over-relationship-with-suspected-chinese-spy/",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Nvidia board to investigate CEO over relationship with suspected Chinese spy",
+          "url": "https://www.washingtonpost.com/business/2026/11/08/nvidia-opens-investigation-into-ceo-over-relationship-with-suspected-chinese-spy/",
+          "published_at": "2026-11-09T01:10:21.000000Z",
+          "content_hash": "sha256:c0034f6a5e92591b52049e44b8af27fd527159813b04ca7b2e60390c596b1f2f",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004045085",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Nvidia’s Board Investigates Reports That CEO Was Spying Target After Affair",
+          "url": "https://www.wsj.com/tech/ai/nvidias-board-to-investigate-reports-that-jensen-huang-was-spying-target-c630325e",
+          "published_at": "2026-11-09T01:15:00.000000Z",
+          "content_hash": "sha256:dcc4480f9376c2b9e8b1aa826788f9c7f5efc9cf18c49cf5e903a7656f10c2b1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "klaus-kjellerup-dies-72",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Obituary",
+      "copy": {
+        "headline": "Danish songwriter Klaus Kjellerup dies at 72",
+        "body": {
+          "standard": [
+            {
+              "text": "Klaus Kjellerup, a musician, songwriter and producer, has died at 72. Danser med Drenge, the band he co-founded in 1991, announced on Facebook on Sunday that he had died overnight. No cause of death has been given.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "In 1978 he co-founded Tøsedrengene, which his music helped turn into a hugely popular party band in the early 1980s. He wrote the music for its 'Sig du ka' li' mig' and the words and music of Danser med Drenge's 'Hvorlænge vil du ydmyge dig?'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "In a video in late October he said his health was 'shot to hell' and that next year's tour would be his last.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Klaus Kjellerup, who co-founded the bands Tøsedrengene in 1978 and Danser med Drenge in 1991, has died at 72, Danser med Drenge announced on Sunday. No cause of death has been given.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Klaus Kjellerup dies at 72",
+        "deck": "He co-founded Tøsedrengene and Danser med Drenge, two popular Danish bands, and had planned a last tour next year."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6367cdd5-7ea4-4bdb-adfc-c2d8e22d0636",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Manden bag Tøsedrengenes hits er død",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/manden-bag-toesedrengenes-hits-er-doed",
+          "published_at": "2026-11-08T19:27:54.000000Z",
+          "content_hash": "sha256:55125089238f30de92c1f8f24fc120c6bc259cd40f32340c57f0b5d75ffd34b6",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:6355bc24-1e9a-4b8d-941c-e323849753f6",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Klaus Kjellerup fra Danser med Drenge er død - 72 år",
+          "url": "https://www.dr.dk/nyheder/kultur/klaus-kjellerup-fra-danser-med-drenge-er-doed-72-aar",
+          "published_at": "2026-11-08T19:21:18.000000Z",
+          "content_hash": "sha256:66a3f9300772c8109dc27994f88fb4ac990545771fad854d5b2914c23f3d90fc",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-shenzhen-summit-xi-putin",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump expects to meet Xi and Putin in China",
+        "body": {},
+        "lede": {
+          "text": "Donald Trump expects to discuss ending the war in Iran and nuclear disarmament with China's Xi Jinping and Russia's Vladimir Putin at an Asia-Pacific summit in Shenzhen, China, on 18 and 19 November.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "aabecba8-5c49-4827-be51-80a45a808003",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Trump vil rejse til Kina for at mødes med Putin og Xi",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-vil-rejse-til-kina-moedes-med-putin-og-xi",
+          "published_at": "2026-11-09T04:10:11.000000Z",
+          "content_hash": "sha256:8c1d2bd9b5f190c7faa9e22bb435666e74e38a52d562336e79e19a935b263b8b",
+          "primary": true,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "us-task-force-iron-gate",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "US military sets up task force to cut land routes into Iran",
+        "body": {},
+        "lede": {
+          "text": "Centcom, the US military's central command, is setting up Task Force Iron Gate, a 20-person unit based in Tampa, Florida, to cut land routes into Iran that it says carry weapons.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7b65f127-73b8-4d4a-b900-127c9acfc1f9",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Amerikansk specialstyrke skal udvide blokade i Iran",
+          "url": "https://www.kristeligt-dagblad.dk/udland/amerikansk-specialstyrke-skal-udvide-blokade-i-iran",
+          "published_at": "2026-11-08T11:01:35.000000Z",
+          "content_hash": "sha256:64a8582797d79989143145b8181d3336f2d88f32fa4c3759b099c356c6f448cb",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:edaafe13-f770-4061-ae9b-97c53d046898",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Amerikansk specialstyrke skal forstyrre landruter i Iran",
+          "url": "https://www.dr.dk/nyheder/seneste/amerikansk-specialstyrke-skal-forstyrre-landruter-i-iran",
+          "published_at": "2026-11-08T11:42:28.000000Z",
+          "content_hash": "sha256:f07b8adbe54e5b54d4954b5630d05501655edfee766cfcf37903fc8a5daf2c9a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-deportation-too-harsh-cbs",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump calls his deportation policy 'too tough' after the midterm defeat",
+        "body": {},
+        "lede": {
+          "text": "Donald Trump called his deportation policy 'too tough' in an interview with CBS's 60 Minutes aired on Sunday, and said a deal with the Democrats on immigration was 'doable'.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "wsj",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5fc4e529-b7e1-4686-93a5-7688e1c7ca2c",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Trump åbner for lempelse af udskældt deportationspolitik",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-aabner-lempelse-af-udskaeldt-deportationspolitik",
+          "published_at": "2026-11-09T02:37:57.000000Z",
+          "content_hash": "sha256:9ce2f80e1ca976125896f2cc7232817d26d7aa6d323d2d44ad26824d4c243035",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/09/trump-tells-60-minutes-deportation-policy-too-tough-ice-immigration",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Trump tells 60 Minutes that deportation policy was ‘too tough’",
+          "url": "https://www.theguardian.com/us-news/2026/nov/09/trump-tells-60-minutes-deportation-policy-too-tough-ice-immigration",
+          "published_at": "2026-11-09T03:59:31.000000Z",
+          "content_hash": "sha256:521d09f9a96627ef1b77e28a2fad9a1a9db43c9046c18f3882f45465e85e538c",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/11/08/60-minutes-takeaways-trump-calls-deportation-policy-too-tough/",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "‘60 Minutes’ takeaways: Trump calls deportation policy ‘too tough’",
+          "url": "https://www.washingtonpost.com/politics/2026/11/08/60-minutes-takeaways-trump-calls-deportation-policy-too-tough/",
+          "published_at": "2026-11-09T02:04:05.000000Z",
+          "content_hash": "sha256:f0703fd82cfe54995ba5edb69546b1e4e7c03918b1f12c2f2979b1072b046584",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "c82ac9a2-617e-400a-a5b7-e8d6674a80d4",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Trump says he was ‘too tough’ on immigrants as he floats amnesty deal",
+          "url": "https://www.ft.com/content/c82ac9a2-617e-400a-a5b7-e8d6674a80d4",
+          "published_at": "2026-11-09T02:54:00.000000Z",
+          "content_hash": "sha256:915e18c4b5328a002192ae82585909b9f3aece0d3785f2998bf3dd0f10759ba4",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004045600",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Here are five takeaways from President Trump’s “60 Minutes” interview, which aired Sunday",
+          "url": "https://www.wsj.com/politics/policy/five-takeaways-from-trumps-60-minutes-interview-7a0e306b",
+          "published_at": "2026-11-09T02:59:00.000000Z",
+          "content_hash": "sha256:013838b339052f042199de9c5f8203f668d1b944fe9a7f1941104257b2987ebf",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/08/us/politics/trump-immigration-crackdown-republicans-midterms.html",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Trump Says Immigration Crackdown May Have ‘Hurt’ Republicans in Midterms",
+          "url": "https://www.nytimes.com/2026/11/08/us/politics/trump-immigration-crackdown-republicans-midterms.html",
+          "published_at": "2026-11-09T03:16:26.000000Z",
+          "content_hash": "sha256:1b41d5076a7ee2f27fc5273f77ee8540a6fd3e1658b6187ed5dc5ad2ffd204c6",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "gaza-rain-floods-tents",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Heavy rain floods 70,000 tents in Gaza",
+        "body": {},
+        "lede": {
+          "text": "Heavy rain on Saturday flooded 70,000 tents sheltering people displaced by the war in Gaza, according to the territory's authorities.",
+          "sources": [
+            "berlingske",
+            "dr",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4310ff58-3b0c-51e1-bba4-c8a5145bbeb6",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Kraftig regn oversvømmer titusindvis af telte i Gazastriben",
+          "url": "https://www.berlingske.dk/internationalt/kraftig-regn-oversvoemmer-titusindvis-af-telte-i-gazastriben",
+          "published_at": "2026-11-07T23:21:43.000000Z",
+          "content_hash": "sha256:f3dd7a838c47e99db2cff672eb4d47df4c344823cd2d52676cfa6ef8a0dfcdb4",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:b1edb51e-d9a8-4505-889b-ec6b60ea7fb6",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Organisation efter 70.000 telte blev oversvømmet i Gaza: Det internationale samfund må lægge pres på Israel",
+          "url": "https://www.dr.dk/nyheder/udland/organisation-efter-70-000-telte-blev-oversvoemmet-i-gaza-det-internationale-samfund-maa-laegge-pres",
+          "published_at": "2026-11-09T03:45:00.000000Z",
+          "content_hash": "sha256:33cc367cbca98ad94017bc1519027c2fb9a2147b07be722da1761f20fff3fe49",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/gallery/2026/nov/08/heavy-rain-floods-displaced-families-tents-gaza-in-pictures",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Heavy rain floods displaced families’ tents in Gaza – in pictures",
+          "url": "https://www.theguardian.com/world/gallery/2026/nov/08/heavy-rain-floods-displaced-families-tents-gaza-in-pictures",
+          "published_at": "2026-11-08T18:50:12.000000Z",
+          "content_hash": "sha256:c6513f7cedd31c63ffb0503429dd6e2d6f5ba0fe39523298c0657e6815e14fd2",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cx240e5py64jo",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Tens of thousands of tents flooded after heavy rains in Gaza",
+          "url": "https://www.bbc.co.uk/news/articles/cx240e5py64jo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-07T16:25:55.000000Z",
+          "content_hash": "sha256:6e8efb805e96fc78ab85c8dd8744e8595b22c8ae9a415a308e496c9ae6fa9964",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "senegal-migrant-boat-34-dead",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Migrant boat sinks off Senegal, killing at least 34",
+        "body": {},
+        "lede": {
+          "text": "At least 34 people drowned when a migrant boat bound for Europe capsized off the coast of Senegal, the latest accident on the route.",
+          "sources": [
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:5130970f-725f-5a0a-8094-30a6802c99ec",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Migrantbåd synker ud for Senegal: Mindst 34 døde",
+          "url": "https://www.berlingske.dk/internationalt/migrantbaad-synker-ud-for-senegal-mindst-34-doede",
+          "published_at": "2026-11-08T18:24:47.000000Z",
+          "content_hash": "sha256:9871435a5118b0cf083934535c60964518df6b5bef7cca1ab6b2596f4335f5ab",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:74b465d7-b661-4fa6-83e7-932660adbeb3",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Mindst 34 er druknet, efter migrantbåd synker ud for Senegal",
+          "url": "https://www.dr.dk/nyheder/seneste/mindst-34-druknet-efter-migrantbaad-synker-ud-senegal",
+          "published_at": "2026-11-08T18:59:25.000000Z",
+          "content_hash": "sha256:ef82b7feb5692f0a0bfa701aa64db6db8ad7200db112b0c7642d3aaf7836f144",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "aigner-first-female-president-pick",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "Germany set to get its first female president",
+        "body": {},
+        "lede": {
+          "text": "Friedrich Merz, Germany's chancellor, said on Sunday that he intends to nominate Ilse Aigner, speaker of Bavaria's state parliament, as federal president in 2027; she would be the first woman in the post.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e3521d2b-6919-43ac-ae1b-17da0cce9a8c",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Tyskland står til at få sin første kvindelige forbundspræsident",
+          "url": "https://www.kristeligt-dagblad.dk/udland/tyskland-staar-til-faa-sin-foerste-kvindelige-forbundspraesident",
+          "published_at": "2026-11-08T22:13:44.000000Z",
+          "content_hash": "sha256:b6a1b663f1ce3c1be560787378f1752381e2627c90ba00e220b15c1dc7515ba0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11052450",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Tyskland kan få sin første kvindelige præsident",
+          "url": "https://politiken.dk/internationalt/art11052450/Tyskland-kan-f%C3%A5-sin-f%C3%B8rste-kvindelige-pr%C3%A6sident",
+          "published_at": "2026-11-08T22:06:52.000000Z",
+          "content_hash": "sha256:67813dc84f76d77cc68b72a7660f0bea09d6b348c73585333934dbcf319da020",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "andersson-government-without-left",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Sweden's Social Democrats try again to form a government, without the Left Party",
+        "body": {},
+        "lede": {
+          "text": "Magdalena Andersson, leader of Sweden's Social Democrats, is trying again to form a government, saying if Vänsterpartiet, a socialist party, will not back it, only a centre government can work.",
+          "sources": [
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:e133de78-5717-52b2-ad13-0e14e0ee2be7",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Magdalena Andersson vil danne svensk regering uden venstreparti",
+          "url": "https://www.berlingske.dk/internationalt/magdalena-andersson-vil-danne-svensk-regering-uden-venstreparti",
+          "published_at": "2026-11-08T17:20:48.000000Z",
+          "content_hash": "sha256:71d1721f47e5bf629a800d811fe396fc73ec43e6e24bb2c36cafdc92fdc79527",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:43dc0229-6ed3-421a-a2b5-b567af0f550f",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Svenske socialdemokrater gør nyt forsøg på at danne regering",
+          "url": "https://www.dr.dk/nyheder/seneste/svenske-socialdemokrater-goer-nyt-forsoeg-paa-danne-regering",
+          "published_at": "2026-11-08T17:20:37.000000Z",
+          "content_hash": "sha256:2bc5898477963c94bb02194fb60b06c66f4cc9c5599e431bbf2df75b6fe98473",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "smartbox-cyberattack-customers",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Cyberattack may have exposed Smartbox customers' names and email addresses",
+        "body": {},
+        "lede": {
+          "text": "Smartbox, which sells experience gifts, told customers on Saturday that names and email addresses may have leaked in a cyberattack it discovered on Tuesday; it says payment details and passwords were not reached.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "fc2b5bc6-292a-48c2-bc12-7e18af46b948",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Firma bag oplevelsesgaver ramt af cyberangreb",
+          "url": "https://www.kristeligt-dagblad.dk/firma-bag-oplevelsesgaver-ramt-af-cyberangreb",
+          "published_at": "2026-11-08T14:43:04.000000Z",
+          "content_hash": "sha256:caee060b6b2425d7739edafc5cfa69c2042d5c6bf7166dfdf1ed51de6f111434",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:9333f076-ae55-4d81-8b89-726c7736dedf",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Virksomhed bag oplevelsesgaver udsat for cyberangreb",
+          "url": "https://www.dr.dk/nyheder/seneste/virksomhed-bag-oplevelsesgaver-udsat-cyberangreb",
+          "published_at": "2026-11-08T08:41:10.000000Z",
+          "content_hash": "sha256:fc3b703bd44447963a611641b1b944a7b3035f24abb58a0560d8a381f51e0773",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "fields-comic-con-costume-scare",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "Comic Con costumes with replica weapons cause alarm at a shopping centre",
+        "body": {},
+        "lede": {
+          "text": "On Sunday police reprimanded two people whose Comic Con costumes, including a bulletproof vest and replica weapons, caused alarm at Field's, a Copenhagen shopping centre where a man shot three people dead in 2022.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "bca816bf-6d35-4f70-8f07-6c8255efbe72",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Personer i udklædningstøj skabte frygt i Fields",
+          "url": "https://www.kristeligt-dagblad.dk/personer-i-udklaedningstoej-skabte-frygt-i-fields",
+          "published_at": "2026-11-08T15:48:58.000000Z",
+          "content_hash": "sha256:3b24473dd6624f69035d59fba036c028b52ba78f64a6b762c0450cae33efbbd2",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:67a9a309-3209-419c-b189-44bbc863df9f",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Personer i udklædningstøj fik politiet til at rykke talstærkt ud til Field's",
+          "url": "https://www.dr.dk/nyheder/indland/personer-i-udklaedningstoej-fik-politiet-til-rykke-talstaerkt-ud-til-field-s",
+          "published_at": "2026-11-08T15:06:18.000000Z",
+          "content_hash": "sha256:0f3f20eb7b2631eee7632f2c2b886b4fce4c91aa10261eef4ef1bebb6a859a34",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "derby-fans-back-parken-police",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "Away fans return to Copenhagen football derby after two-year ban",
+        "body": {},
+        "lede": {
+          "text": "Brøndby fans returned to Parken, Copenhagen's national stadium, on Sunday for the first derby against FC Copenhagen with away supporters in more than two years; police set up a stop-and-search zone.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "13eb7704-a20a-4d52-8867-2662859b83f6",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Politiet bruger store styrker på at følge fodboldfans i København",
+          "url": "https://www.kristeligt-dagblad.dk/politiet-bruger-store-styrker-paa-foelge-fodboldfans-i-koebenhavn",
+          "published_at": "2026-11-08T08:45:47.000000Z",
+          "content_hash": "sha256:47eec5c27f423c7e8dc7f70b8969c6f4ad34394fac63f097b5f361fa58e34243",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:2e14fea4-8a2a-4511-b84b-6893eb16db24",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Politiet klar til første Derby i to år med fans fra begge hold i Parken",
+          "url": "https://www.dr.dk/nyheder/indland/politiet-klar-til-foerste-derby-i-aar-med-fans-fra-begge-hold-i-parken",
+          "published_at": "2026-11-08T08:16:00.000000Z",
+          "content_hash": "sha256:2e0902cf405b6cb475f8073e3e03ea74743bcd4d160735d79359a075e1bd1d80",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:fd8f8994-876f-5033-a4ef-b3d7737e666f",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Efter to års forbud rykker Brøndby-fans igen ind i Parken til københavnerderby. Politiet er klar og gaderne koger",
+          "url": "https://www.berlingske.dk/indland/efter-to-aars-forbud-rykker-broendby-fans-igen-ind-i-parken-til-koebenhavnerderby-politiet-er-klar-og-gaderne-koger",
+          "published_at": "2026-11-08T09:12:58.000000Z",
+          "content_hash": "sha256:8ea7e51e22c46c2bf35b9569f433fd61d646b64c4579d05df3e46f44e1bdeec0",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "emma-sehested-hoeg-six-stars",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Critics give Emma Sehested Høeg six stars for her biggest concert",
+        "body": {},
+        "lede": {
+          "text": "Emma Sehested Høeg, a Danish singer and actor, won maximum six-star reviews from Soundvenue, Gaffa and Berlingske for her biggest concert yet, before nearly 16,000 people at Royal Arena in Copenhagen on Saturday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3280102f-bd30-42ac-96cc-e19bd3c9eb39",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Anmeldere giver Emma Sehested Høeg topkarakterer efter Royal Arena-koncert",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/anmeldere-giver-emma-sehested-hoeeg-topkarakterer-efter-royal-arena-koncert",
+          "published_at": "2026-11-08T13:31:24.000000Z",
+          "content_hash": "sha256:02120d6dffafa353679e0a13c2d78e7dbfe73c1489b399c8d9e4c07bdd7932e6",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:23295d89-6ba4-5398-bb0e-fcf4655b12ef",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "6 stjerner: »Sikke dog en entertainer. Danmarks største«",
+          "url": "https://www.berlingske.dk/musik/6-stjerner-sikke-dog-en-entertainer-danmarks-stoerste",
+          "published_at": "2026-11-08T06:22:30.000000Z",
+          "content_hash": "sha256:14adb8999a1f700e6a17c4a17552133973a1af5d04f0e60a30dabb6f0ba0a7d9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "jeweller-gold-laundering-trial",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Jeweller goes on trial accused of laundering 53 million kroner through gold",
+        "body": {},
+        "lede": {
+          "text": "A jewellery shop owner accused of laundering 53 million kroner by taking gold abroad, having it converted and bringing it back goes on trial in Copenhagen City Court on Monday; he denies the charge.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3ddfd671-86a7-42b7-a69f-4212947b9066",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Anklage: Guld for millioner blev sendt ud på rejse i kriminelt arrangement",
+          "url": "https://www.kristeligt-dagblad.dk/anklage-guld-millioner-blev-sendt-ud-paa-rejse-i-kriminelt-arrangement",
+          "published_at": "2026-11-09T04:00:01.000000Z",
+          "content_hash": "sha256:dd23245640c6dc20a088338b3e367fb1c03b5df0b48f8368d3d6e113049ee396",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b72fbaea-dfbc-55bf-9379-676eadbd8786",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Anklage: Guld for millioner blev sendt ud på rejse i kriminelt arrangement",
+          "url": "https://www.berlingske.dk/indland/anklage-guld-for-millioner-blev-sendt-ud-paa-rejse-i-kriminelt-arrangement",
+          "published_at": "2026-11-09T04:02:46.000000Z",
+          "content_hash": "sha256:d7e086aa90f49f0830715e71f174eb3a8571e9da1a7763f3abf59571081b7079",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "bodskov-repatriation-debt-overview",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Immigration minister seeks a count of unpaid repatriation debts",
+        "body": {},
+        "lede": {
+          "text": "Morten Bødskov, the immigration minister, will gather figures on unpaid repayments by people who took public money to leave Denmark and came back; the latest count, in 2023, was 10.8 million kroner.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "856bb518-2250-4b1f-8a5e-0e9893d257d6",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Bødskov vil have styr på gæld fra tilbagevendte udlændinge",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/boedskov-vil-have-styr-paa-gaeld-fra-tilbagevendte-udlaendinge",
+          "published_at": "2026-11-08T22:18:14.000000Z",
+          "content_hash": "sha256:d47a605dc92acf1eb5840d3cc51e7b68b2ab70238943744517c716ca654a9484",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:eadf23bf-99bb-5434-bcb5-70801910f2a8",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Bødskov vil have styr på gæld fra tilbagevendte udlændinge",
+          "url": "https://www.berlingske.dk/politik/boedskov-vil-have-styr-paa-gaeld-fra-tilbagevendte-udlaendinge",
+          "published_at": "2026-11-08T22:44:48.000000Z",
+          "content_hash": "sha256:b67f06c63cd7e506e1ed3e8d27c9c11db16ac8a86930985781f4af3e238784d9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "afghanistan-inquiry-veteran-vote",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Veteran still wants a parliamentary vote on openness in the Afghanistan inquiry",
+        "body": {},
+        "lede": {
+          "text": "Morten Kromann, the veteran behind a citizens' proposal against anonymity in the Afghanistan inquiry, wants a floor vote on it, though parliament has already dropped anonymity; the first reading is on 17 November.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1838d3b6-d42a-4138-9a47-6b1d74aa0383",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Trods åbenhed i Afghanistan-udredning vil veteran have afstemning",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/trods-aabenhed-i-afghanistan-udredning-vil-veteran-have-afstemning",
+          "published_at": "2026-11-08T12:26:45.000000Z",
+          "content_hash": "sha256:97871612a97cc3e29c6e9afe39be02df0da88370096e4b900b34337e56422985",
+          "primary": true,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lobbyists-cleared-vat-tax-plan",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Business lobbyists approved government's VAT deadline plan in advance",
+        "body": {},
+        "lede": {
+          "text": "Business lobbyists including Dansk Industri, Denmark's largest business organisation, approved the government's tax plan in advance, several sources tell Børsen, though its shorter deadlines for paying VAT have drawn heavy criticism.",
+          "sources": [
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/erhvervslobbyister-har-nikket-ja-til-skatteplan-der-rammer-sma-virksomheder",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Erhvervslobbyister har nikket ja til skatteplan, der rammer små virksomheder",
+          "url": "https://borsen.dk/nyheder/politik/erhvervslobbyister-har-nikket-ja-til-skatteplan-der-rammer-sma-virksomheder",
+          "published_at": "2026-11-08T12:38:21.000000Z",
+          "content_hash": "sha256:9cf639a1307ff616040b87a4c32c05ec760ad02ea2936810e1f50cc5c5f99b65",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "alternativet-data-centre-tax",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Government support party wants billions in new taxes on data centres",
+        "body": {},
+        "lede": {
+          "text": "Alternativet, a green party that supports the government, wants to raise billions in new taxes from data centres, making Denmark less attractive to the international tech companies it has courted for years.",
+          "sources": [
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/stotteparti-vil-laegge-ny-milliardskat-pa-datacentre",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Støtteparti vil lægge ny milliardskat på datacentre",
+          "url": "https://borsen.dk/nyheder/politik/stotteparti-vil-laegge-ny-milliardskat-pa-datacentre",
+          "published_at": "2026-11-08T11:24:21.000000Z",
+          "content_hash": "sha256:4ab6ca10c5c4488e7ec5e64961af24ab73d36915c6cb2696bf4afffd52a89b13",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "cop31-opens-queen-mary-antalya",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Climate",
+      "copy": {
+        "headline": "UN climate talks begin in Turkey with Queen Mary attending",
+        "body": {},
+        "lede": {
+          "text": "COP31, the UN climate talks, opens on Monday in Antalya, Turkey, and runs until 20 November; Samira Nawa, the climate minister, is accompanying Queen Mary, who arrived on Sunday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8543ed31-ed62-41a7-b5c9-fede0725c247",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Hele verdens klimakonference åbner på et bagtæppe geopolitisk ustabilitet og energikrise",
+          "url": "https://www.kristeligt-dagblad.dk/udland/parisaftalens-vigtigste-loefte-holder-ikke-hvad-kan-cop31-goere-ved-det",
+          "published_at": "2026-11-08T17:00:00.000000Z",
+          "content_hash": "sha256:e7fe3bad52570df6562f7d42f8e3e34dbbad424ac5998cbe83bf45c1e7c60058",
+          "primary": true
+        },
+        {
+          "source": "information",
+          "source_id": "843918 at https://www.information.dk",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "COP31: Klimakamp i krigenes skygge",
+          "url": "https://www.information.dk/udland/2026/11/cop31-klimakamp-krigenes-skygge",
+          "published_at": "2026-11-08T10:52:27.000000Z",
+          "content_hash": "sha256:849170df5817471d418d50ba66924dc1d5a232cf41add205c021943d2267d820",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:reel:8cb3e204-618e-4039-b7ae-74e83749c8a0",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Dronning Mary er ankommet til COP31",
+          "url": "https://www.dr.dk/nyheder/udland/reels/dronning-mary-er-ankommet-til-cop31",
+          "published_at": "2026-11-08T17:19:48.000000Z",
+          "content_hash": "sha256:7975b833d998480e5282da9be7bff7d630575e22815919bfc2f0e6e5a41ba78e",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/08/climate/with-hopes-low-and-temperatures-high-climate-summit-opens-in-turkey.html",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "With Hopes Low and Temperatures High, Climate Summit Opens in Turkey",
+          "url": "https://www.nytimes.com/2026/11/08/climate/with-hopes-low-and-temperatures-high-climate-summit-opens-in-turkey.html",
+          "published_at": "2026-11-08T10:01:38.000000Z",
+          "content_hash": "sha256:84f9eb2b28958a10d36254bfcbb29cb79928a6c82a1c2010a3309b8f80ab3c0f",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/environment/2026/nov/08/cop31-climate-summit-deliver-progress-real-host-says",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Cop31 must deliver climate progress that people can see is real, host says",
+          "url": "https://www.theguardian.com/environment/2026/nov/08/cop31-climate-summit-deliver-progress-real-host-says",
+          "published_at": "2026-11-08T13:24:00.000000Z",
+          "content_hash": "sha256:3c1633c1e818ea71d8cb4555db01aa78c7325aac6071238dfece254d68b95f98",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "egypt-train-collision-nov8",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Train collision south of Cairo kills at least seven",
+        "body": {},
+        "lede": {
+          "text": "At least seven people were killed and at least 125 injured on Sunday when one train ran into the back of another in al-Ayyat, about 50km south of Cairo; Egypt's president ordered an investigation.",
+          "sources": [
+            "politiken",
+            "dr",
+            "bbc",
+            "guardian",
+            "wapo"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11052390",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Flere er dræbt ved voldsom togulykke i Egypten",
+          "url": "https://politiken.dk/internationalt/art11052390/Flere-er-dr%C3%A6bt-ved-voldsom-togulykke-i-Egypten",
+          "published_at": "2026-11-08T16:15:40.000000Z",
+          "content_hash": "sha256:16e32ddd6d9538257b070c86be92c906256bf6e93c7474ab1aac379724ebe737",
+          "primary": true
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/udland/2026-11-08-mange-tilskadekomne-efter-togkollision-i-kairo",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Flere dræbt efter togkollision i Kairo",
+          "url": "https://nyheder.tv2.dk/udland/2026-11-08-mange-tilskadekomne-efter-togkollision-i-kairo",
+          "published_at": "2026-11-08T14:35:58.000000Z",
+          "content_hash": "sha256:8155d3a404b9d7424b5e7c2afeda7f201f22040514ebee67b2f22a87bd1b35d9",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:394d34fa-5773-456b-bcd6-a2fa4d2c10ef",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Syv omkommet og mange kvæstet i togulykke i Egypten",
+          "url": "https://www.dr.dk/nyheder/seneste/fire-omkommet-og-mange-kvaestet-i-togulykke-i-egypten",
+          "published_at": "2026-11-08T15:19:13.000000Z",
+          "content_hash": "sha256:19752220229233f8668aa804503034254a628466def233dabb8b2b0641e4e0f3",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cwvgr20mmmevo",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Seven dead and more than 100 injured after trains collide in Egypt",
+          "url": "https://www.bbc.co.uk/news/articles/cwvgr20mmmevo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-08T19:58:02.000000Z",
+          "content_hash": "sha256:256e046247463700b4c2144642ceaeea17867c65dbc4913b873eb15e6074d41b",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cw78p2km7d94o",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Footage shows derailed carriages after fatal train crash in Egypt",
+          "url": "https://www.bbc.co.uk/news/videos/cw78p2km7d94o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-08T16:05:57.000000Z",
+          "content_hash": "sha256:e01ffe6c42aa0b2d6c4bb4525f8168c50125251baf930bacb0de3d13888f8d1f",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/08/egypt-two-trains-deadly-collision",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Collision of two trains in Egypt kills at least seven",
+          "url": "https://www.theguardian.com/world/2026/nov/08/egypt-two-trains-deadly-collision",
+          "published_at": "2026-11-08T17:51:17.000000Z",
+          "content_hash": "sha256:c5baa7630f1fe060ca1999f26530f270dcff8457f8e758a88911e5fc5da50296",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/08/world/middleeast/egypt-train-collision-al-ayyat-district.html",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Trains Collide Near Cairo, Killing 4",
+          "url": "https://www.nytimes.com/2026/11/08/world/middleeast/egypt-train-collision-al-ayyat-district.html",
+          "published_at": "2026-11-08T23:03:01.000000Z",
+          "content_hash": "sha256:e7dd11d473f6e2ef2fd16318686ec2a1c044817e3e71095f3570fc9e4b9ef60e",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/11/08/passenger-trains-crash-egypt-killing-7-injuring-125-authorities-say/",
+          "input_id": "export-2026-11-09-0430",
+          "original_title": "Passenger trains crash in Egypt, killing 7 and injuring 125, authorities say",
+          "url": "https://www.washingtonpost.com/world/2026/11/08/passenger-trains-crash-egypt-killing-7-injuring-125-authorities-say/",
+          "published_at": "2026-11-08T23:00:00.000000Z",
+          "content_hash": "sha256:1272d3f0bb1c6aa31fb474cc106b4b6c33d517320d6ae643f177bf24e63206cf",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "ak-techotel-hotel-guest-scam",
+      "europe-joins-abu-dhabi-talks",
+      "nvidia-probes-huang-affair",
+      "klaus-kjellerup-dies-72",
+      "trump-shenzhen-summit-xi-putin",
+      "us-task-force-iron-gate",
+      "trump-deportation-too-harsh-cbs",
+      "gaza-rain-floods-tents",
+      "senegal-migrant-boat-34-dead",
+      "aigner-first-female-president-pick",
+      "andersson-government-without-left",
+      "smartbox-cyberattack-customers",
+      "fields-comic-con-costume-scare",
+      "derby-fans-back-parken-police",
+      "emma-sehested-hoeg-six-stars",
+      "jeweller-gold-laundering-trial",
+      "bodskov-repatriation-debt-overview",
+      "afghanistan-inquiry-veteran-vote",
+      "lobbyists-cleared-vat-tax-plan",
+      "alternativet-data-centre-tax",
+      "cop31-opens-queen-mary-antalya",
+      "egypt-train-collision-nov8"
+    ]
+  }
+}
