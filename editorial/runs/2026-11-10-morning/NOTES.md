@@ -1,0 +1,11 @@
+# Editorial log: Tuesday 10 November 2026, morning edition (no. 36)
+
+**Lead: Nordea fined 155 million kroner.** Seven of the nine scoring publishers carried the City Court verdict. It is a decision with a consequence, and the court acquitted the bank of most charges. The ranking put the SAS booking leak first on thread strength, but only two outlets carried the leak, so it runs as a secondary. This is the one departure at the top.
+
+**Secondaries.** The Rigsrevisionen report on defence equipment, carried by five outlets: the state cannot say whether its ships, planes and tanks are fit to fight. Europe's seat at the Abu Dhabi talks, promoted from rank 36. Seven outlets carried it, the talks open today, and the developments are new (EU representatives named, the Kremlin's refusal, Kushner's call for EU-Russia talks), not yesterday's "Europe will join". France blaming an Iranian unit for the supermarket fridge hacks, promoted from rank 37. That attribution answers a question the cyber thread has carried for weeks. The SAS leak.
+
+**Briefs.** Mostly Danish politics and state: Wenneberg, Nawa's plane and her EU role, the Copenhagen drone zone, Atassut, field hospitals, PISA, Shah's appeal. Then the EV range test, Spacey, and the electricity peak. Yesterday's lead covered the price week, and this brief runs only on Monday's 7.50-kroner peak and Andel's crisis-winter warning. From abroad: Massie on Hegseth, the Nvidia lawsuit, Trump's fraud claim, Brand's sentence and the EU's 45 billion euros. All of these were promoted from outside the budget, where the lower foreign-section weights had put them.
+
+**Left out.** Mariah Carey, the Greenland finance act, prison video calls, Støre's defence of his Putin call, the Pokémon arrest, the fake-ID advisory, the Hornslet trial, the Norwegian poll and Breinholt's show. All were eligible and were dropped for space or because they were too slight. The decision reasons are in the selection.
+
+**What felt wrong.** The scoring top 24 was 18 Danish-section items, many of them police notices with three outlets. I promoted seven foreign stories to keep the page balanced. The validator split DR's Danish articles from the English ones on the Turkish blast and the Crete drownings. Both splits were wrong, but neither story ran.
