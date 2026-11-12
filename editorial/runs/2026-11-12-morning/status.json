@@ -1,0 +1,168 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-11-12-morning",
+ "cutoff_at": "2026-11-12T04:30:00.000000Z",
+ "started_at": "2026-11-12T06:25:07.841907Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-11-12T06:25:08.279179Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-11-12T06:25:08.434608Z",
+   "recorded": true,
+   "files": 31
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-11-12T06:25:08.749123Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-11-12T06:23:39.836642Z",
+   "age_minutes": 1.5
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-11-12T06:25:08.749475Z",
+   "resumed": true
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-11-12T06:25:08.924655Z",
+   "editions": [
+    "2026-11-11-morning",
+    "2026-11-10-morning",
+    "2026-11-09-morning",
+    "2026-11-08-morning",
+    "2026-11-07-morning",
+    "2026-11-06-morning",
+    "2026-11-05-morning",
+    "2026-11-04-morning",
+    "2026-11-03-morning",
+    "2026-11-02-morning",
+    "2026-11-01-morning",
+    "2026-10-31-morning",
+    "2026-10-30-morning",
+    "2026-10-29-morning"
+   ],
+   "threads": 21,
+   "next_edition_number": 38
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-11-12T06:25:08.943215Z",
+   "resumed": true
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-11-12T06:25:10.394713Z",
+   "stories": 0,
+   "sessions": 0,
+   "cost_usd": 0,
+   "resumed_stories": 23
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-11-12T06:35:02.492835Z",
+   "rounds": 2,
+   "struck": 1,
+   "send_back": [
+    "gyldendal-amends-schwalbe-book"
+   ],
+   "fallen": [],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-11-12T06:35:02.792765Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-11-12T06:35:13.717779Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-11-12T06:35:13.916737Z",
+   "activated": true,
+   "web_stories": 23
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-11-12T06:35:13.922448Z",
+   "touched": 13,
+   "total": 37
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-11-12T06:35:17.866328Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-11-12T06:35:17.888768Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-11-12-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:3c35a46aac33bb86157aa4a47c1790d6c20ccc36db324f2ea3580a608691c24b",
+   "path": "n/2026-11-12-morning/"
+  },
+  "receipt": {
+   "sequence": 38,
+   "manifest_sha256": "sha256:3c35a46aac33bb86157aa4a47c1790d6c20ccc36db324f2ea3580a608691c24b",
+   "web_story_ids": [
+    "df-tax-deal-cheaper-petrol-2027",
+    "zelensky-speaks-in-folketing",
+    "abu-dhabi-talks-end-prisoner-exchange",
+    "copenhagen-pools-bar-two-associations",
+    "gyldendal-amends-schwalbe-book",
+    "wenneberg-demolition-firm-board",
+    "ucl-hackers-44000-students",
+    "witkoff-kushner-putin-then-zelensky-dublin",
+    "iran-threatens-us-bases-in-europe",
+    "nvidia-board-prepares-huang-exit",
+    "mississippi-elects-colom-senator",
+    "vestas-q3-misses-shares-fall",
+    "spain-first-general-strike-14-years",
+    "findsen-launches-copenhagen-geopolitics",
+    "national-police-unit-environment-crime",
+    "cop31-electrification-green-power-fight",
+    "denmark-buys-ukrainian-drone-tech",
+    "maersk-confirms-data-extracted",
+    "danske-bank-fake-couriers-double",
+    "kattegat-first-40000-oysters",
+    "riget-document-links-firings-surgery",
+    "ebola-drc-passes-11000",
+    "tv2-operation-x-ban-ruling"
+   ]
+  }
+ },
+ "previous_failures": [
+  {
+   "phase": "write",
+   "type": "contract_invalid",
+   "message": "the stories do not build into a valid edition",
+   "details": {
+    "problem": "the built edition fails the contract: /stories/22/sources/3/url: 'http://jyllands-posten.dk/import/importjp/ritzau/ECE19825789/tv-2-skal-rette-i-kommende-operation-xprogram-efter-forbudssag/' does not match '^https://'; /stories/6/sources/2/url: 'http://jyllands-posten.dk/import/importjp/ritzau/ECE19826022/hackere-har-haft-adgang-til-44000-elevers-oplysninger/' does not match '^https://'"
+   },
+   "at": "2026-11-12T04:38:51.449388Z"
+  }
+ ],
+ "updated_at": "2026-11-12T06:35:17.888968Z",
+ "elapsed_s": 610.1
+}
