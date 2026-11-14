@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-11-14-morning",
+ "cutoff_at": "2026-11-14T04:30:00.000000Z",
+ "started_at": "2026-11-14T04:30:02.190753Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-11-14T04:30:02.551839Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-11-14T04:30:02.552200Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-11-14T04:30:02.864834Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-11-14T04:28:06.680143Z",
+   "age_minutes": 1.9
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-11-14T04:30:49.983818Z",
+   "articles": 4021,
+   "feeds": 132,
+   "failed_feeds": 1
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-11-14T04:30:50.273889Z",
+   "editions": [
+    "2026-11-13-morning",
+    "2026-11-12-morning",
+    "2026-11-11-morning",
+    "2026-11-10-morning",
+    "2026-11-09-morning",
+    "2026-11-08-morning",
+    "2026-11-07-morning",
+    "2026-11-06-morning",
+    "2026-11-05-morning",
+    "2026-11-04-morning",
+    "2026-11-03-morning",
+    "2026-11-02-morning",
+    "2026-11-01-morning",
+    "2026-10-31-morning"
+   ],
+   "threads": 21,
+   "next_edition_number": 40
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-11-14T04:37:34.281008Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 403.6,
+    "session_id": "14f1f8c1-7505-47a1-babd-87f8cb3571c3",
+    "num_turns": 62,
+    "duration_ms": 402208,
+    "total_cost_usd": 5.735394399999999,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01GXHeNBRp33PDm9bKvkHNTu",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --help",
+       "description": "Show the editorial wrapper's usage"
+      }
+     }
+    ],
+    "result": "The desk work for the 2026-11-14-morning edition is finished: the run directory now has `clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json` and `NOTES.md`. Twenty stories are selected, within the 24-story limit, and the runner takes over from here.\n\n- **Lead: the Microsoft outage.** I overrode the ranking here. The scorer put it 80th because its sections are weighted 0.7, but six scoring publishers covered it and five more reported what it did in Denmark. It ran from Thursday evening until about 05:00 this morning.\n- **Secondaries:**\n  - The petrol cut brought forward to 1 December. It ranked first, but the tax deal already led on the 12th and 13th, so it runs as a secondary.\n  - Europe naming the EU institutions plus France, Britain, Germany, Poland and Italy as its Ukraine negotiators.\n  - The US grounding every flight nationwide. Like the lead, it ranked low only because of its section weight and had six publishers.\n  - MP Jacob Harris's interview on Russian state TV (RT), which opens a new thread.\n- **Briefs:** 15, with one sport item. Four were brought in from outside the scorer's budget, each with a reason: the Trump–Putin–Xi meeting, the Kyiv hospital hit near the Danish embassy, Ukraine's drone strike on a Russian warship in the Baltic, and Norway's oil-field ruling.\n- **Coverage note:** 131 of 132 feeds at 17 publishers polled. The Wall Street Journal's world feed failed.\n- **Validator:** it split one foreign headline off the Norway story. I agree with the split and left it in place.\n\n**Worth a look:** twice today the section weights pushed a story six publishers covered below items only one publisher ran. I've noted this in the log.\n\nI stayed off `window-linked.md` as the skill requires; a subagent attached the foreign outlets. I trimmed some of its matches, mostly for the Microsoft outage, to keep clusters a manageable size. Before that, I ran `ls` once and an attempt at `edit_news.sh --help` was refused. Neither changed anything.",
+    "auth": "token"
+   },
+   "stories": 20
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-11-14T04:39:27.106798Z",
+   "stories": 20,
+   "sessions": 21,
+   "cost_usd": 4.0302,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-11-14T04:43:07.690119Z",
+   "rounds": 1,
+   "struck": 1,
+   "send_back": [],
+   "fallen": [],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-11-14T04:43:07.949957Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-11-14T04:43:18.702631Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-11-14T04:43:18.914214Z",
+   "activated": true,
+   "web_stories": 20
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-11-14T04:43:18.922448Z",
+   "touched": 7,
+   "total": 38
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-11-14T04:43:22.394154Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-11-14T04:43:22.419855Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-11-14-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:b252a27c69228f48b021238b26df1ff3045b6ad8a8c0fef543b35e80fbee2f07",
+   "path": "n/2026-11-14-morning/"
+  },
+  "receipt": {
+   "sequence": 40,
+   "manifest_sha256": "sha256:b252a27c69228f48b021238b26df1ff3045b6ad8a8c0fef543b35e80fbee2f07",
+   "web_story_ids": [
+    "microsoft-outage-74-countries-restored",
+    "petrol-cut-brought-forward-december",
+    "eu-names-e5-ukraine-negotiators",
+    "us-ground-stop-flights-resume",
+    "harris-rt-interview-condemned",
+    "venstre-record-low-before-congress",
+    "trump-putin-xi-shenzhen-thursday",
+    "ukraine-loans-eu-budget-ultimatum",
+    "rail-faults-fewer-trains-fyn",
+    "drone-terror-charges-dropped",
+    "nitrogen-limits-republished",
+    "norrebro-3300-homes-power-cut",
+    "kyiv-hospital-hit-near-embassy",
+    "ukraine-drones-hit-russian-corvette",
+    "energinet-resumes-grid-connections",
+    "home-care-temp-jailed-expelled",
+    "bestseller-profit-4-7-billion",
+    "norway-court-voids-oil-fields",
+    "novo-frehemgo-eu-approval",
+    "women-hockey-lose-usa-herning"
+   ]
+  }
+ },
+ "updated_at": "2026-11-14T04:43:22.420034Z",
+ "elapsed_s": 800.2
+}
