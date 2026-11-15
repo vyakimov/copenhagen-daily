@@ -1,0 +1,2349 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-15-morning",
+    "number": 41,
+    "name": "Sunday edition",
+    "date": "2026-11-15",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-15T04:30:00.000000Z",
+    "generated_at": "2026-11-15T04:42:47.504931Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: cheap EV leases for low earners, Donbas for NATO, Denmark 4 Portugal 1"
+  },
+  "coverage": {
+    "status": "complete",
+    "checked_from": "2026-11-12T04:30:00.000000Z",
+    "checked_until": "2026-11-15T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.623245Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.755326Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.456222Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.489321Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.421433Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.661111Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.558138Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.693405Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.589182Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.723416Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.174151Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.704020Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.115655Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.450350Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.542030Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.390026Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.352492Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.009092Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.075839Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.166361Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.191776Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.119179Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.215605Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.149055Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.941909Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.935724Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.999740Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.162667Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.036684Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.871663Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.070134Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.220976Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.253597Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.552915Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.294631Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.332093Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.384220Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.447127Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.490589Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.529314Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.282346Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.591370Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.239963Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.671842Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.398668Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.441273Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.740462Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.813115Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.935532Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.772643Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.021626Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.138430Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.098368Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.855083Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.059240Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.977821Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.513761Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.476557Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.322819Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.708090Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.560124Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.745118Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.745640Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.745775Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.745186Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.745574Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.745260Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.744948Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.745043Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.745707Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.674255Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.561803Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.455747Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.376431Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.836675Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.598266Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.723560Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.642280Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.755999Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.402903Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:49.497626Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:50.070433Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:49.808321Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:49.402369Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:48.834026Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:50.359571Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:49.919265Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:49.680941Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:49.265970Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.415839Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.397500Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.392007Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.875112Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.785180Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.013800Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.190711Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:43.420859Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:43.877295Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:43.356579Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:43.794048Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:43.057479Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:44.279117Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:43.715346Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:43.555780Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:43.142969Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.905308Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.935773Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.984661Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.607832Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.792648Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.572717Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.753359Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.666559Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:46.073447Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.825003Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.637824Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:45.859028Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.254000Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:47.959971Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:50.577001Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:50.484742Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:50.653545Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:50.529945Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:50.636694Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:50.457619Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:50.839454Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:51.133235Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:51.030018Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:51.363228Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:51.198506Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:51.236025Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-15T04:16:50.701654Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 12 November and 05:30 on 15 November, Copenhagen time: 3,459 articles. All 132 feeds at 17 publishers polled."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-15-0430",
+      "sha256": "sha256:33eebf0758ee4705375fc8b395a4e6926e1b7267af6901e4396be71b219cb6b1"
+    }
+  ],
+  "stories": [
+    {
+      "id": "lund-congress-speech-herning-pm-bid",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Venstre's leader tells his party to stop quarrelling",
+        "body": {
+          "extended": [
+            {
+              "text": "Troels Lund Poulsen, the leader of Venstre, a liberal party, asked its members on Saturday to stop fighting among themselves. 'We will not get anywhere by spending our energy quarrelling with one another,' he told about 1,500 of them at the party's congress in Herning, in central Jutland.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "He also said he still wants to become prime minister. Venstre won 10.1 per cent at the election in March, a historically poor result, and the latest Voxmeter poll for Ritzau puts it at 5.8 per cent, a record low for Voxmeter, which has polled since 2001.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Five of the party's 18 MPs voted against its line this year on a law that sets farmers quotas for the nitrogen they release into fjords and coastal waters. Last month Søren Gade, its biggest vote-winner, left the Folketing, Denmark's parliament, and Preben Bang Henriksen was expelled.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Poulsen stood by Stephanie Lose, his deputy, whom members had criticised: 'If anyone thinks they can split the two of us, it will not happen.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The speech drew standing ovations. DR found few critics in the hall; Berlingske sensed resignation inside and outside it, and writes that the unrest is far from over.",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2",
+                "dr",
+                "berlingske"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Troels Lund Poulsen, the leader of Venstre, a liberal party, asked its members on Saturday to stop fighting among themselves. 'We will not get anywhere by spending our energy quarrelling with one another,' he told about 1,500 of them at the party's congress in Herning, in central Jutland.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "He also said he still wants to become prime minister. Venstre won 10.1 per cent at the election in March, a historically poor result, and the latest Voxmeter poll for Ritzau puts it at 5.8 per cent.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Last month Søren Gade, the party's biggest vote-winner, left the Folketing, Denmark's parliament, and Preben Bang Henriksen was expelled.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Poulsen stood by Stephanie Lose, his deputy, whom members had criticised: 'If anyone thinks they can split the two of us, it will not happen.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Troels Lund Poulsen, the leader of Venstre, a liberal party, told its congress in Herning, in central Jutland, on Saturday that 'we will not get anywhere by spending our energy quarrelling with one another'. He still wants to be prime minister, though the latest Voxmeter poll puts Venstre at 5.8 per cent.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Venstre's leader calls for unity",
+        "deck": "Troels Lund Poulsen, whose liberal party polls at 5.8 per cent, says he still wants to be prime minister."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "If anyone thinks they can split the two of us, it will not happen.",
+          "attribution": "Troels Lund Poulsen, Venstre's leader",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "Venstre's year",
+          "rows": [
+            {
+              "date": "March",
+              "text": "Venstre wins 10.1 per cent at the election, a historically poor result"
+            },
+            {
+              "date": "May",
+              "text": "Poulsen tries and fails to form a government"
+            },
+            {
+              "date": "October",
+              "text": "Søren Gade leaves the Folketing; Preben Bang Henriksen is expelled"
+            },
+            {
+              "date": "Saturday",
+              "text": "Poulsen tells the congress to stop quarrelling"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ae4c2c6c-7c56-4d92-a476-74174352250b",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Troels Lund i tale til baglandet: Vi kommer ikke videre ved at bruge vores kræfter på at skændes med hinanden",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/troels-lund-i-tale-til-baglandet-vi-kommer-ikke-videre-ved-bruge-vores-kraefter-paa",
+          "published_at": "2026-11-14T10:45:00.000000Z",
+          "content_hash": "sha256:a05eefa135eaeb798b4c8fb7146b669f97a1d48cb0d8b169618d4da25dbb63d9",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3b1518a4-f218-4149-8995-8e1aaba76bc4",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Trods krise slår Troels Lund Poulsen fast: Vil være statsminister",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/trods-krise-slaar-troels-lund-poulsen-fast-vil-vaere-statsminister",
+          "published_at": "2026-11-14T12:48:15.000000Z",
+          "content_hash": "sha256:ecfd71514100b1cee1fe524a410cecdc961782b0f13ea9cfa68e2a23c60d11bf",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:21b16ab9-947b-5004-93d2-858201f2d45c",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Venstres koryfæer rykkede ud for at redde Troels Lund. Men uroen er langt fra forbi",
+          "url": "https://www.berlingske.dk/politik/venstres-koryfaeer-rykkede-ud-for-at-redde-troels-lund-men-uroen-er-langt-fra-forbi",
+          "published_at": "2026-11-14T16:29:53.000000Z",
+          "content_hash": "sha256:36a098aa3ed34c0f7bb3e61fe249bd1efce15079197bbe82f26e27c7f8027dcf",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:068ac13f-c2d4-4b14-b03f-7cd64121ad6f",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Det tavse flertal rejste sig og løste et stort problem for Troels Lund. Men hvad med det næste?",
+          "url": "https://www.dr.dk/nyheder/politik/det-tavse-flertal-rejste-sig-og-loeste-et-stort-problem-troels-lund-men-hvad-med-det-naeste",
+          "published_at": "2026-11-14T16:48:00.000000Z",
+          "content_hash": "sha256:0cfe68246d7112dbe4b40d18fb16e11efedfc073a44ea2f3a8964f78d7332d42",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11054004",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Troels Lund pakkede det ind, men beskeden til baglandet var klar",
+          "url": "https://politiken.dk/danmark/politik/art11054004/Troels-Lund-pakkede-det-ind-men-beskeden-til-baglandet-var-klar",
+          "published_at": "2026-11-14T18:02:57.000000Z",
+          "content_hash": "sha256:0e84601aeb13b127e0bc1f09537c4a76faf6291e13de5dd8ebd37f8e479c8365",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/politik/2026-11-14-under-de-staaende-klapsalver-ulmer-uroen-fortsat-i-venstre-foelg-med-foer-an-eller-forsvind",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Under de stående klapsalver ulmer uroen fortsat i Venstre - “Følg med, før an eller forsvind”",
+          "url": "https://nyheder.tv2.dk/politik/2026-11-14-under-de-staaende-klapsalver-ulmer-uroen-fortsat-i-venstre-foelg-med-foer-an-eller-forsvind",
+          "published_at": "2026-11-14T11:48:06.000000Z",
+          "content_hash": "sha256:875f6e8beabcaffc0ec579548cb3ee95da93678b4e2402b135a5c2a73438fd4c",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/troels-lund-poulsen-saetter-destination-pa-sin-gronne-rejse",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Troels Lund Poulsen sætter destination på sin grønne rejse",
+          "url": "https://borsen.dk/nyheder/politik/troels-lund-poulsen-saetter-destination-pa-sin-gronne-rejse",
+          "published_at": "2026-11-14T11:17:28.000000Z",
+          "content_hash": "sha256:844b432d8f80cd5aeb1287788430787ac7a1b5ccad5e0d65aa1b7cfb8313671a",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19834172",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Troels Lund Poulsen har haft svært ved at svare på et ubehageligt spørgsmål. Det bedste svar kom fra Venstre-formandens egen mor",
+          "url": "https://jyllands-posten.dk/politik/ECE19834172/troels-lund-poulsen-har-haft-svaert-ved-at-svare-paa-et-ubehageligt-spoergsmaal-det-bedste-svar-kom-fra-venstreformandens-egen-mor/",
+          "published_at": "2026-11-14T18:35:30.000000Z",
+          "content_hash": "sha256:a2187554c4a216dd0ac9ef9ec354ab03a9608ed82e7de7ee533df31e1e4a3ebe",
+          "primary": false
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/christiansborg/artikel/hvis-bare-troels-lund-var-lige-saa-investeret-i-forsvaret-for-sin-groenne-rejse-som-han-var-i-forsvaret-for-stephanie-lose",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Hvis bare Troels Lund var lige så investeret i forsvaret for sin grønne rejse, som han var i forsvaret for Stephanie Lose",
+          "url": "https://www.altinget.dk/christiansborg/artikel/hvis-bare-troels-lund-var-lige-saa-investeret-i-forsvaret-for-sin-groenne-rejse-som-han-var-i-forsvaret-for-stephanie-lose",
+          "published_at": "2026-11-14T16:25:00.000000Z",
+          "content_hash": "sha256:4d78bb2a64cbaa09c5ae845979312ce55d9cd3958733dbf13bdc30b94a1a9c81",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "green-deal-ev-leases-boiler-phaseout",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Climate",
+      "copy": {
+        "headline": "Low earners outside the cities get subsidies to lease electric cars and replace oil and gas boilers",
+        "body": {
+          "standard": [
+            {
+              "text": "The government and its support parties, Alternativet, a green party, and Enhedslisten, a far-left party, agreed on Saturday to spend 450 million kroner from 2028 to 2030 on electric-car subsidies for people on low incomes outside the big cities. Just over 2.6 billion kroner, from 2028 to 2035, goes to a coming heating plan that will help households with low incomes and low property values replace oil and gas boilers.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "politiken",
+                "jp"
+              ]
+            },
+            {
+              "text": "An expert quoted by DR calls the car subsidy 'redistribution more than real climate policy'. The expert and a think tank say a fuel-tax cut of two kroner a litre in 2027, agreed with Dansk Folkeparti, a nationalist party, on Thursday, spoils the climate gain.",
+              "sources": [
+                "dr",
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The government, Alternativet and Enhedslisten agreed on Saturday to spend 450 million kroner from 2028 to 2030 on electric-car subsidies for people on low incomes outside the big cities, and just over 2.6 billion kroner to 2035 on helping households with low incomes and low property values replace oil and gas boilers.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Green deal pays poorer households to switch",
+        "deck": "The government and its two support parties set aside 450 million kroner for cars and just over 2.6 billion for heating."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4cbc1cc7-6cad-4830-9a21-8312eb7d35de",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Udvalgte grupper får tilskud til elbiler og afsked med olie- og gasfyr",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/udvalgte-grupper-faar-tilskud-til-elbiler-og-afsked-med-olie-og-gasfyr",
+          "published_at": "2026-11-14T10:21:13.000000Z",
+          "content_hash": "sha256:abe1e5459c115fa5f2bb90093bae1e3add3697f39e53aa280a27987aa0e32436",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/regeringen-afsaetter-milliarder-i-ny-aftale-til-elbiler-og-varmepumper",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Regeringen afsætter milliarder i ny aftale til elbiler og varmepumper",
+          "url": "https://borsen.dk/nyheder/politik/regeringen-afsaetter-milliarder-i-ny-aftale-til-elbiler-og-varmepumper",
+          "published_at": "2026-11-14T11:31:50.000000Z",
+          "content_hash": "sha256:ec8e80a43149f7bd8d8d8e423cb64bd9c5880056b215cf4977afa781f45abc8b",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19834757",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Udvalgte lavindkomstgrupper får millioner til elbiler: »En rigtig god nålestiksoperation«",
+          "url": "https://jyllands-posten.dk/politik/ECE19834757/udvalgte-lavindkomstgrupper-faar-millioner-til-elbiler-en-rigtig-god-naalestiksoperation/",
+          "published_at": "2026-11-14T12:21:49.000000Z",
+          "content_hash": "sha256:ce60ab63e68b53a70c21401fd00f65fae69b2230f1acfebfb0afdfae4b14dcff",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:3c60c33c-6f02-4723-bade-c9c4a829423e",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Regeringen og støttepartier gør det billigere at lease elbil og skrotte oliefyret",
+          "url": "https://www.dr.dk/nyheder/politik/regeringen-og-stoettepartier-goer-det-billigere-lease-elbil-og-skrotte-oliefyret",
+          "published_at": "2026-11-14T10:25:15.000000Z",
+          "content_hash": "sha256:542308562a3a590c1e932fd73dd41ff87bd99defd44a49e0b2e1e72bbf092619",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:215065ac-dc9c-4ee7-ab1c-61a4abee440e",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Ekspert om socialt tilskud til elbiler: Det er omfordeling mere end egentlig klimapolitik",
+          "url": "https://www.dr.dk/nyheder/viden/klima/ekspert-om-socialt-tilskud-til-elbiler-det-er-omfordeling-mere-end-egentlig-klimapolitik",
+          "published_at": "2026-11-14T17:38:00.000000Z",
+          "content_hash": "sha256:7de03c55766d9be13ce942d8220764e5b65526ccec626cdf354a979c4614f003",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11060304",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Pelle Dragsted kalder aftalen et »nybrud«. DF er ikke imponeret over billigere elbiler til udvalgte grupper",
+          "url": "https://politiken.dk/danmark/politik/art11060304/Pelle-Dragsted-kalder-aftalen-et-%C2%BBnybrud%C2%AB.-DF-er-ikke-imponeret-over-billigere-elbiler-til-udvalgte-grupper",
+          "published_at": "2026-11-14T09:34:47.000000Z",
+          "content_hash": "sha256:71bd01d00a5b5874226d05e57f9bef150ed977500b953db8c2dc9f80290ead68",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:1f8d8f9f-d3b8-5f63-a1f5-8b3450e1ddf0",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Stor grøn aftale er landet – særligt ét punkt vækker begejstring i erhvervslivet",
+          "url": "https://www.berlingske.dk/samfund/stor-groen-aftale-er-landet--saerligt-et-punkt-vaekker-begejstring-i-erhvervslivet",
+          "published_at": "2026-11-14T17:14:45.000000Z",
+          "content_hash": "sha256:f3c20af0bba6e3c76c3962e136b042e1e7696f49fb5ad6761b446900999c3b13",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15287781/?publisherId=9426318&lang=da",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Ny aftale skal gøre Danmark grønnere i stuerne og på vejene",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da",
+          "published_at": "2026-11-14T10:17:00.000000Z",
+          "content_hash": "sha256:78b4a34af6e3c5579a54932aef475b13352f0a2638c939fbe81569fac41972a8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "us-floats-nato-for-donbas",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "US asks whether Ukraine would give up Donbas for Nato membership, Zelenskyy says",
+        "body": {
+          "standard": [
+            {
+              "text": "The United States has asked whether Ukraine would withdraw from Donbas, the Luhansk and Donetsk regions in the east of the country, if it joined Nato, Volodymyr Zelenskyy, Ukraine's president, said in remarks released on Saturday. He said it was the first time the question had been raised.",
+              "sources": [
+                "kristeligt_dagblad",
+                "ft",
+                "bbc",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Zelenskyy said that if Western countries confirmed security guarantees, he would put the idea to Ukrainians. 'I do not have the right to make that decision myself,' he said. A US official told the BBC that 'many ideas continue to be discussed'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "bbc"
+              ]
+            },
+            {
+              "text": "Russia demands Donbas as well as the Zaporizhzhia and Kherson regions. Flemming Splidsboel, a Russia expert, tells Politiken the American idea is 'completely unrealistic and naive'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The United States has asked whether Ukraine would withdraw from Donbas, the Luhansk and Donetsk regions in the east of the country, if it joined Nato, Volodymyr Zelenskyy, Ukraine's president, said on Saturday. He said Ukrainians would have to decide.",
+              "sources": [
+                "kristeligt_dagblad",
+                "ft",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "US raises a Donbas-for-Nato swap",
+        "deck": "Zelenskyy says Ukrainians would have to decide; Washington has not confirmed his account."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d60a21d1-0827-4493-96dc-224b41648f87",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Zelenskyj: USA foreslår at opgive Donbas mod Nato-medlemskab",
+          "url": "https://www.kristeligt-dagblad.dk/udland/zelenskyj-usa-foreslaar-opgive-donbas-mod-nato-medlemskab",
+          "published_at": "2026-11-14T10:11:00.000000Z",
+          "content_hash": "sha256:4a221438974cdf3b2ddeb8ff1f7901f1e33c54e2422dc2e1418306be31b07991",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ffb98686-7716-4139-94f1-4b1d4cb0cbb3",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Zelenskyj: USA har åbnet for ukrainsk Nato-medlemskab, men...",
+          "url": "https://www.dr.dk/nyheder/udland/zelenskyj-usa-har-aabnet-ukrainsk-nato-medlemsskab-men",
+          "published_at": "2026-11-14T10:43:18.000000Z",
+          "content_hash": "sha256:fb73d2d281c2d95150ef706ab5b9e86321e6378826505befd47fe1a4d4c16545",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:247dc6f5-4274-57cf-84ba-59b572e627c9",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Lørdag landede et uventet tilbud til Ukraine. Det varsler et muligt skifte i USAs tilgang til krigen, vurderer ekspert",
+          "url": "https://www.berlingske.dk/internationalt/loerdag-landede-et-uventet-tilbud-til-ukraine-det-varsler-et-muligt-skifte-i-usas-tilgang-til-krigen-vurderer-ekspert",
+          "published_at": "2026-11-14T17:34:18.000000Z",
+          "content_hash": "sha256:074c70b500430049eac07a7455afe0efce0c68b22df37ee80cdd9fbca021a774",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11060349",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Ekspert: Bag USA’s nye Ukraine-forslag gemmer sig et større opgør",
+          "url": "https://politiken.dk/internationalt/art11060349/Bag-USA%E2%80%99s-nye-Ukraine-forslag-gemmer-sig-et-st%C3%B8rre-opg%C3%B8r",
+          "published_at": "2026-11-14T14:51:12.000000Z",
+          "content_hash": "sha256:082bb02071c97ce8d39bf88a7e6de0d1c880f38795185d06899c03de1ce21434",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/zelenskyj-usa-foreslar-at-opgive-donbas-mod-nato-medlemskab",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Zelenskyj: USA foreslår at opgive Donbas mod Nato-medlemskab",
+          "url": "https://borsen.dk/nyheder/udland/zelenskyj-usa-foreslar-at-opgive-donbas-mod-nato-medlemskab",
+          "published_at": "2026-11-14T10:26:29.000000Z",
+          "content_hash": "sha256:8243bfede5b28bb67025836f58530c1bbaa0f325f19bda1bf25419ef8129d585",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cwvg2l312ylqo",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-14T22:37:25.000000Z",
+          "content_hash": "sha256:0f1a296a113474ca52df71813b0ee7d067a3c0313f60be32ed1fc39017eb0079",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "24319e2d-1a34-4a72-8c91-008d974234f9",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "US floats Nato membership for Donbas withdrawal deal, Zelenskyy says",
+          "url": "https://www.ft.com/content/24319e2d-1a34-4a72-8c91-008d974234f9",
+          "published_at": "2026-11-14T11:41:15.000000Z",
+          "content_hash": "sha256:52f536142b23ae04fe7e815998dd68a9e3ba3078f702e412fdd345583910f83e",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/15/ukraine-war-briefing-us-proposes-kyiv-cede-land-to-russia-for-nato-membership-zelenskyy-says",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Ukraine war briefing: US proposes Kyiv cede land to Russia for Nato membership, Zelenskyy says",
+          "url": "https://www.theguardian.com/world/2026/nov/15/ukraine-war-briefing-us-proposes-kyiv-cede-land-to-russia-for-nato-membership-zelenskyy-says",
+          "published_at": "2026-11-15T03:38:18.000000Z",
+          "content_hash": "sha256:91804cdcfd09a8b33214f20e604ccd80883d320f73e9eaa0dd27127662e6feea",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/14/spacex-not-honest-slowing-starshield-elon-musk-volodymyr-zelenskyy",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Zelenskyy accuses SpaceX of lying about Starshield – and says US floated Donbas-for-Nato deal",
+          "url": "https://www.theguardian.com/world/2026/nov/14/spacex-not-honest-slowing-starshield-elon-musk-volodymyr-zelenskyy",
+          "published_at": "2026-11-14T11:05:33.000000Z",
+          "content_hash": "sha256:94c20d4a256daf09d5dcc3e62b151e4f368e1bbf5ea7e28b187daf5c59ad8401",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/11/14/russia-seeks-nato-pullback-zelensky-says-us-asked-about-ceding-territory/",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Russia seeks NATO pullback; Zelensky says U.S. asked about ceding territory",
+          "url": "https://www.washingtonpost.com/world/2026/11/14/russia-seeks-nato-pullback-zelensky-says-us-asked-about-ceding-territory/",
+          "published_at": "2026-11-14T22:17:35.000000Z",
+          "content_hash": "sha256:8683f081366c5176f0d27ab3853b6d14bcf71b98a97f2eb025dd09ea1ec05232",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "novo-cagrisema-21-per-cent-redefine-9",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Novo Nordisk says its next weight-loss drug cut body weight by 21 per cent in a trial",
+        "body": {
+          "standard": [
+            {
+              "text": "Novo Nordisk, the Danish drugmaker, said on Saturday evening that overweight people lost an average of 21 per cent of their body weight after 68 weeks on its drug Cagrisema. That held at doses of 1.7 and 1.0 milligrams; the placebo group lost about 2 per cent. The study, Redefine 9, had 309 participants.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Cagrisema adds a newer substance, cagrilintide, to semaglutide, which is also in Novo's weight-loss drug Wegovy. Novo expects the FDA, America's food and drug regulator, to decide on approval at the end of this year.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "In February a trial showed more weight loss with tirzepatide, a rival drug from Eli Lilly, and Novo's shares fell by more than 16 per cent.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Novo Nordisk, the Danish drugmaker, said on Saturday evening that overweight people lost an average of 21 per cent of their body weight after 68 weeks on its drug Cagrisema, against about 2 per cent on placebo. Novo expects the FDA, America's food and drug regulator, to decide on approval at the end of this year.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Novo reports 21 per cent weight loss",
+        "deck": "People on placebo lost about 2 per cent; America's drug regulator is expected to rule on the drug at the end of the year."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "461dcd23-0503-45c1-9f1b-0b775899efa2",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Novo præsenterer nye data for næste vægttabshåb",
+          "url": "https://www.kristeligt-dagblad.dk/novo-praesenterer-nye-data-naeste-vaegttabshaab",
+          "published_at": "2026-11-14T18:09:14.000000Z",
+          "content_hash": "sha256:6d2e40d9c6abd6fa7bea89b3c83247cbda7dcbf2430570f77b18156527c36395",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/novo-viser-staerke-data-for-naeste-vaegttabshab",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Novo viser stærke data for næste vægttabshåb",
+          "url": "https://borsen.dk/nyheder/virksomheder/novo-viser-staerke-data-for-naeste-vaegttabshab",
+          "published_at": "2026-11-14T17:31:22.000000Z",
+          "content_hash": "sha256:3adc596fa0cba41ed71a203604665bad2f5977418f8fe3e627bc5fb7b66049a7",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:84f11390-38f3-57ba-ad59-f4e84f2a4f2d",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Novo præsenterer nye data for næste vægttabshåb",
+          "url": "https://www.berlingske.dk/business/novo-praesenterer-nye-data-for-naeste-vaegttabshaab",
+          "published_at": "2026-11-14T18:26:45.000000Z",
+          "content_hash": "sha256:47a39a412f101d370d41ba332495bf5b91982803ca8c5c5e093b65c4ad82d675",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "denmark-thrash-portugal-braga",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Sport",
+      "copy": {
+        "headline": "Denmark beat Portugal 4-1 away from home",
+        "body": {
+          "standard": [
+            {
+              "text": "Denmark beat Portugal 4-1 in Braga, a city in northern Portugal, on Saturday evening. The win in the Nations League, UEFA's competition for European national teams, lifts Denmark to second place in Group A4 and brings them closer to the quarter-finals.",
+              "sources": [
+                "dr",
+                "guardian",
+                "jp"
+              ]
+            },
+            {
+              "text": "Rasmus Højlund, a Danish striker, scored twice. It was Portugal's first match since Cristiano Ronaldo retired from international football.",
+              "sources": [
+                "guardian"
+              ]
+            },
+            {
+              "text": "Berlingske calls it one of Denmark's best matches in years. Jyllands-Posten's player ratings single out three Danes; Politiken's single out two.",
+              "sources": [
+                "berlingske",
+                "jp",
+                "politiken"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Denmark beat Portugal 4-1 in Braga, a city in northern Portugal, on Saturday evening. Rasmus Højlund, a Danish striker, scored twice. The win in the Nations League, UEFA's competition for European national teams, lifts Denmark to second in their group.",
+              "sources": [
+                "dr",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Denmark rout Portugal",
+        "deck": "Rasmus Højlund scores twice; Denmark move up to second in their Nations League group."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c0608681-f576-558f-bc50-629d39647304",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Danmark udspiller Portugal med champagnebold i Braga",
+          "url": "https://www.berlingske.dk/sport/danmark-udspiller-portugal-med-champagnebold-i-braga",
+          "published_at": "2026-11-14T21:46:00.000000Z",
+          "content_hash": "sha256:08e109936d47f7f1a741679055045dfe9ab489ea0c4d0ba288197b30e87fa236",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:14acf20a-78b3-43b1-a5b7-a9d7e2834daf",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Danmark ydmyger Portugal på eget græs",
+          "url": "https://www.dr.dk/sporten/fodbold/landsholdet/danmark-ydmyger-portugal-paa-eget-graes",
+          "published_at": "2026-11-14T21:39:59.000000Z",
+          "content_hash": "sha256:453111c69edf2f6829dff439ec62a75e2c2f94ee9dab65760646bfcbed2c5145",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19822834",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Utrolig dansk aften fører til flotte karakterer: Men især tre spillere skilte sig ud",
+          "url": "https://jyllands-posten.dk/sport/ECE19822834/karakterbog-store-praestationer-hele-vejen-rundt-men-tre-profiler-i-hver-sin-kaede-skilte-sig-ud-for-danmark/",
+          "published_at": "2026-11-14T21:45:36.000000Z",
+          "content_hash": "sha256:df0996f9d97f7c37f01a10dd72ee2f126ac901eb48628be942096032c67a5a61",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11059435",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "To spillere stak næsen helt op i skyerne på en magisk aften i Braga",
+          "url": "https://politiken.dk/sport/fodbold/art11059435/To-spillere-stak-n%C3%A6sen-helt-op-i-skyerne-p%C3%A5-en-magisk-aften-i-Braga",
+          "published_at": "2026-11-14T22:29:27.000000Z",
+          "content_hash": "sha256:b7a109fd26fc1ba81adc21daddbf434f6bd9eb999d8e4d30e67afd929140c889",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/football/2026/nov/14/clinical-norway-dent-wales-nations-league-top-tier-hopes-with-victory-in-oslo",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Nations League roundup: Portugal mauled by Denmark as Norway sink Wales",
+          "url": "https://www.theguardian.com/football/2026/nov/14/clinical-norway-dent-wales-nations-league-top-tier-hopes-with-victory-in-oslo",
+          "published_at": "2026-11-14T22:23:39.000000Z",
+          "content_hash": "sha256:37d311bcef08e5de09ac83f9ea155c1b3ebfd72d935d1d0aee0f97768ee8be3f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lund-headscarf-ban-junior-classes",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Venstre's leader wants headscarves banned in the youngest school classes",
+        "body": {},
+        "lede": {
+          "text": "Troels Lund Poulsen, leader of Venstre, a liberal party, wants Muslim headscarves banned for girls in school years 0 to 6 and said on Saturday the party would propose it in parliament.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5d972f72-474a-41b2-b015-8068af1f62f6",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Troels Lund Poulsen vil forbyde tørklæder i skolens mindste klasser: Vi har været for blødsødne",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/troels-lund-poulsen-vil-forbyde-toerklaeder-i-skolens-mindste-klasser-vi-har-vaeret",
+          "published_at": "2026-11-14T14:45:00.000000Z",
+          "content_hash": "sha256:7dd3256fd7618d95f9d73b1481fea6ed7aea5c87bbc8abf631b7604bf23ffb92",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:048f6f85-cbbe-4bf0-a459-34f2ca314ef4",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Troels Lund lufter mulighed for forbud mod tørklæder i folkeskolen",
+          "url": "https://www.dr.dk/nyheder/politik/live-seneste-nyt-fra-dansk-politik-2?focusId=12833846",
+          "published_at": "2026-11-14T09:59:24.000000Z",
+          "content_hash": "sha256:00152097a79b393648b005ab3003168b3b8202892873ffdcb823b1d59c1d3624",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "fogh-proposes-four-party-merger",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Former prime minister proposes merging four parties into one",
+        "body": {},
+        "lede": {
+          "text": "Anders Fogh Rasmussen, a former prime minister and Venstre leader, wants Venstre, Liberal Alliance, the Moderates and Danmarksdemokraterne merged into one liberal party; Troels Lund Poulsen, Venstre's current leader, has no such plans.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "75a0bfe7-3c50-418e-b27b-8e60dd78dfe6",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Fogh foreslår en fusion mellem fire partier med rødder i Venstre",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/fogh-foreslaar-en-fusion-mellem-fire-partier-med-roedder-i-venstre",
+          "published_at": "2026-11-14T16:41:37.000000Z",
+          "content_hash": "sha256:25801b3673acf0d4a22a0630fefc243752ee5e50cba19f20d695dc1f268ab5af",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d9a517fd-cb8a-5583-8fd1-2dccd710a6be",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Fogh foreslår en fusion mellem fire partier med rødder i Venstre",
+          "url": "https://www.berlingske.dk/politik/fogh-foreslaar-en-fusion-mellem-fire-partier-med-roedder-i-venstre",
+          "published_at": "2026-11-14T18:26:50.000000Z",
+          "content_hash": "sha256:0457be41aadcfb952589f7b417fe04026338a4758d8cccfa604c89a8b0abf04b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "harris-says-danes-would-give-up-bornholm",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Senior Social Democrats attack MP's claim that Danes would give up Bornholm",
+        "body": {},
+        "lede": {
+          "text": "Jacob Harris, an independent MP, told a debate on Saturday that Danes would be ready to give up Bornholm, a Danish island in the Baltic Sea, if Russia attacked; he says he was misunderstood.",
+          "sources": [
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:dec67bd6-b934-513c-b34a-536ad53547f5",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Toppolitikere fra S raser over ny udmelding fra Jacob Harris: Danskerne vil være klar til at afgive Bornholm, hvis Rusland angriber",
+          "url": "https://www.berlingske.dk/politik/toppolitikere-fra-s-raser-over-ny-udmelding-fra-jacob-harris-danskerne-vil-vaere-klar-til-at-afgive-bornholm-hvis-rusland-angriber",
+          "published_at": "2026-11-14T19:18:39.000000Z",
+          "content_hash": "sha256:87532621faf8a3d47d1adb588613a829c5eaaeb8b46be708a5688327ddcb22a3",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "faa-12000-cancelled-normal-by-sunday",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "America's aviation authority expects flights back to normal by Sunday evening",
+        "body": {},
+        "lede": {
+          "text": "The FAA, America's aviation authority, expects flights to be back to normal by Sunday evening local time, after a nationwide halt on take-offs of more than four hours led to 12,000 cancellations on Friday.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "27eba6ed-132f-4375-9f93-b1e449c402db",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "USA's luftfartsmyndighed forventer normal tidsplan søndag efter flykaos",
+          "url": "https://www.kristeligt-dagblad.dk/udland/usas-luftfartsmyndighed-forventer-normal-tidsplan-soendag-efter-flykaos",
+          "published_at": "2026-11-14T17:11:02.000000Z",
+          "content_hash": "sha256:e188a4ab82cb7775d8dc561b07a18a447d854243bc10b773244b552114512146",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e4164b54-84f3-4334-97a8-2d8cb050258e",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Københavns Lufthavn går fri af amerikansk flykaos",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/koebenhavns-lufthavn-gaar-fri-af-amerikansk-flykaos",
+          "published_at": "2026-11-14T12:06:03.000000Z",
+          "content_hash": "sha256:b05989a1bace082df0de02715d1be57fa4d81ff012adbc8b90dad7d491e768f5",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11060457",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Kaos i USA's lufthavne kan vare i dagevis",
+          "url": "https://politiken.dk/internationalt/art11060457/Kaos-i-USAs-lufthavne-kan-vare-i-dagevis",
+          "published_at": "2026-11-14T14:39:17.000000Z",
+          "content_hash": "sha256:c3519b2aa9d44463f2fa771c8166a735d3fefa82509ba033c38d1c752185923a",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/14/us/flight-delays-cancelations-what-to-know.html",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "What to Know About Continued Flight Disruptions",
+          "url": "https://www.nytimes.com/2026/11/14/us/flight-delays-cancelations-what-to-know.html",
+          "published_at": "2026-11-15T02:52:23.000000Z",
+          "content_hash": "sha256:fd7a506e5bdcf5ec87833e3da17767255401b4bbe87181a37479ed0e66e71eef",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004064700",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Weekend Air Travel Woes Mount After FAA Lifts Nationwide Ground Stop",
+          "url": "https://www.wsj.com/us-news/faa-temporarily-halts-flights-across-u-s-b9b06e59",
+          "published_at": "2026-11-14T13:10:00.000000Z",
+          "content_hash": "sha256:cb927a46299bd2cd7a08a3620c6600a4b94dc275cb2f7fe21b5814263e8d5af3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "influencers-kitkat-ad-on-dr-set",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Influencers secretly film KitKat advert on public broadcaster's set",
+        "body": {},
+        "lede": {
+          "text": "Two popular influencers secretly filmed a KitKat advert while making a programme for DR, Denmark's public broadcaster; the programme's editor, Jan Lagermand Lundme, called it 'completely unacceptable'.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "30b5c7a0-bc6a-4a66-9f11-7b8ef9afc1c7",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Influencerduo lavede reklame under DR-produktion uden samtykke",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/influencerduo-lavede-reklame-under-dr-produktion-uden-samtykke",
+          "published_at": "2026-11-14T14:59:07.000000Z",
+          "content_hash": "sha256:26cbc9356d7908d60df4964a8a6baa1e1f95507f02564bc3f315213dc916122c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ccbd7635-3993-409f-bf20-20ecae0255e2",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Josefine Høgh og resten af stor produktion udnyttet af influencer-duo",
+          "url": "https://www.dr.dk/nyheder/indland/josefine-hoegh-og-resten-af-stor-produktion-udnyttet-af-influencer-duo",
+          "published_at": "2026-11-14T12:45:00.000000Z",
+          "content_hash": "sha256:d1d1ce45a428e4bd16779bb3f6e7c0e982460438e1ddff1cbc047d40fd44386c",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11060501",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "DR-profil blev udnyttet af influencerduo",
+          "url": "https://politiken.dk/kultur/medier/art11060501/DR-profil-blev-udnyttet-af-influencerduo",
+          "published_at": "2026-11-14T15:29:22.000000Z",
+          "content_hash": "sha256:a0dd4bc64ea31daebf581abe82afce16cd904dba52003ebb140e4c5cdc583913",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "aarhus-hit-and-run-driver-turns-himself-in",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Suspected hit-and-run driver turns himself in after Aarhus crash",
+        "body": {},
+        "lede": {
+          "text": "A 54-year-old man was arrested after calling police to say he had probably hit a 21-year-old woman found badly injured on a ring road in Aarhus on Friday evening; she is out of danger.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1da32a4b-1fcc-4810-8e63-d733f363e5e2",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "54-årig formodet flugtbilist melder sig selv efter alvorlig ulykke",
+          "url": "https://www.kristeligt-dagblad.dk/54-aarig-formodet-flugtbilist-melder-sig-selv-efter-alvorlig-ulykke",
+          "published_at": "2026-11-14T12:40:35.000000Z",
+          "content_hash": "sha256:2e7869446d83e69f98e9301fd53b609395d1f842b24e6c6d3667982cd7bc1fe0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:ea9a803b-a9f7-559f-b4ef-064385461aaf",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "54-årig formodet flugtbilist melder sig selv efter alvorlig ulykke",
+          "url": "https://www.berlingske.dk/indland/54-aarig-formodet-flugtbilist-melder-sig-selv-efter-alvorlig-ulykke",
+          "published_at": "2026-11-14T16:25:10.000000Z",
+          "content_hash": "sha256:c7fa45b78f19fc8c757fa353bb48daa9383989c8eba4da9b46e26a5e198c4d32",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:0851b176-bd5e-441f-8e24-de0120536b7d",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Mulig flugtbilist i Aarhus anholdt",
+          "url": "https://www.dr.dk/nyheder/seneste/mulig-flugtbilist-i-aarhus-anholdt",
+          "published_at": "2026-11-14T12:39:07.000000Z",
+          "content_hash": "sha256:32d005f14d548c3e4f882ae6897a688d42c577a8899c9a603029ae6b841068a4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "queen-machine-herning-show-halted",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Queen tribute band halts sold-out show five times as audience members fall ill",
+        "body": {},
+        "lede": {
+          "text": "Queen Machine, a Queen tribute band, stopped its sold-out concert for 13,000 people in Herning, in central Jutland, five times on Friday evening because audience members fell ill.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "tv2"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "442313d1-529c-48ed-a01d-27982f6debfc",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Queen Machine afbrød udsolgt koncert fem gange",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/queen-machine-afbroed-udsolgt-koncert-fem-gange",
+          "published_at": "2026-11-14T15:19:29.000000Z",
+          "content_hash": "sha256:09fb7f9e1ee0d5e01719d006f18f3b6a12c9cd5f80465ced8a59bfd287942349",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:4e2ff58c-c9d5-4c44-945e-ef30e8d7648f",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Flere blev dårlige til Queen-hyldestkoncert i Herning",
+          "url": "https://www.dr.dk/nyheder/indland/flere-blev-daarlige-til-queen-hyldestkoncert-i-herning",
+          "published_at": "2026-11-14T15:58:58.000000Z",
+          "content_hash": "sha256:6b824039920a5b38510289a995f4c13a3092e4d053520fb8ee194b12335de388",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-14-totalt-udsolgt-koncert-maatte-afbrydes-igen-og-igen-og-igen",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Totalt udsolgt koncert måtte afbrydes igen og igen og igen",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-14-totalt-udsolgt-koncert-maatte-afbrydes-igen-og-igen-og-igen",
+          "published_at": "2026-11-14T15:21:03.000000Z",
+          "content_hash": "sha256:3139c3d959d64548af352fb02ee5ae4c6d015992144a598dbf117bc9948b4388",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "kvinde-ukendt-gaesten-efa-nominations",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Danish films earn European Film Award nominations",
+        "body": {},
+        "lede": {
+          "text": "May el-Toukhy's 'Kvinde ukendt' is nominated for best European film at the European Film Awards, often called Europe's Oscars, and Mads Mengel's 'Gæsten' for best debut; winners are named in Athens on 16 January.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "faa4cb60-b215-4207-9a1e-09ca30e256e5",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Danske film nomineret til europæisk svar på Oscar",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/dansk-familiedrama-nomineret-til-europaeisk-svar-paa-oscar",
+          "published_at": "2026-11-14T10:19:01.000000Z",
+          "content_hash": "sha256:2808c4d5d0358ad05b9ac5521f721fe0b26ad85d2fcaa6984c4bb15665ed97ef",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:719fdce1-7597-44e9-8cc9-1a71422e48a3",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "To danske film nomineret til europæisk svar på Oscar",
+          "url": "https://www.dr.dk/nyheder/kultur/danske-film-nomineret-til-europaeisk-svar-paa-oscar",
+          "published_at": "2026-11-14T12:01:18.000000Z",
+          "content_hash": "sha256:e9d3fcae1a1358202b9fc247e2542380565c2f26e68425436bac6dcfc533845c",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11060324",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "To danske film nomineret til europæisk svar på Oscar",
+          "url": "https://politiken.dk/kultur/film_og_tv/art11060324/To-danske-film-nomineret-til-europ%C3%A6isk-svar-p%C3%A5-Oscar",
+          "published_at": "2026-11-14T10:50:24.000000Z",
+          "content_hash": "sha256:1ce1e4a01a27d3fdaa4941ed75aa145b353f3cf92b4087aec176f3615fe4e7d1",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15286789/?publisherId=13560928&lang=da",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Tre danske film nomineret til European Film Awards",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15286789/tre-danske-film-nomineret-til-european-film-awards?lang=da",
+          "published_at": "2026-11-14T10:13:24.000000Z",
+          "content_hash": "sha256:2146ce911e4bbc65addeb219453543b6650d2ba74cc38af38d90bc7835d5c277",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "diabetes-four-in-ten-already-heart-kidney",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Health",
+      "copy": {
+        "headline": "More than four in ten people newly diagnosed with diabetes already have heart or kidney disease",
+        "body": {},
+        "lede": {
+          "text": "Diabetesforeningen, a patient association, says 42.7 per cent of adults newly diagnosed with type 2 diabetes in Denmark already had cardiovascular or kidney disease, and wants home tests for people aged 50 to 70.",
+          "sources": [
+            "kristeligt_dagblad",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b72f23ef-f64d-4b61-9123-578b8f6728b1",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Når diabetes opdages kan hjertet allerede være skadet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/naar-diabetes-opdages-kan-hjertet-allerede-vaere-skadet",
+          "published_at": "2026-11-14T05:00:02.000000Z",
+          "content_hash": "sha256:414f055ba6066d191333b2bc62df96e2930e7675a73f8018e7a21057adcf8c00",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15280500/?publisherId=13561756&lang=da",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Nye tal: Mere end fire ud af ti har allerede hjerte-kar- eller nyresygdom, når de får konstateret diabetes",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15280500/nye-tal-mere-end-fire-ud-af-ti-har-allerede-hjerte-kar-eller-nyresygdom-nar-de-far-konstateret-diabetes?lang=da",
+          "published_at": "2026-11-14T05:00:00.000000Z",
+          "content_hash": "sha256:725ea1c2c892521dea2f19024a166ee2040006574fbe7cf969beb8204e8456fe",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "alaska-first-democratic-governor-since-1988",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Democrat wins Alaska governor's race",
+        "body": {},
+        "lede": {
+          "text": "Jonathan Kreiss-Tomkins, a 37-year-old former state legislator, beat three Republicans, one of them backed by Donald Trump, giving Democrats 30 governorships to the Republicans' 20 after the midterm elections.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "wapo"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "585ca1a1-bb56-4cf1-920f-75d5bd39ad8d",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Alaska vælger demokrat som guvernør for første gang siden 1988",
+          "url": "https://www.kristeligt-dagblad.dk/udland/alaska-vaelger-demokrat-som-guvernoer-foerste-gang-siden-1988",
+          "published_at": "2026-11-14T16:24:05.000000Z",
+          "content_hash": "sha256:14822e4ca8dd2a75f67db2dc7468d4139d07e5ad7c5232d2f6442c22a9237f0d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:fe8fab61-8e78-5513-bcd6-4d537dca3027",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Alaska vælger demokrat som guvernør for første gang siden 1988",
+          "url": "https://www.berlingske.dk/internationalt/alaska-vaelger-demokrat-som-guvernoer-for-foerste-gang-siden-1988",
+          "published_at": "2026-11-14T16:47:03.000000Z",
+          "content_hash": "sha256:31b2efde96594e2ba465463725f952a2e762caf86fad3d4881bb331e78ebc879",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/14/alaska-governor-democrat-jonathan-kreiss-tomkins-wins",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Democrat wins Alaska governor’s seat for first time in nearly 30 years",
+          "url": "https://www.theguardian.com/us-news/2026/nov/14/alaska-governor-democrat-jonathan-kreiss-tomkins-wins",
+          "published_at": "2026-11-14T16:58:33.000000Z",
+          "content_hash": "sha256:ee7da88aa39cbb73e7949768771fb69c6aa438c825e95f4530ea5c165f5bf373",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/14/us/elections/alaska-governor-winner-kreiss-tomkins-jkt.html",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "A Democrat Wins the Alaska Governor’s Race for the First Time Since 1998",
+          "url": "https://www.nytimes.com/2026/11/14/us/elections/alaska-governor-winner-kreiss-tomkins-jkt.html",
+          "published_at": "2026-11-14T05:08:59.000000Z",
+          "content_hash": "sha256:99381d1c871c17a7f104e473794e37f338420ee8165747a14cd70cd3c1c0050b",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/11/14/democrat-jonathan-kreiss-tomkins-wins-alaska-governors-race/",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Democrat Jonathan Kreiss-Tomkins wins Alaska governor’s race",
+          "url": "https://www.washingtonpost.com/politics/2026/11/14/democrat-jonathan-kreiss-tomkins-wins-alaska-governors-race/",
+          "published_at": "2026-11-14T05:05:54.000000Z",
+          "content_hash": "sha256:bf391999fa34933e1f40dde123a3e10960c78323a57354fb925a2b57bccc4b63",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "meta-fined-805-million-italy-photos",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Italy fines Meta 805 million euros over users' photos",
+        "body": {},
+        "lede": {
+          "text": "Italy's data protection authority fined Meta, Facebook's parent company, 805 million euros on Saturday for accessing Italian users' photos through its Android app without specific consent; Meta plans to appeal.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e4d97c4a-cf6f-4782-83dc-a1df1b652e0c",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Meta får bøde i Italien for manglende privatliv med fotos",
+          "url": "https://www.kristeligt-dagblad.dk/udland/meta-faar-boede-i-italien-manglende-privatliv-med-fotos",
+          "published_at": "2026-11-14T14:42:49.000000Z",
+          "content_hash": "sha256:1562e57f6fe54dfc5db747958b2465b10cf8e267830a5de0f491b69c2d1b25b2",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:1a002fff-e55e-4dfe-9b19-7c484d9fbb45",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Italien sagsøger Meta for seks milliarder",
+          "url": "https://www.dr.dk/nyheder/seneste/italien-sagsoeger-meta-otte-milliarder",
+          "published_at": "2026-11-14T14:04:15.000000Z",
+          "content_hash": "sha256:683140ebf058664bd70205ac2794f14d19b55aa646f6202b9409e44e0dc8b800",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cwn83gxemk35o",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Italy fines Meta €805m over accessing users' photos",
+          "url": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-14T18:28:06.000000Z",
+          "content_hash": "sha256:6a8faf483f88663c96859f8d8abccdbc5183bc1c02743a9136afa653f1e29f2a",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/technology/2026/nov/15/italy-fines-meta-887m-for-accessing-android-users-photos-and-videos",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Italy fines Meta $887m for accessing Android users’ photos and videos",
+          "url": "https://www.theguardian.com/technology/2026/nov/15/italy-fines-meta-887m-for-accessing-android-users-photos-and-videos",
+          "published_at": "2026-11-15T02:02:01.000000Z",
+          "content_hash": "sha256:fa0627e7f2cf6f28ab9868bbb8dd73a0688f6b4f0384f1bd3ad2a6d5ec749c90",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "hungary-20-million-dollars-buried-cash",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Hungary finds 20 million dollars in cash buried in forests in Orbán-era corruption inquiry",
+        "body": {},
+        "lede": {
+          "text": "Hungarian investigators found 20 million dollars in cash buried in forests and hidden in farm buildings while investigating Miklós Seszták, Viktor Orbán's development minister from 2014 to 2018, for corruption.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8347b909-810f-4f96-b2bf-d840a245e2a3",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Trecifret millionbeløb fundet under efterforskning af eksminister i Ungarn",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trecifret-millionbeloeb-fundet-under-efterforskning-af-eksminister-i-ungarn",
+          "published_at": "2026-11-14T08:40:18.000000Z",
+          "content_hash": "sha256:85570f9bdfe28982b2958811d34bb865ce6432f8f70e36d9b93d0b70effe8e73",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:48a4159d-3854-5c52-9913-7e6a718c600b",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Trecifret millionbeløb fundet under efterforskning af eksminister i Ungarn",
+          "url": "https://www.berlingske.dk/internationalt/trecifret-millionbeloeb-fundet-under-efterforskning-af-eksminister-i-ungarn",
+          "published_at": "2026-11-14T09:30:46.000000Z",
+          "content_hash": "sha256:29c4c46bbf4835e3c1f2134fe748fa185ce88798c2295747824bbb809eeab0b2",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:6a10d970-0eb6-4ba6-b9d3-196c6387c83d",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "20 millioner dollar beslaglagt i ungarsk korruptionssag mod minister",
+          "url": "https://www.dr.dk/nyheder/seneste/20-millioner-dollar-beslaglagt-i-ungarsk-korruptionssag-mod-minister",
+          "published_at": "2026-11-14T08:41:09.000000Z",
+          "content_hash": "sha256:43654b9a6c3c571c55b74cd3cd3d93d3db5439a43d5b0db6bbc7d7fd80fed7ef",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "ckjwj03w4w0qo",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Hungarian authorities uncover $20m during probe of Orbán-era minister",
+          "url": "https://www.bbc.co.uk/news/articles/ckjwj03w4w0qo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-14T10:42:20.000000Z",
+          "content_hash": "sha256:a1d9ede0be0b95996c6980bd37a42667ac934212a64653cd07e1d7055e42c205",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/13/hungary-seizes-195m-in-cash-found-buried-in-forests-amid-graft-inquiry",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Hungary seizes $19.5m in cash found buried in forests amid graft inquiry",
+          "url": "https://www.theguardian.com/world/2026/nov/13/hungary-seizes-195m-in-cash-found-buried-in-forests-amid-graft-inquiry",
+          "published_at": "2026-11-13T22:12:54.000000Z",
+          "content_hash": "sha256:7274e58ef90e326bf870e1a13ee75b1e7efc14c01a1c0de73fd00f7641241817",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "spacex-first-starship-tower-catch",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "SpaceX catches its Starship spacecraft on return from orbit",
+        "body": {},
+        "lede": {
+          "text": "SpaceX, Elon Musk's rocket company, on Saturday caught its Starship spacecraft with two mechanical arms on its Texas launch tower, the first time it has caught a craft back from orbit.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "wsj"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "862b5dcd-f95a-4b24-95e8-2fdcca98da93",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "SpaceX indfanger for første gang rumskib",
+          "url": "https://www.kristeligt-dagblad.dk/udland/spacex-indfanger-foerste-gang-rumskib",
+          "published_at": "2026-11-14T21:43:48.000000Z",
+          "content_hash": "sha256:2120258d86befb4ba566320ece0bb4f6859b4966934b48772f796bca6d7ce59c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:23069b1f-a86a-5784-a9be-f3a763d55be9",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "SpaceX indfanger for første gang rumskib",
+          "url": "https://www.berlingske.dk/internationalt/spacex-indfanger-for-foerste-gang-rumskib",
+          "published_at": "2026-11-14T22:00:47.000000Z",
+          "content_hash": "sha256:4c2b71c5ce7afa36f1f06b812eef3d101bdc12689b4e3441939cec60dbecccf8",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cw23j8pkk421o",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "SpaceX catches part of its Starship rocket on return to Earth",
+          "url": "https://www.bbc.co.uk/news/videos/cw23j8pkk421o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-14T23:15:10.000000Z",
+          "content_hash": "sha256:e0692c516b85f9e67f809173a0e173883d43aea1b2259f3529a82d52692f66ee",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "ckregdgnl0xpo",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "SpaceX successfully catches top of huge Starship rocket for first time",
+          "url": "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-14T22:15:52.000000Z",
+          "content_hash": "sha256:f0e7bd1365a415cea973ed6b85828e550ab8050d1774f7c73b284762552939c1",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cwlym2gy3y3eo",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "'Can you believe it?': SpaceX catches part of its Starship rocket on return to Earth",
+          "url": "https://www.bbc.co.uk/news/videos/cwlym2gy3y3eo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-14T22:09:40.000000Z",
+          "content_hash": "sha256:0a8c71ad7bb4bfdac52cdf10cde59bdb3ee2cb9df8bb186f442981fbb7d27942",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "ce7c8ab1-8337-4c32-8494-5142ec1697dd",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "SpaceX catches returning Starship rocket in breakthrough for Musk",
+          "url": "https://www.ft.com/content/ce7c8ab1-8337-4c32-8494-5142ec1697dd",
+          "published_at": "2026-11-14T22:33:56.000000Z",
+          "content_hash": "sha256:5bb75ec3639ae861c254ae343244c71acf3488d0b04b628db784003b2da4e295",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/science/2026/nov/14/spacex-starship-double-catch",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "SpaceX’s Starship returns to launch pad from orbit in victory for company",
+          "url": "https://www.theguardian.com/science/2026/nov/14/spacex-starship-double-catch",
+          "published_at": "2026-11-14T22:35:06.000000Z",
+          "content_hash": "sha256:9b1cb944dc8508f1af774a9a6806b0e5c701e2cd785249c7a7c3ca8f60e80b11",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/14/science/spacex-starship-first-catch.html",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "SpaceX Makes History With Successful Rocket Catch in Texas",
+          "url": "https://www.nytimes.com/2026/11/14/science/spacex-starship-first-catch.html",
+          "published_at": "2026-11-15T00:36:32.000000Z",
+          "content_hash": "sha256:4f3dc2128c26ea1971e6c96f05b2c00a58e64fc803a3a2ec262b4df86c66983d",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004065235",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "SpaceX Catches Starship After Early Setback",
+          "url": "https://www.wsj.com/science/space-astronomy/spacex-launches-starship-on-ambitious-bid-to-catch-spacecraft-5c806c9b",
+          "published_at": "2026-11-14T22:58:00.000000Z",
+          "content_hash": "sha256:b4c80a9719810edc00eed737323c535390b63d42f5fcfd0d95daa4f4d4286a32",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/live/2026/11/14/science/spacex-starship-launch",
+          "input_id": "export-2026-11-15-0430",
+          "original_title": "Highlights From the Starship Landing",
+          "url": "https://www.nytimes.com/live/2026/11/14/science/spacex-starship-launch",
+          "published_at": "2026-11-15T01:17:38.000000Z",
+          "content_hash": "sha256:fa8312481139233e2a06b4749583ebce333c0778e7f72e67167bee526db33401",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "green-deal-ev-leases-boiler-phaseout",
+      "us-floats-nato-for-donbas",
+      "novo-cagrisema-21-per-cent-redefine-9",
+      "denmark-thrash-portugal-braga",
+      "lund-headscarf-ban-junior-classes",
+      "fogh-proposes-four-party-merger",
+      "harris-says-danes-would-give-up-bornholm",
+      "faa-12000-cancelled-normal-by-sunday",
+      "influencers-kitkat-ad-on-dr-set",
+      "aarhus-hit-and-run-driver-turns-himself-in",
+      "queen-machine-herning-show-halted",
+      "kvinde-ukendt-gaesten-efa-nominations",
+      "diabetes-four-in-ten-already-heart-kidney",
+      "alaska-first-democratic-governor-since-1988",
+      "meta-fined-805-million-italy-photos",
+      "hungary-20-million-dollars-buried-cash",
+      "spacex-first-starship-tower-catch"
+    ]
+  }
+}
