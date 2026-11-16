@@ -1,0 +1,1937 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-16-morning",
+    "number": 42,
+    "name": "Monday edition",
+    "date": "2026-11-16",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-16T04:30:00.000000Z",
+    "generated_at": "2026-11-16T04:42:29.847624Z"
+  },
+  "presentation": {
+    "emphasis": "quiet_day",
+    "ear_right": "Inside: Sweden's centre turns to Andersson, a million kroner of Pokémon cards, a rebel farmer on Venstre's board"
+  },
+  "coverage": {
+    "status": "complete",
+    "checked_from": "2026-11-13T04:30:00.000000Z",
+    "checked_until": "2026-11-16T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.344376Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.488247Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.159970Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.193390Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.125625Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.381461Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.268838Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.416291Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.304002Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.449040Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.773798Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.307132Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.714414Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.040164Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.137721Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.975604Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.934613Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.614740Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.677748Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.830745Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.860148Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.786337Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.891103Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.813784Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.536718Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.531767Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.592434Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.765587Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.630748Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.459949Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.666071Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.823778Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.856123Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.170541Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.899473Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.934182Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.979929Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.062143Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.107358Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.145885Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.994660Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.309733Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.918289Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.342503Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.086832Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.122282Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.419516Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.506404Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.633141Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.462331Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.717281Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.888164Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.791882Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.591406Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.752811Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.674624Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.190203Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.154117Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.038902Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.387678Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.224354Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.341997Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.342284Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.342420Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.342058Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.342201Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.342132Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.341851Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.341922Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.342349Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.267148Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.170481Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.118756Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:50.987242Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.413521Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.174505Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.312917Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.224422Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.316955Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:51.022433Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:56.112861Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:56.664778Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:56.412954Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:56.022684Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.425175Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:56.940867Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:56.524262Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:56.298207Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:55.883560Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.120143Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.098744Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.093586Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.554768Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.554605Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:50.601155Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:50.797463Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:49.976905Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:50.448830Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:49.913549Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:50.366387Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:49.588667Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:50.887996Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:50.288714Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:50.125384Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:49.699940Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.561854Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.594670Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.702770Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.236194Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.437344Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.191626Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.391483Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.354386Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.745190Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.477752Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.275534Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:52.512922Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:53.961966Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:54.560271Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.124192Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.051725Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.147778Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.099070Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.135789Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.032624Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.384954Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.650829Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.541720Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.863723Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.751313Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.787197Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-16T04:23:57.182358Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published in the 72 hours to 05:30 on 16 November 2026, 2,761 articles in all. All 132 feeds at 17 publishers polled."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-16-0430",
+      "sha256": "sha256:4b67c0a93f442fd7762f3ffe868d4a7ca38ad8992fc34efdd85820269fbe7159"
+    }
+  ],
+  "stories": [
+    {
+      "id": "estonia-shuts-russia-crossings-december",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "Estonia will shut its border with Russia from 1 December",
+        "body": {
+          "extended": [
+            {
+              "text": "Estonia will close all its border crossings with Russia from 1 December, Margus Tsahkna, the foreign minister, wrote on X on Sunday. He cites clear evidence that the GRU, Russia's military intelligence service, ordered a sabotage attack on an Estonian defence company. He did not say how long the closure will last.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "guardian"
+              ]
+            },
+            {
+              "text": "The target was Threod Systems, a drone maker in Viimsi, north of Tallinn. Eight people who live in Latvia have been arrested, Astrid Asi, the chief prosecutor, said on Sunday, according to AFP. Kapo, Estonia's internal security service, also blames Russian intelligence.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Kristen Michal, the prime minister, called the attack 'part of Russia's broader hybrid war against Europe'. Tsahkna says closing the border will reduce Russia's ability to 'carry out hostile activities' in Estonia. He has informed his Finnish, Latvian and Lithuanian counterparts.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Three crossings are open, at Narva, Luhamaa and Koidula, according to Reuters. In August Michal wrote that arson at Milrem Robotics, another Estonian defence company, was an 'act of sabotage ordered by the intelligence service of the Russian Federation'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "ft"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Estonia will close all its border crossings with Russia from 1 December, Margus Tsahkna, the foreign minister, wrote on X on Sunday. He cites clear evidence that the GRU, Russia's military intelligence service, ordered a sabotage attack on an Estonian defence company. He did not say how long the closure will last.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "guardian"
+              ]
+            },
+            {
+              "text": "The target was Threod Systems, a drone maker in Viimsi, north of Tallinn. Eight people who live in Latvia have been arrested, Astrid Asi, the chief prosecutor, said on Sunday, according to AFP.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Kristen Michal, the prime minister, called the attack 'part of Russia's broader hybrid war against Europe'. Three crossings are open, at Narva, Luhamaa and Koidula, according to Reuters.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Estonia will close all its border crossings with Russia from 1 December, Margus Tsahkna, the foreign minister, wrote on X on Sunday, citing clear evidence that the GRU, Russia's military intelligence service, ordered a sabotage attack on Threod Systems, an Estonian drone maker. Eight people have been arrested.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Estonia to shut its Russian border",
+        "deck": "Tallinn says Russian military intelligence ordered a failed attack on a drone maker; eight people have been arrested."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "Russia must understand that hostile actions against Estonia have consequences.",
+          "attribution": "Margus Tsahkna, Estonia's foreign minister",
+          "attribution_source": "kristeligt_dagblad"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c7a6a65e-a752-4000-a764-5ae6d556dbee",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Estland lukker alle grænseovergange til Rusland fra december",
+          "url": "https://www.kristeligt-dagblad.dk/udland/estland-lukker-alle-graenseovergange-til-rusland-fra-december",
+          "published_at": "2026-11-15T15:19:49.000000Z",
+          "content_hash": "sha256:8c160b0d6773b60be3ec00970b8bc24d6702fd470ca919c3ce171139755c28e0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7cd3e9cd-9fa2-4058-bc7d-b11c3bb877cd",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Estland lukker grænsen til Rusland efter forsøg på ildspåsættelse mod forsvarsvirksomhed",
+          "url": "https://www.dr.dk/nyheder/udland/estland-vil-lukke-graensen-til-rusland-efter-forsoeg-paa-ildspaasaettelse-mod-forsvarsvirksomhed",
+          "published_at": "2026-11-15T15:21:04.000000Z",
+          "content_hash": "sha256:901c76e92c3d2c7d9a457fa470d6abb18b0531906fbdb617609d46a3a33d3fb4",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:67f5f089-346a-521d-a13d-c0939a982cce",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Estland lukker alle grænseovergange til Rusland fra december",
+          "url": "https://www.berlingske.dk/internationalt/estland-lukker-alle-graenseovergange-til-rusland-fra-december",
+          "published_at": "2026-11-15T20:12:45.000000Z",
+          "content_hash": "sha256:d331d109e34a4b02cb6fa4b56d97fd4b61af86a1bdfd75aad9c5f7e9acd814de",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "4dbb2c30-1649-4d0f-b1b6-3ca91c64e250",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Estonia to close border with Russia after second alleged sabotage attempt",
+          "url": "https://www.ft.com/content/4dbb2c30-1649-4d0f-b1b6-3ca91c64e250",
+          "published_at": "2026-11-15T20:58:12.000000Z",
+          "content_hash": "sha256:9e1f7809e39ea34d38a9cb052f78c3e98cdf6723cb3844eedd08959edaa7449e",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/15/estonia-to-close-all-border-crossings-with-russia-after-attack-on-drone-maker",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Estonia to close all border crossings with Russia after attack on drone maker",
+          "url": "https://www.theguardian.com/world/2026/nov/15/estonia-to-close-all-border-crossings-with-russia-after-attack-on-drone-maker",
+          "published_at": "2026-11-15T22:17:09.000000Z",
+          "content_hash": "sha256:193a2e869c94ab7f0d6c8a03e17b02332cbde82b0eb8c45828f1f6e03c862ce8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "sweden-centre-party-backs-andersson-package",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Sweden's Centre Party chooses to keep negotiating with the Social Democrats",
+        "body": {
+          "standard": [
+            {
+              "text": "Sweden's Centre Party, a liberal party, will keep negotiating on a government with Magdalena Andersson's Social Democrats rather than Ulf Kristersson's Moderates, its leader, Elisabeth Thand Ringqvist, told TT, a Swedish news agency, on Sunday, 63 days after the election. Both had offered it a 'combined package' on Friday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Thand Ringqvist says Vänsterpartiet, a left-wing party, must still drop its demand for cabinet posts, and both it and Miljöpartiet, a green party, must back the package. Ida Gabrielsson, Vänsterpartiet's leader, said on Swedish television on Sunday evening that the demand stands.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Andersson called the decision 'very welcome'. On Friday she said a minority government with Miljöpartiet and the Centre Party was 'within reach'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Sweden's Centre Party, a liberal party, will keep negotiating on a government with Magdalena Andersson's Social Democrats rather than Ulf Kristersson's Moderates, its leader told TT, a Swedish news agency, on Sunday. Vänsterpartiet, a left-wing party, still demands cabinet posts, which the Centre Party says it must drop.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Centre Party picks Sweden's Social Democrats",
+        "deck": "Vänsterpartiet, a left-wing party, still insists on seats in government, a demand the Centre Party says it must drop."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8ab062d0-b3df-4f81-b216-da66d5222681",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Centerpartiet vælger at forhandle videre med S om svensk regering",
+          "url": "https://www.kristeligt-dagblad.dk/udland/centerpartiet-vaelger-forhandle-videre-med-s-om-svensk-regering",
+          "published_at": "2026-11-15T19:05:19.000000Z",
+          "content_hash": "sha256:49e0e0c8d9dbd9b1aaceaaf7f4e5c6c551af5be08d68b8ff375fb75855822f5d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f5ba87f5-88eb-571f-8c5c-76fcbb567959",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Centerpartiet vælger at forhandle videre med S om svensk regering",
+          "url": "https://www.berlingske.dk/internationalt/centerpartiet-vaelger-at-forhandle-videre-med-s-om-svensk-regering",
+          "published_at": "2026-11-15T20:26:45.000000Z",
+          "content_hash": "sha256:41955fc9f7542b7149fbde312d01bd82ea4dc7d56be225828fc9e25bfd96f6c4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lyngby-storcenter-trading-card-robbery",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Masked robbers take trading cards worth about a million kroner from a shopping centre",
+        "body": {
+          "standard": [
+            {
+              "text": "Three to five masked robbers threatened an employee with what looked like a pistol, smashed glass display cases and took trading cards from a shop in Lyngby Storcenter, a shopping centre, on Sunday. The shop's owner told police that goods worth about one million kroner were stolen.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The robbers fled in a red Mazda. Police found it on a road in Gentofte, a suburb north of Copenhagen, about a quarter of an hour's drive away, and are examining it for forensic traces.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Thomas Ratzlaff, a duty officer with North Zealand Police, told TV 2 News that the robbers were in the shop for only a minute. One police theory is that the raid was carefully planned by people who knew what they were after.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Three to five masked robbers took trading cards worth about one million kroner from a shop in Lyngby Storcenter, a shopping centre, on Sunday. Police have found their getaway car.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Trading-card shop robbed",
+        "deck": "The getaway car has been found; police think the one-minute raid was planned."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b1e7f863-f3f0-4fc9-8ad1-19f551d17e7d",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Maskerede personer røver samlekortforretning i storcenter",
+          "url": "https://www.kristeligt-dagblad.dk/maskerede-gerningsmaend-mistaenkes-roeveri-i-storcenter",
+          "published_at": "2026-11-15T11:40:33.000000Z",
+          "content_hash": "sha256:92c965abe9604b847499a9d254ede7197df0c99dc0d5255f66ba3af07ce0ea8a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/pokemon-kort-for-en-million-kroner-er-blevet-stjalet-i-lyngby-storcenter",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Pokémon-kort for en million kroner er blevet stjålet i Lyngby Storcenter",
+          "url": "https://borsen.dk/nyheder/virksomheder/pokemon-kort-for-en-million-kroner-er-blevet-stjalet-i-lyngby-storcenter",
+          "published_at": "2026-11-15T14:25:49.000000Z",
+          "content_hash": "sha256:294e9eacddbea9185f644f95f0d36043b0d4490f6c4147f9cdf2e1857081387d",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:90aae832-b132-589d-a192-447f8610456a",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Nordsjællands Politi rykker ud til Lyngby Storcenter: Stjålet Pokémon-kort for en million kroner",
+          "url": "https://www.berlingske.dk/indland/nordsjaellands-politi-rykker-ud-til-lyngby-storcenter-stjaalet-pokemon-kort-for-en-million-kroner",
+          "published_at": "2026-11-15T11:43:11.000000Z",
+          "content_hash": "sha256:b7fe6a645dac90c999b982ddc16d912fbcb57a16b0511ffe1c2ae92ca538a89c",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "dbbb763f-9da1-41d8-827a-9485e7834dfe",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Flugtbil fra røveri i Lyngby Storcenter er fundet",
+          "url": "https://www.kristeligt-dagblad.dk/flugtbil-fra-roeveri-i-lyngby-storcenter-er-fundet",
+          "published_at": "2026-11-15T15:55:59.000000Z",
+          "content_hash": "sha256:ecb1a7c706f2cdb55f27bcb33041481b8c5cad70203bc8ef1ff2f4e7fae70cff",
+          "primary": false,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "krogsgaard-joins-venstre-executive",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Farmer who opposes the nitrogen law joins Venstre's national executive",
+        "body": {
+          "standard": [
+            {
+              "text": "Asger Krogsgaard, a West Jutland pig farmer and a strong opponent of the fertiliser law, was elected to the national executive of Venstre, a liberal party, at its congress in Herning, in central Jutland, on Sunday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The law gives farmers quotas for the nitrogen they discharge into fjords and coastal waters. Five of Venstre's 18 MPs voted against it, and against the party line, when it passed after the summer break.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Krogsgaard told TV 2 that farming is ready for the green shift, at a pace it can keep up with: 'Right now we are driving at 120 an hour. We need to rein that in.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Asger Krogsgaard, a West Jutland pig farmer and a strong opponent of the fertiliser law, was elected to the national executive of Venstre, a liberal party, on Sunday. Five of its 18 MPs voted against the law, which sets farmers quotas for nitrogen discharges.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Law's critic joins Venstre executive",
+        "deck": "Venstre, a liberal party, elected Asger Krogsgaard, a pig farmer, at its congress on Sunday; five of its 18 MPs voted against the law."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c1cf1814-4e68-4f81-9390-38ab57ed2e4f",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Kritisk Venstre-landmand får plads i partiets hovedbestyrelse",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/kritisk-venstre-landmand-faar-plads-i-partiets-hovedbestyrelse",
+          "published_at": "2026-11-15T11:38:39.000000Z",
+          "content_hash": "sha256:5e6c2274a2244249fb83812a8f6814becbe82dcadc4da758e20081a1d305cbcd",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:dcfd430e-f905-52a4-8b38-f8084969103a",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Kritisk Venstre-landmand får plads i partiets hovedbestyrelse",
+          "url": "https://www.berlingske.dk/politik/kritisk-venstre-landmand-faar-plads-i-partiets-hovedbestyrelse",
+          "published_at": "2026-11-15T12:18:47.000000Z",
+          "content_hash": "sha256:109f07a919436ed41daff25447dd162466fe2e849048287dc8cf61eaa4a5e109",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ukraine-procurement-agency-corruption-warning",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Former Ukrainian officials warn of corruption risk at an arms-buying agency Denmark funds",
+        "body": {
+          "standard": [
+            {
+              "text": "Former employees of Ukraine's Defence Ministry warn in Politiken of a risk of corruption at the country's procurement agency, which Denmark and its partners support with just under 22 billion kroner as they pay for Ukraine's weapons purchases.",
+              "sources": [
+                "politiken"
+              ]
+            },
+            {
+              "text": "Denmark's Defence Ministry says it is not aware of any Danish military donations having been misused in Ukraine.",
+              "sources": [
+                "politiken"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Former employees of Ukraine's Defence Ministry warn in Politiken of a risk of corruption at the country's procurement agency, which Denmark and its partners support with just under 22 billion kroner. Denmark's Defence Ministry says it knows of no misuse of Danish military donations.",
+              "sources": [
+                "politiken"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Insiders warn of corruption risk in Ukraine's arms buying",
+        "deck": "Denmark and its partners back the agency with just under 22 billion kroner; Denmark's Defence Ministry knows of no misuse of Danish donations."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11010455",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Danmark støtter Ukraines våbenindkøb med milliarder. Nu lyder en alvorlig advarsel indefra",
+          "url": "https://politiken.dk/danmark/art11010455/Danmark-st%C3%B8tter-Ukraines-v%C3%A5benindk%C3%B8b-med-milliarder.-Nu-lyder-en-alvorlig-advarsel-indefra",
+          "published_at": "2026-11-15T20:16:04.000000Z",
+          "content_hash": "sha256:91b5f12742adb48294e90f0953f924310f6858620704b3c478b2eb3c64240b98",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "dn-wants-tyre-granulate-off-playgrounds",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Green group wants tyre rubber banned from playgrounds",
+        "body": {},
+        "lede": {
+          "text": "Danmarks Naturfredningsforening, a green organisation, wants rubber granulate from old car tyres banned from new playground surfaces over microplastics and chemicals; a professor quoted by DR says no risk to humans has been documented.",
+          "sources": [
+            "kristeligt_dagblad",
+            "via_ritzau",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "0a1af092-53d6-4233-8879-11f92395712c",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Grøn organisation vil have forbudt granulat på legepladser",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/groen-organisation-vil-have-forbudt-granulat-paa-legepladser",
+          "published_at": "2026-11-15T08:31:50.000000Z",
+          "content_hash": "sha256:ed19bf67409b90dc2ffc7cb5a670a1e42e64b3f38da7837549ae8d1ec98fd27a",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:8b2aaa71-ed18-4e97-a4e6-162b68e87e2a",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Danmarks Naturfredningsforening vil have underlag væk fra legepladser",
+          "url": "https://www.dr.dk/nyheder/politik/danmarks-naturfredningsforening-vil-have-underlag-vaek-fra-legepladser",
+          "published_at": "2026-11-15T17:10:00.000000Z",
+          "content_hash": "sha256:266ec9052eb6fcdccda91eb357b952c4fcaf49abf0476458030728d27151b99e",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:ddd9aced-7ec7-55d6-b8f1-b69512ee6161",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Grøn organisation vil have forbudt granulat på legepladser",
+          "url": "https://www.berlingske.dk/danmark/groen-organisation-vil-have-forbudt-granulat-paa-legepladser",
+          "published_at": "2026-11-15T17:35:48.000000Z",
+          "content_hash": "sha256:e35d87fdfa15a0d509fc1491678cb34bc24ade03c8053eff52e90902913f493e",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15282680/?publisherId=13559520&lang=da",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "EU forbød gummigranulat i fodboldbaner: Nu vil DN have det væk fra legepladser",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15282680/eu-forbod-gummigranulat-i-fodboldbaner-nu-vil-dn-have-det-vaek-fra-legepladser?lang=da",
+          "published_at": "2026-11-15T05:03:00.000000Z",
+          "content_hash": "sha256:77216220e97b20c9f83763d895c1ac53812d9577127f6fafb0761f2e5211ea23",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "stoejberg-calls-harris-conduct-disgrace",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Inger Støjberg calls Jacob Harris' conduct 'a disgrace'",
+        "body": {},
+        "lede": {
+          "text": "Inger Støjberg, the founder of Danmarksdemokraterne, a right-wing populist party, called Jacob Harris' conduct 'a disgrace' on Sunday and said voters who want a protest party should look elsewhere.",
+          "sources": [
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c6dee144-dcea-42b8-b9e8-7c853c579539",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Inger Støjberg: Jacob Harris' opførsel er 'en skændsel'",
+          "url": "https://www.dr.dk/nyheder/udland/inger-stoejberg-jacob-harris-opfoersel-er-en-skaendsel",
+          "published_at": "2026-11-15T17:30:00.000000Z",
+          "content_hash": "sha256:798088aaa90571edaa961e1a5d20b2b734af748a0061ed22ad96a1dd0c0fab77",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "blue-parties-reject-fogh-merger-idea",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Centre-right parties reject Anders Fogh Rasmussen's merger idea",
+        "body": {},
+        "lede": {
+          "text": "Parties on the centre-right have rejected a merger idea from Anders Fogh Rasmussen, a former prime minister and leader of Venstre, a liberal party.",
+          "sources": [
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:ab3742a2-e9a4-5d72-a0a2-79d6ab23e572",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Nej, nej og nej: Partier skyder Anders Fogh Rasmussens fusionsidé ned",
+          "url": "https://www.berlingske.dk/politik/nej-nej-og-nej-partier-skyder-anders-fogh-rasmussens-fusionside-ned",
+          "published_at": "2026-11-15T14:46:26.000000Z",
+          "content_hash": "sha256:e146b2381d37fec0f6fb210a7cfbca4faa0cebec4c12eb8d4007089e5ffef3a6",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "greenland-airports-departure-charge-rise",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Greenland's airports raise the charge on flights abroad",
+        "body": {},
+        "lede": {
+          "text": "From 1 January, Greenland Airports, which runs 13 Greenlandic airports, will raise its charge on international departures from 548 kroner to 872 kroner in winter and 1,182 kroner in summer.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7c2bceb9-2a61-4dd3-9e99-fe9655de11d3",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Pressede grønlandske lufthavne hæver gebyr på udenrigsrejser",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/pressede-groenlandske-lufthavne-haever-gebyr-paa-udenrigsrejser",
+          "published_at": "2026-11-15T10:07:09.000000Z",
+          "content_hash": "sha256:41e8340ab127387236c4cfdf865bf62af0a78d791027209bc8e56c22f6ad60f6",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:8103cca6-3660-5469-8304-e399b9f7535c",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Pressede grønlandske lufthavne hæver gebyr på udenrigsrejser",
+          "url": "https://www.berlingske.dk/danmark/pressede-groenlandske-lufthavne-haever-gebyr-paa-udenrigsrejser",
+          "published_at": "2026-11-15T10:32:45.000000Z",
+          "content_hash": "sha256:95606abde9a3a050e32b4efe4214bf673b1936ebe4f54ad1c4670dd6ff5ac15e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "odense-gang-case-citizenship-claim",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Six men in Odense gang case risk losing Danish citizenship",
+        "body": {},
+        "lede": {
+          "text": "Six men in Odense gang case risk losing Danish citizenship",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8d99308e-04ac-4fe8-a5d4-c4c1affc957a",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Seks mænd risikerer at miste statsborgerskab i fynsk bandesag",
+          "url": "https://www.kristeligt-dagblad.dk/seks-maend-risikerer-miste-statsborgerskab-i-fynsk-bandesag",
+          "published_at": "2026-11-15T09:00:01.000000Z",
+          "content_hash": "sha256:858f605ae8e5ea321532a33471faed87917c7fd81d38d8afe14bcf523b2f814b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:90d6d87d-eb88-5305-b4fc-0deba2b549a2",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Seks mænd risikerer at miste statsborgerskab i fynsk bandesag",
+          "url": "https://www.berlingske.dk/indland/seks-maend-risikerer-at-miste-statsborgerskab-i-fynsk-bandesag",
+          "published_at": "2026-11-15T09:01:45.000000Z",
+          "content_hash": "sha256:93e7f9068f61c72aa88cfd9cd421bc1a3679450be64a17ec5dfd23e630e22210",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language",
+        "headline_only"
+      ]
+    },
+    {
+      "id": "defence-tested-palantir-greenland-crisis",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Danish military tested war software from Trump-friendly firm during Greenland crisis",
+        "body": {},
+        "lede": {
+          "text": "The Danish armed forces tested war software from Palantir, an American IT firm known for close ties to Donald Trump, during the Greenland crisis; an expert quoted by Altinget calls it 'politically tone-deaf'.",
+          "sources": [
+            "altinget"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/forsvar/artikel/forsvaret-testede-krigssoftware-fra-trump-venligt-firma-midt-under-groenlandskrisen",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Forsvaret testede krigssoftware fra Trump-venligt firma midt under grønlandskrisen",
+          "url": "https://www.altinget.dk/forsvar/artikel/forsvaret-testede-krigssoftware-fra-trump-venligt-firma-midt-under-groenlandskrisen",
+          "published_at": "2026-11-16T00:00:00.000000Z",
+          "content_hash": "sha256:21497ea223217179403c261563d52793db4321a33a339128cf8a503074a0d596",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "conservatives-best-verian-under-juul",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Conservatives have their best Verian poll since Mona Juul became leader",
+        "body": {},
+        "lede": {
+          "text": "The Conservatives, a centre-right party, have their best Verian poll since Mona Juul became party leader, and commentators quoted by Berlingske say voters reward a 'quite ordinary' centre-right party.",
+          "sources": [
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a6c5a932-f079-5da0-b623-5e4ba498f72c",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Mona Juul stormer frem i bedste Verian-måling som K-formand: »Det er det mindst tossede borgerlige parti«",
+          "url": "https://www.berlingske.dk/politik/mona-juul-stormer-frem-i-bedste-verian-maaling-som-k-formand-det-er-det-mindst-tossede-borgerlige-parti",
+          "published_at": "2026-11-15T17:02:12.000000Z",
+          "content_hash": "sha256:24b5c45f647448ee63844e77c5eea92695cab0a7b62cb8d861f500715b39bc0f",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ghetto-criterion-heads-for-supreme-court",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Supreme Court looks set to rule on whether ghetto criterion discriminates",
+        "body": {},
+        "lede": {
+          "text": "The Supreme Court looks likely to judge whether a 16-year-old criterion for so-called ghetto areas discriminates, in a case from Helsingør, north of Copenhagen, nearly a year after an EU ruling, according to DR.",
+          "sources": [
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:2195bdd1-6a0d-4868-aef9-7b066ab54113",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Snart et år efter EU-dom: Nu tyder meget på, at Højesteret vil vurdere, om omstridt ghettokriterie diskriminerer",
+          "url": "https://www.dr.dk/nyheder/indland/snart-et-aar-efter-eu-dom-nu-tyder-meget-paa-hoejesteret-vil-vurdere-om-omstridt-ghettokriterie",
+          "published_at": "2026-11-15T16:30:00.000000Z",
+          "content_hash": "sha256:868f2650f03a62c76da9153b3e63206b06a1f292fb3baabe36fe89581995b22b",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "work-life-commission-draft-leaked",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Leaked draft tasks government's work-life commission with reviewing education and pensions",
+        "body": {},
+        "lede": {
+          "text": "A late-September government draft, obtained by Altinget, a Danish political news site, tasks a work-life commission meant to prepare a new welfare deal with reviewing the whole of education and pensions.",
+          "sources": [
+            "altinget"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/arbejdsmarked/artikel/laek-her-er-regeringens-udkast-til-hoejprofileret-arbejdslivskommission",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Læk: Her er regeringens udkast til højprofileret arbejdslivskommission",
+          "url": "https://www.altinget.dk/arbejdsmarked/artikel/laek-her-er-regeringens-udkast-til-hoejprofileret-arbejdslivskommission",
+          "published_at": "2026-11-16T03:00:00.000000Z",
+          "content_hash": "sha256:839f583bf7fdb7588dd6c341278052fa0db14e04903d071106d496b4820ee552",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "copenhagen-water-bills-rise-hybrid-threat",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Prices",
+      "copy": {
+        "headline": "Copenhagen-area water bills to rise because of hybrid warfare",
+        "body": {},
+        "lede": {
+          "text": "Hundreds of thousands of households in and around Copenhagen will pay more for tap water and for flushing their toilets, a rise Berlingske attributes to hybrid warfare by society's external enemies.",
+          "sources": [
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:519c4946-8d83-5c4a-ba79-1ba9d8624bc3",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Hybridkrig rammer husholdningerne i København og omegn: Vandet bliver dyrere",
+          "url": "https://www.berlingske.dk/metropol/hybridkrig-rammer-husholdningerne-i-koebenhavn-og-omegn-vandet-bliver-dyrere",
+          "published_at": "2026-11-15T14:16:09.000000Z",
+          "content_hash": "sha256:a9957d4f78ba7cbf2b64bf9b36754f2ea7c232514ab4294e6e10f15cb60385dd",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "bessent-demands-nvidia-china-answers",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "US treasury secretary gives Nvidia ten days to answer questions about China",
+        "body": {},
+        "lede": {
+          "text": "Scott Bessent, America's treasury secretary, on Sunday gave Nvidia ten days to say whether it used shell companies to evade American export restrictions and sell its most advanced AI chips to China.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "45a6f829-e531-45e1-b0a4-ef73bd7b3644",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "USA's finansminister vil have svar på Nvidias forbindelser til Kina",
+          "url": "https://www.kristeligt-dagblad.dk/udland/usas-finansminister-vil-have-svar-paa-nvidias-forbindelser-til-kina",
+          "published_at": "2026-11-15T22:51:48.000000Z",
+          "content_hash": "sha256:e2ec8f6ab33653bfcbb1d2eccd095ea88bc55aa580d9a86d8faee8605f48ac36",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:bcef6795-4390-5881-8028-393fecc24797",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "USA's finansminister vil have svar på Nvidias forbindelser til Kina",
+          "url": "https://www.berlingske.dk/internationalt/usas-finansminister-vil-have-svar-paa-nvidias-forbindelser-til-kina",
+          "published_at": "2026-11-15T23:06:48.000000Z",
+          "content_hash": "sha256:00f25ba932e269ba6df2d8a05fa4f313bd2ffcb6ed88a5fdf13757ff4d1a5d2e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "canary-islands-record-day-migrants",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Nearly 1,500 migrants reach the Canary Islands in one day",
+        "body": {},
+        "lede": {
+          "text": "Spain's coastguard rescued 1,488 people from 14 boats off the Canary Islands on Saturday, the most in a single day since 2020; 12 boats landed on El Hierro, one of the smallest islands.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "40cf0f78-4ba8-4c99-bb28-e64fefd6a07a",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Knap 1500 migranter kom til De Kanariske Øer lørdag",
+          "url": "https://www.kristeligt-dagblad.dk/udland/knap-1500-migranter-kom-til-de-kanariske-oeer-loerdag",
+          "published_at": "2026-11-15T16:49:15.000000Z",
+          "content_hash": "sha256:7474a2076226d58f4800912d9e12dc39396d51da176da090c2aa493606682d05",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/udland/2026-11-15-ny-migrantkrise-rammer-populaere-spanske-ferieoeer",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Ny migrantkrise rammer populære spanske ferieøer",
+          "url": "https://nyheder.tv2.dk/udland/2026-11-15-ny-migrantkrise-rammer-populaere-spanske-ferieoeer",
+          "published_at": "2026-11-15T09:05:21.000000Z",
+          "content_hash": "sha256:4fcfa823dfbf6ebddf233b39d6f23da1c3639b09296c16e642acb0574136b836",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "iran-claims-drone-strike-bahrain-radar",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Iran says it attacked a US radar in Bahrain with drones",
+        "body": {},
+        "lede": {
+          "text": "Iran's Revolutionary Guards said they attacked an American air-defence radar at a base in Bahrain with six drones on Sunday, the second Iranian attack on the Gulf state in three days.",
+          "sources": [
+            "kristeligt_dagblad",
+            "bbc",
+            "guardian",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a80f14b9-0691-4b6c-97c2-146a50fcae13",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Irans Revolutionsgarde melder om droneangreb mod base i Bahrain",
+          "url": "https://www.kristeligt-dagblad.dk/udland/irans-revolutionsgarde-melder-om-droneangreb-mod-base-i-bahrain",
+          "published_at": "2026-11-15T05:09:50.000000Z",
+          "content_hash": "sha256:83db632beaf85dcdf9ec3f9835f548af1cea3df367ed978a6897f1e5108a408f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:269cca2b-9d85-4a6a-b0dd-29d7d3bb9168",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Bahrain har afværget flere iranske luftangreb",
+          "url": "https://www.dr.dk/nyheder/udland/luftalarmer-har-lydt-i-bahrain-foerste-gang-siden-september",
+          "published_at": "2026-11-15T07:53:40.000000Z",
+          "content_hash": "sha256:b3793f5bc4fc0c24808ce07bcfa45ddb0982718e6ae14d4fa3e17a93457004b1",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cqn4e2py48kwo",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Iran targets US military base in Bahrain with drone attack",
+          "url": "https://www.bbc.co.uk/news/articles/cqn4e2py48kwo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-15T13:42:58.000000Z",
+          "content_hash": "sha256:197ae5f58b44b98fe310814982ecc2f731964d00f13420f03dfacbf8b454231e",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/15/iran-launches-drone-attacks-against-us-military-base-in-bahrain",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Iran launches drone attacks against US military base in Bahrain",
+          "url": "https://www.theguardian.com/world/2026/nov/15/iran-launches-drone-attacks-against-us-military-base-in-bahrain",
+          "published_at": "2026-11-15T18:03:56.000000Z",
+          "content_hash": "sha256:bb063b22e9bb0a181b7095c38761b9e7a9dcae7431585b1c0fd3e5fb5a83fceb",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "fc7ccc23-c051-49e6-85e5-8d8ba0a83ef9",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Iran attacks Bahrain in escalation of Gulf hostilities",
+          "url": "https://www.ft.com/content/fc7ccc23-c051-49e6-85e5-8d8ba0a83ef9",
+          "published_at": "2026-11-15T22:33:15.000000Z",
+          "content_hash": "sha256:73748ed168d1c22faf40237911c298e8dd88adba16a9afa2de0930941bf1cced",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/15/world/middleeast/bahrain-iran-israel.html",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Iran Attacks Bahrain for the Second Time in Days",
+          "url": "https://www.nytimes.com/2026/11/15/world/middleeast/bahrain-iran-israel.html",
+          "published_at": "2026-11-15T15:55:09.000000Z",
+          "content_hash": "sha256:f75a79e9e8ef9bed37f1b88b866017bae125eb9aa548279daf13e521648ad541",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/11/15/iran-targets-bahrain-twice-after-months-quiet-claiming-retaliation-against-us/",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Iran targets Bahrain twice after months of quiet, claiming retaliation against U.S.",
+          "url": "https://www.washingtonpost.com/world/2026/11/15/iran-targets-bahrain-twice-after-months-quiet-claiming-retaliation-against-us/",
+          "published_at": "2026-11-15T18:18:13.000000Z",
+          "content_hash": "sha256:418c9256a20bdfda8177ed90dc3565e15960946cd56625de0aa81c7fb42b934c",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004066854",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Iran Targets Bahrain Again After Resuming Attacks on U.S. Ally",
+          "url": "https://www.wsj.com/world/middle-east/iran-attacks-bahrain-as-conflict-escalates-62ffd1b3",
+          "published_at": "2026-11-15T08:03:00.000000Z",
+          "content_hash": "sha256:7691d716392bc72bbef6cccf15fb11f41bb1a35ee8c36582a6e9ccb0e3f30956",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "van-gogh-heirs-question-auction",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Heirs challenge sale of 180-million-dollar Van Gogh",
+        "body": {},
+        "lede": {
+          "text": "Heirs of a Jewish former owner say Van Gogh's 'Blossoming Chestnut Trees', which Sotheby's auctions in New York on Wednesday, was sold under Nazi-era duress; the auction house meets their lawyers on Monday.",
+          "sources": [
+            "dr",
+            "borsen",
+            "nytimes",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:71d1839e-5ed4-432d-a4b1-0990a0591c6f",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Arvinger sår tvivl om salg af milliarddyrt Van Gogh-maleri",
+          "url": "https://www.dr.dk/nyheder/kultur/arvinger-saar-tvivl-om-salg-af-milliarddyrt-van-gogh-maleri",
+          "published_at": "2026-11-15T06:01:23.000000Z",
+          "content_hash": "sha256:db5d4171a2dec1f3be58f814c8c3982fdc1fa615c963e9087dbc3a0075c7060e",
+          "primary": true
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/arvinger-sar-tvivl-om-salg-af-milliarddyrt-van-gogh-maleri",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Arvinger sår tvivl om salg af milliarddyrt van Gogh-maleri",
+          "url": "https://borsen.dk/nyheder/udland/arvinger-sar-tvivl-om-salg-af-milliarddyrt-van-gogh-maleri",
+          "published_at": "2026-11-15T07:08:53.000000Z",
+          "content_hash": "sha256:7b76770795682fd9e31622830fc1a489059b0bbff0ac28c43a293a734c4c8397",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmwy05gg75lvo",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Sotheby's auction of $180m Van Gogh challenged over claims it was 'sold under duress'",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy05gg75lvo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-14T18:00:10.000000Z",
+          "content_hash": "sha256:7dbfbace4539536fde02cba40ecd0c4cd96417c371bf1c87b3343d581b37007e",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/13/arts/design/van-gogh-sale-sothebys.html",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "Jewish Heirs Challenge Sale of $180 Million van Gogh Painting at Sotheby’s",
+          "url": "https://www.nytimes.com/2026/11/13/arts/design/van-gogh-sale-sothebys.html",
+          "published_at": "2026-11-15T03:31:59.000000Z",
+          "content_hash": "sha256:f7bc81cef660c27ab46efdcf574b7474bf9f8731d1c004e73b3e7f8439b1407a",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/15/arts/design/sothebys-van-gogh-auction-art-nazi.html",
+          "input_id": "export-2026-11-16-0430",
+          "original_title": "At Sotheby’s, Risk-Taking Left a $180 Million van Gogh in the Lurch",
+          "url": "https://www.nytimes.com/2026/11/15/arts/design/sothebys-van-gogh-auction-art-nazi.html",
+          "published_at": "2026-11-15T23:00:40.000000Z",
+          "content_hash": "sha256:1decf23c50af39c33bf979e1136e6fc27b729931f6c5bcabbd87eb6eab6f4e2d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "sweden-centre-party-backs-andersson-package",
+      "lyngby-storcenter-trading-card-robbery",
+      "krogsgaard-joins-venstre-executive",
+      "ukraine-procurement-agency-corruption-warning",
+      "dn-wants-tyre-granulate-off-playgrounds",
+      "stoejberg-calls-harris-conduct-disgrace",
+      "blue-parties-reject-fogh-merger-idea",
+      "greenland-airports-departure-charge-rise",
+      "odense-gang-case-citizenship-claim",
+      "defence-tested-palantir-greenland-crisis",
+      "conservatives-best-verian-under-juul",
+      "ghetto-criterion-heads-for-supreme-court",
+      "work-life-commission-draft-leaked",
+      "copenhagen-water-bills-rise-hybrid-threat",
+      "bessent-demands-nvidia-china-answers",
+      "canary-islands-record-day-migrants",
+      "iran-claims-drone-strike-bahrain-radar",
+      "van-gogh-heirs-question-auction"
+    ]
+  }
+}

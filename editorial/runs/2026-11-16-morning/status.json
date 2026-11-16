@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-11-16-morning",
+ "cutoff_at": "2026-11-16T04:30:00.000000Z",
+ "started_at": "2026-11-16T04:30:04.604613Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-11-16T04:30:04.948714Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-11-16T04:30:04.949125Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-11-16T04:30:05.266449Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-11-16T04:23:49.588667Z",
+   "age_minutes": 6.3
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-11-16T04:30:50.345225Z",
+   "articles": 2761,
+   "feeds": 132,
+   "failed_feeds": 0
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-11-16T04:30:50.603241Z",
+   "editions": [
+    "2026-11-15-morning",
+    "2026-11-14-morning",
+    "2026-11-13-morning",
+    "2026-11-12-morning",
+    "2026-11-11-morning",
+    "2026-11-10-morning",
+    "2026-11-09-morning",
+    "2026-11-08-morning",
+    "2026-11-07-morning",
+    "2026-11-06-morning",
+    "2026-11-05-morning",
+    "2026-11-04-morning",
+    "2026-11-03-morning",
+    "2026-11-02-morning"
+   ],
+   "threads": 21,
+   "next_edition_number": 42
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-11-16T04:36:08.816312Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 317.9,
+    "session_id": "3a156361-b15d-41de-9264-253c80a5ed47",
+    "num_turns": 55,
+    "duration_ms": 316536,
+    "total_cost_usd": 4.5145058,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "The desk run for 2026-11-16-morning is finished. All the phase files are in the run directory, and the runner takes over from here to write, check and publish. The validator and scorer both ran without errors.\n\n**The edition: 19 stories (1 lead, 4 secondaries, 14 briefs), marked as a quiet day.** All 132 feeds at 17 publishers were polled.\n\n- **Lead:** Estonia will close every border crossing to Russia from 1 December, blaming a sabotage attempt ordered by Russian military intelligence. The ranking put it 43rd, only because world news is weighted at 0.7. Five Danish outlets carried it, plus the FT and the Guardian.\n- **Secondaries:**\n  - Sweden's Centre Party backs Magdalena Andersson's package for a new government (kicker: Nordics).\n  - Masked robbers take about a million kroner of trading cards from a shop in Lyngby Storcenter.\n  - Asger Krogsgaard, a pig farmer and opponent of the fertiliser law, is elected to Venstre's national executive. The ranking had this first, but only two outlets carried it, so it runs as a secondary.\n  - Politiken reports a corruption warning about Ukraine's arms-buying agency, which Danish money supports with nearly 22 billion kroner.\n- **Briefs:** six of them are stories from below the 24-story cut that I moved up: Bessent on Nvidia, the Canary Islands record, Iran's claimed strike in Bahrain, Copenhagen water bills, Altinget's leaked commission mandate, and the Van Gogh dispute (the day's only culture item, carried by seven outlets). Every departure from the ranking has its reason written in `selection.json`.\n\n**Three things that may need tuning:**\n\n- **World weight:** the ranking's top 24 held 17 Danish-section items, mostly single-outlet opinion pieces and minor police incidents (Skovlunde, Esbjerg, Randers, the Great Belt Bridge). The 0.7 weight pushed four stories carried by five outlets each below them.\n- **Duplicate opinion pieces:** four Altinget opinion and commentary pieces were eligible, two of them the same text carried twice. I left them out.\n- **A wrong validator split:** it removed the three Danish articles from the England–Spain cluster and kept only the foreign ones. The cluster doesn't run, so it costs nothing today, but the split was wrong.\n\nFiles are in `editorial/runs/2026-11-16-morning/`:\n- clusters.json\n- clusters-checked.json\n- ranking.json\n- selection.json\n- NOTES.md",
+    "auth": "token"
+   },
+   "stories": 19
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-11-16T04:37:47.976216Z",
+   "stories": 19,
+   "sessions": 19,
+   "cost_usd": 3.384,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-11-16T04:46:37.100563Z",
+   "rounds": 2,
+   "struck": 1,
+   "send_back": [
+    "lyngby-storcenter-trading-card-robbery",
+    "stoejberg-calls-harris-conduct-disgrace",
+    "conservatives-best-verian-under-juul"
+   ],
+   "fallen": [
+    "odense-gang-case-citizenship-claim"
+   ],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-11-16T04:46:37.355801Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-11-16T04:46:45.845261Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-11-16T04:46:46.038661Z",
+   "activated": true,
+   "web_stories": 19
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-11-16T04:46:46.044055Z",
+   "touched": 6,
+   "total": 38
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-11-16T04:46:49.339285Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-11-16T04:46:49.358938Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-11-16-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:79194d48cbb29468ecd12db04eb6a11a2d494b9b0a1321d7052cdfeab7826dd9",
+   "path": "n/2026-11-16-morning/"
+  },
+  "receipt": {
+   "sequence": 42,
+   "manifest_sha256": "sha256:79194d48cbb29468ecd12db04eb6a11a2d494b9b0a1321d7052cdfeab7826dd9",
+   "web_story_ids": [
+    "estonia-shuts-russia-crossings-december",
+    "sweden-centre-party-backs-andersson-package",
+    "lyngby-storcenter-trading-card-robbery",
+    "krogsgaard-joins-venstre-executive",
+    "ukraine-procurement-agency-corruption-warning",
+    "dn-wants-tyre-granulate-off-playgrounds",
+    "stoejberg-calls-harris-conduct-disgrace",
+    "blue-parties-reject-fogh-merger-idea",
+    "greenland-airports-departure-charge-rise",
+    "odense-gang-case-citizenship-claim",
+    "defence-tested-palantir-greenland-crisis",
+    "conservatives-best-verian-under-juul",
+    "ghetto-criterion-heads-for-supreme-court",
+    "work-life-commission-draft-leaked",
+    "copenhagen-water-bills-rise-hybrid-threat",
+    "bessent-demands-nvidia-china-answers",
+    "canary-islands-record-day-migrants",
+    "iran-claims-drone-strike-bahrain-radar",
+    "van-gogh-heirs-question-auction"
+   ]
+  }
+ },
+ "updated_at": "2026-11-16T04:46:49.359161Z",
+ "elapsed_s": 1004.8
+}
