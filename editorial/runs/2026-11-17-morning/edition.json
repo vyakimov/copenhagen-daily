@@ -1,0 +1,2302 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-17-morning",
+    "number": 43,
+    "name": "Tuesday edition",
+    "date": "2026-11-17",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-17T04:30:00.000000Z",
+    "generated_at": "2026-11-17T04:44:14.762254Z"
+  },
+  "presentation": {
+    "emphasis": "one_big_story",
+    "ear_right": "Inside: Danish Crown fires its chief, Jacob Harris and the audio file, Denmark's oldest woman and the Nazi party"
+  },
+  "coverage": {
+    "status": "complete",
+    "checked_from": "2026-11-14T04:30:00.000000Z",
+    "checked_until": "2026-11-17T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.204587Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.384607Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.069675Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.102308Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.034805Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.241986Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.136643Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.316642Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.168172Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.350614Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.817758Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.344975Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.750761Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.082620Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.179957Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.012217Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.929709Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.599806Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.711198Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.630287Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.659132Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.587564Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.688023Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.614785Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.342066Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.337455Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.399642Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.565364Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.443404Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.266824Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.524812Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.629014Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.666172Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.002567Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.717805Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.753458Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.850560Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.889851Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.933755Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.976945Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.816113Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.121376Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.714446Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.156879Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.906016Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.949939Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.238982Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.379362Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.469170Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.279350Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.562420Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.724903Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.674977Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.424588Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.600381Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.519801Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.020144Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.987589Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.865066Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.201966Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.085833Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.377233Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.377508Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.377640Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.377299Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.377445Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.377381Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.377046Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.377162Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.377579Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.043699Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:54.918602Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:54.814114Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:54.718728Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.225159Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:54.962369Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.093123Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.004722Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:55.173252Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:54.750927Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:00.989679Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:01.606867Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:01.334868Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:00.893212Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:59.470196Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:01.870642Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:01.458748Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:01.171808Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:00.749012Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.952563Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.926290Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.919725Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.460919Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.418812Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:54.343082Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:54.524055Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:53.716797Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:54.198859Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:53.654521Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:54.118569Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:53.254126Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:54.618975Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:53.976817Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:53.847719Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:53.421679Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.360617Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.452740Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.497911Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.061946Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.249998Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.022752Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.204071Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.166493Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.541549Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.285593Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.134757Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:56.315018Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:57.789467Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:18:58.556966Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.089648Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.014340Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.121697Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.058465Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.102226Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:01.990292Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.356314Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.773389Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.488395Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.968289Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.851610Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.897513Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-17T04:19:02.204411Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 14 November and 05:30 on 17 November, Copenhagen time. All 132 feeds at 17 publishers polled."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-17-0430",
+      "sha256": "sha256:e5d3ab26173fd460349a6614a450e60a20faa9c9f1337c2249d466c6bbbb7021"
+    }
+  ],
+  "stories": [
+    {
+      "id": "rwanda-return-hub-five-countries",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Denmark and four EU countries plan to send rejected asylum seekers to Rwanda",
+        "body": {
+          "extended": [
+            {
+              "text": "Denmark, Germany, the Netherlands, Austria and Greece are negotiating with Rwanda, an East African country, to send rejected asylum seekers there. The five announced the plan at a migration conference in Vienna on Monday. An EU regulation adopted in June lets countries set up such centres outside the union.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "bbc"
+              ]
+            },
+            {
+              "text": "The first to go would be adults without minor children who will not cooperate in going home; criminals sentenced to expulsion are excluded for now. They would pass through an open reception centre of about 100 shared places, then move to housing with legal residence and help towards work, which is not guaranteed.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "About 100 people in Denmark have been identified as possible candidates. Morten Bødskov, the immigration minister, expects the first transfers before the end of 2027; agreements and a law must come first, and court challenges could delay them.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "'Now we are really beginning to take back control of Europe's borders,' said Mette Frederiksen, the prime minister. Lars Løkke Rasmussen, the foreign minister, calls it 'a second chance in Rwanda' for those sent, in handcuffs if necessary.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Denmark, Germany, the Netherlands, Austria and Greece are negotiating with Rwanda, an East African country, to send rejected asylum seekers there. The five announced the plan at a migration conference in Vienna on Monday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "bbc"
+              ]
+            },
+            {
+              "text": "The first to go would be adults without minor children who will not cooperate in going home; criminals sentenced to expulsion are excluded for now. They would pass through an open reception centre of about 100 shared places, then move to housing with legal residence and help towards work, which is not guaranteed.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "About 100 people in Denmark have been identified as possible candidates. Morten Bødskov, the immigration minister, expects the first transfers before the end of 2027; agreements and a law must come first, and court challenges could delay them.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "'Now we are really beginning to take back control of Europe's borders,' said Mette Frederiksen, the prime minister.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Denmark, Germany, the Netherlands, Austria and Greece are negotiating with Rwanda to send rejected asylum seekers there, first to an open reception centre of about 100 shared places and then to housing. Denmark expects the first transfers before the end of 2027.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Five countries pick Rwanda for rejected asylum seekers",
+        "deck": "A shared centre of about 100 places; Denmark expects the first transfers before the end of 2027."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "Rwanda is ready to be part of innovative solutions to migration challenges by being a dignified alternative.",
+          "attribution": "Vincent Biruta, Rwanda's interior minister",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "How the plan changed",
+          "rows": [
+            {
+              "date": "2018",
+              "text": "The Social Democrats propose a reception centre outside Europe"
+            },
+            {
+              "date": "2022",
+              "text": "Denmark and Rwanda announce a plan to move asylum processing there"
+            },
+            {
+              "date": "June",
+              "text": "EU regulation allows return centres outside the union"
+            },
+            {
+              "date": "Monday",
+              "text": "Five countries name Rwanda for rejected asylum seekers"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ed79a245-19f8-4d5f-b4c4-b4b6fbc71999",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Afviste asylansøgere skal kunne sendes til Rwanda til bolig og nyt liv",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/afviste-asylansoegere-skal-kunne-sendes-til-rwanda-til-bolig-og-nyt-liv",
+          "published_at": "2026-11-16T15:41:01.000000Z",
+          "content_hash": "sha256:06faad1f0700fa5cd36a6339600f530e10359a3f2841e72212571166976b7e38",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "bd8c2459-d586-49b7-bc2b-7d316833b74b",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Nyt udrejsecenter skal ligge i Rwanda",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/nyt-udrejsecenter-skal-ligge-i-rwanda",
+          "published_at": "2026-11-16T10:27:24.000000Z",
+          "content_hash": "sha256:f61966acdf73fe370a4ffb49b35248c9ac7be5bd1606d965733fc527d1577b37",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:8f2e300e-0849-5bf5-a42b-b9595362068a",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "»Jeg vil gerne sende dem alle sammen ud«. Mette Frederiksen erkender akilleshæl i stort anlagt plan med Rwanda",
+          "url": "https://www.berlingske.dk/politik/jeg-vil-gerne-sende-dem-alle-sammen-ud-mette-frederiksen-erkender-akilleshael-i-stort-anlagt-plan-med-rwanda",
+          "published_at": "2026-11-16T21:40:08.000000Z",
+          "content_hash": "sha256:1ab11c9494ef1342e8e3e3a23a73ac975c2c705e6272f2f5006e7d58238f02ec",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11059206",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Lars Løkke: »Det her er et digebrud«",
+          "url": "https://politiken.dk/danmark/politik/art11059206/Lars-L%C3%B8kke-%C2%BBDet-her-er-et-digebrud%C2%AB",
+          "published_at": "2026-11-16T15:48:03.000000Z",
+          "content_hash": "sha256:bb10e24bb098ab8e138a6286c950afe31af7b5a70478a712a37f635dee06b83e",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "844102 at https://www.information.dk",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Rwanda-plan kan ændre Europas udlændingepolitik",
+          "url": "https://www.information.dk/indland/2026/11/rwanda-plan-kan-aendre-europas-udlaendingepolitik",
+          "published_at": "2026-11-16T16:00:20.000000Z",
+          "content_hash": "sha256:f83d287137f82e85476ad51782ac6cbdc6a560c9d386c6ebe7aa82616f402a2e",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19839232",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Regeringens plan: \"Velkomstcenter\" skal tilbyde afviste udlændinge et nyt liv i Rwanda",
+          "url": "https://jyllands-posten.dk/politik/ECE19839232/officielt-danmark-og-fire-andre-lande-vil-sende-afviste-asylsoegere-til-rwanda/",
+          "published_at": "2026-11-16T15:22:15.000000Z",
+          "content_hash": "sha256:8f194f81159fedea05fd41ecfdc2e31fbfe249c2c9b131b13b2340074b6658ea",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:reel:8d59e8e1-e246-41a8-a0ea-5a2da7848d44",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Løkke: Rwanda er et godt sted til et udrejsecenter",
+          "url": "https://www.dr.dk/nyheder/udland/reels/loekke-rwanda-er-et-godt-sted-til-et-udrejsecenter",
+          "published_at": "2026-11-16T09:36:03.000000Z",
+          "content_hash": "sha256:c27a0a448eb77892172fbc3e21aca69ef9957917e921d192b4345063c2eef419",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cw987343352go",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Five EU countries announce migrant deportation centre in Rwanda",
+          "url": "https://www.bbc.co.uk/news/articles/cw987343352go?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-16T23:20:45.000000Z",
+          "content_hash": "sha256:7944c5dd155c99b722b400731a9eea4034a2a4773eab8ae2d1a83d1d55a782fb",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/16/eu-states-immigration-return-hubs-rwanda",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Five EU states announce plans for immigration ‘return hubs’ in Rwanda",
+          "url": "https://www.theguardian.com/world/2026/nov/16/eu-states-immigration-return-hubs-rwanda",
+          "published_at": "2026-11-17T01:10:59.000000Z",
+          "content_hash": "sha256:ba41d17a9c649204d7fbf1a27d8cefb646625b84f29bd71f20f4c92b8aa2d485",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/16/world/europe/deport-rwanda-asylum-migration.html",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Five European Countries Plan to Deport Migrants to Rwanda",
+          "url": "https://www.nytimes.com/2026/11/16/world/europe/deport-rwanda-asylum-migration.html",
+          "published_at": "2026-11-16T17:36:21.000000Z",
+          "content_hash": "sha256:1229bd46b0c9d735e867f159fb3b04f6474ebfb1e82aaf62c2dff3ea649a2182",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/11/16/five-european-countries-agree-deport-rejected-asylum-seekers-rwanda/",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Five European countries agree to deport rejected asylum seekers to Rwanda",
+          "url": "https://www.washingtonpost.com/world/2026/11/16/five-european-countries-agree-deport-rejected-asylum-seekers-rwanda/",
+          "published_at": "2026-11-16T20:40:00.000000Z",
+          "content_hash": "sha256:fa9abaf38e72535b2fd9bed2f99e0d4f532d18abdcb28874638ed8aed076636c",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "ce4e5b88-f7f6-4aaa-aa29-aed46b99f065",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Five EU countries to announce scheme to deport irregular migrants to Rwanda",
+          "url": "https://www.ft.com/content/ce4e5b88-f7f6-4aaa-aa29-aed46b99f065",
+          "published_at": "2026-11-16T06:00:02.000000Z",
+          "content_hash": "sha256:b579c6a859186323de4317ecdd09edf1c95113cdad6b0040ed3259d99290b96a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "danish-crown-fires-duedahl",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Danish Crown fires its chief executive after two years",
+        "body": {
+          "standard": [
+            {
+              "text": "Danish Crown, a cooperative slaughterhouse group owned by about 5,000 farmers, fired its chief executive, Niels Ulrich Duedahl, with immediate effect on Monday. Søren Skou, the board chairman, said the company would not change course in its transformation but needed a leader 'even closer to operations'. He will work more closely with management while a new chief is found.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen"
+              ]
+            },
+            {
+              "text": "Duedahl took over two years ago and started a turnaround that cut jobs. The farmers who own the group are struggling with the low prices it pays for their animals.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Jeppe Bloch Nielsen, chairman of Danske Svineproducenter, a pig producers' association, called the firing both 'frightening' and 'necessary'. A commentator quoted by DR called it 'brave'.",
+              "sources": [
+                "jp",
+                "dr"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Danish Crown, a cooperative slaughterhouse group owned by about 5,000 farmers, fired its chief executive, Niels Ulrich Duedahl, with immediate effect on Monday, two years after he took over. Søren Skou, the board chairman, said the company needed a leader 'even closer to operations'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Danish Crown fires its boss",
+        "deck": "The farmer-owned slaughterhouse group wants a leader closer to operations while its owners struggle with low prices."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d210fc0d-abf3-47a8-8ac5-cf60359e96cd",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Danish Crown fyrer sin administrerende direktør",
+          "url": "https://www.kristeligt-dagblad.dk/danish-crown-fyrer-sin-administrerende-direktoer",
+          "published_at": "2026-11-16T07:09:56.000000Z",
+          "content_hash": "sha256:4fe9be26bf7df0ffd30d5c354f294789dbd062b8c6ea7ad1b4fa8ec65117585b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/danish-crown-fyrer-topchef",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Danish Crown fyrer topchef",
+          "url": "https://borsen.dk/nyheder/virksomheder/danish-crown-fyrer-topchef",
+          "published_at": "2026-11-16T07:06:06.000000Z",
+          "content_hash": "sha256:976ebc559efd6fe183c00888a9083ab470310828ea3f040a3ee607d18b6739e5",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19837642",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Tidligere Danish Crown-formand er rystet: »Ansatte er blevet behandlet utilstedeligt«",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19837642/tidligere-danish-crownformand-er-rystet-ansatte-er-blevet-behandlet-utilstedeligt/",
+          "published_at": "2026-11-16T11:43:49.000000Z",
+          "content_hash": "sha256:59230989479c9f2f5bbdc77c57e177622773fc4d790fbd96e6a737327cb8b4ce",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:0f37f915-200f-4579-9bfb-bf4b8ee17412",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "'Helt godt må det jo ikke gå for Danish Crown': Kommentator kalder direktørskifte for 'modigt'",
+          "url": "https://www.dr.dk/nyheder/penge/helt-godt-maa-det-jo-ikke-gaa-danish-crown-kommentator-kalder-direktoerskifte-modigt",
+          "published_at": "2026-11-16T12:49:28.000000Z",
+          "content_hash": "sha256:f47f6d5970fafc3b77f75b22279a8a26f7bdead8b3e464cb1631097ea8b508c3",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19837173",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Formand kalder fyring af Danish Crown-chef både »skræmmende« og »nødvendig«",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19837173/formand-kalder-afskedigelse-af-danish-crowntopchef-baade-skraemmende-og-noedvendig/",
+          "published_at": "2026-11-16T09:18:55.000000Z",
+          "content_hash": "sha256:fb6abe3766267e4a13076c78eb2002f72f8d1ffb113c797cc86a95a78429a3e7",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "harris-audio-contradicts-denial",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Recording shows Danish MP said his funds were cut after he met Russia's ambassador",
+        "body": {
+          "standard": [
+            {
+              "text": "Jacob Harris, an independent member of the Folketing, Denmark's parliament, said on Saturday that his 'political funds' had been taken after he met Russia's ambassador, a recording shows. JydskeVestkysten, a regional newspaper, published it after Harris accused the paper of lying. He had told TV 2 that the report was 'a story of lies'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The Folketing's administration said on Monday that it has no legal power to stop a member's pay or an independent's group support.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Harris was elected in March for Borgernes Parti, a far-right populist party, and left it shortly afterwards. His meeting with the ambassador drew heavy criticism from both left and right.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Jacob Harris, an independent member of the Folketing, Denmark's parliament, said on Saturday that his 'political funds' had been taken after he met Russia's ambassador, a recording shows. He had called the report 'a story of lies'. The Folketing's administration says it cannot stop a member's pay.",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Recording contradicts MP's denial",
+        "deck": "Jacob Harris had called the report a lie; parliament says it cannot stop a member's pay."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3ec61ada-b0ee-40a7-af8e-68f215013f3f",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Folketinget kan ikke stoppe udbetaling til Jacob Harris",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/folketinget-kan-ikke-stoppe-udbetaling-til-jacob-harris",
+          "published_at": "2026-11-16T11:50:54.000000Z",
+          "content_hash": "sha256:dde310cf67c80c8b946ad401ae4d064971ff228b4ff1375ad5b04fbf8ff5e663",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "80a9a180-9b94-496d-874d-1b05d031b4d0",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Lydfil fra bibliotek dementerer folketingspolitikers påstand om løgn",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/lydfil-fra-bibliotek-dementerer-folketingspolitikers-paastand-om-loegn",
+          "published_at": "2026-11-16T15:57:09.000000Z",
+          "content_hash": "sha256:5ce10221ad2b2048be8fc34e7df5b7fa94cb278f2827b1cea77196518f7d644c",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a483e049-75a6-5b0b-b64f-61b89e63ca23",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Først afviste Folketinget løsgængers påstand. Nu benægter Jacob Harris, at han har sagt det",
+          "url": "https://www.berlingske.dk/politik/foerst-afviste-folketinget-loesgaengers-paastand-nu-benaegter-jacob-harris-at-han-har-sagt-det",
+          "published_at": "2026-11-16T14:05:46.000000Z",
+          "content_hash": "sha256:5daa5a03923140d8f8bca9dfbb4d11f60f628c21142b5ccb90fa34cc3f58e8cc",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/politik/2026-11-16-jacob-harris-benaegter-nu-sin-egen-paastand-om-spaerret-konto",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Jacob Harris benægter nu sin egen påstand om spærret konto",
+          "url": "https://nyheder.tv2.dk/politik/2026-11-16-jacob-harris-benaegter-nu-sin-egen-paastand-om-spaerret-konto",
+          "published_at": "2026-11-16T12:52:35.000000Z",
+          "content_hash": "sha256:66b1db30248abdb99ba8b740c6fccb6a1fb3b24ec5cf42b50982240cfb238b11",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "schwalbe-nazi-party-posts",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "History",
+      "copy": {
+        "headline": "Denmark's oldest person held leadership posts in the Nazi party, archive records show",
+        "body": {
+          "standard": [
+            {
+              "text": "Kirsten Schwalbe, Denmark's oldest person at 112, held two leadership posts in DNSAP, the Danish Nazi party, during the German occupation, according to national archive records reviewed by the news outlet Frihedsbrevet. From August 1943 to July 1944 she was acting group leader and women's group leader in the party's branch in the town of Holstebro.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "The records do not show what she did. Claus Bundgård Christensen, a historian at Roskilde University, told Frihedsbrevet she was 'more than an ordinary rank-and-file member'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "TV Midtvest, a broadcaster, has dropped the last episode of its series about her; Gyldendal, her publisher, is weighing what to do with her biography.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "tv2"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Kirsten Schwalbe, Denmark's oldest person at 112, held two leadership posts in DNSAP, the Danish Nazi party, during the German occupation, according to national archive records reviewed by the news outlet Frihedsbrevet. TV Midtvest, a broadcaster, has stopped filming her.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "tv2"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Denmark's oldest person held Nazi party posts",
+        "deck": "A TV station has stopped filming the 112-year-old; her publisher is weighing what to do with her biography."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "445f6d20-1392-410e-a0e4-f2bef88bf4cc",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Danmarks længstlevende bestred lederposter i det danske nazistparti",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/danmarks-laengstlevende-bestred-lederposter-i-det-danske-nazistparti",
+          "published_at": "2026-11-16T09:41:10.000000Z",
+          "content_hash": "sha256:4e16051395ffd69909054d210088658b701720430bd1da79c113e8a05c142528",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "85598119-e836-4dcb-a7fe-f76e78088f93",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Mediehus dropper dækning af 112-årige Kirsten Schwalbe",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/mediehus-dropper-daekning-af-112-aarige-kirsten-schwalbe",
+          "published_at": "2026-11-16T11:22:14.000000Z",
+          "content_hash": "sha256:596ce21a17a1756bc54f9f66e05d4cd3abb6e918ee137b094758386135d21e4a",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:32b291d5-4167-476e-a955-3767ae30e4e2",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Historiker: Kirsten Schwalbe var 'mellemleder' i det nazistiske parti - men hun gjorde ikke noget ulovligt",
+          "url": "https://www.dr.dk/nyheder/indland/historiker-kirsten-schwalbe-var-mellemleder-i-det-nazistiske-parti-men-hun-gjorde-ikke-noget",
+          "published_at": "2026-11-16T20:44:00.000000Z",
+          "content_hash": "sha256:941901e6e894d702e49308a26dd2bacdc4dea25dd3bebaada731f60d59575bc5",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:141b373b-0826-509c-b03e-0196734c60d4",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "TV Midtvest har i flere år fulgt 112-årige Kirsten Schwalbe. Nu dropper stationen hende efter nye oplysninger om nazi-fortid",
+          "url": "https://www.berlingske.dk/kultur/tv-midtvest-har-i-flere-aar-fulgt-112-aarige-kirstenschwalbe-nu-dropper-stationen-hende-efter-nye-oplysninger-om-nazi-fortid",
+          "published_at": "2026-11-16T17:44:05.000000Z",
+          "content_hash": "sha256:4f326def792ee52f3de9b035c284278fb4f926a1e646e0f5507a90b2da233f63",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-16-tv-midtvest-dropper-program-efter-ny-nazi-afsloering",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "TV Midtvest dropper program om Danmarks ældste",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-16-tv-midtvest-dropper-program-efter-ny-nazi-afsloering",
+          "published_at": "2026-11-16T11:07:29.000000Z",
+          "content_hash": "sha256:c48d568f08480786b234b6a95daf21fb0d0954150aa73c2152cf6efd9358d328",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "growth-team-nitrogen-postponement",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Government's farm advisers say new nitrogen limits may have to wait",
+        "body": {
+          "standard": [
+            {
+              "text": "New limits on farms' nitrogen discharges, due from 2027, may need to be postponed if farmers cannot plan their production in time. That is the view of the government's growth team for agriculture, food and biosolutions, a panel of 12 industry representatives, in a report handed over on Monday. The team proposes no new date.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The limits are meant to improve Danish fjords and coastal waters. Each farm's discharge quota is not yet set, and compensation is still uncertain.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Danmarks Naturfredningsforening, a nature conservation society, calls the recommendations 'tone-deaf'. Landbrug & Fødevarer, the farming and food industry's trade association, calls the plan 'a positive and long-awaited step'. Both responded in statements.",
+              "sources": [
+                "via_ritzau"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "New limits on farms' nitrogen discharges, due from 2027, may need to be postponed if farmers cannot plan in time, the government's growth team for agriculture says in a report handed over on Monday.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Danmarks Naturfredningsforening, a nature conservation society, calls the recommendations 'tone-deaf'.",
+              "sources": [
+                "via_ritzau"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Farm advisers raise nitrogen delay",
+        "deck": "The panel proposes no new date; a nature group calls its report 'tone-deaf'."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "57012fb4-cc94-4b19-a6b6-a44a06180b40",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Regeringens vækstteam åbner for at udskyde kvælstofregulering",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/regeringens-vaekstteam-aabner-udskyde-kvaelstofregulering",
+          "published_at": "2026-11-16T14:22:39.000000Z",
+          "content_hash": "sha256:0789f422aa028aa52d7b953b227aaf2c5367615604d01db0592f56850c8c0212",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/vaekstteam-sadan-styrkes-dansk-fodevareproduktion",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Vækstteam: Sådan styrkes dansk fødevareproduktion",
+          "url": "https://borsen.dk/nyheder/politik/vaekstteam-sadan-styrkes-dansk-fodevareproduktion",
+          "published_at": "2026-11-16T13:48:39.000000Z",
+          "content_hash": "sha256:1b1330d210b22b82e898b7e7850d1515360b04c7ed35c7eb56588844cfc2ded7",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "844104 at https://www.information.dk",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "For landbrugets vækstteam findes økologien ikke",
+          "url": "https://www.information.dk/indland/2026/11/landbrugets-vaekstteam-findes-oekologien",
+          "published_at": "2026-11-16T16:12:32.000000Z",
+          "content_hash": "sha256:691c035071a0588a09e9413cfa031ec47ec970849396c799590251a6eacff2dd",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15291553/?publisherId=13559520&lang=da",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "DN: Vækstanbefalinger for landbruget er tonedøve",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15291553/dn-vaekstanbefalinger-for-landbruget-er-tonedove?lang=da",
+          "published_at": "2026-11-16T13:07:41.000000Z",
+          "content_hash": "sha256:0ccb1b051d9dca44fb3057b3e87afb5d360747d8723aafa29ab480e21976062a",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15291277/?publisherId=13559978&lang=da",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "L&F: Vækstplan åbner for investeringer og bedre rammevilkår - nu skal den gennemføres",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15291277/landf-vaekstplan-abner-for-investeringer-og-bedre-rammevilkar-nu-skal-den-gennemfores?lang=da",
+          "published_at": "2026-11-16T13:06:41.000000Z",
+          "content_hash": "sha256:fb5a3d28aa5505b2dd92e2bdd55d998b712f69f595220d6e99d0cadea8feb406",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "vestas-cuts-180-danish-jobs",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Vestas to cut 180 jobs in Denmark, most at its Aarhus headquarters",
+        "body": {
+          "standard": [
+            {
+              "text": "Vestas, one of the world's largest wind-turbine makers, said on Monday that it will cut 180 jobs in Denmark, about 115 of them in Aarhus, where it has its headquarters. The cuts are part of an efficiency programme it began in 2025.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "dr"
+              ]
+            },
+            {
+              "text": "Affected staff are expected to be told by the end of November, after talks with employee representatives. Vestas employed 6,700 people in Denmark at the end of the third quarter.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Last week Vestas reported a quarterly profit after tax of 2.4 billion kroner. Anders Riis, its head of communications, called the cuts 'a difficult decision'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Vestas, one of the world's largest wind-turbine makers, will cut 180 jobs in Denmark, about 115 of them in Aarhus, where it has its headquarters. Affected staff are expected to be told by the end of November.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Vestas cuts 180 Danish jobs",
+        "deck": "The wind-turbine maker reported a quarterly profit of 2.4 billion kroner last week."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5cbd55a1-ad52-4f16-9840-d8e85f479242",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Vestas nedlægger 180 stillinger i Danmark",
+          "url": "https://www.kristeligt-dagblad.dk/vestas-nedlaegger-180-stillinger-i-danmark",
+          "published_at": "2026-11-16T07:43:08.000000Z",
+          "content_hash": "sha256:beb9a44bf6219b019ea0c6f7a3268d209c8ede042f43de42c2517d2c282a7583",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/vestas-nedlaegger-180-job-i-danmark",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Vestas nedlægger 180 job i Danmark",
+          "url": "https://borsen.dk/nyheder/virksomheder/vestas-nedlaegger-180-job-i-danmark",
+          "published_at": "2026-11-16T07:36:50.000000Z",
+          "content_hash": "sha256:ffc6e399413fb3fc682afde9604396781c7442724487dfa5563cceac865b0c2a",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:bde3c09f-c896-4ac7-a711-eaf116beb8c4",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Vestas vil nedlægge 180 stillinger i Danmark",
+          "url": "https://www.dr.dk/nyheder/indland/vestas-vil-nedlaegge-180-stillinger-i-danmark",
+          "published_at": "2026-11-16T07:42:22.000000Z",
+          "content_hash": "sha256:96319b7c8e6cea076df6de32b2b044c565454e554c818b941a6ad5ab25019d94",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "enhedslisten-keeps-backing-government-rwanda",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Far-left party will not topple government over Rwanda plan",
+        "body": {},
+        "lede": {
+          "text": "Enhedslisten, a far-left party, will not topple the government over plans to send rejected asylum seekers to Rwanda; Peder Hvelplund, its immigration spokesman, says a large parliamentary majority backs them.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d40edebc-761c-4580-9ebe-1347609afea9",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Enhedslisten freder regeringen trods tidligere trusler om Rwanda-model",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/enhedslisten-freder-regeringen-trods-tidligere-trusler-om-rwanda-model",
+          "published_at": "2026-11-16T11:13:16.000000Z",
+          "content_hash": "sha256:3c20f1c3e469a1c4af5972449e3693ee7ad0d4589af7235d1a953e6040f12ad8",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11061648",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Skuffelse hos både Venstre og Enhedslisten over udrejsecenter",
+          "url": "https://politiken.dk/danmark/politik/art11061648/Skuffelse-hos-b%C3%A5de-Venstre-og-Enhedslisten-over-udrejsecenter",
+          "published_at": "2026-11-16T13:47:51.000000Z",
+          "content_hash": "sha256:a96e2d67e6990344352c9fffd2af0fa893aae56f997cfd0cd0b47c23ab5ddf57",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:2a70494b-dd2c-5247-a158-69f763eef77a",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Mette Frederiksen kalder det en gamechanger: »Som et lille Disney-plaster på et stort kødsår«",
+          "url": "https://www.berlingske.dk/politik/mette-frederiksen-kalder-det-en-gamechanger-som-et-lille-disney-plaster-paa-et-stort-koedsaar",
+          "published_at": "2026-11-16T17:14:50.000000Z",
+          "content_hash": "sha256:076ca64ffa1e51f924b9b2d851009f9ac59eee0f75b0094720c3942f37c18145",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "swedish-boy-15-sentenced-lyngby",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Swedish boy hired to kill at 15 gets five and a half years in prison",
+        "body": {},
+        "lede": {
+          "text": "A Swedish boy, hired at 15 last summer to kill someone in Copenhagen or North Zealand, was sentenced on Monday to five and a half years in prison for attempted murder.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9796e4b8-b7b2-477f-8d39-8d6e5e5465b8",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Hidtil yngste svenske dreng idømmes fem et halvt år for drabsforsøg",
+          "url": "https://www.kristeligt-dagblad.dk/hidtil-yngste-svenske-dreng-idoemmes-fem-et-halvt-aar-drabsforsoeg",
+          "published_at": "2026-11-16T11:55:37.000000Z",
+          "content_hash": "sha256:77d7a2b68b6edf05674e4d98f831f9792030fc4a36fb585328268d46768e5383",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11061226",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Hidtil yngste dreng er kendt skyldig i sag om 'kriminalitet på bestilling'",
+          "url": "https://politiken.dk/danmark/art11061226/Hidtil-yngste-dreng-er-kendt-skyldig-i-sag-om-kriminalitet-p%C3%A5-bestilling",
+          "published_at": "2026-11-16T08:39:13.000000Z",
+          "content_hash": "sha256:755646edc6433306270217dd51f6db3354e648fe87a1f89c1aa2634883b8f609",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "wenneberg-told-to-communicate-differently",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Green party leader says MP must communicate differently over house photos",
+        "body": {},
+        "lede": {
+          "text": "Franciska Rosenkilde, political leader of Alternativet, a green party, told DR on Monday that Signe Wenneberg, its housing spokesperson, must communicate differently after posting photos of private homes, but will face no consequences.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "14c47931-a1b3-49f8-83a2-c3352f2b23c0",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Alternativet-leder: Wenneberg skal kommunikere anderledes",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/alternativet-leder-wenneberg-skal-kommunikere-anderledes",
+          "published_at": "2026-11-16T18:25:00.000000Z",
+          "content_hash": "sha256:e4c2347cae1ee74309b161f9f0bd15244f11d32ac2a1e67386430254730a1b14",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:3b97cacf-e6d5-496c-94c2-0ee3db266614",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Signe Wennebergs partileder tager bladet fra munden: 'Det var måske lidt uheldigt...'",
+          "url": "https://www.dr.dk/nyheder/politik/signe-wennebergs-partileder-tager-bladet-fra-munden-det-var-maaske-lidt-uheldigt",
+          "published_at": "2026-11-16T17:35:00.000000Z",
+          "content_hash": "sha256:17fe8960c36e1668bcede8fcf3f1d81d94d3dd229ed306eeef956fd45d3936af",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trains-slowed-two-weeks-aarup",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Rail faults slow trains across Denmark until 29 November",
+        "body": {},
+        "lede": {
+          "text": "Train journeys between Copenhagen, Funen and Fredericia take about 15 minutes longer, expected until 29 November, after Banedanmark, which runs the rail network, found 50 per cent more rail faults than usual.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "442bb01a-d662-439d-92a8-870d88645024",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "DSB vil fra mandag sænke farten og aflyse flere tog landet over",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/dsb-vil-fra-mandag-saenke-farten-og-aflyse-flere-tog-landet-over",
+          "published_at": "2026-11-16T04:30:02.000000Z",
+          "content_hash": "sha256:0aa4440917c790b5197c1c1ae4cbe6080858d424995559cc4691e51ebf9bc0ef",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:5efd854b-3a7f-44d6-ad0d-a1d0f4abb665",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Igen er fraværet af godstog årsag til togproblemer: Ingen udsigter til reel løsning før foråret 2027",
+          "url": "https://www.dr.dk/nyheder/indland/igen-er-fravaeret-af-godstog-aarsag-til-togproblemer-ingen-udsigter-til-reel-loesning-foer-foraaret",
+          "published_at": "2026-11-16T04:41:23.000000Z",
+          "content_hash": "sha256:b697e0fd73390ab1920e9da1de9096a7756db6c80f3844e6e98582d2150906ac",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "novo-wegovy-children-6-to-12",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Novo Nordisk's weight-loss drug cuts BMI by 17.4 per cent in children aged 6 to 12",
+        "body": {},
+        "lede": {
+          "text": "Children aged 6 to 12 with severe obesity cut their BMI by 17.4 per cent over 68 weeks on semaglutide, the active ingredient in Wegovy, Novo Nordisk said on Monday.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "dd7751fa-e9cf-44c6-b4bc-7e61b686c4af",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Novo-middel viser vægttab hos børn mellem 6 og 12 år",
+          "url": "https://www.kristeligt-dagblad.dk/novo-middel-viser-vaegttab-hos-boern-mellem-6-og-12-aar",
+          "published_at": "2026-11-16T16:26:51.000000Z",
+          "content_hash": "sha256:a468fcb4d1c44025a8c899e0f573d4f3034b029fb66194ab98e490646f5cf5d8",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/novo-chef-om-vaegttabsmedicin-til-born-passivitet-er-den-forkerte-vej",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Novo-chef om vægttabsmedicin til børn: Passivitet er den forkerte vej",
+          "url": "https://borsen.dk/nyheder/virksomheder/novo-chef-om-vaegttabsmedicin-til-born-passivitet-er-den-forkerte-vej",
+          "published_at": "2026-11-16T15:04:14.000000Z",
+          "content_hash": "sha256:fcbdd662d3f18002c0d23d1516f22c955082bb9ab3958faec50c73d80acc5c27",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "d08ee4e3-210d-45d2-92be-2b98a8b150b6",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Six-year-olds: Novo’s new frontier for weight-loss drugs",
+          "url": "https://www.ft.com/content/d08ee4e3-210d-45d2-92be-2b98a8b150b6",
+          "published_at": "2026-11-16T15:00:04.000000Z",
+          "content_hash": "sha256:2b2ec538a435b3217cce0570687416b59c0147600d76b90037b16b5ee188870b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "cold-week-slippery-roads-nov17",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Roads may be icy on Tuesday morning, with sleet or snow possible later in the week",
+        "body": {},
+        "lede": {
+          "text": "Roads and pavements may be icy on Tuesday morning, and the Danish Meteorological Institute forecasts night frost this week and possible sleet or snow on Thursday and Friday.",
+          "sources": [
+            "dr",
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "93507213-5a28-4d75-a33a-2d22336b2212",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Kold uge med ustadigt vejr kan byde på slud og sne",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/kold-uge-med-ustadigt-vejr-kan-byde-paa-slud-og-sne",
+          "published_at": "2026-11-16T05:48:04.000000Z",
+          "content_hash": "sha256:57200a5824993eecdba4fcb5ce88e2e0c7f6c49d457db01a4bec2fa80fcd4bbb",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7d82a11b-ffa9-4656-b601-4ef214ce1535",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Farlig vejrsituation kan give spejlglatte veje i nat og tirsdag morgen",
+          "url": "https://www.dr.dk/nyheder/vejret/farlig-vejrsituation-kan-give-spejlglatte-veje-i-nat-og-tirsdag-morgen",
+          "published_at": "2026-11-16T19:55:18.000000Z",
+          "content_hash": "sha256:85cd14c857b201482d6cf6d34c877ebb7e4b85b241cd05227210cb3d0ea23a00",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "holck-extradition-fourth-hearing",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Dane who dropped weapons over India faces a fourth extradition hearing",
+        "body": {},
+        "lede": {
+          "text": "The High Court began hearing on Monday whether Niels Holck, a Dane who dropped weapons over the Indian state of West Bengal in 1995, can be extradited to India, after three courts said no.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a7d49686-f869-4f20-af06-0165bd96dced",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Niels Holck kæmper for fjerde gang mod udlevering til Indien",
+          "url": "https://www.kristeligt-dagblad.dk/niels-holck-kaemper-fjerde-gang-mod-udlevering-til-indien",
+          "published_at": "2026-11-16T10:30:18.000000Z",
+          "content_hash": "sha256:992ab8e3e50701b27fd6ec459e974124744df7f83b02d972b1b636d6afa189c5",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11059433",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Sagen er på vej mod 25 års jubilæum: Skal Niels Holck udleveres til Indien?",
+          "url": "https://politiken.dk/danmark/art11059433/Sagen-er-p%C3%A5-vej-mod-25-%C3%A5rs-jubil%C3%A6um-Skal-Niels-Holck-udleveres-til-Indien",
+          "published_at": "2026-11-16T05:09:56.000000Z",
+          "content_hash": "sha256:8b9fc5de980e1b4b377c742fb24b9079324a7b2026d933643f651d5ae92cf713",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "north-sea-licences-26-48-billion",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Longer North Sea oil and gas licences could earn the state 26 to 48 billion kroner",
+        "body": {},
+        "lede": {
+          "text": "Calculations by Nordsøfonden, the North Sea Fund, show that extending oil and gas licences past 2042 could earn the state an extra 26 to 48 billion kroner; the government has not yet decided.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e15f6b6c-6093-4515-9b73-3a16d5e6627d",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Nordsøfonden ser milliardgevinst ved længere olie- og gaslicenser",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/nordsoefonden-ser-milliardgevinst-ved-laengere-olie-og-gaslicenser",
+          "published_at": "2026-11-17T04:00:01.000000Z",
+          "content_hash": "sha256:82e44fa798215bb0bbe02360931e97f92a091633d6d3dd220ea4bee39ed0eeea",
+          "primary": true,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "unicef-children-municipal-gaps",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Municipalities",
+      "copy": {
+        "headline": "Unicef finds children's conditions vary widely between Danish municipalities",
+        "body": {},
+        "lede": {
+          "text": "An analysis by Unicef Denmark of 30 measures of children's lives finds 10 municipalities below the minimum staffing ratio in nurseries and 14 below it in kindergartens.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c682e279-bce5-48a1-a88a-c3c67f8f2a1c",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Børn har vidt forskellige vilkår alt efter kommune",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/boern-har-vidt-forskellige-vilkaar-alt-efter-kommune",
+          "published_at": "2026-11-16T06:24:08.000000Z",
+          "content_hash": "sha256:8170cc49c4e74f9809bc3061d082c572b9604d4434af8ac95d8ee94836f6c1f2",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/kommunal/artikel/ny-analyse-kortlaegger-danmarks-bedste-boernekommuner",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Ny analyse kortlægger Danmarks bedste børnekommuner",
+          "url": "https://www.altinget.dk/kommunal/artikel/ny-analyse-kortlaegger-danmarks-bedste-boernekommuner",
+          "published_at": "2026-11-17T03:00:00.000000Z",
+          "content_hash": "sha256:0cb86f5711f40dd2fc6aa50aff7d496d80635d2d34db27d8f8ac46ae1f6b59cd",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15282469/?publisherId=12059177&lang=da",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "UNICEF-undersøgelse: Markante kommunale forskelle i børn opvækstvilkår",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15282469/unicef-undersogelse-markante-kommunale-forskelle-i-born-opvaekstvilkar?lang=da",
+          "published_at": "2026-11-16T05:00:00.000000Z",
+          "content_hash": "sha256:a827d46a9a8cd387a50b589261e9d4fdcffc0bc6f9be521fbe5d11a5af1ab69d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "eu-readies-iran-sanctions-cyber",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "EU prepares sanctions on Iran over cyberattacks in France",
+        "body": {},
+        "lede": {
+          "text": "The EU is preparing sanctions against Iran, which France blames for October cyberattacks that raised fridge temperatures in hundreds of French supermarkets, Kaja Kallas, the EU's foreign policy chief, said on Monday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d6e9b8a0-386f-4170-bdf6-2323d15a75f4",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "EU forbereder sanktioner mod Iran efter cyberangreb i Frankrig",
+          "url": "https://www.kristeligt-dagblad.dk/udland/eu-forbereder-sanktioner-mod-iran-efter-cyberangreb-i-frankrig",
+          "published_at": "2026-11-16T17:44:01.000000Z",
+          "content_hash": "sha256:26a60c1f562985b984107b23a130b52786bc789a3f1b043677cf05f57031d37f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/eu-forbereder-sanktioner-mod-iran-efter-cyberangreb-i-frankrig",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "EU forbereder sanktioner mod Iran efter cyberangreb i Frankrig",
+          "url": "https://borsen.dk/nyheder/udland/eu-forbereder-sanktioner-mod-iran-efter-cyberangreb-i-frankrig",
+          "published_at": "2026-11-16T17:46:53.000000Z",
+          "content_hash": "sha256:a97702bf58aadce58fcc5d7002c08c68b2943ee631a408df19c5f371b72485f5",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "kyiv-two-bridges-hit",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Russian strikes hit two bridges in Kyiv",
+        "body": {},
+        "lede": {
+          "text": "Russian strikes hit Kyiv's North and South bridges late on Monday and disrupted heating and water in parts of the city, said Vitali Klitschko, its mayor.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "21a69f6e-0fe6-475c-b890-5e2c4264aac6",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "To større broer meldes ramt efter luftangreb i Kyiv",
+          "url": "https://www.kristeligt-dagblad.dk/udland/stoerre-broer-meldes-ramt-efter-luftangreb-i-kyiv",
+          "published_at": "2026-11-16T22:53:47.000000Z",
+          "content_hash": "sha256:724b91be5d5815e7341363b22b667b26f2820fe0ae48eed5605d7ae88c1489c2",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "bbc",
+          "source_id": "cw772jk4rvmxo",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Two major Kyiv bridges hit in Russian attack, mayor says",
+          "url": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-17T03:46:56.000000Z",
+          "content_hash": "sha256:839166ec3f26afcfea7bc530433e3cf5ebd8dad24ef852e9141173658dc5f244",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/17/ukraine-war-briefing-crimea-bridge-attacked-again-after-russia-strikes-major-kyiv-bridges",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Ukraine war briefing: Crimea bridge attacked again after Russia strikes major Kyiv bridges",
+          "url": "https://www.theguardian.com/world/2026/nov/17/ukraine-war-briefing-crimea-bridge-attacked-again-after-russia-strikes-major-kyiv-bridges",
+          "published_at": "2026-11-17T03:12:08.000000Z",
+          "content_hash": "sha256:30034ba7133988910e62182af95b08b35a85bf1a20547341f9b35d439dc4cc35",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "zelensky-talks-with-europe-and-us",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Ukraine and Europe hold talks with American envoys before the next round with Russia",
+        "body": {},
+        "lede": {
+          "text": "Jared Kushner and Steve Witkoff, America's envoys, held online talks with Ukrainian and European negotiators on Monday before another meeting with Russia; Volodymyr Zelensky, Ukraine's president, said 'there is a result'.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4832e0b9-c979-4b86-ac46-1bd0f4620807",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Zelenskyj: Ukraine har haft nye samtaler med Europa og USA",
+          "url": "https://www.kristeligt-dagblad.dk/udland/zelenskyj-ukraine-har-haft-nye-samtaler-med-europa-og-usa",
+          "published_at": "2026-11-16T19:07:23.000000Z",
+          "content_hash": "sha256:167b6f472809366984cbfd626c7e3daa7d19482e485b8c047bd4ced9a85a0ae0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/zelenskyj-ukraine-har-haft-nye-samtaler-med-europa-og-usa",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Zelenskyj: Ukraine har haft nye samtaler med Europa og USA",
+          "url": "https://borsen.dk/nyheder/udland/zelenskyj-ukraine-har-haft-nye-samtaler-med-europa-og-usa",
+          "published_at": "2026-11-16T19:51:55.000000Z",
+          "content_hash": "sha256:fc67cd2004d0bf9cebc5b914fa89b02bc6f39538dcd29db14b91a4cfdba45dcf",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "leo-pharma-postpones-listing",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Leo Pharma postpones its stock-market listing",
+        "body": {},
+        "lede": {
+          "text": "Leo Pharma, a Danish maker of skin medicines, has put off a stock-market listing planned for this year because market conditions do not support one, Christophe Bourdon, its chief executive, told MarketWire.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "98641ced-a3db-4030-8dfe-a6c8c9419ef4",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Børsnotering af Leo Pharma lader vente på sig",
+          "url": "https://www.kristeligt-dagblad.dk/boersnotering-af-leo-pharma-lader-vente-paa-sig",
+          "published_at": "2026-11-16T10:59:16.000000Z",
+          "content_hash": "sha256:01bc97fdd3767050f7eff253886d3cb26a927100c26df936add00c67e4e2d379",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/leo-pharma-udskyder-borsnotering",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Leo Pharma udskyder børsnotering",
+          "url": "https://borsen.dk/nyheder/virksomheder/leo-pharma-udskyder-borsnotering",
+          "published_at": "2026-11-16T09:27:48.000000Z",
+          "content_hash": "sha256:f6e3985f8de6be5fd6eb9e64aa3a50058fdb391eefc37be45ba09810174974a1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "pattinson-named-bond",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Robert Pattinson is named the next James Bond",
+        "body": {},
+        "lede": {
+          "text": "Robert Pattinson, a 40-year-old British actor known for the Twilight films, was named on Monday to succeed Daniel Craig as James Bond in the 26th film of the series.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1364951b-b947-4b6c-bf28-e71f39a0e1b7",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Skuespiller Robert Pattinson lander rollen som den nye James Bond",
+          "url": "https://www.kristeligt-dagblad.dk/udland/skuespiller-robert-pattinson-lander-rollen-som-den-nye-james-bond",
+          "published_at": "2026-11-16T15:18:33.000000Z",
+          "content_hash": "sha256:ab0500af6a2248dc24905977927a324fd651b94529040862992f8065aa5a8468",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:4cf32aef-9f14-4710-a8a1-2c8d23d24a19",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Robert Pattinson skal være den nye James Bond: 'Mit livs ære'",
+          "url": "https://www.dr.dk/nyheder/kultur/robert-pattinson-skal-vaere-den-nye-james-bond",
+          "published_at": "2026-11-16T15:09:06.000000Z",
+          "content_hash": "sha256:f6ad493ff5deb50f9f6ce54213e1c0ab01c871e80e5a345df76427e0f45e5ce4",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cwx2ev0pxmvjo",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Robert Pattinson to replace Daniel Craig as James Bond",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2ev0pxmvjo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-17T02:11:57.000000Z",
+          "content_hash": "sha256:02835755760f4a57385d5f3bcb1410178e96a8c6e30a2f24ae0d6a5f4a263815",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "thomas-frank-takes-crystal-palace",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Sport",
+      "copy": {
+        "headline": "Thomas Frank takes charge of bottom-placed Crystal Palace",
+        "body": {},
+        "lede": {
+          "text": "Thomas Frank, the Danish football manager, has signed a two-and-a-half-year deal at Crystal Palace, bottom of the Premier League, his first job since Tottenham dismissed him in February.",
+          "sources": [
+            "dr",
+            "berlingske",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:11e70c86-74de-44cf-a638-f3c568ef37dd",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Thomas Frank er tilbage i Premier League",
+          "url": "https://www.dr.dk/sporten/fodbold/england/thomas-frank-er-tilbage-i-premier-league",
+          "published_at": "2026-11-16T17:05:36.000000Z",
+          "content_hash": "sha256:28b4456da22c7c8429f9f8bf56bbbbb7ff4fbf083247d6fcc5412fb54691c4d1",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:0911e92d-b22a-51e3-ad03-86914e8d4462",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Officielt: Thomas Frank er ny manager i Crystal Palace",
+          "url": "https://www.berlingske.dk/sport/officielt-thomas-frank-er-ny-manager-i-crystal-palace",
+          "published_at": "2026-11-16T17:39:48.000000Z",
+          "content_hash": "sha256:0c21b2dc3740b9b443baeb67801cc25a00a05fd399c172745a55188ab973fa12",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/football/2026/nov/16/thomas-frank-confirmed-crystal-palace-manager-pierre-sage",
+          "input_id": "export-2026-11-17-0430",
+          "original_title": "Thomas Frank confirmed as Crystal Palace manager after Pierre Sage’s sacking",
+          "url": "https://www.theguardian.com/football/2026/nov/16/thomas-frank-confirmed-crystal-palace-manager-pierre-sage",
+          "published_at": "2026-11-16T17:03:14.000000Z",
+          "content_hash": "sha256:a571c528b3ac769629bc575411bf744bc989a84e1e353de6982a380d57e275f4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "danish-crown-fires-duedahl",
+      "harris-audio-contradicts-denial",
+      "schwalbe-nazi-party-posts",
+      "growth-team-nitrogen-postponement",
+      "vestas-cuts-180-danish-jobs",
+      "enhedslisten-keeps-backing-government-rwanda",
+      "swedish-boy-15-sentenced-lyngby",
+      "wenneberg-told-to-communicate-differently",
+      "trains-slowed-two-weeks-aarup",
+      "novo-wegovy-children-6-to-12",
+      "cold-week-slippery-roads-nov17",
+      "holck-extradition-fourth-hearing",
+      "north-sea-licences-26-48-billion",
+      "unicef-children-municipal-gaps",
+      "eu-readies-iran-sanctions-cyber",
+      "kyiv-two-bridges-hit",
+      "zelensky-talks-with-europe-and-us",
+      "leo-pharma-postpones-listing",
+      "pattinson-named-bond",
+      "thomas-frank-takes-crystal-palace"
+    ]
+  }
+}
