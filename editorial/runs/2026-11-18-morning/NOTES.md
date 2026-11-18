@@ -1,0 +1,11 @@
+# Editorial log: Wednesday 18 November 2026, morning edition (no. 44)
+
+**Lead: Danske Bank's Estonian branch and payments to Trump.** Berlingske's share of the Deutsche Bank leak shows money from accounts at the branch reaching Donald Trump in 2015. Five Danish outlets carried it, it involves a Danish bank, and it opens a new thread (`deutsche-bank-leak`). The ranking put it fifth. The four above it, Danish military AI with Ukraine, two Jacob Harris items and Messerschmidt on Rwanda, scored on thread strength, not weight. I overruled that.
+
+**Secondaries.** The Crimean bridge: six outlets, the best-reported foreign event of the day. The ranking called it `already_covered` through one Guardian briefing (255) that also sat in yesterday's Kyiv-bridges brief. The collapse and Russia's emergency meeting are new, so it runs and 255 is left out. The 500 million kroner for village schools had the widest Danish coverage (six). The terror charge over the 2024 Copenhagen arson had five. The car ownership tax rise brings a new number to the DF tax deal: 1.6 million motorists. The Social Democrats' move against Harris's committee seat is the one Harris story; the printer lawsuit is dropped.
+
+**Briefs.** Defence AI with Ukraine, Messerschmidt on Rwanda, the commuter deduction, the research reserve, laundering at 90 billion a year, Greenland's school law, the fatherless Greenlanders' case, the Dagmarsminde visit and Gyldendal's Schwalbe condition. I promoted five from outside the budget: the EU forecast (34th), Nvidia's results (39th), the Norway defeat (low on sport weight), the Qeshm strike (90th) and Peltola settling the Senate (100th). Rasmus Klump is the culture line.
+
+**Left out.** I dropped the Queen's cancellation, the Nørre Voldgade weapons, Winding Refn, the quantum website, the fare rise, the 800 million kroner COP31 pledge and the Rema recall for space, and UNHCR on Rwanda to keep that thread to one item. The North Sea licences are covered.
+
+**What felt wrong.** The Iran plot rests on anonymous sources to CNN, so I passed. The fatherless-case sources disagree on the claim: 150,000 or 125,000 kroner each. The validator's one split and one removal are not identified in the summary, and I did not trace them.
