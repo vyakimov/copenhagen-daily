@@ -1,0 +1,2919 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-19-morning",
+    "number": 45,
+    "name": "Thursday edition",
+    "date": "2026-11-19",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-19T04:30:00.000000Z",
+    "generated_at": "2026-11-19T04:44:19.937402Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: the Harris committee fight, Frederiksen on the headscarf, a 45 billion euro loan for Ukraine"
+  },
+  "coverage": {
+    "status": "complete",
+    "checked_from": "2026-11-16T04:30:00.000000Z",
+    "checked_until": "2026-11-19T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.938253Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.079657Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.769096Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.801767Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.733706Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.976832Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.871649Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.010430Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.902179Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.043001Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.496462Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.956656Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.406145Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.692160Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.850315Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.620989Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.584289Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.283275Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.358366Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.447003Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.476342Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.399686Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.503404Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.428808Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.178604Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.172209Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.231843Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.351879Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.274781Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.070891Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.307696Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.409420Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.446693Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.809508Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.526249Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.566392Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.614048Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.655137Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.701934Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.744656Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.568261Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.882548Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.527081Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.956521Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.693622Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.735379Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.030733Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.110200Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.237022Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.063144Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.323065Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.446237Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.399773Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.156235Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.360188Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.285476Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.807648Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.771577Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.611674Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.995237Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.848842Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:03.576239Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:03.576573Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:03.576740Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:03.576349Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:03.576507Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:03.576434Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:03.046258Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:03.576021Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:03.576643Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.911292Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.865285Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.769536Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.686057Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.027705Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.865511Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.967352Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.870145Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.971701Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.719141Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:04.306522Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:04.855336Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:04.605447Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:04.229024Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:03.672808Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.150091Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:04.724994Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:04.485966Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:04.104275Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.728441Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.717430Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.693631Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.180808Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.142468Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.331211Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.490399Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:57.756791Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.180767Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:57.698981Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.108964Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:57.409159Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:58.580588Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:57.957392Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:57.827281Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:57.511598Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.185793Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.216147Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.267352Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.870621Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.040424Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.829925Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.989020Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.946349Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.311288Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.110141Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:14:59.911971Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:00.142581Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:01.566324Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:02.237491Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.372832Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.282544Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.453155Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.328690Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.387803Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.250692Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.647274Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.917020Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.825547Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:06.131207Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.981460Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:06.020399Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-19T04:15:05.507881Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 16 November and 05:30 on 19 November 2026, Copenhagen time. All 132 feeds at 17 publishers polled."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-19-0430",
+      "sha256": "sha256:369cf22abdf907f80aa996ab7d62bf23c5273493676c7b22a01789d95d62b165"
+    }
+  ],
+  "stories": [
+    {
+      "id": "danish-agro-flour-recall-police-report",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Food agency reports grain group to police over rat-infested store",
+        "body": {
+          "extended": [
+            {
+              "text": "Fødevarestyrelsen, Denmark's food safety authority, has reported Danish Agro, a grain and animal-feed group, to the police for selling contaminated grain. It wants a fine matching the company's profit, which a draft of the report seen by Politiken puts at 'no less than 8 million kroner'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "politiken"
+              ]
+            },
+            {
+              "text": "In September last year the agency seized up to 50,000 tonnes of grain at Danish Agro's store in Dalmose, in south Zealand, after finding rat droppings, dead mice and rotten grain. It did not recall between 10,000 and 20,000 tonnes of food made from the store's grain before the inspection, including flour from Valsemøllen, a miller, that reached shops and bakery chains.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "dr"
+              ]
+            },
+            {
+              "text": "On Tuesday Kenneth Vang Joensen, the agency's director, apologised for not consulting DTU, the Technical University of Denmark, whose risk assessment 'cannot rule out that the flour posed a risk'. The agency asks anyone still holding the flour to throw it away. On Wednesday Valsemøllen recalled wheat flour that may contain mycotoxins, toxins made by fungi.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Christian Laursen, a director at Danish Agro, told Politiken: 'We can only bow our heads and say sorry.' He denies that the group knowingly sold contaminated grain.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Fødevarestyrelsen, Denmark's food safety authority, has reported Danish Agro, a grain and animal-feed group, to the police for selling contaminated grain. It wants a fine matching the company's profit, which a draft of the report seen by Politiken puts at 'no less than 8 million kroner'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "politiken"
+              ]
+            },
+            {
+              "text": "In September last year the agency seized up to 50,000 tonnes of grain at Danish Agro's store in Dalmose, in south Zealand, after finding rat droppings, dead mice and rotten grain. Flour made from the store's grain before the inspection was not recalled and reached shops.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "dr"
+              ]
+            },
+            {
+              "text": "On Tuesday the agency admitted that was a mistake and asked consumers to throw the flour away. Christian Laursen, a director at Danish Agro, apologised but denies that the group knowingly sold contaminated grain.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Fødevarestyrelsen, Denmark's food safety authority, has reported Danish Agro, a grain and animal-feed group, to the police for selling contaminated grain from a rat-infested store in south Zealand. The agency admits it was wrong not to recall flour made from that grain, which reached shops.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Danish Agro reported to police over contaminated grain",
+        "deck": "The agency wants a fine of at least 8 million kroner and admits it was wrong not to recall flour made from the store's grain."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "We can only bow our heads and say sorry.",
+          "attribution": "Christian Laursen, Danish Agro director",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "How it unfolded",
+          "rows": [
+            {
+              "date": "September 2025",
+              "text": "Up to 50,000 tonnes of grain seized at Dalmose"
+            },
+            {
+              "date": "Tuesday",
+              "text": "Food agency admits error and asks consumers to bin the flour"
+            },
+            {
+              "date": "Wednesday",
+              "text": "Police report against Danish Agro made public"
+            },
+            {
+              "date": "Wednesday",
+              "text": "Valsemøllen recalls wheat flour"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11027813",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Der lå »massive ansamlinger af ekskrementer fra rotter«. Alligevel endte korn fra samme lager som mel i brød og kager",
+          "url": "https://politiken.dk/danmark/art11027813/Der-l%C3%A5-%C2%BBmassive-ansamlinger-af-ekskrementer-fra-rotter%C2%AB.-Alligevel-endte-korn-fra-samme-lager-som-mel-i-br%C3%B8d-og-kager",
+          "published_at": "2026-11-18T05:07:32.000000Z",
+          "content_hash": "sha256:846007d7cb968d573f834baab568acbbdd7cf30b90f16fc91d32e24513e65138",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4d59d7e9-0715-47be-8bf7-3729f92338d7",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Medie: Fødevarestyrelsen politianmelder Danish Agro og kræver millionbøde",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/medie-foedevarestyrelsen-politianmelder-danish-agro-og-kraever-millionboede",
+          "published_at": "2026-11-18T11:47:31.000000Z",
+          "content_hash": "sha256:8775f4a4eb3030a029b2ecd183001d73b0ab9da50c11454f3e08c06a0a55c763",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ada30f73-3259-4986-8b90-1786935288c9",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Fødevarestyrelsen erkender fejl i sag om korn fra rotteplaget lager",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/foedevarestyrelsen-erkender-fejl-i-sag-om-korn-fra-rotteplaget-lager",
+          "published_at": "2026-11-18T08:57:19.000000Z",
+          "content_hash": "sha256:3c654ec71ffccbb2fc337a4b61ab3126bb51bce00616a4619e20048c3dac8280",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:fc7e13c4-2b84-469c-93f2-944e8cd02bd6",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Styrelse erkender fejl i håndtering: Korn fra lager med rotter endte i supermarkeder",
+          "url": "https://www.dr.dk/nyheder/indland/styrelse-erkender-fejl-i-haandtering-korn-fra-lager-med-rotter-endte-i-supermarkeder",
+          "published_at": "2026-11-18T07:16:32.000000Z",
+          "content_hash": "sha256:8b103a6113a0dd586fbf23716113687fb2e39021ea21f66d2176ef52012feea6",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:39663374-bc56-50f6-8b26-fac7e6a11853",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Valsemøllen tilbagekalder mel grundet risiko for giftstoffer",
+          "url": "https://www.berlingske.dk/danmark/valsemoellen-tilbagekalder-mel-grundet-risiko-for-giftstoffer",
+          "published_at": "2026-11-18T15:57:43.000000Z",
+          "content_hash": "sha256:e77c205bfc89844ebf7cd7cd1be08a693b49591939d365203aa2c4717d89ef00",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11037941",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Nye rottefund hos gigant: En rotte hoppede lige ned på kontrollant",
+          "url": "https://politiken.dk/danmark/art11037941/Nye-rottefund-hos-gigant-En-rotte-hoppede-lige-ned-p%C3%A5-kontrollant",
+          "published_at": "2026-11-18T10:45:52.000000Z",
+          "content_hash": "sha256:16bfbd8a9ca5e6129d228fb597fe9c5ebf6bb419331ac8912b9a1deea30a0883",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19846891",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Fødevarestyrelsen politianmelder Danish Agro for forurenet korn",
+          "url": "https://jyllands-posten.dk/indland/ECE19846891/foedevarestyrelsen-politianmelder-danish-agro-for-forurenet-korn/",
+          "published_at": "2026-11-18T12:53:27.000000Z",
+          "content_hash": "sha256:8d140886534f998ec0afa5c87d9fd01610980fb541569ef3852e75976f509935",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15297516/?publisherId=13573496&lang=da",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Tilbagekaldelse af hvedemel",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15297516/tilbagekaldelse-af-hvedemel?lang=da",
+          "published_at": "2026-11-18T15:06:41.000000Z",
+          "content_hash": "sha256:c2384ef6edff1e37014b7192211d404663273cf61adf0219672984296bfdf1bf",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "blue-parties-want-harris-off-committee",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Right-wing parties want an independent MP off a parliamentary committee",
+        "body": {
+          "standard": [
+            {
+              "text": "Almost every right-wing opposition party wants Jacob Harris, an independent MP, off parliament's business and digitalisation committee because they do not trust him. Only they can remove him: he got the seat on 7 October through their electoral group.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Harris was elected in March for Borgernes Parti, a far-right populist party, and met Russia's ambassador earlier this month. 'The man is a Putinist,' said Morten Dahlin, group leader of Venstre, a liberal party.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The Conservatives, a centre-right party, are checking whether removing him would give him other rights. Harris wrote on Facebook that Denmark is moving 'in a more and more dictatorial direction'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Almost every right-wing opposition party wants Jacob Harris, an independent MP who met Russia's ambassador earlier this month, off parliament's business and digitalisation committee because they do not trust him. Harris wrote on Facebook that Denmark is moving 'in a more and more dictatorial direction'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Right-wing parties turn on an independent MP",
+        "deck": "They do not trust Jacob Harris, who met Russia's ambassador this month; he says Denmark is turning dictatorial."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "daf41508-4902-4646-9006-2c21e637612b",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Blå partier ønsker at fratage Jacob Harris udvalgspost i Folketinget",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/la-og-venstre-vil-fratage-jacob-harris-udvalgspost",
+          "published_at": "2026-11-18T09:18:57.000000Z",
+          "content_hash": "sha256:b0b67007e2ce9235cbd0b635d0f2f964968d63d0499800307676c433f2ef71e0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9c69139c-6d5b-4a9f-800c-0d215b1c8c59",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Løsgænger Harris langer ud efter partier som vil fjerne ham fra udvalg",
+          "url": "https://www.kristeligt-dagblad.dk/loesgaenger-harris-langer-ud-efter-partier-som-vil-fjerne-ham-fra-udvalg",
+          "published_at": "2026-11-18T08:25:37.000000Z",
+          "content_hash": "sha256:e3f79c91f5a9d6d7772474515ac16db7986ce648cdfa8483c0d213423b4fa56c",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c747d4ec-7aa5-50e7-a505-11c3aa88e74e",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Blå partier ønsker at fratage Jacob Harris udvalgspost i Folketinget",
+          "url": "https://www.berlingske.dk/politik/blaa-partier-oensker-at-fratage-jacob-harris-udvalgspost-i-folketinget",
+          "published_at": "2026-11-18T11:16:43.000000Z",
+          "content_hash": "sha256:d34e5078ce61cee5a4196a686f9ba0e1982c0152ee3c1badcb0e81a1d99738b9",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:2c324caf-9a27-4a11-9105-371b9b912b0e",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Jacob Harris svarer igen: Hyklere!",
+          "url": "https://www.dr.dk/nyheder/politik/jacob-harris-svarer-igen-hyklere",
+          "published_at": "2026-11-18T17:33:10.000000Z",
+          "content_hash": "sha256:95d575739e715f15b45addbd89476ba72c21200b229e9b0c9b624946edd14e23",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11065024",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Blå partier i tæt samarbejde med Jacob Harris: Fik fortrolige dokumenter fra minister",
+          "url": "https://politiken.dk/danmark/politik/art11065024/Bl%C3%A5-partier-i-t%C3%A6t-samarbejde-med-Jacob-Harris-Fik-fortrolige-dokumenter-fra-minister",
+          "published_at": "2026-11-18T17:42:20.000000Z",
+          "content_hash": "sha256:b3da860717ba95e7500bbccf2559c49691aca125a8e51f5607b195969c1a5a4e",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19846859",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "En tidligere formand forklarer, hvilken slags fortrolig viden Jacob Harris har adgang til - og hvorfor der kan være grund til bekymring",
+          "url": "https://jyllands-posten.dk/politik/ECE19846859/kollegaer-er-bekymrede-for-jacob-harris-en-tidligere-formand-forklarer-hvilken-slags-fortrolige-oplysninger-der-kan-skabe-bekymring/",
+          "published_at": "2026-11-18T15:00:00.000000Z",
+          "content_hash": "sha256:3c2e2b73b919d488c8eeb35163d6cefbcd6526763b74f092a98ec5c59a2c2f51",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "tonder-mayor-charged-pig-welfare",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Municipalities",
+      "copy": {
+        "headline": "Prosecutors seek prison for a Danish mayor charged over the treatment of his pigs",
+        "body": {
+          "standard": [
+            {
+              "text": "Prosecutors at South and Southern Jutland Police seek a prison sentence for Jørgen Popp Petersen, the mayor of Tønder, a municipality in southern Denmark, for breaking the animal welfare law.",
+              "sources": [
+                "dr",
+                "kristeligt_dagblad",
+                "berlingske",
+                "tv2"
+              ]
+            },
+            {
+              "text": "He is charged over the unjustifiable, and in part grossly unjustifiable, treatment of pigs on five occasions between 25 October 2022 and 20 November 2024, and with failing to ensure the animals were supervised and enough qualified staff employed. No trial date has been set.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Popp Petersen told JydskeVestkysten, a regional newspaper, he was 'of course surprised'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2"
+              ]
+            },
+            {
+              "text": "Voters re-elected him last year, after the case became public. Slesvigsk Parti, the German minority's party, won 25.7 per cent in Tønder.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Prosecutors are seeking a prison sentence for Jørgen Popp Petersen, the mayor of Tønder, a municipality in southern Denmark, for breaking the animal welfare law. He is charged over the unjustifiable treatment of pigs on five occasions between 2022 and 2024. Popp Petersen said he was 'of course surprised'.",
+              "sources": [
+                "dr",
+                "kristeligt_dagblad",
+                "tv2"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Mayor charged over pig welfare",
+        "deck": "Jørgen Popp Petersen, the mayor of Tønder, says he is surprised; no trial date has been set."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:8ea78591-63a1-4f87-9cab-2f92c2301927",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Anklageskrift i svinesag: Kræver borgmester fængslet",
+          "url": "https://www.dr.dk/nyheder/indland/anklageskrift-i-svinesag-kraever-borgmester-faengslet",
+          "published_at": "2026-11-18T14:13:31.000000Z",
+          "content_hash": "sha256:e19e47a43ccfe94d7b1955ec2ebfb7435e8755d2c26d27ab4a3c6e062f74069b",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4d1ccefe-9b9e-4081-aece-c7eabb6b1f7f",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Tønders borgmester er tiltalt i svinesag",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/toenders-borgmester-er-tiltalt-i-svinesag",
+          "published_at": "2026-11-18T08:16:17.000000Z",
+          "content_hash": "sha256:e5f565e174d88631a6dc0c0b964a5daf83a7b447b38d96745c12367d0098e8e5",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:987d65ae-7912-5ad5-a293-1e5ca2ef290e",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Tønders borgmester er tiltalt for grov behandling af grise",
+          "url": "https://www.berlingske.dk/politik/toenders-borgmester-er-tiltalt-for-grov-behandling-af-grise",
+          "published_at": "2026-11-18T13:28:48.000000Z",
+          "content_hash": "sha256:40d19383ef73d0480b76f7d73f3989138477b12c1e45174055fc4d9447cfcd86",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/politik/2026-11-18-borgmester-tiltalt-for-at-overtraede-dyrevelfaerdsloven",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Borgmester tiltalt for at overtræde dyrevelfærdsloven",
+          "url": "https://nyheder.tv2.dk/politik/2026-11-18-borgmester-tiltalt-for-at-overtraede-dyrevelfaerdsloven",
+          "published_at": "2026-11-18T08:17:45.000000Z",
+          "content_hash": "sha256:95bde14d65140475c3df7d07ed7a317f2f62c4b7c8b5c779afd51dce652c0742",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "frederiksen-no-positive-word-headscarf",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Frederiksen calls Muslim headscarves oppression but is unsure a school ban is possible",
+        "body": {
+          "standard": [
+            {
+              "text": "Mette Frederiksen, the prime minister, told a Jyllands-Posten podcast: 'I have nothing positive to say about the Muslim headscarf. None of them.' She called the headscarf 'an expression of oppression'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "She would like to discuss a headscarf ban in public schools but is unsure one is possible. An earlier, preliminary assessment found that such a ban would not hold up under the constitution.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Troels Lund Poulsen, leader of Venstre, a liberal party, called for a debate on a school ban at the weekend. SF, a left-wing party in the government, does not support one for now.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Mette Frederiksen, the prime minister, told a Jyllands-Posten podcast that she has 'nothing positive to say about the Muslim headscarf' and is unsure a ban in public schools would hold up under the constitution.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Frederiksen calls headscarves oppressive",
+        "deck": "Venstre's leader wants a debate on a ban in schools; SF, her coalition partner, does not support one."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b17300f0-65ee-4482-bdd6-cf8d44834cd6",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Mette Frederiksen er imod alle muslimske tørklæder",
+          "url": "https://www.kristeligt-dagblad.dk/mette-frederiksen-er-imod-alle-muslimske-toerklaeder",
+          "published_at": "2026-11-18T08:27:12.000000Z",
+          "content_hash": "sha256:f9372cb53a063ba5e468850db20775ab1a1e23f47fc8dc68a3dc8724646a047e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19847058",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Mette Frederiksen: »Jeg har ikke noget positivt at sige om det muslimske tørklæde. Ingen af dem«",
+          "url": "https://jyllands-posten.dk/politik/ECE19847058/mette-frederiksen-jeg-har-ikke-noget-positivt-at-sige-om-det-muslimske-toerklaede-ingen-af-dem/",
+          "published_at": "2026-11-18T15:01:14.000000Z",
+          "content_hash": "sha256:c410c612351eb1e6f5e7afca470a3f8c7e91ed43943fe3ea892f22ccc09d137d",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19843840",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Mette Frederiksen blander sig i debat om tørklæder: »Hallo, det er mig! Det er mig, der er kvinde. Jeg må ikke vise mit hår. Det er da undertrykkende«",
+          "url": "https://jyllands-posten.dk/politik/ECE19843840/mette-frederiksen-alle-muslimske-toerklaeder-er-undertrykkende/",
+          "published_at": "2026-11-18T04:00:00.000000Z",
+          "content_hash": "sha256:8e762081290477fe39a59bb14e4f966ecd16793db76e29cb52e40648e3b9cca8",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f164cd50-d79c-5677-8085-fb1acf41adf0",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Mette Frederiksen er imod alle muslimske tørklæder",
+          "url": "https://www.berlingske.dk/politik/mette-frederiksen-er-imod-alle-muslimske-toerklaeder",
+          "published_at": "2026-11-18T06:36:49.000000Z",
+          "content_hash": "sha256:159dfc720727cc719af2639eb9cae62fe34cc36a677447b8b64b6436f067d46a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "eu-proposes-45bn-euro-ukraine-loan",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "EU proposes lending Ukraine 45 billion euros, repayable when Russia pays for the damage",
+        "body": {
+          "standard": [
+            {
+              "text": "The European Commission, the EU's executive, proposed on Wednesday to lend Ukraine 45 billion euros in 2027: 20 billion for its budget and 25 billion for defence. Ukraine would repay the principal only once Russia pays for the damage it has caused. Ursula von der Leyen, the Commission's president, called it 'the best way to give Ukraine a strong hand at the negotiating table'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "guardian"
+              ]
+            },
+            {
+              "text": "The EU would borrow the money on the markets against its budget, which would leave every member state that agrees liable in the end. Hungary, the Czech Republic, Slovakia and Bulgaria have signalled that they do not want to give more.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The European Commission, the EU's executive, proposed on Wednesday to lend Ukraine 45 billion euros in 2027, to be repaid only once Russia pays for the damage it has caused. Four member states have signalled that they do not want to give more.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "EU proposes a new loan to Ukraine",
+        "deck": "The loan would cover two-thirds of a 70-billion-euro gap in Kyiv's budget for 2027."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5b5876d6-91e7-449a-8089-9749edd97de3",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "EU-Kommissionen foreslår nyt lån på 45 milliarder euro til Ukraine",
+          "url": "https://www.kristeligt-dagblad.dk/udland/eu-kommissionen-foreslaar-nyt-laan-paa-45-milliarder-euro-til-ukraine",
+          "published_at": "2026-11-18T10:22:17.000000Z",
+          "content_hash": "sha256:8cf2b5bbddceab2df0fc038886247d036016c5b229d69af5ca1867e466c614c7",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:00639f19-4276-5b10-bc43-7e82daa0a33c",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "EU-Kommissionen foreslår nyt lån på 45 milliarder euro til Ukraine",
+          "url": "https://www.berlingske.dk/internationalt/eu-kommissionen-foreslaar-nyt-laan-paa-45-milliarder-euro-til-ukraine",
+          "published_at": "2026-11-18T10:44:44.000000Z",
+          "content_hash": "sha256:05e0bbafa867c802e3b8427674ed9ae3f9754923658e29a66e63fda8d091d759",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c8bf113a-34d7-4773-9a44-01af90cbd5d5",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "EU foreslår fælles lån på 340 milliarder til Ukraine",
+          "url": "https://www.dr.dk/nyheder/udland/eu/eu-foreslaar-faelles-laan-paa-340-milliarder-til-ukraine",
+          "published_at": "2026-11-18T10:16:21.000000Z",
+          "content_hash": "sha256:4b8e35c47f8be18763f508064e424b0ad54e41daea064c363739b1aa2dc47842",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/von-der-leyen-klar-med-nyt-milliardlan-til-ukraine",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Von der Leyen klar med nyt milliardlån til Ukraine",
+          "url": "https://borsen.dk/nyheder/udland/von-der-leyen-klar-med-nyt-milliardlan-til-ukraine",
+          "published_at": "2026-11-18T12:26:02.000000Z",
+          "content_hash": "sha256:ecffedbfbfc166f08b4cd643750cb0770ce491ba955e444f845a8baf3565b54b",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/18/eu-loan-ukraine-cash-crisis-defences-von-der-leyen-kyiv",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "EU proposes €45bn loan for Ukraine to avert cash crisis and boost defences",
+          "url": "https://www.theguardian.com/world/2026/nov/18/eu-loan-ukraine-cash-crisis-defences-von-der-leyen-kyiv",
+          "published_at": "2026-11-18T22:34:03.000000Z",
+          "content_hash": "sha256:b4f6878714873b8ecb590e16f4f982823026d42c27a0d2fb9ad26c34177c7d71",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/live/2026/nov/18/europe-ukraine-russia-eu-germany-serbia-latest-news-updates",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "All EU members should back €45bn loan for Ukraine, says von der Leyen – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/nov/18/europe-ukraine-russia-eu-germany-serbia-latest-news-updates",
+          "published_at": "2026-11-18T13:42:11.000000Z",
+          "content_hash": "sha256:1dc9b922e25933ec2a3b004cac4367b39d61b1cdfb5004c151d8870c557a7730",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "xi-hugs-trump-shenzhen-putin-bilateral",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Xi greets Trump with a hug before three-way talks with Putin",
+        "body": {
+          "standard": [
+            {
+              "text": "Xi Jinping, China's president, met Donald Trump with a hug at the airport in Shenzhen, in China, on Wednesday. It was the first time in more than a decade as China's leader that Xi had personally received a foreign dignitary at an airport. The gesture returned the welcome Trump gave him at Joint Base Andrews, a military air base outside Washington, in September.",
+              "sources": [
+                "kristeligt_dagblad",
+                "nytimes",
+                "wapo",
+                "ft",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The two meet Vladimir Putin, Russia's president, on Thursday during the Apec summit of Asia-Pacific leaders. Trump plans to meet Putin alone too, a US official told AP. Ukraine has warned that the talks could become a 'new Yalta', after the 1945 conference at which the US, Britain and the Soviet Union broadly divided Europe between them.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "guardian"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Xi Jinping, China's president, met Donald Trump with a hug at the airport in Shenzhen, in China, on Wednesday. It was the first time in more than a decade as China's leader that Xi had personally received a foreign dignitary at an airport. The two meet Vladimir Putin, Russia's president, on Thursday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "nytimes"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Xi hugs Trump on arrival in China",
+        "deck": "Putin and Xi met on Wednesday and promised steps towards a 'multipolar world'."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "934eb35e-c713-41d2-b858-55acda58f147",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Xi modtager Trump med kram i lufthavnen før Putin-møde",
+          "url": "https://www.kristeligt-dagblad.dk/udland/xi-modtager-trump-med-kram-i-lufthavnen-foer-putin-moede",
+          "published_at": "2026-11-18T09:51:01.000000Z",
+          "content_hash": "sha256:d9e08f013ae84dfe91f1b0ebd843d6f9be9c2d191acdcf69501eca3b7590f01a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ee3dafc0-4bf7-4800-a04e-a76824b52fcf",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Medie: Trump og Putin mødes alene for første gang siden topmøde i Alaska",
+          "url": "https://www.kristeligt-dagblad.dk/udland/medie-trump-og-putin-moedes-alene-foerste-gang-siden-topmoede-i-alaska",
+          "published_at": "2026-11-18T14:27:21.000000Z",
+          "content_hash": "sha256:795723c4dde44646d8b7b6990904ee99ef743c34e8dc8fcef94191f00640830e",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:20d47334-dbf7-5a3d-95ee-a808f0d095f8",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Trump, Putin og Xi hilser dagen før historisk møde",
+          "url": "https://www.berlingske.dk/internationalt/trump-putin-og-xi-hilser-dagen-foer-historisk-moede",
+          "published_at": "2026-11-18T12:35:45.000000Z",
+          "content_hash": "sha256:befef34d8f1bcd020f989fa87dceab064c490b647631ee14aff502c9097124b6",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:96231050-2243-48eb-b79a-fe1ae825a258",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Xi Jinping og Putin fortsætter bromance inden historisk stormagtsmøde med Trump",
+          "url": "https://www.dr.dk/nyheder/udland/xi-jinping-og-putin-fortsaetter-brormance-inden-historisk-stormagtsmoede-med-trump",
+          "published_at": "2026-11-18T08:25:00.000000Z",
+          "content_hash": "sha256:16139039ae7ba8f550e3bab20f2e9cf7d4316b2c5ab9a4476c6f69cf893e92f1",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/medie-trump-og-putin-modes-alene-for-forste-gang-siden-topmode-i-alaska",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Medie: Trump og Putin mødes alene for første gang siden topmøde i Alaska",
+          "url": "https://borsen.dk/nyheder/udland/medie-trump-og-putin-modes-alene-for-forste-gang-siden-topmode-i-alaska",
+          "published_at": "2026-11-18T14:40:19.000000Z",
+          "content_hash": "sha256:33266e94a735d12922f1f3fc9f2cd5d28cedf7a7d0457958e7df93191194b281",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "ck9d75x5wwwwo",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Trump shakes hands with Putin and Xi ahead of landmark talks in China",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d75x5wwwwo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-18T16:10:44.000000Z",
+          "content_hash": "sha256:577fbf623e825930ec2630ef0d5a2ac9f209b2463958f1b0c5f7019fe818ab17",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "ae7d1b27-b892-48d6-ad47-41128a4b53a1",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Xi greets Trump with hug ahead of historic summit with Putin",
+          "url": "https://www.ft.com/content/ae7d1b27-b892-48d6-ad47-41128a4b53a1",
+          "published_at": "2026-11-18T13:09:53.000000Z",
+          "content_hash": "sha256:328686731e2d842278e6957c22ed46cafeec4f2c20fafc810e4cc3fddf516621",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/18/xi-jinping--protectionism-donald-trump-apec-summit-putin",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Xi Jinping rallies against protectionism as he welcomes Trump to Apec summit",
+          "url": "https://www.theguardian.com/world/2026/nov/18/xi-jinping--protectionism-donald-trump-apec-summit-putin",
+          "published_at": "2026-11-18T18:07:55.000000Z",
+          "content_hash": "sha256:7fd89ba6c647063cf6a3e29ab3348dea9aadd8aa41a8db16b88741f7baf7e4b8",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/live/2026/nov/18/apec-summit-live-updates-xi-putin-trump-world-leaders-gather-in-china",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Apec summit as it happened: Xi welcomes Trump on China visit as Putin claims Europe in ‘humiliating decline’",
+          "url": "https://www.theguardian.com/world/live/2026/nov/18/apec-summit-live-updates-xi-putin-trump-world-leaders-gather-in-china",
+          "published_at": "2026-11-18T17:48:24.000000Z",
+          "content_hash": "sha256:4d8d5da0321c3b8ff9f7f7598a889a03fc0eea31cfbf837bdf2fb9c08214e820",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/18/world/asia/xi-trump-china-arrival.html",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Xi Greets Trump on the Tarmac as He Lands in China for APEC Summit",
+          "url": "https://www.nytimes.com/2026/11/18/world/asia/xi-trump-china-arrival.html",
+          "published_at": "2026-11-18T11:14:00.000000Z",
+          "content_hash": "sha256:10641277862a8cd3fc1a25a96c4f68472995bca96be0982191723fdbdc8be901",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/18/us/politics/trump-xi-shenzhen-spy-scandal.html",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Trump Arrives in China Focused on Friendship With Xi, Not Nvidia Spy Scandal",
+          "url": "https://www.nytimes.com/2026/11/18/us/politics/trump-xi-shenzhen-spy-scandal.html",
+          "published_at": "2026-11-18T18:52:04.000000Z",
+          "content_hash": "sha256:97c3c629aebfb948d07db078adc3f447b36078ed0dcc9e8d06b2a3cea711b8d5",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/live/2026/11/18/world/trump-china-asia-apec",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Trump, Xi and Putin Shake Hands as Leaders Gather in China",
+          "url": "https://www.nytimes.com/live/2026/11/18/world/trump-china-asia-apec",
+          "published_at": "2026-11-19T03:58:59.000000Z",
+          "content_hash": "sha256:17aad0e7d072133368887499d0cf806514384874c1fb7946c0140c744924ff57",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/11/18/xi-personally-greets-trump-shenzhen-rare-gesture/",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Xi personally greets Trump in Shenzhen in rare gesture",
+          "url": "https://www.washingtonpost.com/world/2026/11/18/xi-personally-greets-trump-shenzhen-rare-gesture/",
+          "published_at": "2026-11-18T12:45:00.000000Z",
+          "content_hash": "sha256:e53c62b4ca4de354a023412f1c97565c6d4a0e5ea1b1928032f877cd6cd7bf89",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/11/18/trump-arrives-shenzhen-china-where-xi-jinpings-family-history-runs-deep/",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Trump arrives in Shenzhen, China, where Xi Jinping’s family history runs deep",
+          "url": "https://www.washingtonpost.com/world/2026/11/18/trump-arrives-shenzhen-china-where-xi-jinpings-family-history-runs-deep/",
+          "published_at": "2026-11-18T10:40:23.000000Z",
+          "content_hash": "sha256:fc6773fd95cdde09f1966ea2881d78ffed89ee586d4ce13ee7f81502526e1503",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "give-three-found-dead-four-released",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Police release four arrested over deaths of man, woman and girl",
+        "body": {},
+        "lede": {
+          "text": "South-East Jutland Police on Wednesday evening released four people arrested after a man of 62, a woman of 48 and a 10-year-old girl were found dead at their home near Give.",
+          "sources": [
+            "kristeligt_dagblad",
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4235f456-fdeb-4da7-93c4-39654fe29800",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Politiet løslader fire anholdte i sag om tre døde ved Give",
+          "url": "https://www.kristeligt-dagblad.dk/politi-loeslader-fire-anholdte-i-sag-om-tre-doede-i-give",
+          "published_at": "2026-11-18T20:57:13.000000Z",
+          "content_hash": "sha256:41e874b8238042c130aa3c75fe2f0f608d3a88bee1abe9a4f5b499f346053db4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:bc535dfa-59e5-530b-a218-22acc3f4d709",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "To voksne og et barn på ti år er fundet døde på ejendom nær Give",
+          "url": "https://www.berlingske.dk/indland/to-voksne-og-et-barn-paa-ti-aar-er-fundet-doede-paa-ejendom-naer-give",
+          "published_at": "2026-11-18T17:32:44.000000Z",
+          "content_hash": "sha256:a8457a3faa0cffabe86450b19fb4304a790d2bb2a92b35c291f2840f3971fb64",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:reel:ea1c52a8-343a-4755-b2cf-553d27bca47b",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Tre fundet døde i Give - flere personer er anholdt",
+          "url": "https://www.dr.dk/nyheder/indland/reels/tre-fundet-doede-i-give-flere-personer-er-anholdt",
+          "published_at": "2026-11-18T19:56:10.000000Z",
+          "content_hash": "sha256:e5f3ce9e0529d0b07e4659e551a13c0e64f9eed142431631ad39a51dda891682",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11066042",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "To voksne og et barn på 10 år fundet døde nær Give",
+          "url": "https://politiken.dk/danmark/art11066042/To-voksne-og-et-barn-p%C3%A5-10-%C3%A5r-fundet-d%C3%B8de-n%C3%A6r-Give",
+          "published_at": "2026-11-18T16:45:45.000000Z",
+          "content_hash": "sha256:ff9b224e6b2c708f6929ef6442095691ac61937908684f4bc6854e0568216190",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-18-tre-personer-fundet-doede",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "To voksne og et barn fundet døde på ejendom – flere er anholdt",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-18-tre-personer-fundet-doede",
+          "published_at": "2026-11-18T16:43:58.000000Z",
+          "content_hash": "sha256:5560c25f42c449338cb6dce2ec5b23ebe7ba40f5b07290c2eb3a6560b131042c",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19848715",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Politi har løsladt fire anholdte i sag om tre døde i Give",
+          "url": "https://jyllands-posten.dk/indland/ECE19848715/politi-har-loesladt-fire-anholdte-i-sag-om-tre-doede-i-give/",
+          "published_at": "2026-11-18T20:59:52.000000Z",
+          "content_hash": "sha256:3f030f27d85cb33b3e7199af597b6b04cc97ac1083f84b52ae6ee3cc3789a48f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "phone-fraud-network-nine-arrested",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Nine charged with phone fraud that took 10 million kroner from 288 people",
+        "body": {},
+        "lede": {
+          "text": "Police arrested nine people on Tuesday, suspected of phone fraud that took at least 10 million kroner from 288 people by posing as bank staff; all nine denied the charges on Wednesday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "politiken",
+            "dr",
+            "tv2"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "93b4424c-0216-46ce-9d3b-30439ffc042d",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Svindlere bombarderer med sms'er og så ringer de som bankfolk",
+          "url": "https://www.kristeligt-dagblad.dk/svindlere-bombarderer-med-smser-og-saa-ringer-de-fra-banken",
+          "published_at": "2026-11-18T08:04:57.000000Z",
+          "content_hash": "sha256:0c03385742c6092e307ff3bafec52c6d909500197fc41ba28068282c32a463bc",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b70a98da-cad8-4ff9-8380-fecc5ae9652f",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Netværk sigtes for at ville svindle 6000 borgere for 220 milioner",
+          "url": "https://www.kristeligt-dagblad.dk/netvaerk-sigtes-ville-svindle-6000-borgere-220-milioner",
+          "published_at": "2026-11-18T16:28:13.000000Z",
+          "content_hash": "sha256:9e4384d617c353f4de88f38482163849c79626b8235cf4905631092b71c2efcc",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a431470b-6901-5284-8e6c-989107d94045",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Ni personer anholdt og mistænkt for millionsvindel",
+          "url": "https://www.berlingske.dk/indland/ni-personer-anholdt-og-mistaenkt-for-millionsvindel",
+          "published_at": "2026-11-18T06:36:43.000000Z",
+          "content_hash": "sha256:d95b2369f0e3f1e393b77e744a835e12f0d8d8f8e584f18a3d84f4dc16578ab9",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:dccf78fa-b745-4aaa-870b-d27413b4f42a",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Ni personer er anholdt: Mistænkt for stå bag organiseret svindelnetværk",
+          "url": "https://www.dr.dk/nyheder/indland/ni-personer-er-anholdt-mistaenkt-staa-bag-organiseret-svindelnetvaerk",
+          "published_at": "2026-11-18T06:18:47.000000Z",
+          "content_hash": "sha256:511512f55331e8f4ce9dc7cb741eb311e0fce2fb3b4c666151666f3820aeb6f4",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11064756",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Ni personer anholdt og mistænkt for millionsvindel",
+          "url": "https://politiken.dk/danmark/art11064756/Ni-personer-anholdt-og-mist%C3%A6nkt-for-millionsvindel",
+          "published_at": "2026-11-18T06:28:43.000000Z",
+          "content_hash": "sha256:f6ec127ec2b08f4d7816c2db95a5fa0b0150c02cee2f763bbfb5b6cd939f5e3a",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/krimi/2026-11-18-ni-personer-anholdt-efter-massiv-politiaktion",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Ni personer anholdt i massiv politiaktion",
+          "url": "https://nyheder.tv2.dk/krimi/2026-11-18-ni-personer-anholdt-efter-massiv-politiaktion",
+          "published_at": "2026-11-18T05:41:31.000000Z",
+          "content_hash": "sha256:fcc340b170c2ef7ba150ece32ca227ee63ff09f8674261da37c38942edd2aae3",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19844700",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Ni personer anholdt i aktion mod bedragerinetværk: Mistænkt for at svindle 300 borgere",
+          "url": "https://jyllands-posten.dk/nyhedsoverblik/ECE19844700/nyhedsoverblik/",
+          "published_at": "2026-11-18T04:26:00.000000Z",
+          "content_hash": "sha256:2eadb4f7cb9068653241da5276f4fb9348d70f42a5b468b1396d2fbc678e5158",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "rental-income-checks-98-percent-errors",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Tax agency finds errors in 98 per cent of rental income checks",
+        "body": {},
+        "lede": {
+          "text": "Skattestyrelsen, the Danish tax agency, found errors or omissions in 98 per cent of its checks on income from letting homes through platforms such as Airbnb.",
+          "sources": [
+            "berlingske",
+            "tv2",
+            "borsen",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/fejl-hos-98-pct-boligejere-snyder-med-airbnb-penge",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Fejl hos 98 pct.: Boligejere snyder med Airbnb-penge",
+          "url": "https://borsen.dk/nyheder/okonomi/fejl-hos-98-pct-boligejere-snyder-med-airbnb-penge",
+          "published_at": "2026-11-18T13:47:33.000000Z",
+          "content_hash": "sha256:85bfaf222d9f5bd7e3d9d0d8a0520862dc912601dd694e76f875761ad668221d",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b15c87e8-084b-5a26-b42a-2519b3c3238a",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Styrelse finder fejl i 98 procent af kontroller af lejeindtægter",
+          "url": "https://www.berlingske.dk/danmark/styrelse-finder-fejl-i-98-procent-af-kontroller-af-lejeindtaegter",
+          "published_at": "2026-11-18T17:25:47.000000Z",
+          "content_hash": "sha256:c850fcc6cc8667a9e58f4790f5f2360e5b9a3c1f450c98fd78f870c561c4f2be",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:69c5baff-0e2e-4069-9be8-45eebf331cc1",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Fejl hos 98 procent i kontrol af skattebetaling fra boligudlejning",
+          "url": "https://www.dr.dk/nyheder/seneste/fejl-hos-98-procent-i-kontrol-af-skattebetaling-fra-boligudlejning",
+          "published_at": "2026-11-18T12:47:15.000000Z",
+          "content_hash": "sha256:ab0403ddda4e19b4fe3cbbda9257af2cef1999979e08c1078066191c83c0698f",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-18-skattestyrelsen-afsloerer-omfattende-fejl-blandt-udlejere",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Skattestyrelsen afslører omfattende fejl blandt udlejere",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-18-skattestyrelsen-afsloerer-omfattende-fejl-blandt-udlejere",
+          "published_at": "2026-11-18T12:32:16.000000Z",
+          "content_hash": "sha256:a93cde8a2ef70cbbad5d5510882c52db8ae88d1f3992949c8175d2a7be67b228",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "unemployment-94500-october",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Unemployment rises by 300 to 94,500 in October",
+        "body": {},
+        "lede": {
+          "text": "Full-time unemployment rose by 300 in October to 94,500, or 3.1 per cent, according to the Danish Agency for Labour Market and Recruitment; it has risen in 16 of the latest 17 months.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "berlingske",
+            "politiken",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7ff8b361-47aa-4642-8e80-3eea532e9ca4",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Ledigheden vokser fortsat trods beskæftigelsesboom",
+          "url": "https://www.kristeligt-dagblad.dk/300-flere-blev-ledige-i-oktober",
+          "published_at": "2026-11-18T07:09:49.000000Z",
+          "content_hash": "sha256:ee93510f9f2920a2dfd806fa581c41520d0acfad2ad13f74549ff19c778fa35d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:ced2d4ed-b674-5852-a641-1705086427cf",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Ledigheden vokser fortsat trods beskæftigelsesboom",
+          "url": "https://www.berlingske.dk/business/ledigheden-vokser-fortsat-trods-beskaeftigelsesboom",
+          "published_at": "2026-11-18T07:31:46.000000Z",
+          "content_hash": "sha256:49f55f0688c4a21853c2faa7231d419400edea8b8d084a5a109e0b8be4c56990",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:1417dbf9-17e3-46cf-8ebd-3ffd54d7ce2b",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "300 flere ledige i oktober",
+          "url": "https://www.dr.dk/nyheder/seneste/300-flere-ledige-i-oktober",
+          "published_at": "2026-11-18T07:41:12.000000Z",
+          "content_hash": "sha256:e24b8253bed05a5ae4a23bc29c0ada32b37363ac05d9db5da77b7f1e6b63467d",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/koen-af-arbejdslose-blev-lidt-laengere-i-oktober",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Køen af arbejdsløse blev lidt længere i oktober",
+          "url": "https://borsen.dk/nyheder/okonomi/koen-af-arbejdslose-blev-lidt-laengere-i-oktober",
+          "published_at": "2026-11-18T09:30:21.000000Z",
+          "content_hash": "sha256:e2e1076d83c68b7db1d9820c15f6788ab887812e79962e58f3f91d9d98a13451",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11064777",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Ledigheden vokser fortsat trods beskæftigelsesboom",
+          "url": "https://politiken.dk/danmark/art11064777/Ledigheden-vokser-fortsat-trods-besk%C3%A6ftigelsesboom",
+          "published_at": "2026-11-18T07:11:38.000000Z",
+          "content_hash": "sha256:75be54677e6aee63397d30e1999f94c1a28b30f3d3970301601e69800ddfa816",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "eva-smith-first-female-law-professor-dies",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Obituary",
+      "copy": {
+        "headline": "Eva Smith, Denmark's first female law professor, dies at 84",
+        "body": {},
+        "lede": {
+          "text": "Eva Smith, who became Denmark's first female law professor at the University of Copenhagen in 1990, died suddenly on Tuesday aged 84, her family says.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr",
+            "tv2"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d6de32f6-c510-4014-b82e-72d559efb7df",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Danmarks første kvindelige juraprofessor Eva Smith er død - 84 år",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/danmarks-foerste-kvindelige-juraprofessor-eva-smith-er-doed-84-aar",
+          "published_at": "2026-11-18T07:35:00.000000Z",
+          "content_hash": "sha256:1d6a183035baa61b3488b537c8f9a001bd58f9283b97fefb932013a7014a116b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d31874d3-6551-5f16-a4ad-f128db71220b",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Danmarks første kvindelige juraprofessor Eva Smith er død",
+          "url": "https://www.berlingske.dk/indland/danmarks-foerste-kvindelige-juraprofessor-eva-smith-er-doed",
+          "published_at": "2026-11-18T07:30:50.000000Z",
+          "content_hash": "sha256:f24ccda73c5b8419b922b2a5ebb6d55d9ea4f6e4cd2464e85c72b6224a072d03",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:f7581789-30d0-47c5-ac82-88583223c44b",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Juraprofessor Eva Smith er død",
+          "url": "https://www.dr.dk/nyheder/indland/juraprofessor-eva-smith-er-doed",
+          "published_at": "2026-11-18T07:40:41.000000Z",
+          "content_hash": "sha256:987c25fd60350809fbe01a62aa2e0f854a7ad1e52a40b2a9ae154980c138e4d2",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19845581",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Eva Smith fortrød kun to ting i sit liv: »Det har jeg været meget forbandet over«",
+          "url": "https://jyllands-posten.dk/indland/ECE19845581/eva-smith-fortroed-kun-to-ting-i-sit-liv-det-har-jeg-vaeret-meget-forbandet-over/",
+          "published_at": "2026-11-18T11:09:20.000000Z",
+          "content_hash": "sha256:50ba94b5dd30b600d7b8eb83866ad2afac33834020f980184a597986d4c98e19",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-18-danmarks-foerste-kvindelige-juraprofessor-eva-smith-er-doed",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Danmarks første kvindelige juraprofessor Eva Smith er død",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-18-danmarks-foerste-kvindelige-juraprofessor-eva-smith-er-doed",
+          "published_at": "2026-11-18T07:40:26.000000Z",
+          "content_hash": "sha256:942991ab663287ce751e5aa011233d0fab648d92b4204e112509a461a11df841",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "wenneberg-quits-demolition-firm-board",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "MP to leave demolition firm's board after criticism",
+        "body": {},
+        "lede": {
+          "text": "Signe Wenneberg, an MP, will leave the board of LH Hockerup, a demolition firm, at the end of the year; she has been reported to police over social-media posts criticising house demolitions.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "borsen",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e20d7f23-b60a-4afe-8245-0f669f77b384",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Signe Wenneberg stopper i nedrivningsfirma efter hård kritik",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/signe-wenneberg-stopper-i-nedrivningsfirma-efter-haard-kritik",
+          "published_at": "2026-11-18T15:55:37.000000Z",
+          "content_hash": "sha256:89c338f3215f45338b7113e8ea49c8f2ea23030a881c49cec7e0526d804132bc",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f46bcbb2-591b-55db-aa61-40993bed8e77",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Signe Wenneberg stopper i nedrivningsfirma efter hård kritik",
+          "url": "https://www.berlingske.dk/politik/signe-wenneberg-stopper-i-nedrivningsfirma-efter-haard-kritik",
+          "published_at": "2026-11-18T15:57:46.000000Z",
+          "content_hash": "sha256:7858f0474337601b09225abe12eec301341e2850e6c2a12ffb151bf8dbac92ac",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/signe-wenneberg-stopper-i-nedrivningsfirma-efter-hard-kritik",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Signe Wenneberg stopper i nedrivningsfirma efter hård kritik",
+          "url": "https://borsen.dk/nyheder/politik/signe-wenneberg-stopper-i-nedrivningsfirma-efter-hard-kritik",
+          "published_at": "2026-11-18T15:58:56.000000Z",
+          "content_hash": "sha256:da2edd9f813e8afc748aa06d5cf5534513eb084f57549f03db56083293382e68",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:b148b1e2-c66f-4c17-ba15-d2fd1e8d2aaa",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Signe Wenneberg stopper i nedrivningsfirma efter hård kritik",
+          "url": "https://www.dr.dk/nyheder/politik/signe-wenneberg-stopper-i-nedrivningsfirma-efter-haard-kritik",
+          "published_at": "2026-11-18T18:27:30.000000Z",
+          "content_hash": "sha256:7195ff55acfda6350d325f671a112186ccc593f672dbb3a91c127172da692423",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "copenhagen-green-ring-park-plan",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "City council majority wants a 10-kilometre green ring round old Copenhagen",
+        "body": {},
+        "lede": {
+          "text": "Five parties with a majority on Copenhagen City Council want the city's 17th-century fortification ring turned into a continuous 10-kilometre park, starting with a study of cost and timing.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "26135c8b-cd41-42c1-890d-0a71f5ade1bc",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Flertal på rådhus vil have en grøn ring om indre København",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/flertal-paa-raadhus-vil-have-en-groen-ring-om-indre-koebenhavn",
+          "published_at": "2026-11-18T07:03:33.000000Z",
+          "content_hash": "sha256:c080386c6e27c3484015406e389e483dca3a1bfcf2dc5466f5a39edfa10aa36e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:bdb7f326-b1f1-4968-95de-d496a89eb257",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Politikere vil lave 10 kilometer lang grøn park rundt om det ældste København",
+          "url": "https://www.dr.dk/nyheder/indland/politikere-vil-lave-10-kilometer-lang-groen-park-rundt-om-det-aeldste-koebenhavn",
+          "published_at": "2026-11-18T16:19:24.000000Z",
+          "content_hash": "sha256:53f0ba351ac8724ef4e623ec503ba5fce49e9016c760421f95c55fb87d1691c4",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11053981",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Lokalpolitikere vil genskabe gigantisk grøn park gennem København",
+          "url": "https://politiken.dk/debat/debatindlaeg/art11053981/Lokalpolitikere-vil-genskabe-gigantisk-gr%C3%B8n-park-gennem-K%C3%B8benhavn",
+          "published_at": "2026-11-18T09:48:43.000000Z",
+          "content_hash": "sha256:4d647c31e914b2995952bc9cc7098c9ea6b1f20c03bf385d40c7304352f8ffa0",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:11fe0919-979c-56a0-a786-15a7a8ea8471",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Flertal på rådhus vil have en grøn ring om indre København",
+          "url": "https://www.berlingske.dk/politik/flertal-paa-raadhus-vil-have-en-groen-ring-om-indre-koebenhavn",
+          "published_at": "2026-11-18T07:04:45.000000Z",
+          "content_hash": "sha256:2e9d3d4359220a5c524f7589912d80bcabc640311591810bd392c1472ed8cc3e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "motorway-emergency-corridor-rule",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Drivers must open a lane for emergency vehicles in motorway queues",
+        "body": {},
+        "lede": {
+          "text": "Drivers on Danish motorways are to pull to either side when traffic slows below 10 kilometres an hour or stops, leaving a corridor for emergency vehicles, under a new national practice.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "00df0d84-27f8-4ab9-997d-b4da626251ff",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Bilister skal fremover holde ind ved langsom trafik på motorveje",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/bilister-skal-fremover-holde-ind-ved-langsom-trafik-paa-motorveje",
+          "published_at": "2026-11-18T06:15:05.000000Z",
+          "content_hash": "sha256:119aac8c8190875b4b17abdcc9d13b9a35a5734a9d73ba5e916c58e6ed1ab7ee",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:9a9f7d84-f629-42bf-82cc-1ea8530acdc5",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Ny praksis på motorvejen skal få de blå blink hurtigere frem",
+          "url": "https://www.dr.dk/nyheder/indland/ny-regel-paa-motorvejen-skal-faa-de-blaa-blink-hurtigere-frem",
+          "published_at": "2026-11-18T05:00:00.000000Z",
+          "content_hash": "sha256:551c15d4a718471c67941edf72d0b0ff2e0c5a9ca8a949ddb9266c46e398b4e9",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:2b2786da-f1d2-58b8-8b92-d47559e6ef31",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Bilister skal fremover holde ind ved langsom trafik på motorveje",
+          "url": "https://www.berlingske.dk/danmark/bilister-skal-fremover-holde-ind-ved-langsom-trafik-paa-motorveje",
+          "published_at": "2026-11-18T07:21:43.000000Z",
+          "content_hash": "sha256:dc91a67eccbd1977bee153489474434c3938e068d37f86579f7739b0979a4912",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-18-ny-regler-for-koekoersel-paa-motorvej-fra-januar",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Ny regel for køkørsel på motorvej",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-18-ny-regler-for-koekoersel-paa-motorvej-fra-januar",
+          "published_at": "2026-11-18T07:46:27.000000Z",
+          "content_hash": "sha256:3993d7c46901a0d43df3b7bab9816a74b11318d47b172975d283704eeea0f52d",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11064754",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Nye regler for bilister ved sneglefart på motorvejen",
+          "url": "https://politiken.dk/danmark/art11064754/Nye-regler-for-bilister-ved-sneglefart-p%C3%A5-motorvejen",
+          "published_at": "2026-11-18T06:32:48.000000Z",
+          "content_hash": "sha256:4bd87573449c2376dd1846bd9621db6cdedeb81a2913f72aedc3b946e02f9473",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15292486/?publisherId=13559844&lang=da",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Nu bliver udrykningskorridorer national praksis på danske motorveje",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15292486/nu-bliver-udrykningskorridorer-national-praksis-pa-danske-motorveje?lang=da",
+          "published_at": "2026-11-18T05:00:00.000000Z",
+          "content_hash": "sha256:5678f4a6be7ed37b305eb41b61a6cfd2c21a98be793a2bb4a3776d4d9c9d8e10",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "anthropic-ipo-priced-83-dollars",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Anthropic raises 81 billion dollars in record stock market listing",
+        "body": {},
+        "lede": {
+          "text": "Anthropic, the company behind the Claude chatbot, priced its shares at 83 dollars, above the expected range, raising more than 81 billion dollars in the biggest stock market listing ever; trading begins on Thursday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e86a05de-5235-443d-9c12-eb660000fa8c",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Anthropic slår rekord ved børsnotering og overgår SpaceX",
+          "url": "https://www.kristeligt-dagblad.dk/udland/medier-anthropic-fastsaetter-hoejere-aktiepris-end-ventet",
+          "published_at": "2026-11-18T22:22:39.000000Z",
+          "content_hash": "sha256:346d0153439e491fce792a38a21f6a6d29d319f77e7cfc95ddb0f9138ab16bd7",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:db404c21-2376-4e07-a270-168f9ab418c1",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Selskabet bag Claude går på børsen med milliardudbud: 'Det her er spektakulært'",
+          "url": "https://www.dr.dk/nyheder/penge/ai-gigant-gaar-paa-boersen-til-en-vaerdi-af-1500-milliarder-dollar",
+          "published_at": "2026-11-18T23:40:19.000000Z",
+          "content_hash": "sha256:d120f64f08f3d3375383dccb5bbd19f7b4c7a9df5f27cf3b6383a70dc4c736c7",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:26afdd31-4412-5abb-a26b-504c537d9178",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Anthropic fastsætter udbudskurs til 83 dollar – kan blive en af verdens største børsnoteringer",
+          "url": "https://www.berlingske.dk/business/anthropic-fastsaetter-udbudskurs-til-83-dollar--kan-blive-en-af-verdens-stoerste-boersnoteringer",
+          "published_at": "2026-11-18T21:52:43.000000Z",
+          "content_hash": "sha256:b3f82e49eb0ba97df60099c778f13cee21f69e813d638181c83bc4bacb193f71",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/medier-anthropic-fastsaetter-borskurs-hojere-end-udbudsniveauet",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Medier: Anthropic fastsætter børskurs højere end udbudsniveauet",
+          "url": "https://borsen.dk/nyheder/virksomheder/medier-anthropic-fastsaetter-borskurs-hojere-end-udbudsniveauet",
+          "published_at": "2026-11-18T23:03:59.000000Z",
+          "content_hash": "sha256:f823eb5641065a18991c43da04f0103a01c2651c340eeb1101a64099cf31f2eb",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "5f8b63e0-aaf7-48d4-8695-c8195043c537",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "FirstFT: Anthropic prices IPO at $83 a share",
+          "url": "https://www.ft.com/content/5f8b63e0-aaf7-48d4-8695-c8195043c537",
+          "published_at": "2026-11-18T22:20:12.000000Z",
+          "content_hash": "sha256:482b6bd82f13f5181b247b15f551af451ef4155fe2e57a67eddf1e280ad4b26e",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "62c0510b-ca65-441e-9baf-675b93903b9e",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Anthropic raises $81bn in record IPO",
+          "url": "https://www.ft.com/content/62c0510b-ca65-441e-9baf-675b93903b9e",
+          "published_at": "2026-11-18T22:04:50.000000Z",
+          "content_hash": "sha256:7140218a2e94c1d4e9c36309c46457a1b1b934b7e34593bc40703d50f6d716a9",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/technology/2026/nov/18/anthropic-share-price-stock-market-ipo",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Anthropic sets share price at $83 for stock market debut, above expected range",
+          "url": "https://www.theguardian.com/technology/2026/nov/18/anthropic-share-price-stock-market-ipo",
+          "published_at": "2026-11-18T21:39:15.000000Z",
+          "content_hash": "sha256:fa4b2aa7e9d41e1e5054c726e9dee4f20bea08d537484b0bd981de8bdd9e8e8f",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/18/technology/anthropic-ipo-pricing.html",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Anthropic Sells $81.3 Billion in Shares for a Record IPO",
+          "url": "https://www.nytimes.com/2026/11/18/technology/anthropic-ipo-pricing.html",
+          "published_at": "2026-11-19T00:41:26.000000Z",
+          "content_hash": "sha256:b076fb420562e65a2f66bdac44fa68c564c22217f507d3eb307f7862ef1253fc",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/business/2026/11/18/anthropic-valued-15-trillion-by-investors-it-completes-its-ipo/",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Anthropic completes its IPO and joins the ranks of the most valuable corporations",
+          "url": "https://www.washingtonpost.com/business/2026/11/18/anthropic-valued-15-trillion-by-investors-it-completes-its-ipo/",
+          "published_at": "2026-11-19T00:07:58.000000Z",
+          "content_hash": "sha256:0482ce4583d6092fa966b2ffbc8ac7f40837c7431520dbe377d933c71d5e7306",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004076982",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Anthropic Prices IPO at $83 a Share on Strong Demand",
+          "url": "https://www.wsj.com/finance/stocks/anthropic-prices-ipo-at-83-a-share-0290494c",
+          "published_at": "2026-11-18T23:49:00.000000Z",
+          "content_hash": "sha256:e5164833a4e3c959f139018c7ec76f5c1a91f33d4605f82f425301aaa3a3e04b",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004076019",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Anthropic Sells More Shares Than Planned at a Higher Price Than Expected",
+          "url": "https://www.wsj.com/finance/stocks/anthropic-sells-more-shares-than-planned-at-a-higher-price-than-expected-4b511002",
+          "published_at": "2026-11-18T22:35:00.000000Z",
+          "content_hash": "sha256:55939e8e140a2121d90a85c7925f3328f52fd9d143303bd0ec7b642e24ff225f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "crimea-bridge-hit-again-nov18",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Bridge linking Crimea to Russia is attacked again, governor says",
+        "body": {},
+        "lede": {
+          "text": "Traffic on the Crimean Bridge, which links annexed Crimea to the Russian mainland, was temporarily halted after a new attack on Wednesday, two days after Ukrainian strikes badly damaged it, Crimea's Russian-backed governor said.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr",
+            "guardian",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "dd5f1fa4-f851-4ba7-aba2-8af28a938960",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Beskadiget Krimbro meldes ramt i nyt angreb",
+          "url": "https://www.kristeligt-dagblad.dk/udland/beskadiget-krimbro-meldes-ramt-i-nyt-angreb",
+          "published_at": "2026-11-18T23:11:57.000000Z",
+          "content_hash": "sha256:2ef12caaa6c04b03a88ebcbf562811fa48df4fc213af65aeb1f4edc307dc3f99",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:432ab52e-7c97-5fe9-ad0e-8ca996c18e30",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Beskadiget Krimbro meldes ramt i nyt angreb",
+          "url": "https://www.berlingske.dk/internationalt/beskadiget-krimbro-meldes-ramt-i-nyt-angreb",
+          "published_at": "2026-11-18T23:55:45.000000Z",
+          "content_hash": "sha256:9ec87553cadd0af0f5198a0d3cda960f898726b6701335561b962cf17ea25d4f",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ad185437-40ee-42af-9042-945fe01e53c2",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Beskadiget Krimbro meldes ramt i nyt angreb",
+          "url": "https://www.dr.dk/nyheder/udland/beskadiget-krimbro-meldes-ramt-i-nyt-angreb",
+          "published_at": "2026-11-19T00:44:10.000000Z",
+          "content_hash": "sha256:bf5af957842f44d8d00046a565a1f87b9519868528acf5cec9638a237bc149af",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cm879dqn3e1jo",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Crimean Bridge attacked again, Russian official says",
+          "url": "https://www.bbc.co.uk/news/articles/cm879dqn3e1jo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-19T01:05:03.000000Z",
+          "content_hash": "sha256:f77594bc2258ec08c2745242a57b55f739cf5834e6e7830805acab1869f3194d",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/19/kerch-bridge-crimea-russia-attacked-again-ukraine",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Crimea bridge has been attacked again, says Russian-installed governor",
+          "url": "https://www.theguardian.com/world/2026/nov/19/kerch-bridge-crimea-russia-attacked-again-ukraine",
+          "published_at": "2026-11-18T23:27:37.000000Z",
+          "content_hash": "sha256:68585fb14f08538142a1ec7b40a22f4acc0fa69cc691581c55c882d19a5ab4b4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "jeffries-nominated-house-speaker",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Democrats nominate Hakeem Jeffries as speaker of the US House",
+        "body": {},
+        "lede": {
+          "text": "House Democrats on Wednesday nominated Hakeem Jeffries, their leader since 2023, for speaker, putting him in line to be the chamber's first Black speaker when the full House votes on 3 January 2027.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "wapo",
+            "nytimes",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "301a8dd2-8576-40c5-95a9-f99e01d09f43",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Hakeem Jeffries kan blive første sorte formand for Repræsentanternes Hus",
+          "url": "https://www.kristeligt-dagblad.dk/udland/demokrater-udpeger-hakeem-jeffries-som-formand-huset",
+          "published_at": "2026-11-18T15:52:21.000000Z",
+          "content_hash": "sha256:e873e47ff44c16206b097967fd93bebb0d5c7f0aaad282d2ef109c872cbb0c6e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:481e0306-c127-568b-bfc5-37570b042c8f",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Hakeem Jeffries kan blive første sorte formand for Repræsentanternes Hus",
+          "url": "https://www.berlingske.dk/internationalt/hakeem-jeffries-kan-blive-foerste-sorte-formand-for-repraesentanternes-hus",
+          "published_at": "2026-11-18T16:32:45.000000Z",
+          "content_hash": "sha256:e3e47f33369287e7beeeb12e934efec364a8b2a786735236808374f48fb4d828",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/demokrater-udpeger-hakeem-jeffries-som-formand-for-huset",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Demokrater udpeger Hakeem Jeffries som formand for Huset",
+          "url": "https://borsen.dk/nyheder/udland/demokrater-udpeger-hakeem-jeffries-som-formand-for-huset",
+          "published_at": "2026-11-18T17:06:38.000000Z",
+          "content_hash": "sha256:1219d6aaf696cd501a9d5a4ec09448eb39afabb3759dcd82843b28103621952e",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:aeb8a8aa-8689-4fc9-8b2b-079ff7c1f931",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Demokraterne peger på Hakeem Jeffries som formand for Repræsentanternes Hus",
+          "url": "https://www.dr.dk/nyheder/seneste/demokraterne-peger-paa-hakeem-jeffries-som-formand-repraesentanternes-hus",
+          "published_at": "2026-11-18T16:32:44.000000Z",
+          "content_hash": "sha256:4dc9174ae45fb7fccbb72153c2db0c0fefcf63da79c19430997a80c45ffc6905",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11054838",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Obama kan lide ham, andre giver ham grimme øgenavne. Nu er han en af USA's mest magtfulde mænd",
+          "url": "https://politiken.dk/internationalt/int_usa/art11054838/Obama-kan-lide-ham-andre-giver-ham-grimme-%C3%B8genavne.-Nu-er-han-en-af-USAs-mest-magtfulde-m%C3%A6nd",
+          "published_at": "2026-11-18T09:54:44.000000Z",
+          "content_hash": "sha256:9c3fbc587834287716647641e3966a1cbf02012ebfae903774fb614f67270a40",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmy49873dn95o",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Democrats nominate Hakeem Jeffries to be US Speaker of the House",
+          "url": "https://www.bbc.co.uk/news/articles/cmy49873dn95o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-18T21:13:06.000000Z",
+          "content_hash": "sha256:1a1271d1fbdbe588d07791473332423dc42449bbbd122721cf73c4d409c536d0",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "9d0998cf-ffb8-4fe4-9f85-0c403b1966f9",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Democrats nominate Hakeem Jeffries as US House Speaker",
+          "url": "https://www.ft.com/content/9d0998cf-ffb8-4fe4-9f85-0c403b1966f9",
+          "published_at": "2026-11-18T17:05:39.000000Z",
+          "content_hash": "sha256:ac77d878d374f0eddc21c3dbcfbdcdf4918a25fc511464b5e59e0df8fb095014",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/18/hakeem-jeffries-house-speaker-nomination",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Democrats nominate Hakeem Jeffries as first Black House speaker despite progressives’ concerns",
+          "url": "https://www.theguardian.com/us-news/2026/nov/18/hakeem-jeffries-house-speaker-nomination",
+          "published_at": "2026-11-18T17:24:01.000000Z",
+          "content_hash": "sha256:16783b8fa1ef2203f280c0cda51477cb64c2d323199624414ca629c0976e69b5",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/18/us/politics/hakeem-jeffries-speaker-of-the-house-democrats.html",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Democrats Nominate Hakeem Jeffries for Speaker of the House, Making History",
+          "url": "https://www.nytimes.com/2026/11/18/us/politics/hakeem-jeffries-speaker-of-the-house-democrats.html",
+          "published_at": "2026-11-18T16:42:44.000000Z",
+          "content_hash": "sha256:c1119811b16316e93d22c45bcf84f9f5cdabc33cacc2b03c1666a15056af0bd7",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/11/18/house-democrats-nominate-hakeem-jeffries-speaker-next-year/",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Democrat Hakeem Jeffries nominated to be first Black speaker of House next year",
+          "url": "https://www.washingtonpost.com/politics/2026/11/18/house-democrats-nominate-hakeem-jeffries-speaker-next-year/",
+          "published_at": "2026-11-18T20:56:05.000000Z",
+          "content_hash": "sha256:35976a4372edc6525bf7497fd8e7b6a6db7365ce66a855f352a1fcf8d1be97a0",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004075939",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "House Democratic Leader Hakeem Jeffries won his party’s nomination for speaker in a closed-door vote with no declared opponent",
+          "url": "https://www.wsj.com/politics/democrats-back-hakeem-jeffries-for-speaker-in-secret-ballot-6403e6e1",
+          "published_at": "2026-11-18T23:38:00.000000Z",
+          "content_hash": "sha256:e78bda3760448e68e29bb3688ecdc336dac5b85e2fc8a07bb6f8997d289bd78d",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/11/18/least-seven-progressives-voted-against-hakeem-jeffries-speaker/",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "At least seven progressives voted against Hakeem Jeffries for speaker",
+          "url": "https://www.washingtonpost.com/politics/2026/11/18/least-seven-progressives-voted-against-hakeem-jeffries-speaker/",
+          "published_at": "2026-11-18T18:15:00.000000Z",
+          "content_hash": "sha256:bb02b9ddf7c571a83f1bc3c7cf9020df3997c7903827e7c2ee0246b11c93d0e4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "palantir-contract-parliament-not-told",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Defence Ministry did not tell parliament about Palantir contract",
+        "body": {},
+        "lede": {
+          "text": "The Defence Ministry did not tell parliament's Finance Committee, as it is obliged to, before the armed forces signed a contract last autumn to test war software from Palantir, an American IT firm.",
+          "sources": [
+            "borsen",
+            "altinget"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/forsvaret-indgik-aftale-med-trump-venligt-firma",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Forsvaret indgik aftale med Trump-venligt firma",
+          "url": "https://borsen.dk/nyheder/politik/forsvaret-indgik-aftale-med-trump-venligt-firma",
+          "published_at": "2026-11-18T09:56:12.000000Z",
+          "content_hash": "sha256:a75b38c2a962e992c0c56abae2c81f9f4fb7e09aee1295dd7a865c65e6bfc501",
+          "primary": true
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/forsvar/artikel/alvorlig-sag-troels-lund-orienterede-ikke-folketinget-inden-forsvaret-indgik-kontrakt-med-trump-venligt-firma",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "\"Alvorlig sag\": Troels Lund orienterede ikke Folketinget, inden Forsvaret indgik kontrakt med Trump-venligt firma",
+          "url": "https://www.altinget.dk/forsvar/artikel/alvorlig-sag-troels-lund-orienterede-ikke-folketinget-inden-forsvaret-indgik-kontrakt-med-trump-venligt-firma",
+          "published_at": "2026-11-18T00:00:00.000000Z",
+          "content_hash": "sha256:3f63d75a458b778b9919e39c1e37895a2fcc73424357d8afd3ecaf094511f0d4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "faderhuset-film-premieres",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Film about Danish sect opens to reviews of three to five stars",
+        "body": {},
+        "lede": {
+          "text": "Faderhuset, a docudrama about an evangelical church that existed from 1990 to 2013, opens on Thursday; the magazines Ekko and Soundvenue give it five stars of six, Kristeligt Dagblad four and Berlingske three.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e4b5070d-d30d-42ca-a360-bb16d09f9ed5",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "\"Faderhuset\" ryster og imponerer anmeldere",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/faderhuset-ryster-og-imponerer-anmeldere",
+          "published_at": "2026-11-18T20:16:51.000000Z",
+          "content_hash": "sha256:a862364f27f73968d42e705fabb64808e5e88ee6b97f3b936f3d33a84df30f00",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d529aed4-61e4-5034-9430-4436a28466d2",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Trine Dyrholm giver den gas i rollen som Faderhusets sære leder",
+          "url": "https://www.berlingske.dk/skaerm/trine-dyrholm-giver-den-gas-i-rollen-som-faderhusets-saere-leder",
+          "published_at": "2026-11-18T19:19:18.000000Z",
+          "content_hash": "sha256:62d72b745f672bcfe4d38a2bfe4178ff031ea2bdd2befec563b9104837eba544",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11039103",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Trine Dyrholm er eminent, mens Emma Sehested Høeg er helt formidabel",
+          "url": "https://politiken.dk/kultur/film_og_tv/art11039103/Trine-Dyrholm-er-eminent-mens-Emma-Sehested-H%C3%B8eg-er-helt-formidabel",
+          "published_at": "2026-11-18T18:59:57.000000Z",
+          "content_hash": "sha256:af694b0554c4f05f05ab21195a77e585a8e96bd7bfb3804081b54953139181dd",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/pleasure/i-ni-ar-var-han-med-i-danmarks-mest-omtalte-sekt-jeg-endte-med-at-vaere-lige-sa-slem-som-ruth",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "I ni år var han med i Danmarks mest omtalte sekt: “Jeg endte med at være lige så slem som Ruth”",
+          "url": "https://borsen.dk/nyheder/pleasure/i-ni-ar-var-han-med-i-danmarks-mest-omtalte-sekt-jeg-endte-med-at-vaere-lige-sa-slem-som-ruth",
+          "published_at": "2026-11-18T10:01:56.000000Z",
+          "content_hash": "sha256:f2045e180b5dd998fa46fada40c34a822c8eb93988ff37f2c8a9371d614af547",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nawa-green-electrification-cop31",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Climate",
+      "copy": {
+        "headline": "Climate minister keeps pushing for green electrification after EU drops the demand",
+        "body": {},
+        "lede": {
+          "text": "Samira Nawa, the climate minister, wants the UN climate summit's target of 35 per cent electrification by 2035 to specify green power, though the EU has dropped that demand.",
+          "sources": [
+            "kristeligt_dagblad",
+            "altinget"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "848345cc-6b37-456d-912b-b0ef90b904c4",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Klimaminister vil sætte en fod i døren for grøn elektrificering",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/klimaminister-vil-saette-en-fod-i-doeren-groen-elektrificering",
+          "published_at": "2026-11-18T07:23:23.000000Z",
+          "content_hash": "sha256:f69bb42a0cdecfa93a45cc53694b28466ab11db5b1ab6548fef6c511681bf09e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:83852866-3326-5368-9d68-2592d47c00d0",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Klimaminister er klar til at pille egen pynt af COP-juletræet",
+          "url": "https://www.berlingske.dk/politik/klimaminister-er-klar-til-at-pille-egen-pynt-af-cop-juletraeet",
+          "published_at": "2026-11-18T14:12:50.000000Z",
+          "content_hash": "sha256:a32010b9f50cf086168f7d6deccc3d5101b201496828a33f98e53d53965e417f",
+          "primary": false
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/klima/artikel/eu-nedjusterer-krav-om-groen-elektrificering-der-bliver-noedt-til-at-vaere-noget-pragmatisme",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "EU nedjusterer krav om ”grøn” elektrificering: ”Der bliver nødt til at være noget pragmatisme”",
+          "url": "https://www.altinget.dk/klima/artikel/eu-nedjusterer-krav-om-groen-elektrificering-der-bliver-noedt-til-at-vaere-noget-pragmatisme",
+          "published_at": "2026-11-19T02:00:00.000000Z",
+          "content_hash": "sha256:a9c613eb127afcd6fba15f385515a4c36bae35bb6156cdd3adbd620718b15384",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "hafnia-drops-torm-merger",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Hafnia drops merger plans with Torm and will hand its stake to shareholders",
+        "body": {},
+        "lede": {
+          "text": "Hafnia, an Oslo-listed tanker company, dropped its merger plans with Torm, a Danish rival, on Wednesday and will give its shareholders its stake of just under 20 per cent, worth 687 million dollars.",
+          "sources": [
+            "borsen",
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/hafnia-opgiver-at-overtage-torm-vil-uddele-aktier-for-milliarder",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Hafnia opgiver at overtage Torm – vil uddele aktier for milliarder",
+          "url": "https://borsen.dk/nyheder/virksomheder/hafnia-opgiver-at-overtage-torm-vil-uddele-aktier-for-milliarder",
+          "published_at": "2026-11-18T07:31:19.000000Z",
+          "content_hash": "sha256:c0bd33ff07cac7c63399e7aac24cfe55386eb1ecf0ca1a3155abb06c904d34d8",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2bda7448-ebbe-462c-990b-ecbad26bad14",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Torm-sammenlægning med Hafnia-rederi droppes",
+          "url": "https://www.kristeligt-dagblad.dk/torm-sammenlaegning-med-hafnia-rederi-droppes",
+          "published_at": "2026-11-18T07:48:03.000000Z",
+          "content_hash": "sha256:0fd2f84692c5a3e61b700fac74894804fa86ee8449aa7708770f7291046a1d91",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/torm-slar-tilbage-mod-hafnia-fusionsforslag-var-for-darlige",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Torm slår tilbage mod Hafnia: Fusionsforslag var for dårlige",
+          "url": "https://borsen.dk/nyheder/virksomheder/torm-slar-tilbage-mod-hafnia-fusionsforslag-var-for-darlige",
+          "published_at": "2026-11-18T12:22:05.000000Z",
+          "content_hash": "sha256:1139f46438c49e8dda5201d8c9aa37bfe218f4d7cd5e769b78d2c3f2613a11c1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "velux-websites-shut-cyber-incident",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Velux shuts most of its websites after a cyber-security incident",
+        "body": {},
+        "lede": {
+          "text": "Velux, the Danish window maker, shut most of its websites and online shops on Wednesday after what it calls a 'cyber-security incident'; production is unaffected, and it cannot say when the sites will reopen.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "767b45c1-74bd-4f19-98dd-1b459426eba9",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Velux lukker hjemmesider efter cyberhændelse",
+          "url": "https://www.kristeligt-dagblad.dk/velux-lukker-hjemmesider-efter-cyberhaendelse",
+          "published_at": "2026-11-18T19:18:33.000000Z",
+          "content_hash": "sha256:4a9f03cf9402304d27a6bde712d841b2c062f2cdcb6b7f82e42d89e9db5a0553",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:fd397477-67df-58e8-a9fe-d5bd10873abd",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Velux lukker hjemmesider efter cyberhændelse",
+          "url": "https://www.berlingske.dk/business/velux-lukker-hjemmesider-efter-cyberhaendelse",
+          "published_at": "2026-11-18T19:21:44.000000Z",
+          "content_hash": "sha256:c5815a8f613eaf863dd9d3aa2f850c5abba6fe541544e2c79edee9414f91cba2",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:eaeee78e-5829-4aa2-8a74-4d7343b9539d",
+          "input_id": "export-2026-11-19-0430",
+          "original_title": "Velux lukker hjemmesider i flere lande efter cyberhændelse",
+          "url": "https://www.dr.dk/nyheder/seneste/velux-lukker-hjemmesider-i-flere-lande-efter-cyberhaendelse",
+          "published_at": "2026-11-18T19:51:32.000000Z",
+          "content_hash": "sha256:5580e50262a8717cc6ffd2d933d74203009daf5a736c8fb774c5455c15926585",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "blue-parties-want-harris-off-committee",
+      "tonder-mayor-charged-pig-welfare",
+      "frederiksen-no-positive-word-headscarf",
+      "eu-proposes-45bn-euro-ukraine-loan",
+      "xi-hugs-trump-shenzhen-putin-bilateral",
+      "give-three-found-dead-four-released",
+      "phone-fraud-network-nine-arrested",
+      "rental-income-checks-98-percent-errors",
+      "unemployment-94500-october",
+      "eva-smith-first-female-law-professor-dies",
+      "wenneberg-quits-demolition-firm-board",
+      "copenhagen-green-ring-park-plan",
+      "motorway-emergency-corridor-rule",
+      "anthropic-ipo-priced-83-dollars",
+      "crimea-bridge-hit-again-nov18",
+      "jeffries-nominated-house-speaker",
+      "palantir-contract-parliament-not-told",
+      "faderhuset-film-premieres",
+      "nawa-green-electrification-cop31",
+      "hafnia-drops-torm-merger",
+      "velux-websites-shut-cyber-incident"
+    ]
+  }
+}
