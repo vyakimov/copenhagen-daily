@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-11-20-morning",
+ "cutoff_at": "2026-11-20T04:30:00.000000Z",
+ "started_at": "2026-11-20T04:30:00.383345Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-11-20T04:30:00.798476Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-11-20T04:30:00.798912Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-11-20T04:30:01.134907Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-11-20T04:20:27.810697Z",
+   "age_minutes": 9.6
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-11-20T04:30:54.394207Z",
+   "articles": 4465,
+   "feeds": 132,
+   "failed_feeds": 0
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-11-20T04:30:54.689802Z",
+   "editions": [
+    "2026-11-19-morning",
+    "2026-11-18-morning",
+    "2026-11-17-morning",
+    "2026-11-16-morning",
+    "2026-11-15-morning",
+    "2026-11-14-morning",
+    "2026-11-13-morning",
+    "2026-11-12-morning",
+    "2026-11-11-morning",
+    "2026-11-10-morning",
+    "2026-11-09-morning",
+    "2026-11-08-morning",
+    "2026-11-07-morning",
+    "2026-11-06-morning"
+   ],
+   "threads": 21,
+   "next_edition_number": 46
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-11-20T04:38:18.702987Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 443.5,
+    "session_id": "330c603e-cc7e-4310-a8a1-25b8371fc3a2",
+    "num_turns": 57,
+    "duration_ms": 442125,
+    "total_cost_usd": 5.6430072000000004,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "The desk work for 2026-11-20-morning is done, and the runner can take over. The cluster check removed nothing and split nothing, and the scoring step ran cleanly.\n\nI wrote 81 clusters. The subagent attached foreign outlets to 21 of them. The edition has 23 stories:\n\n- **Lead:** the Trump–Putin–Xi summit in Shenzhen and its four-point \"peace declaration\". Seven Danish outlets and five foreign ones carried it, and it had the highest base score of the day. The ranking put it only 42nd, because world stories get a 0.7 section weight.\n- **Secondaries:**\n  - The Folketing passing the Greenland–US agreement 109 to 0.\n  - The criticism of Frederiksen for saying \"befolkningsudskiftning\" (\"population replacement\", a far-right term). Seven Danish outlets carried it.\n  - The UN court's ruling that Myanmar committed genocide.\n  - Frederiksen saying in Berlin that the summit will give Putin more appetite for the war.\n- **Briefs (18):** among them Trump's call to the Ukraine coalition, Anthropic's first trading day, Danish Crown's worst result in 25 years, Rigshospitalet turning away 12 donor livers, the Senate vote on the Iran war and the COP31 draft.\n\n**The main thing to check:** the ranking put 19 Denmark-section stories in its top 24. Under the 0.7 weight every world story fell outside the budget, and MobilePay and SkyShowtime ranked above the genocide ruling. I overrode the ranking for each world story I took and gave the reason in `selection.json` and `NOTES.md`. If you think a 0.7 world weight should be able to push a story like this lead to 42nd, the policy weights are worth revisiting.\n\n**Two smaller risks:**\n- The Greenland stories point to the thread `greenland-us-agreement-ratification`. Memory lists that thread as dormant, not active. The cluster check and the scoring step accepted it, but a later step might not.\n- Rigshospitalet, the Danish seas story and the housing slowdown use \"Denmark\" as their kicker, even where \"Health\" or \"Environment\" would read better. Those kickers belong to sections the clusters weren't mapped to, and I wasn't sure the policy allows them.\n\nEverything I wrote is in the run directory: `clusters.json`, `selection.json` and `NOTES.md`.",
+    "auth": "token"
+   },
+   "stories": 23
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-11-20T04:40:15.738787Z",
+   "stories": 23,
+   "sessions": 24,
+   "cost_usd": 4.4993,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-11-20T04:49:27.671128Z",
+   "rounds": 2,
+   "struck": 1,
+   "send_back": [
+    "rigshospitalet-turned-away-12-livers"
+   ],
+   "fallen": [],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-11-20T04:49:27.946946Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-11-20T04:49:37.122013Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-11-20T04:49:37.315598Z",
+   "activated": true,
+   "web_stories": 23
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-11-20T04:49:37.322755Z",
+   "touched": 9,
+   "total": 41
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-11-20T04:49:40.702532Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-11-20T04:49:40.723987Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-11-20-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:d37652a0689d05b3bb97eae9b1b4088af411a3bba211580fcdae9edd94b828bf",
+   "path": "n/2026-11-20-morning/"
+  },
+  "receipt": {
+   "sequence": 46,
+   "manifest_sha256": "sha256:d37652a0689d05b3bb97eae9b1b4088af411a3bba211580fcdae9edd94b828bf",
+   "web_story_ids": [
+    "shenzhen-three-way-peace-declaration",
+    "folketing-passes-greenland-us-pact-109-0",
+    "frederiksen-population-replacement-row",
+    "icj-finds-myanmar-guilty-of-genocide",
+    "frederiksen-says-summit-emboldens-putin",
+    "trump-phones-coalition-against-ukraine-aid",
+    "anthropic-closes-17-percent-up-debut",
+    "danish-crown-lowest-profit-25-years",
+    "give-deaths-man-killed-partner-daughter",
+    "jacob-jensen-denies-grain-case-pressure",
+    "rigshospitalet-turned-away-12-livers",
+    "copenhagen-councillors-face-personal-fines",
+    "engel-schmidt-parental-leave-aagaard",
+    "capital-region-home-sales-down-27-percent",
+    "danish-seas-not-in-good-condition",
+    "gyldendal-halts-schwalbe-biography",
+    "louisiana-left-116-million",
+    "billie-eilish-roskilde-2027",
+    "gta-vi-released-traffic-spike",
+    "skyshowtime-to-close-end-2027",
+    "wenneberg-urged-friendly-occupation",
+    "senate-rejects-iran-war-limit-51-49",
+    "cop31-draft-omits-fossil-fuels"
+   ]
+  }
+ },
+ "updated_at": "2026-11-20T04:49:40.724157Z",
+ "elapsed_s": 1180.3
+}

@@ -1,0 +1,2863 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-20-morning",
+    "number": 46,
+    "name": "Friday edition",
+    "date": "2026-11-20",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-20T04:30:00.000000Z",
+    "generated_at": "2026-11-20T04:45:26.020226Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: the Greenland pact passes 109 to 0, Myanmar found guilty of genocide, Frederiksen's 'population replacement'"
+  },
+  "coverage": {
+    "status": "complete",
+    "checked_from": "2026-11-17T04:30:00.000000Z",
+    "checked_until": "2026-11-20T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.782051Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.959887Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.648263Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.681662Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.609827Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.859596Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.714185Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.891693Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.745349Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.923329Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:33.272405Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:33.770760Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:33.219910Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:33.520883Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:33.625463Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:33.453839Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:33.375216Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:33.044461Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:33.152774Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.298479Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.327918Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.255523Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.354644Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.282457Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.906280Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.900282Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.960098Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.073575Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.003230Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.737666Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.036202Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.130047Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.173021Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.576540Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.258602Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.297400Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.372946Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.412924Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.461639Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.497466Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.430386Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.747381Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.380101Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.783656Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.512212Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.597773Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.893491Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.971271Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.055865Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.929462Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.181909Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.307666Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.263878Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.018315Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.219769Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.142131Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.675208Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.633511Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.472482Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.859990Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.712209Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:34.331772Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:34.332053Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:34.332178Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:34.331848Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:34.331988Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:34.331916Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:33.849765Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:34.331628Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:34.332119Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.501271Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.396795Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.344289Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.217413Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.684842Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.431345Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.592831Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.472104Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.630090Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.254224Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:35.093432Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:35.685250Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:35.358493Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:35.006806Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:34.430620Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:35.903619Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:35.546969Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:35.241622Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:34.812233Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.603838Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.594673Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.569558Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.987944Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.987858Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:28.827410Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.015124Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:28.194560Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:28.653878Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:28.136587Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:28.580598Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:27.810697Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:29.118846Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:28.416100Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:28.289563Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:27.941248Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.043908Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.078895Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.129173Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.673025Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.898419Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.597159Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.854410Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.809455Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.168205Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.967480Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:30.778475Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:31.004935Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.374626Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:32.993328Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.186146Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.085153Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.217193Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.127784Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.199115Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.057739Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.490248Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.713404Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.623352Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.940913Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.832929Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.873314Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-20T04:20:36.280023Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 17 November and 05:30 on 20 November, Copenhagen time: 4,465 articles. All 132 feeds at 17 publishers polled."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-20-0430",
+      "sha256": "sha256:d3a7d3d96c6628b0a6e391e8b294968865b985928abb49905a25e4ef24ba9f98"
+    }
+  ],
+  "stories": [
+    {
+      "id": "shenzhen-three-way-peace-declaration",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump, Putin and Xi agree a 'peace declaration' that leaves out Ukraine",
+        "body": {
+          "extended": [
+            {
+              "text": "Xi Jinping, China's president, Donald Trump and Vladimir Putin, Russia's president, agreed a joint 'peace declaration' on Thursday after their first three-way meeting, in the Chinese city of Shenzhen. It commits the three countries to strategic stability and to talks on reducing the risks from nuclear weapons. It also states that 'a nuclear war cannot be won and must never be fought'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "bbc",
+                "nytimes"
+              ]
+            },
+            {
+              "text": "The declaration does not mention the wars in Ukraine and Iran, and on those the leaders only exchanged views. It does promise more fuel production. It also says the International Court of Justice, the UN's highest court, and similar bodies must not abuse their powers.",
+              "sources": [
+                "guardian",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The meeting was open to the press for about ten minutes and then ran for just under an hour and a half behind closed doors. Trump left as soon as it ended. Xi told Chinese state media it had been 'positive, constructive and fruitful'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "At a press conference afterwards, Putin said Europe and Ukraine were not ready to make the compromises needed to end the war.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Lars Løkke Rasmussen, Denmark's foreign minister, told TV 2 that treating Putin as an equal player struck him as 'a little absurd' given Russia's size.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Xi Jinping, China's president, Donald Trump and Vladimir Putin, Russia's president, agreed a joint 'peace declaration' on Thursday after their first three-way meeting, in the Chinese city of Shenzhen. It commits the three countries to strategic stability and to talks on reducing the risks from nuclear weapons.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "bbc"
+              ]
+            },
+            {
+              "text": "The declaration does not mention the wars in Ukraine and Iran, and on those the leaders only exchanged views. It does promise more fuel production. It also says the International Court of Justice, the UN's highest court, and similar bodies must not abuse their powers.",
+              "sources": [
+                "guardian",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "At a press conference afterwards, Putin said Europe and Ukraine were not ready to make the compromises needed to end the war.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Lars Løkke Rasmussen, Denmark's foreign minister, told TV 2 that treating Putin as an equal player struck him as 'a little absurd' given Russia's size.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Xi Jinping, China's president, Donald Trump and Vladimir Putin, Russia's president, agreed a joint 'peace declaration' after meeting in the Chinese city of Shenzhen on Thursday. It promises talks on reducing nuclear risks but does not mention the wars in Ukraine and Iran.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Trump, Putin and Xi agree peace declaration",
+        "deck": "The three leaders promise talks on nuclear risk after meeting in Shenzhen; Putin says Europe and Ukraine are not ready to compromise."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "Better to have some kind of agreement than no agreement.",
+          "attribution": "Vladimir Putin, Russia's president",
+          "attribution_source": "kristeligt_dagblad"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "004c82d6-e843-4759-80db-9d769e8e2f2b",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Kina, USA og Rusland kommer med fredserklæring efter trepartsmøde",
+          "url": "https://www.kristeligt-dagblad.dk/udland/kina-usa-og-rusland-kommer-med-fredserklaering-efter-trepartsmoede",
+          "published_at": "2026-11-19T11:13:00.000000Z",
+          "content_hash": "sha256:e8d6c6d5c8baea5c49990fa01efcbd3531c1c81dc755f3dad88b0dd7f2543956",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:9eebf8b9-c3c6-509c-8f10-e85348275b3f",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Kina, USA og Rusland kommer med fælles »fredserklæring« med fire punkter",
+          "url": "https://www.berlingske.dk/internationalt/kina-usa-og-rusland-kommer-med-faelles-fredserklaering-med-fire-punkter",
+          "published_at": "2026-11-19T12:22:06.000000Z",
+          "content_hash": "sha256:4abe4ac517991034a4f843448527eea540d7adaf3fc34273cd1a525e7069799d",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "71325be9-c957-43e6-868a-c40e514333bb",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Putin: Ukraine og Europa ikke klar til at løse konflikt",
+          "url": "https://www.kristeligt-dagblad.dk/udland/putin-ukraine-og-europa-ikke-klar-til-loese-konflikt",
+          "published_at": "2026-11-19T12:18:24.000000Z",
+          "content_hash": "sha256:7c80fcfdc6874684b08df23512a0b02f887c77e5847c1a3cbe23b1ceaf36746e",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19851321",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Trump, Putin og Xi enige om fælles erklæring med fire punkter efter topmøde",
+          "url": "https://jyllands-posten.dk/international/ECE19851321/nu-moedes-trump-og-putin/",
+          "published_at": "2026-11-19T12:54:53.000000Z",
+          "content_hash": "sha256:3b9569f1c533c5724716418d9b4dda602c7d8fd29a13e14f544743a8bca26957",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/trump-putin-og-xi-forlod-mode-uden-et-ord",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Trump, Putin og Xi forlod møde uden et ord",
+          "url": "https://borsen.dk/nyheder/udland/trump-putin-og-xi-forlod-mode-uden-et-ord",
+          "published_at": "2026-11-19T09:17:44.000000Z",
+          "content_hash": "sha256:91d40fb6bc97fc469dd8446afa9573bea544ccd51b3e9a800add45c4951e5e29",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d709097b-1e4e-4eb5-a6a7-266c10c3eea1",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "For første gang sad Trump, Putin og Xi ved samme bord: Kun én bliver ikke udpeget som vinder",
+          "url": "https://www.dr.dk/nyheder/udland/foerste-gang-sad-trump-putin-og-xi-ved-samme-bord-kun-en-bliver-ikke-udpeget-som-vinder",
+          "published_at": "2026-11-19T17:15:17.000000Z",
+          "content_hash": "sha256:062bd6d3aca88acb0e28c2841ec22728d55b9086a3664d32622597bea90292f2",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "844237 at https://www.information.dk",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "En kejserklub med Trump og Putin? Nej tak, siger Xi",
+          "url": "https://www.information.dk/udland/leder/2026/11/kejserklub-trump-putin-nej-tak-siger-xi",
+          "published_at": "2026-11-19T14:25:51.000000Z",
+          "content_hash": "sha256:0e516c66e29f51ed6b8406bf56ef32d178ee89b28455feff712b1d1e14d75e23",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/udland/2026-11-19-historisk-topmoede-vaekker-begejstring-hos-putin",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Historisk topmøde vækker begejstring hos Putin",
+          "url": "https://nyheder.tv2.dk/udland/2026-11-19-historisk-topmoede-vaekker-begejstring-hos-putin",
+          "published_at": "2026-11-19T17:23:30.000000Z",
+          "content_hash": "sha256:58e6a36c86f7b948c7cf5503ffa43293a8a48e70e34d345dabb1b96f5b907bf1",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c623j4ln97x7o",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Trump, Putin and Xi release 'peace declaration' after historic meeting",
+          "url": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-19T17:38:22.000000Z",
+          "content_hash": "sha256:fc993b27236508c130fe4111d29d1e4f27da00c9392e6c518dccbbda9c553dd7",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/19/china-russia-us-agree-peace-statement-no-mention-ukraine-iran-wars",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "China, Russia and US agree peace declaration with no mention of Ukraine and Iran wars",
+          "url": "https://www.theguardian.com/world/2026/nov/19/china-russia-us-agree-peace-statement-no-mention-ukraine-iran-wars",
+          "published_at": "2026-11-19T17:13:23.000000Z",
+          "content_hash": "sha256:0b1decfa76bad33e5709db28b5c246693a50f2b88de24e537597f5767b72746b",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004078329",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Trump, Xi, Putin End Historic Summit With Denunciation of Nuclear War",
+          "url": "https://www.wsj.com/world/trump-xi-and-putin-convene-first-ever-summit-as-world-order-shifts-82e58aab",
+          "published_at": "2026-11-19T18:02:00.000000Z",
+          "content_hash": "sha256:3a69a5d11a7a1043efa12625624c00544edd6a3e5cf7af3d7096c8bd60431004",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/19/world/europe/trump-xi-putin-nuclear-weapons-ukraine.html",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Putin, Trump and Xi Condemn Nuclear War as Europe Watches Closely",
+          "url": "https://www.nytimes.com/2026/11/19/world/europe/trump-xi-putin-nuclear-weapons-ukraine.html",
+          "published_at": "2026-11-19T14:23:07.000000Z",
+          "content_hash": "sha256:b66a3ccf711adf3e51bbf4cb21cdefcf095489c03321f16f0d6f19a3416991af",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "3fde6008-d9c4-46a3-89f8-0f7611cd9b3a",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Xi, Trump and Putin hail ‘groundbreaking’ meeting",
+          "url": "https://www.ft.com/content/3fde6008-d9c4-46a3-89f8-0f7611cd9b3a",
+          "published_at": "2026-11-19T13:00:44.000000Z",
+          "content_hash": "sha256:2d2eef2cbca4209934183ab13cb68a1f8645ae251322699896b99dd7780d39ff",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "3ab490ea-825a-4ef4-9239-a2905d7f7f3c",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Trump, Putin and Xi in historic trilateral meeting",
+          "url": "https://www.ft.com/content/3ab490ea-825a-4ef4-9239-a2905d7f7f3c",
+          "published_at": "2026-11-19T14:00:03.000000Z",
+          "content_hash": "sha256:163ac4ae13bf75562fb48d054495d81ee2c3f3fab61012cae40817d084f950dc",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "folketing-passes-greenland-us-pact-109-0",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Danish parliament approves wider American military access to Greenland",
+        "body": {
+          "standard": [
+            {
+              "text": "The Folketing, Denmark's parliament, approved a defence agreement between Denmark, Greenland and the United States on Thursday by 109 votes to none.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "guardian"
+              ]
+            },
+            {
+              "text": "The pact, which has no end date, updates one from 1951. It opens the way for American defence areas at Narsarsuaq in south Greenland and Mestersvig in north-east Greenland, on terms still to be agreed. It also gives the United States underwater access and permission to build a missile defence system.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Inatsisartut, Greenland's parliament, approved it earlier in November. Múte B. Egede, Greenland's foreign minister, says it came into force on Thursday; the first meeting with the Americans is in December.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The Folketing, Denmark's parliament, approved a defence agreement giving the United States wider military access to Greenland on Thursday by 109 votes to none. It came into force the same day and has no end date.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Parliament approves Greenland defence pact",
+        "deck": "The vote was 109 to none; the agreement, which has no end date, came into force on Thursday."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5dfd651d-3fed-43ee-88f9-08fc51b942d1",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Folketinget stemmer for udvidet amerikansk militæradgang i Grønland",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/folketinget-stemmer-udvidet-amerikansk-militaeradgang-i-groenland",
+          "published_at": "2026-11-19T09:08:58.000000Z",
+          "content_hash": "sha256:1302a06446218c3edb00175e34866813684368b3ed98bb5bca8364b9a2f3101d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:11d0d60c-012a-4a9e-976e-a080bd40b36c",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Grønlands udenrigsminister: USA-aftalen er trådt i kraft, og arbejdet begynder i næste måned",
+          "url": "https://www.dr.dk/nyheder/indland/groenland/groenlands-udenrigsminister-usa-aftalen-er-traadt-i-kraft-og-arbejdet-begynder-i-naeste-maaned",
+          "published_at": "2026-11-19T15:49:05.000000Z",
+          "content_hash": "sha256:6ecec518094f4c73309c32f9ed567f1275cd2c9da4376c5e7d9650c8df912a56",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:ae45c23f-5a35-5679-8375-f481770ef434",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Folketinget stemmer for udvidet amerikansk militæradgang i Grønland",
+          "url": "https://www.berlingske.dk/politik/folketinget-stemmer-for-udvidet-amerikansk-militaeradgang-i-groenland",
+          "published_at": "2026-11-19T12:06:47.000000Z",
+          "content_hash": "sha256:b01afc5fb6a0e89f4cc1e1fbef2fb174980b54d550f1c0b9f9975ba8b44b8e24",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f54eb151-00d7-5ad2-89ff-f42d34ac7afc",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "FAKTA: Aftale mellem Danmark, Grønland og USA er uden slutdato",
+          "url": "https://www.berlingske.dk/politik/fakta-aftale-mellem-danmark-groenland-og-usa-er-uden-slutdato-1",
+          "published_at": "2026-11-19T09:35:50.000000Z",
+          "content_hash": "sha256:4b7a79bea772195fe7792dec817526c836515cf7288cea2eadb56d0ae00fecb7",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/19/danish-mps-approve-greenland-security-pact-us",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Danish MPs approve Greenland security pact with US",
+          "url": "https://www.theguardian.com/world/2026/nov/19/danish-mps-approve-greenland-security-pact-us",
+          "published_at": "2026-11-19T12:33:52.000000Z",
+          "content_hash": "sha256:925bba463f78a9835caa80503aabaf20711b1742e638b3d80fffc98342cd7811",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "frederiksen-population-replacement-row",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Frederiksen is criticised for using a far-right term about immigration",
+        "body": {
+          "standard": [
+            {
+              "text": "Mette Frederiksen, the prime minister, said on Tuesday: 'I am not in favour of a large population replacement. I believe there should be a strong majority culture.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The word is normally used on the far right and echoes the 'Great Replacement', a conspiracy theory that an elite is promoting the replacement of Europeans by immigrants. Alternativet, a green party, and Enhedslisten, a far-left party, have criticised her.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "politiken"
+              ]
+            },
+            {
+              "text": "Rasmus Stoklund, the Social Democrats' political spokesman, said: 'We are talking about having immigration policy under control.' Peder Byberg, a historian of religion, told Kristeligt Dagblad that she 'should know better'.",
+              "sources": [
+                "berlingske",
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Mette Frederiksen, the prime minister, said on Tuesday that she is 'not in favour of a large population replacement'. The term is normally used on the far right and echoes a conspiracy theory.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Alternativet, a green party, and Enhedslisten, a far-left party, have criticised her; the Social Democrats defend the word.",
+              "sources": [
+                "dr",
+                "politiken",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Frederiksen criticised over a far-right term",
+        "deck": "She said she opposes 'a large population replacement', a phrase tied to a conspiracy theory; her party defends it."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "63eedc02-231b-40d0-aa32-ef330daf98cb",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Ordet ”befolkningsudskiftning” er knyttet til en konspirationsteori. Var det den, Mette Frederiksen henviste til?",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/ordet-befolkningsudskiftning-er-knyttet-til-en-konspirationsteori-var-det-den-mette",
+          "published_at": "2026-11-19T17:00:00.000000Z",
+          "content_hash": "sha256:473b0f29777c794062d922c6c282609657952e6c94f2a0afcfb452998ff2a180",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:f22cd2f6-74f0-46d3-8195-f5118b1b440a",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Støttepartier oprørte efter Mette Frederiksens brug af kontroversielt ord: 'En farlig konspirationsteori'",
+          "url": "https://www.dr.dk/nyheder/politik/stoettepartier-oproerte-efter-mette-frederiksens-brug-af-kontroversielt-ord-en-farlig",
+          "published_at": "2026-11-19T16:41:00.000000Z",
+          "content_hash": "sha256:0e959999898cc6c602d803b6bee115e36216ccb3361a46a0212692c82d302bb3",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11066709",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Professor afviser frygt for »befolkningsudskiftning« efter statsministerens udtalelse",
+          "url": "https://politiken.dk/danmark/art11066709/Professor-afviser-frygt-for-%C2%BBbefolkningsudskiftning%C2%AB-efter-statsministerens-udtalelse",
+          "published_at": "2026-11-19T16:22:58.000000Z",
+          "content_hash": "sha256:452c9df9bd86137bab216c60024be787651c6889e6dcb7f3f84a96160cf8e5df",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:21785f0c-7e6e-50d5-867e-7819b775aaf6",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "S-ordfører forsvarer brugen af begrebet »befolkningsudskiftning«: »Vi taler om at have udlændingepolitikken under kontrol«",
+          "url": "https://www.berlingske.dk/politik/s-ordfoerer-forsvarer-brugen-af-begrebetbefolkningsudskiftning-vi-taler-om-at-have-udlaendingepolitikken-under-kontrol",
+          "published_at": "2026-11-19T14:31:44.000000Z",
+          "content_hash": "sha256:73aecf1cad8d3246f5b6ea5eadb7836ad7eda62a3a3d7ecbefdb11d6b209eaf6",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a50d705d-b847-5ff0-8c66-52a64703aa46",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Statsministeren sagde »befolkningsudskiftning« og blev sat i bås med det yderste højre. Men professor »ser det lige omvendt«",
+          "url": "https://www.berlingske.dk/samfund/statsministeren-sagde-befolkningsudskiftning-og-blev-sat-i-baas-med-det-yderste-hoejre-men-professor-ser-det-lige-omvendt",
+          "published_at": "2026-11-19T18:19:03.000000Z",
+          "content_hash": "sha256:64a7f2529bf9706ae96f477996cbc31023e1391261c1ddb0335801b0d92ddd0c",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19849068",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Mette Frederiksen brugte kontroversielt ord i interview: »Jeg regner aldrig med at høre det fra en dansk statsminister igen«",
+          "url": "https://jyllands-posten.dk/politik/ECE19849068/nyhedsoverblik/",
+          "published_at": "2026-11-19T07:25:02.000000Z",
+          "content_hash": "sha256:34b471720abceccff51fa12fae38e45b27809b877380c5e7e09aeae7e4532c07",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/politik/2026-11-19-kontroversiel-figur-udraaber-mette-frederiksen-som-mere-hoejreorienteret-end-tyske-afd",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Kontroversiel figur udråber Mette Frederiksen som mere højreorienteret end tyske AfD",
+          "url": "https://nyheder.tv2.dk/politik/2026-11-19-kontroversiel-figur-udraaber-mette-frederiksen-som-mere-hoejreorienteret-end-tyske-afd",
+          "published_at": "2026-11-19T13:25:16.000000Z",
+          "content_hash": "sha256:75eea3ca99ecae5f36a921fa49d9b7f4e3a62408db68570ceaf719fc0a76ec9f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "icj-finds-myanmar-guilty-of-genocide",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "UN's top court finds Myanmar guilty of genocide against the Rohingya",
+        "body": {
+          "standard": [
+            {
+              "text": "The International Court of Justice, the UN's highest court, ruled on Thursday that Myanmar committed genocide against the Rohingya, a mostly Muslim minority, during a 2017 army offensive. No state had been found guilty of genocide before.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The court estimates that soldiers killed about 10,000 Rohingya; they also raped civilians, attacked children and burned villages. Gambia, a West African country, brought the case in 2019 on behalf of the 57 members of the Organisation of Islamic Cooperation. Myanmar rejected the charges.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Frederik Harhoff, a former judge at a UN war crimes tribunal, tells DR the ruling could set a precedent for future cases and matter for Israel.",
+              "sources": [
+                "dr"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The International Court of Justice, the UN's highest court, ruled on Thursday that Myanmar committed genocide against the Rohingya, a mostly Muslim minority, in 2017. No state had been found guilty of genocide before.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Myanmar committed genocide, court rules",
+        "deck": "It is the first time an international court has found a state responsible for genocide."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f36d7d32-f671-4012-a3e7-fa4b6ad022bf",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Domstol: Myanmars militær dræbte tusinder af rohingyaer",
+          "url": "https://www.kristeligt-dagblad.dk/udland/domstol-myanmars-militaer-draebte-tusinder-af-rohingyaer",
+          "published_at": "2026-11-19T09:47:32.000000Z",
+          "content_hash": "sha256:47f39eb40195f48931cdf75391e44a6d073c1ea1e4568dbfd054422ecf96dd7f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:791b1635-63e0-5a95-98da-c928ca17ebaf",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "FN-domstol: Myanmar begik folkedrab mod rohingyaer",
+          "url": "https://www.berlingske.dk/internationalt/fn-domstol-myanmar-begik-folkedrab-mod-rohingyaer",
+          "published_at": "2026-11-19T12:06:52.000000Z",
+          "content_hash": "sha256:e98bb353a319642aeb77149cf9b1323ffbb709c7c35c82ad9969d36fafd36b33",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c8ebf701-4f87-4560-bdd3-b96b512f977b",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "FN-domstol: Myanmar har begået folkedrab mod rohingyaerne",
+          "url": "https://www.dr.dk/nyheder/udland/fn-domstol-myanmar-har-begaaet-folkedrab-mod-rohingyaerne",
+          "published_at": "2026-11-19T11:38:41.000000Z",
+          "content_hash": "sha256:a2807485b550ea666fe9eb5db0cc3002d552dbce7d18c1823c8bcd6890662ee1",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11066853",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "ICJ erklærer for første gang et land skyldigt i folkedrab",
+          "url": "https://politiken.dk/internationalt/art11066853/ICJ-erkl%C3%A6rer-for-f%C3%B8rste-gang-et-land-skyldigt-i-folkedrab",
+          "published_at": "2026-11-19T11:57:20.000000Z",
+          "content_hash": "sha256:1509bef7e2f76f98eac4d73cc0284ca6a63be455ee262bceec73586ed8c8eff3",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "844238 at https://www.information.dk",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Historisk dom kaster nyt lys over en af tidens mest omdiskuterede forbrydelser: folkedrab",
+          "url": "https://www.information.dk/udland/2026/11/historisk-dom-kaster-nyt-lys-tidens-mest-omdiskuterede-forbrydelser-folkedrab",
+          "published_at": "2026-11-19T15:33:13.000000Z",
+          "content_hash": "sha256:c01c2cba9b72c1e0be9f7bad129e5323683fc52a70bfea959bb8ee66054f83bd",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:24c1898f-1f8a-41a4-9790-06256aef3de8",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Professor i folkeret: Myanmars dom for folkedrab kan få betydning for Israel",
+          "url": "https://www.dr.dk/nyheder/udland/professor-i-folkeret-myanmars-dom-folkedrab-kan-faa-betydning-israel",
+          "published_at": "2026-11-20T04:00:00.000000Z",
+          "content_hash": "sha256:6ecd7064405d8e36a77acbfdd56b89c35756e459c2c43aa9ecf709dee4215e22",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c804wzp20ddvo",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Myanmar committed genocide against Rohingya minority, top UN court rules",
+          "url": "https://www.bbc.co.uk/news/articles/c804wzp20ddvo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-19T20:07:02.000000Z",
+          "content_hash": "sha256:6d7735dca5aa7d84d8ad97332bf90812187a3611cc34024c8874b5096ef7d875",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/19/genocide-rohingya-international-court-of-justice-ruling-myanmar",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Myanmar committed genocide against Rohingya minority, world’s top court rules",
+          "url": "https://www.theguardian.com/world/2026/nov/19/genocide-rohingya-international-court-of-justice-ruling-myanmar",
+          "published_at": "2026-11-19T13:52:10.000000Z",
+          "content_hash": "sha256:d9406af032cae2c0f7ae1f3d006fc463b9acc81a6216565272190042ec0782d7",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/19/world/europe/myanmar-genocide-icj-decision-.html",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Myanmar Committed Genocide Against the Rohingya, Top Global Court Finds",
+          "url": "https://www.nytimes.com/2026/11/19/world/europe/myanmar-genocide-icj-decision-.html",
+          "published_at": "2026-11-20T01:37:19.000000Z",
+          "content_hash": "sha256:236bf305ef34c47fbdfce0020c831a2e8151d94cae818048b1f0c3b44eddbcb1",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004078923",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "World Court Finds Myanmar Committed Genocide Against Rohingya",
+          "url": "https://www.wsj.com/world/asia/world-court-finds-myanmar-committed-genocide-against-rohingya-6fa7e663",
+          "published_at": "2026-11-19T12:50:00.000000Z",
+          "content_hash": "sha256:d12e6ff76e661cb9ce1c6054dfc2c7440861953200f520cb75429cd26c51b3be",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "411d28f3-5adf-4a2f-9390-bc3372b4b3a9",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "UN court rules Myanmar committed genocide in landmark verdict",
+          "url": "https://www.ft.com/content/411d28f3-5adf-4a2f-9390-bc3372b4b3a9",
+          "published_at": "2026-11-19T14:18:54.000000Z",
+          "content_hash": "sha256:917bd5362f42778f3b1e61eed01656ea1372623f03c51ebcc44c28b07872f23d",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/11/19/myanmar-committed-genocide-against-rohingya-minority-top-un-court-rules/",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Myanmar committed genocide against Rohingya minority, top U.N. court rules",
+          "url": "https://www.washingtonpost.com/world/2026/11/19/myanmar-committed-genocide-against-rohingya-minority-top-un-court-rules/",
+          "published_at": "2026-11-19T15:30:00.000000Z",
+          "content_hash": "sha256:23cfaa01ffeb54f786d40cf3ca37c9b767dd04c1220bae6bdd16ec0f6da56817",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "frederiksen-says-summit-emboldens-putin",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Frederiksen says Trump's summit with Putin and Xi will embolden Putin",
+        "body": {
+          "standard": [
+            {
+              "text": "Mette Frederiksen, Denmark's prime minister, called Thursday's meeting between Donald Trump, Vladimir Putin and Xi Jinping, China's president, 'a completely incomprehensible meeting'. The three met in the Chinese city of Shenzhen, alongside a summit of Apec, an economic cooperation forum. It was their first three-way summit.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "jp"
+              ]
+            },
+            {
+              "text": "'I think Putin gets even more emboldened after today's meeting. He looks happy, unfortunately,' Frederiksen said on arriving in Berlin. Trump, she said, should have had one message: that Putin must stop the war.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Leaders of the coalition of the willing, the countries backing Ukraine, met there to discuss security guarantees and more aid. Frederiksen said several countries would make concrete donations, naming generators and buses, but gave no Danish contribution.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Mette Frederiksen, Denmark's prime minister, called Thursday's meeting between Donald Trump, Vladimir Putin and Xi Jinping, China's president, 'a completely incomprehensible meeting' and said it would embolden Putin. Trump should have told Putin to stop the war, she said in Berlin, where Ukraine's allies met.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Frederiksen faults Trump's summit with Putin",
+        "deck": "Denmark's prime minister, in Berlin for talks on Ukraine, says Trump should have told Putin to stop the war."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5295cbf9-1679-4c99-a31f-b57377bf3ee0",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Statsminister frygter at Kina-møde giver Putin blod på tanden",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/statsminister-kalder-moede-mellem-atommagter-i-kina-uforstaaeligt",
+          "published_at": "2026-11-19T13:21:12.000000Z",
+          "content_hash": "sha256:0723798f7aa05fe736964ed480a7aae04aa413975cc3a4f19d04d9e93fc4c5f3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ec21d5ac-2027-48c1-923e-a11222ec9969",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Frederiksen: Trump burde have et enkelt budskab til Putin",
+          "url": "https://www.dr.dk/nyheder/udland/frederiksen-trump-burde-have-et-enkelt-budskab-til-putin",
+          "published_at": "2026-11-19T13:49:12.000000Z",
+          "content_hash": "sha256:3a8a3873741ab7b34707d3ddd3f1e7775a180f374b592b702a4cbeab4a14c287",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:306821e2-2ae7-54d8-b9f4-aef3a4bd9add",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Statsminister frygter at Kina-møde giver Putin blod på tanden",
+          "url": "https://www.berlingske.dk/politik/statsminister-frygter-at-kina-moede-giver-putin-blod-paa-tanden",
+          "published_at": "2026-11-19T13:51:49.000000Z",
+          "content_hash": "sha256:47fd711c0d9ed2513c196d69c95b8f977b762cb2fcf8ceb0a73ee59c5d32ff20",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19851830",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Mette Frederiksen langer ud efter topmøde i Kina",
+          "url": "https://jyllands-posten.dk/international/ECE19851830/nu-moedes-trump-og-putin/",
+          "published_at": "2026-11-19T15:24:20.000000Z",
+          "content_hash": "sha256:1128c28b1cd6838ac97d0f24a7075b67dce17f06afb8c3d97984a1e87d3d54b3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-phones-coalition-against-ukraine-aid",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump phones European leaders to criticise more aid for Ukraine",
+        "body": {},
+        "lede": {
+          "text": "Donald Trump phoned European leaders meeting in Berlin on Thursday, criticising plans for billions more in Ukraine aid and saying Vladimir Putin is serious about peace talks, anonymous officials told Politico and the Independent.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f99bbe46-63c9-482d-8809-3b5518ac7b00",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Medier: Trump kritiserede Ukraine-støtte i opkald til europæiske ledere",
+          "url": "https://www.kristeligt-dagblad.dk/udland/medier-trump-kritiserede-ukraine-stoette-i-opkald-til-europaeiske-ledere",
+          "published_at": "2026-11-19T18:53:42.000000Z",
+          "content_hash": "sha256:ad6645d33c83e55de230149fc7fa7099337554b7c8308f689dc001e241d8569e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d58259ea-3b4b-5b58-ae44-6c2fa72e634d",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Medier: Trump kritiserede Ukraine-støtte i opkald til europæiske ledere",
+          "url": "https://www.berlingske.dk/internationalt/medier-trump-kritiserede-ukraine-stoette-i-opkald-til-europaeiske-ledere",
+          "published_at": "2026-11-19T19:27:45.000000Z",
+          "content_hash": "sha256:dbea86fce1c78136501d3901ca56f2cdba04c16fc59f20078c3b59f3bd9ceeed",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/medier-trump-kritiserede-ukraine-stotte-i-opkald-til-europaeiske-ledere",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Medier: Trump kritiserede Ukraine-støtte i opkald til europæiske ledere",
+          "url": "https://borsen.dk/nyheder/udland/medier-trump-kritiserede-ukraine-stotte-i-opkald-til-europaeiske-ledere",
+          "published_at": "2026-11-19T20:28:16.000000Z",
+          "content_hash": "sha256:29c51dafcbae90a8f85b31477e42e62f46ffd236ec17604f8021d31e573749c0",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "anthropic-closes-17-percent-up-debut",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Anthropic shares close 17 per cent above offer price on debut",
+        "body": {},
+        "lede": {
+          "text": "Anthropic, maker of the Claude chatbot, closed its first trading day on Thursday 17 per cent above its offer price, after raising a record 81 billion dollars.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "007a9318-92bd-4a91-ac26-7b47bb94bf23",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Anthropic-aktien lukker 17 procent over udbudskurs",
+          "url": "https://www.kristeligt-dagblad.dk/anthropic-aktien-lukker-17-procent-over-udbudskurs",
+          "published_at": "2026-11-19T21:18:06.000000Z",
+          "content_hash": "sha256:d8e345b2bc7c5b8d065e66754b20a2f868e931b798c3d5f4bb0c75c4ef2a1683",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/markedsberetninger/anthropic-steg-17-pct-i-handelsdebuten",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Anthropic steg 17 pct. i handelsdebuten",
+          "url": "https://borsen.dk/nyheder/markedsberetninger/anthropic-steg-17-pct-i-handelsdebuten",
+          "published_at": "2026-11-19T21:19:36.000000Z",
+          "content_hash": "sha256:99a98ef304e67634db0305cd048d6dbcd5ba14a977ed9991f2ff61f4d9e46aea",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:0824c263-09e6-5eb8-ad70-5a53cd9ea450",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Anthropic-aktien lukker 17 procent over udbudskurs",
+          "url": "https://www.berlingske.dk/business/anthropic-aktien-lukker-17-procent-over-udbudskurs",
+          "published_at": "2026-11-19T21:38:46.000000Z",
+          "content_hash": "sha256:f173730237fa9c3cf3770d65c3db9478fb718f0681e130986872170fcff40d38",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:51d13c90-23ff-476f-a684-b52a5c8170ad",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Anthropic-aktien åbner 34 procent højere, end den blev udbudt",
+          "url": "https://www.dr.dk/nyheder/penge/anthropic-aktien-aabner-34-procent-hoejere-end-den-blev-udbudt",
+          "published_at": "2026-11-19T17:03:27.000000Z",
+          "content_hash": "sha256:3b28c25b80eb27600ac9edb5d037c4067aa74ae9743de5444cca05882dfdeb13",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "2b203097-7c61-464f-810f-962912a133dd",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Anthropic shares jump 17% after record Wall Street listing",
+          "url": "https://www.ft.com/content/2b203097-7c61-464f-810f-962912a133dd",
+          "published_at": "2026-11-19T21:02:09.000000Z",
+          "content_hash": "sha256:929cae689e450c6a10ab314a970f08c049535d347783c5be0bc69be0773159ba",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/technology/2026/nov/19/anthropic-public-trading-ipo",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Anthropic closes first day of public trading at $1.3tn valuation after largest-ever IPO",
+          "url": "https://www.theguardian.com/technology/2026/nov/19/anthropic-public-trading-ipo",
+          "published_at": "2026-11-19T22:09:18.000000Z",
+          "content_hash": "sha256:84a49a498d79525992b1f1d6f711f3ccd5dc48761090e267757091b8e114e587",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/19/technology/anthropic-2-trillion.html",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Anthropic Debuts on Wall Street as a $2 Trillion Company",
+          "url": "https://www.nytimes.com/2026/11/19/technology/anthropic-2-trillion.html",
+          "published_at": "2026-11-19T22:45:17.000000Z",
+          "content_hash": "sha256:d231e14fd6808b2ac5b2ffa6daddc891c7fdb2f24e1dd9b67b5bf8db2a104f12",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/technology/2026/11/19/anthropic-shares-set-trade-publicly-after-record-breaking-ipo/",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Anthropic shares soar in stock market debut",
+          "url": "https://www.washingtonpost.com/technology/2026/11/19/anthropic-shares-set-trade-publicly-after-record-breaking-ipo/",
+          "published_at": "2026-11-19T21:32:19.000000Z",
+          "content_hash": "sha256:5d7c6b682a42897699efc0ee56c9a1f25c36180a2c8565058075d2670db438d9",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c3x29ggenz12o",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Anthropic becomes one of world's most valuable public companies in stock market debut",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29ggenz12o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-19T23:33:51.000000Z",
+          "content_hash": "sha256:84d95676a51d8dbb6c5ad87e213d25eacb7280abce521204a8bee19a4e8b116b",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/19/briefing/anthropic-public-debut.html",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Anthropic’s Value Surges in Public Debut",
+          "url": "https://www.nytimes.com/2026/11/19/briefing/anthropic-public-debut.html",
+          "published_at": "2026-11-19T22:36:06.000000Z",
+          "content_hash": "sha256:49f132c571764066782935e765beda2b651864beca0bf1b824ee2c536ffdbba8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "danish-crown-lowest-profit-25-years",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Danish Crown posts its lowest operating profit in more than 25 years",
+        "body": {},
+        "lede": {
+          "text": "Danish Crown, the farmer-owned slaughterhouse cooperative, made an operating profit of about 1.1 billion kroner in 2025/26, its lowest in more than 25 years, while revenue fell from 65.5 billion to 62.5 billion kroner.",
+          "sources": [
+            "borsen",
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/danish-crown-far-laveste-driftsresultat-i-mere-end-25-ar-og-misser-salgsmal",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Danish Crown får laveste driftsresultat i mere end 25 år og misser salgsmål",
+          "url": "https://borsen.dk/nyheder/virksomheder/danish-crown-far-laveste-driftsresultat-i-mere-end-25-ar-og-misser-salgsmal",
+          "published_at": "2026-11-19T08:04:20.000000Z",
+          "content_hash": "sha256:bb56203befec88860d7c2061537bc34ed2dd8cf2588142ca30bff1b274dddaa3",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c415be9e-ce7a-4418-ba7b-e1e0de852beb",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Danish Crowns omsætning faldt med tre milliarder",
+          "url": "https://www.kristeligt-dagblad.dk/danish-crowns-omsaetning-faldt-med-tre-milliarder",
+          "published_at": "2026-11-19T08:19:28.000000Z",
+          "content_hash": "sha256:f4f3340de040e74fc04735b5ef8b5d7547daa946fee4d40ca5d29d3572cfd261",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f4901d84-92d7-5fc7-9b49-f08bb3c881e5",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Danish Crowns omsætning faldt med tre milliarder",
+          "url": "https://www.berlingske.dk/business/danish-crowns-omsaetning-faldt-med-tre-milliarder",
+          "published_at": "2026-11-19T08:38:45.000000Z",
+          "content_hash": "sha256:55cc334f6a478b390e272d45f497c01638761ed2850303540f3e020ace0b5f38",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:57831cf0-8a01-4b45-85fc-f94d8c7f8a82",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Danish Crowns omsætning er faldet med tre milliarder",
+          "url": "https://www.dr.dk/nyheder/seneste/danish-crowns-omsaetning-er-faldet-med-tre-milliarder",
+          "published_at": "2026-11-19T08:39:45.000000Z",
+          "content_hash": "sha256:72c91302de8fa3fa5eab2eb96850798ac6b2623520f4dd9dc3b70276f2eca195",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19824553",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Danish Crown taber nye milliarder: Finansdirektør ser dog lyspunkt",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19824553/midt-i-krise-danish-crown-taber-milliarder-i-omsaetning/",
+          "published_at": "2026-11-19T08:05:02.000000Z",
+          "content_hash": "sha256:29174e4bb3f16dfb338b1894ae07f040a9add40d6f71a59bc3c7442681e614e7",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "give-deaths-man-killed-partner-daughter",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Police believe man killed his partner and daughter in Jutland",
+        "body": {},
+        "lede": {
+          "text": "Police believe a 62-year-old man killed his 48-year-old partner and their 10-year-old daughter before taking his own life; all three were found dead on Wednesday at their home near Give, in southern Jutland.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6ee844e2-15bc-46c2-a9cf-e9e677ad2721",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Politi: Mand dræbte sin kæreste og datter i Give",
+          "url": "https://www.kristeligt-dagblad.dk/politi-mand-draebte-sin-kaereste-og-datter-i-give",
+          "published_at": "2026-11-19T18:37:50.000000Z",
+          "content_hash": "sha256:968714b05b770e3f837f90fb1108a0c69e8d2c2bcd5a4cc52c13ecd078f87afb",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:e45670cb-c100-5ae6-b2ed-f63ce113e101",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Politi: Mand dræbte sin kæreste og datter i Give",
+          "url": "https://www.berlingske.dk/indland/politi-mand-draebte-sin-kaereste-og-datter-i-give",
+          "published_at": "2026-11-19T19:09:44.000000Z",
+          "content_hash": "sha256:1f042eb6abef20ea14aff45ff6b3288f4c3863de9fadd6245a0c0cb3549400c9",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7f5ee456-559b-45fb-a957-987a61e59410",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Politi: Mand dræbte kæreste og datter i Give",
+          "url": "https://www.dr.dk/nyheder/indland/politi-mand-draebte-kaereste-og-datter-i-give",
+          "published_at": "2026-11-19T18:34:52.000000Z",
+          "content_hash": "sha256:e3f86bd6a6057eee29e597bc5b9d595b98651563c65475a6a975e9d5477760cb",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "jacob-jensen-denies-grain-case-pressure",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Former minister denies pressuring regulator over grain from rat-infested store",
+        "body": {},
+        "lede": {
+          "text": "Jacob Jensen, a former food minister, denies pressuring the food safety authority over flour from a rat-infested grain store, after anonymous staff there told Politiken and TV 2 of political interference.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e25c3ba5-83f3-4b02-a3c6-42ccee95c745",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Eksminister afviser politisk pres i sag om korn fra rotteplaget lager",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/eksminister-afviser-politisk-pres-i-sag-om-korn-fra-rotteplaget-lager",
+          "published_at": "2026-11-19T10:52:06.000000Z",
+          "content_hash": "sha256:5e9121788149ebdd35e46fb949be5eef12655c663f395b50f193a6e495d40c82",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:56dc7afa-ed36-5c14-92c3-b0af204ec93b",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Eksminister afviser politisk pres i sag om korn fra rotteplaget lager",
+          "url": "https://www.berlingske.dk/politik/eksminister-afviser-politisk-pres-i-sag-om-korn-fra-rotteplaget-lager",
+          "published_at": "2026-11-19T11:59:45.000000Z",
+          "content_hash": "sha256:7a8c74393fa90029f54ab2a6d015631abc1395262904236a2af974057525ee3e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "rigshospitalet-turned-away-12-livers",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Copenhagen hospital says it turned away 12 donor livers",
+        "body": {},
+        "lede": {
+          "text": "Rigshospitalet, Copenhagen's largest hospital, now says it turned down 12 donor livers for lack of capacity and, short of surgeons, needs help with liver transplants and pancreatic cancer surgery until 2028.",
+          "sources": [
+            "dr",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d9e532af-6cbd-4c83-abff-6ce70458ab18",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Rigshospitalet opjusterer: Har afvist 12 donorlevere på grund af manglende kapacitet",
+          "url": "https://www.dr.dk/nyheder/indland/rigshospitalet-opjusterer-har-afvist-12-donorlevere-paa-grund-af-manglende-kapacitet",
+          "published_at": "2026-11-19T19:12:02.000000Z",
+          "content_hash": "sha256:0ed8146535027cbbbdaf0d0a561e586c4e3ded86738b6c31da0ae17b0774d759",
+          "primary": true
+        },
+        {
+          "source": "politiken",
+          "source_id": "11065569",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Riget oven på skandaleramt afdeling: Vi kan det hele igen. Om to år",
+          "url": "https://politiken.dk/danmark/sundhed/art11065569/Riget-oven-p%C3%A5-skandaleramt-afdeling-Vi-kan-det-hele-igen.-Om-to-%C3%A5r",
+          "published_at": "2026-11-19T21:17:54.000000Z",
+          "content_hash": "sha256:6ab7a33b5691d49a0c88a42e32586bcda51ab097b15c835f3224256f8e9be87d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "copenhagen-councillors-face-personal-fines",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "Copenhagen councillors risk personal fines over illegal waits for supported housing",
+        "body": {},
+        "lede": {
+          "text": "Ankestyrelsen, the municipal supervisory authority, says Copenhagen's councillors could face personal, recurring fines unless the city stops making people wait up to six months for supported housing.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "783704ff-61e2-4cbc-96d4-efcb62817d34",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Københavnske politikere risikerer personlige bøder for ulovlige ventelister",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/koebenhavnske-politikere-risikerer-personlige-boeder-ulovlige-ventelister",
+          "published_at": "2026-11-19T09:35:41.000000Z",
+          "content_hash": "sha256:2d10dd6f7402167e278d3e6073a62dd3f3bbec560b57c047d56d35f08db49743",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:0ca0ca78-069b-570d-a49b-1d3e12275424",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Københavnske politikere risikerer personlige bøder for ulovlige ventelister",
+          "url": "https://www.berlingske.dk/politik/koebenhavnske-politikere-risikerer-personlige-boeder-for-ulovlige-ventelister",
+          "published_at": "2026-11-19T13:51:45.000000Z",
+          "content_hash": "sha256:8eac99f36f67ea301069f93e92fccb1b67a29f60fe9cfe7438be7c31bf6c09e3",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7319ce07-0856-4eca-ab66-e6ebcd78abb4",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Københavns Kommune handler fortsat i strid med loven på botilbudsområdet",
+          "url": "https://www.dr.dk/nyheder/indland/koebenhavns-kommune-handler-fortsat-i-strid-med-loven-paa-botilbudsomraadet",
+          "published_at": "2026-11-19T10:11:17.000000Z",
+          "content_hash": "sha256:1ea42930e226acd9461a69b394184a8cd948458f9240674ab00d2399c7d4cc04",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "engel-schmidt-parental-leave-aagaard",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Tax minister takes parental leave until March",
+        "body": {},
+        "lede": {
+          "text": "Jakob Engel-Schmidt, the tax and growth minister, will take parental leave from 30 November until 4 March 2027, and Lars Aagaard, a party colleague and former climate minister, will stand in.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f84e4a29-2bd0-4348-92b6-123865f8bd06",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Skatteminister går på orlov - Lars Aagaard overtager posten",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/skatteminister-gaar-paa-orlov-lars-aagaard-overtager-posten",
+          "published_at": "2026-11-19T09:23:00.000000Z",
+          "content_hash": "sha256:4667b9c99d827c7582cdca2b3eae123560c5d7854226d58aa36b53874c3f14d1",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/lars-aagaard-skal-vikariere-som-skatteminister",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Lars Aagaard skal vikariere som skatteminister",
+          "url": "https://borsen.dk/nyheder/politik/lars-aagaard-skal-vikariere-som-skatteminister",
+          "published_at": "2026-11-19T09:06:35.000000Z",
+          "content_hash": "sha256:5f57c606f628cff24df000a9449c90a23a3b7b93b9a3cce90ca7e650016d0a9a",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:8958a421-bed5-5b0a-a4e7-2c9407d03f15",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Skatteminister går på orlov - Lars Aagaard overtager posten",
+          "url": "https://www.berlingske.dk/politik/skatteminister-gaar-paa-orlov-lars-aagaard-overtager-posten",
+          "published_at": "2026-11-19T10:06:46.000000Z",
+          "content_hash": "sha256:9a1db77cd11f7307458f12d2794eb5e514aba3725223917f2ac876d7e8fc9325",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "capital-region-home-sales-down-27-percent",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Home sales around Copenhagen fall 27 per cent",
+        "body": {},
+        "lede": {
+          "text": "Home sales in the Capital Region around Copenhagen fell 27 per cent in October from a year earlier, to 1,931, according to Boligsiden, a property portal owned by estate agents.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "815fd3e8-7451-4799-957c-1e3570a1a0b5",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Sjællandske boligkøbere træder på bremsen",
+          "url": "https://www.kristeligt-dagblad.dk/sjaellandske-boligkoebere-traeder-paa-bremsen",
+          "published_at": "2026-11-19T05:00:02.000000Z",
+          "content_hash": "sha256:b85681401fac409d4c03217f2b0ee2bdd42c2703aa798c03513b067f772007e3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:490aa76c-82d1-580f-b6eb-1ade4c25e3e7",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Sjællandske boligkøbere træder på bremsen",
+          "url": "https://www.berlingske.dk/business/sjaellandske-boligkoebere-traeder-paa-bremsen",
+          "published_at": "2026-11-19T05:01:49.000000Z",
+          "content_hash": "sha256:3fbd085420b75f5f6600a07a9b40e4a830d175f584a483178a66d13dd42751ba",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:904d6818-375c-4093-a794-ec38378f0e60",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Hushandlen bremser omkring København",
+          "url": "https://www.dr.dk/nyheder/indland/hushandlen-bremser-omkring-koebenhavn",
+          "published_at": "2026-11-19T05:53:38.000000Z",
+          "content_hash": "sha256:b5ebf1c73b48670f026beb0466545147870232d800f47790ed0c5426a1f42960",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/opbremsning-pa-boligmarkedet-breder-sig",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Opbremsning på boligmarkedet breder sig",
+          "url": "https://borsen.dk/nyheder/okonomi/opbremsning-pa-boligmarkedet-breder-sig",
+          "published_at": "2026-11-19T05:00:00.000000Z",
+          "content_hash": "sha256:fe215e44843a08bfc5e2339849b48335e87ae51ed6bd48b9c5e54fe0b9621821",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15296177/?publisherId=2576999&lang=da",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Huskøberne sætter farten ned omkring København",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15296177/huskoberne-saetter-farten-ned-omkring-kobenhavn?lang=da",
+          "published_at": "2026-11-19T05:00:00.000000Z",
+          "content_hash": "sha256:a9e41737a4a41cb773669d6f4b23eb3d2d697d9f1ee3f87ae045181e9ea9bfa5",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "danish-seas-not-in-good-condition",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Danish seas are not in good environmental condition, ministry finds",
+        "body": {},
+        "lede": {
+          "text": "Denmark's seas are not in good environmental condition, according to an Environment Ministry assessment published on Thursday, which names nutrients, bottom trawling and hazardous chemicals as the main pressures.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "685d7d74-d183-44f2-b8c0-fe3c410708d1",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Havmiljøet lider under forurening og bundtrawl",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/havmiljoeet-lider-under-forurening-og-bundtrawl",
+          "published_at": "2026-11-19T06:00:02.000000Z",
+          "content_hash": "sha256:c30fb9c8f53448fcd58e2bdbb0176687c3d36064ba3c72259fee2c6f357380f3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d4b327aa-ed1e-5e9c-9514-10d8e2347427",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Havmiljøet lider under forurening og bundtrawl",
+          "url": "https://www.berlingske.dk/danmark/havmiljoeet-lider-under-forurening-og-bundtrawl",
+          "published_at": "2026-11-19T06:00:45.000000Z",
+          "content_hash": "sha256:b2cc60568ce1ce654299fcb67acb82938e743fe0e5d85b2a90b24ce4d66af86d",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:40b6c514-5071-4582-babd-8be2f3705568",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Ny vurdering slår alarm: Det står kritisk til i de danske farvande",
+          "url": "https://www.dr.dk/nyheder/indland/ny-vurdering-slaar-alarm-det-staar-kritisk-til-i-de-danske-farvande",
+          "published_at": "2026-11-19T06:34:58.000000Z",
+          "content_hash": "sha256:9548230dfbdf879d6bf8c73b1c1f17b0e6e4a65854d8fce5a3f685500466b94b",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15298120/?publisherId=13560422&lang=da",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Alvorlig vurdering: Havmiljøet er ude, hvor det ikke kan bunde",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15298120/alvorlig-vurdering-havmiljoet-er-ude-hvor-det-ikke-kan-bunde?lang=da",
+          "published_at": "2026-11-19T06:00:00.000000Z",
+          "content_hash": "sha256:24fb9b51008680b699adfe1eeb8f1c4f245c4b1f12ba0d55169fc96bc1668fef",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "gyldendal-halts-schwalbe-biography",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Publisher stops selling book about Denmark's oldest woman over her Nazi past",
+        "body": {},
+        "lede": {
+          "text": "Gyldendal, a Danish publisher, stopped selling a book about Kirsten Schwalbe, at 112 Denmark's longest-lived woman, on Thursday, after documents showed she held two leadership posts in Denmark's Nazi party during the occupation.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr",
+            "tv2"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "29f9821d-c51d-4bdf-85b2-05dfb82c7956",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Nazifortid får Gyldendal til at stoppe salg af Kirsten Schwalbe-bog",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/gyldendal-stopper-kirsten-schwalbe-bog-efter-nazihistorie",
+          "published_at": "2026-11-19T15:43:28.000000Z",
+          "content_hash": "sha256:46b84a8cc7b491822c21184293de2d92ea639b2d538b9e0d517899d1c64a11d8",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:313960a2-2365-5111-8b62-8bfddbfbf5c3",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Nazifortid får Gyldendal til at stoppe salg af Kirsten Schwalbe-bog",
+          "url": "https://www.berlingske.dk/danmark/nazifortid-faar-gyldendal-til-at-stoppe-salg-af-kirsten-schwalbe-bog",
+          "published_at": "2026-11-19T16:49:44.000000Z",
+          "content_hash": "sha256:0e22654ec7c550699e672e690e56dd452f59be32f9853920547ed208656c9d42",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c313f4df-4ced-4c73-bb86-70cfe3588935",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Gyldendal stopper salg af Kirsten Schwalbe-bog",
+          "url": "https://www.dr.dk/nyheder/indland/gyldendal-stopper-salg-af-kirsten-schwalbe-bog",
+          "published_at": "2026-11-19T15:37:04.000000Z",
+          "content_hash": "sha256:75883d854ca64f68a574abfd1a220e60a511dcf3d9543dc581dcb4dbc10af3d8",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-19-gyldendal-stopper-salget-af-kirsten-schwalbes-bog",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Gyldendal stopper salget af Kirsten Schwalbes bog",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-19-gyldendal-stopper-salget-af-kirsten-schwalbes-bog",
+          "published_at": "2026-11-19T15:49:13.000000Z",
+          "content_hash": "sha256:df314847c0a0b65093be60d2039dfac64b806b6881f758addb6f34f25ff115c9",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11067650",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Der er meget i Kirsten Schwalbes historie, historiker gerne ville vide",
+          "url": "https://politiken.dk/kultur/boger/art11067650/Der-er-meget-i-Kirsten-Schwalbes-historie-historiker-gerne-ville-vide",
+          "published_at": "2026-11-19T20:17:52.000000Z",
+          "content_hash": "sha256:40c70bf55135725f001b42304f440484a02bb7ec75376f8fc7b24b9ac67f38a8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "louisiana-left-116-million",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Couple leaves art museum 116 million kroner to buy art",
+        "body": {},
+        "lede": {
+          "text": "A couple who visited Louisiana, an art museum in Humlebæk, for many years have left it 116 million kroner, which can be spent only on buying art, not on running costs.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ab0c7cb8-c3ad-4bfe-afee-63db6894454f",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Kunstmuseet Louisiana får privatdonation på 116 millioner kroner",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/kunstmuseet-louisiana-faar-privatdonation-paa-116-millioner-kroner",
+          "published_at": "2026-11-19T09:00:02.000000Z",
+          "content_hash": "sha256:ff56f9af73453d505df75e45bf1966c42aa68c167c7bb1184a30b0b2b23e32a1",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/samfund/museum-far-himmelsendt-milliondonation-fra-aegtepar",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Museum får “himmelsendt” milliondonation fra ægtepar",
+          "url": "https://borsen.dk/nyheder/samfund/museum-far-himmelsendt-milliondonation-fra-aegtepar",
+          "published_at": "2026-11-19T12:31:44.000000Z",
+          "content_hash": "sha256:f2353b816c27a0448a8502a6afb471d52e2119aa31760e6351d415073b4b5e18",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:f03f7d7d-580e-4db1-8cce-07e7f7320fe7",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Louisiana får kæmpe donation på 116 millioner kroner",
+          "url": "https://www.dr.dk/nyheder/seneste/louisiana-faar-kaempe-donation-paa-116-millioner-kroner",
+          "published_at": "2026-11-19T09:32:06.000000Z",
+          "content_hash": "sha256:ef3c4159f605936f1e2af216e4a91fca3d4fcdbf6a178c98172b0ef8604eba3a",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:6cf8e2da-a661-5d0e-8619-efd2fba1b04c",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Kunstmuseet Louisiana får privatdonation på 116 millioner kroner",
+          "url": "https://www.berlingske.dk/danmark/kunstmuseet-louisiana-faar-privatdonation-paa-116-millioner-kroner",
+          "published_at": "2026-11-19T09:03:55.000000Z",
+          "content_hash": "sha256:8c8116a511b0a8eb3cee44fda7d0245b8e6bccff4daea37469ae243b8275803a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "billie-eilish-roskilde-2027",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Billie Eilish to headline Roskilde Festival",
+        "body": {},
+        "lede": {
+          "text": "Billie Eilish, the American pop singer, will play Orange Scene, Roskilde Festival's largest stage, on its first day of music next summer, her only concert in Scandinavia in 2027, the festival says.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "791a29bf-6f6a-4285-8977-02398bb6406a",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Den prisvindende popsanger Billie Eilish gæster Roskilde Festival",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/den-prisvindende-popsanger-billie-eilish-gaester-roskilde-festival",
+          "published_at": "2026-11-19T09:00:02.000000Z",
+          "content_hash": "sha256:027ad07b8f046f63e622e0c5321d1f66e88ed1fad74242231e5607d2c5505f63",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:aac0ac1c-8897-46ad-b001-a7a5a9e04ae8",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "'Fuldstændig gigantisk booking': Musikekspert begejstret over nyt Roskilde-navn",
+          "url": "https://www.dr.dk/musik/festival/fuldstaendig-gigantisk-booking-musikekspert-begejstret-over-nyt-roskilde-navn",
+          "published_at": "2026-11-19T12:29:00.000000Z",
+          "content_hash": "sha256:830b807fda02f7e999c1ab16bd05f65a19d24479011aa15051242b903d1077d9",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11065948",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "»En drømmebooking«: Roskilde Festival præsenterer superstjerne",
+          "url": "https://politiken.dk/kultur/musik/roskildefestival/art11065948/Roskilde-Festival-pr%C3%A6senterer-superstjerne",
+          "published_at": "2026-11-19T09:00:00.000000Z",
+          "content_hash": "sha256:a2bae1ccb07093283768b4ed1d96f7ef0cc7ca670613c82a8d64c0e5a6613b8b",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-19-sommerens-helt-store-festivalkoncert-anmelder-jubler-over-roskilde-navn",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "\"Sommerens helt store festivalkoncert\" – anmelder jubler over Roskilde-navn",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-19-sommerens-helt-store-festivalkoncert-anmelder-jubler-over-roskilde-navn",
+          "published_at": "2026-11-19T10:55:58.000000Z",
+          "content_hash": "sha256:8b37730dbbf59c38e9dfefb1d2bcc21e092b12d8c3d5172c5708b2a8d631a921",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a3720d7e-1f32-5aff-8ac1-0e46f46379be",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Den prisvindende popsanger Billie Eilish gæster Roskilde Festival",
+          "url": "https://www.berlingske.dk/danmark/den-prisvindende-popsanger-billie-eilish-gaester-roskilde-festival",
+          "published_at": "2026-11-19T09:03:50.000000Z",
+          "content_hash": "sha256:dccb21400025ac53b6b65dd57777d594aa819e1f2eca093b9c915701e48dc223",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "gta-vi-released-traffic-spike",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "New Grand Theft Auto game lifts Danish internet traffic by 20 per cent",
+        "body": {},
+        "lede": {
+          "text": "Danish internet traffic ran 20 per cent above normal overnight into Thursday as Grand Theft Auto VI, a video game, became playable, says GlobalConnect, which carries about half the Nordic region's data traffic.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b09455cb-fdbe-4f95-8410-45921d18dd39",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Spilpremiere gav et usædvanligt ryk i dansk internetforbrug",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/spilpremiere-gav-et-usaedvanligt-ryk-i-dansk-internetforbrug",
+          "published_at": "2026-11-19T05:36:40.000000Z",
+          "content_hash": "sha256:85f31afc321c78596154e40ff89f3aea836ed05cef7191962ce9f29225ddd409",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f0f96109-e004-5b1e-98eb-a8e48c7f1fd8",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "»Grand Theft Auto VI« er årtiets kulturbegivenhed: Her er dommen",
+          "url": "https://www.berlingske.dk/skaerm/grand-theft-auto-vi-er-aartiets-kulturbegivenhed-her-er-dommen",
+          "published_at": "2026-11-19T18:01:45.000000Z",
+          "content_hash": "sha256:1fb4d14408a5a902ffe0708efdd3e0fbdc94a298e25f90d26cf9be051a40b2a3",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d19f1a71-278a-4641-97ee-ebb61ee1ec88",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Dansk anmelder giver topkarakter efter +100 timers GTA: 'En gudesmuk digital legeplads'",
+          "url": "https://www.dr.dk/nyheder/kultur/dansk-anmelder-giver-topkarakter-efter-100-timers-gta-en-gudesmuk-digital-legeplads",
+          "published_at": "2026-11-19T15:08:00.000000Z",
+          "content_hash": "sha256:107753fa03140c04c1e43fe94ec031afa18f602ff5caa60e978cedb4650cb5a2",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/historisk-spiludgivelse-far-millioner-til-at-tage-fri-fra-arbejde",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Historisk spiludgivelse får millioner til at tage fri fra arbejde",
+          "url": "https://borsen.dk/nyheder/okonomi/historisk-spiludgivelse-far-millioner-til-at-tage-fri-fra-arbejde",
+          "published_at": "2026-11-19T05:30:00.000000Z",
+          "content_hash": "sha256:8ef2bb942c681308f36a0c6d026fc436f976a8ab73237d952af0f1da2f0103b5",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/18/arts/grand-theft-auto-vi-reviews-metacritic-ocarina-of-time.html",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "GTA 6 Debuts With a 99 Metacritic Score, the First Game Since 1998",
+          "url": "https://www.nytimes.com/2026/11/18/arts/grand-theft-auto-vi-reviews-metacritic-ocarina-of-time.html",
+          "published_at": "2026-11-18T19:11:37.000000Z",
+          "content_hash": "sha256:f5cffa9e80fa25ac610c52c0d02a728d1f4599a5eec71d42dd67b946458ddca8",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cw8r75xm8v4po",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Grand Theft Auto 6 is a masterpiece, say critics",
+          "url": "https://www.bbc.co.uk/news/articles/cw8r75xm8v4po?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-18T17:34:25.000000Z",
+          "content_hash": "sha256:e4eb518a2389f07c0ef55fba3d8c5136ad7f62d45d84f1be0a43ca2f5ff46924",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/games/2026/nov/19/grand-theft-auto-vi-critics-response-masterpiece",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "‘Most extraordinary virtual world’: critics hail Grand Theft Auto VI as masterpiece",
+          "url": "https://www.theguardian.com/games/2026/nov/19/grand-theft-auto-vi-critics-response-masterpiece",
+          "published_at": "2026-11-19T04:00:16.000000Z",
+          "content_hash": "sha256:58f8b89ea4b2d372c58b6b0c0bb074e3e895a132660d2d97f50ae646ca03808f",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6z74ep2n17zo",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "UK joins in GTA 6 frenzy as game becomes available worldwide",
+          "url": "https://www.bbc.co.uk/news/articles/c6z74ep2n17zo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-19T12:26:39.000000Z",
+          "content_hash": "sha256:a681faaccd9af161226e6a7aa6603dae9a7a6e6d93dbfab9b59cbc214b6c5058",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "skyshowtime-to-close-end-2027",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Streaming service SkyShowtime will close in Denmark in 2027",
+        "body": {},
+        "lede": {
+          "text": "SkyShowtime, a streaming service launched in Denmark in 2022, will close here and across Europe at the end of 2027; its board says competition from global platforms has become too tough.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8246b5c5-5fc0-4925-a829-170a9ef5a677",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Streamingtjenesten SkyShowtime lukker i Danmark i 2027",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/streamingtjenesten-skyshowtime-lukker-i-danmark-i-2027",
+          "published_at": "2026-11-19T08:05:54.000000Z",
+          "content_hash": "sha256:633fe3ae5afb059bb5ebe85587051daf104af57dfcdd6fac3db9e2c903307950",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/streamingtjeneste-lukker-i-danmark-i-2027",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Streamingtjeneste lukker i Danmark i 2027",
+          "url": "https://borsen.dk/nyheder/virksomheder/streamingtjeneste-lukker-i-danmark-i-2027",
+          "published_at": "2026-11-19T08:13:55.000000Z",
+          "content_hash": "sha256:d020bf062f25b9b7d91577a64fee7239d8d2f757dee84d8625a3b061f3631f6d",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:48298e58-8c62-5221-886a-668e97ba6c5d",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Streamingtjenesten SkyShowtime lukker i Danmark i 2027",
+          "url": "https://www.berlingske.dk/danmark/streamingtjenesten-skyshowtime-lukker-i-danmark-i-2027",
+          "published_at": "2026-11-19T09:07:49.000000Z",
+          "content_hash": "sha256:d6450f7fed5cb22dc7cdea03b5674775fbbbc093f4a732d803736fc3349aae5a",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:569791ff-c8a4-42ee-89c6-9e396ff9713c",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Streamingtjeneste lukker i Danmark og resten af Europa",
+          "url": "https://www.dr.dk/nyheder/seneste/streamingtjeneste-lukker-i-danmark-og-resten-af-europa",
+          "published_at": "2026-11-19T08:34:34.000000Z",
+          "content_hash": "sha256:d31adfcba0e457ddaebb935bf5b207f08d11227ac24cc61c54dfe1ce3c85a2c2",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11066397",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Stor streamingtjeneste lukker i Danmark",
+          "url": "https://politiken.dk/kultur/film_og_tv/art11066397/Stor-streamingtjeneste-lukker-i-Danmark",
+          "published_at": "2026-11-19T08:08:21.000000Z",
+          "content_hash": "sha256:bab6c714806867e519a86c20428b21011039cc3f4684ad4f5cb53e67cb9b23b7",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "wenneberg-urged-friendly-occupation",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Green MP urged followers to 'friendly-occupy' a Copenhagen building",
+        "body": {},
+        "lede": {
+          "text": "Signe Wenneberg, an MP for Alternativet, a green party, urged followers in October to 'friendly-occupy' a Copenhagen property, though she said her activism ended when she was elected; she has apologised.",
+          "sources": [
+            "berlingske",
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:44cdc3f3-a5c7-5121-9572-7ddb485dcb82",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Signe Wenneberg påstod at lægge aktivismen på hylden. Men i oktober opfordrede hun til at »venligt-besætte« opgang",
+          "url": "https://www.berlingske.dk/politik/signe-wenneberg-paastod-at-laegge-aktivismen-paa-hylden-men-i-oktober-opfordrede-hun-til-atvenligt-besaette-opgang",
+          "published_at": "2026-11-19T05:18:07.000000Z",
+          "content_hash": "sha256:5fc210eda1625d70acc6375bac77ebb10608b76c20aa2e2b373984a805e74707",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "db62bea9-bb58-4114-9937-cac2c192cfdb",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Signe Wenneberg opfordrede følgere til at ”venligt-besætte” en ejendom",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/signe-wenneberg-opfordrede-foelgere-til-venligt-besaette-en-ejendom",
+          "published_at": "2026-11-19T06:15:00.000000Z",
+          "content_hash": "sha256:1ace0918a2fb485462c8ae096f0a0e60b03032ff24f0f60a0e508eddb475716d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "senate-rejects-iran-war-limit-51-49",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "US Senate rejects bid to make Trump end the Iran war or seek Congress's approval",
+        "body": {},
+        "lede": {
+          "text": "On Thursday the US Senate rejected, with 51 votes against, a bill requiring Donald Trump to end the war in Iran or seek Congress's permission to continue it; three Republicans backed it.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e5ddacb0-e441-4c68-811f-9071ed6d15ea",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Senatet blokerer for forsøg på at stoppe Trumps krig mod Iran",
+          "url": "https://www.kristeligt-dagblad.dk/udland/senatet-blokerer-forsoeg-paa-stoppe-trumps-krig-mod-iran",
+          "published_at": "2026-11-19T20:31:06.000000Z",
+          "content_hash": "sha256:a5ad70eb886235b42f9b76d35353dd5117d53851e9b8d7e2dac3aa06677dbcf3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:5942de9b-3b4d-554e-941a-014db5066ff4",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Senatet blokerer for forsøg på at stoppe Trumps krig mod Iran",
+          "url": "https://www.berlingske.dk/internationalt/senatet-blokerer-for-forsoeg-paa-at-stoppe-trumps-krig-mod-iran",
+          "published_at": "2026-11-19T21:07:45.000000Z",
+          "content_hash": "sha256:3abb100543c343e988ac91a39dbc9447777bbe1cd6cbcfb1b6a2600c74751143",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/senatet-blokerer-for-forsog-pa-at-stoppe-trumps-krig-mod-iran",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Senatet blokerer for forsøg på at stoppe Trumps krig mod Iran",
+          "url": "https://borsen.dk/nyheder/udland/senatet-blokerer-for-forsog-pa-at-stoppe-trumps-krig-mod-iran",
+          "published_at": "2026-11-19T21:50:40.000000Z",
+          "content_hash": "sha256:12c5eadc31ca81b895fcbb59fa04f0b731c4fb83d3a9fe03ea4857d1da7c20d8",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/19/us/politics/senate-iran-war-powers-trump.html",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Senate Republicans Block Bid to Rein in Trump on Iran War",
+          "url": "https://www.nytimes.com/2026/11/19/us/politics/senate-iran-war-powers-trump.html",
+          "published_at": "2026-11-19T20:19:12.000000Z",
+          "content_hash": "sha256:baaf15a897b6fea5a10cdab7981f50aeaeaa6b59d097f5d7d327f8cb29e7c8fa",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/19/senate-iran-war-powers-resolution-rejected",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Senate Republicans rejects war powers bill to halt fighting in Iran",
+          "url": "https://www.theguardian.com/us-news/2026/nov/19/senate-iran-war-powers-resolution-rejected",
+          "published_at": "2026-11-19T20:24:09.000000Z",
+          "content_hash": "sha256:f412d5b241d5167c6eb1a08a7f3088a1581971973fb327d09686e3e83d8111e4",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/11/19/senate-rejects-resolution-block-trump-striking-iran/",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Senate rejects resolution to block Trump from striking Iran",
+          "url": "https://www.washingtonpost.com/politics/2026/11/19/senate-rejects-resolution-block-trump-striking-iran/",
+          "published_at": "2026-11-19T22:28:54.000000Z",
+          "content_hash": "sha256:1cd165b8271de99b4d327013bf7f026bb1c5f2e2a85b8ff8dc888acfe6c5fa08",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "cop31-draft-omits-fossil-fuels",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Draft UN climate deal drops every mention of fossil fuels",
+        "body": {},
+        "lede": {
+          "text": "The draft deal published on Thursday at COP31, the UN climate summit in Turkey, no longer mentions fossil fuels, which Monday's version named twice; the text shrank from 18 pages to nine.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "98ec1e36-04ab-48e6-818d-4e9bb054da81",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Fossile brændsler slipper igen uden om ved klimatopmøde",
+          "url": "https://www.kristeligt-dagblad.dk/udland/fossile-braendsler-slipper-igen-uden-om-ved-klimatopmoede",
+          "published_at": "2026-11-19T12:36:36.000000Z",
+          "content_hash": "sha256:9cf0d620f38133142b3966555bc4de0aa6ff9e06b1ab74971a2c14bfe98b589d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a92f6733-b607-5f60-a3be-acbff23c913b",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Fossile brændsler slipper igen uden om ved klimatopmøde",
+          "url": "https://www.berlingske.dk/internationalt/fossile-braendsler-slipper-igen-uden-om-ved-klimatopmoede",
+          "published_at": "2026-11-19T12:55:44.000000Z",
+          "content_hash": "sha256:be1e63cbf79facce16cf92e5655f4d6d1c8386dc62a023a7459c7d880ef7e4e1",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/environment/2026/nov/19/cop31-risks-becoming-ghost-summit-after-all-mentions-of-fossil-fuels-removed-from-draft-text",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Cop31 told it risks being ‘ghost’ summit as all mentions of fossil fuels removed from draft text",
+          "url": "https://www.theguardian.com/environment/2026/nov/19/cop31-risks-becoming-ghost-summit-after-all-mentions-of-fossil-fuels-removed-from-draft-text",
+          "published_at": "2026-11-19T17:58:21.000000Z",
+          "content_hash": "sha256:42bb95541d3cec057db4cd46eaa686cee8778fe4b85c9560c19272b66168a57b",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "134dcef4-9453-48bd-bcbd-4180818d3aca",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Climate talks drop fossil fuel phaseout and pivot to carbon capture",
+          "url": "https://www.ft.com/content/134dcef4-9453-48bd-bcbd-4180818d3aca",
+          "published_at": "2026-11-19T18:16:58.000000Z",
+          "content_hash": "sha256:7eaecc46210e9590de19ffd64ee56cd3ab3207989eaafa42d82edd3dffbd0bf0",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/environment/live/2026/nov/19/cop31-climate-turkey-live-news-updates-",
+          "input_id": "export-2026-11-20-0430",
+          "original_title": "Cop31 as it happened: Fossil fuels dumped from latest draft deal at climate summit",
+          "url": "https://www.theguardian.com/environment/live/2026/nov/19/cop31-climate-turkey-live-news-updates-",
+          "published_at": "2026-11-19T16:09:06.000000Z",
+          "content_hash": "sha256:de2fbaf4ab2db6feba3b40c841344ca49b0cd8f54f73035478d7f1e1313a8b55",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "folketing-passes-greenland-us-pact-109-0",
+      "frederiksen-population-replacement-row",
+      "icj-finds-myanmar-guilty-of-genocide",
+      "frederiksen-says-summit-emboldens-putin",
+      "trump-phones-coalition-against-ukraine-aid",
+      "anthropic-closes-17-percent-up-debut",
+      "danish-crown-lowest-profit-25-years",
+      "give-deaths-man-killed-partner-daughter",
+      "jacob-jensen-denies-grain-case-pressure",
+      "rigshospitalet-turned-away-12-livers",
+      "copenhagen-councillors-face-personal-fines",
+      "engel-schmidt-parental-leave-aagaard",
+      "capital-region-home-sales-down-27-percent",
+      "danish-seas-not-in-good-condition",
+      "gyldendal-halts-schwalbe-biography",
+      "louisiana-left-116-million",
+      "billie-eilish-roskilde-2027",
+      "gta-vi-released-traffic-spike",
+      "skyshowtime-to-close-end-2027",
+      "wenneberg-urged-friendly-occupation",
+      "senate-rejects-iran-war-limit-51-49",
+      "cop31-draft-omits-fossil-fuels"
+    ]
+  }
+}
