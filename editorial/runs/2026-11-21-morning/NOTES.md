@@ -1,0 +1,11 @@
+# Editorial log: Saturday 21 November 2026, morning edition
+
+**Lead: the Russian plot to kill a Ukrainian rapper in Denmark.** The ranking put it fourth, behind Rigshospitalet, the food agency and a COP31 remark. I overrode it: seven Danish outlets carried it, it is a foreign state hiring gang members to kill someone on Danish soil, and by the cutoff it had a full arc. The charges came out in court in Lyngby, PET named Russian intelligence and leading LTF members, the government expelled Russia's defence attaché and promised tougher laws, and Moscow called it groundless. Its thread score is low only because the Russia thread had gone quiet for a fortnight. Several of the sources come from Kristeligt Dagblad because each Ritzau piece there carries distinct evidence.
+
+**Secondaries.** TV 2 removing Ulla Pors and Dorthe Thirstrup, with seven outlets. Rigshospitalet ranked first, but the twelve livers ran yesterday, so it runs as a secondary on the new facts: the hospital admits it lacked staff, the region keeps its management and orders an external review. The Russian missile in Poland ranked 82nd on section weight alone. Six outlets carried it, so it runs. Third-quarter growth of 0.8 per cent completes the four.
+
+**Briefs.** The food agency admitting it gave wrong information, COP31 running over time, Friday's attack on Kyiv, the share slide, the EU-UK summit, school absence, Liberal Alliance turning to a headscarf ban, the nitrogen error, the fed wolf, the tax-deal quarrel, North Sea cod, Druk on stage and the Kliplev sentence.
+
+**Left out.** I dropped Nawa's COP31 remarks (ranked third) for the overrun brief. Schwalbe bookshops, the Roskilde sell-out and the GTA takings follow stories that ran yesterday. Okman, Northside, a road death, a warehouse fire, a stabbing, the Randers arrests and DSB taxis were dropped for space. The embassies in Kyiv, Anthropic's second day, Trump's press conference, consumer confidence and the student protests were outside the budget.
+
+**What felt wrong.** The ranking's top 24 held nineteen denmark-section stories, many of them minor crime and festival items. World stories carried by five or six outlets fell below them on section weight alone. The validator made no splits.
