@@ -1,0 +1,2209 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-23-morning",
+    "number": 49,
+    "name": "Monday edition",
+    "date": "2026-11-23",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-23T04:30:00.000000Z",
+    "generated_at": "2026-11-23T04:41:18.371265Z"
+  },
+  "presentation": {
+    "emphasis": "one_big_story",
+    "ear_right": "Inside: Russians first in line for Rwanda, every valuation error to be fixed, an AI claim on Riemann"
+  },
+  "coverage": {
+    "status": "complete",
+    "checked_from": "2026-11-20T04:30:00.000000Z",
+    "checked_until": "2026-11-23T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.970610Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.152743Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.831145Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.867658Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.798323Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.041160Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.902211Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.075986Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.935867Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.110502Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.488158Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.975633Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.434822Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.739490Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.846569Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.658804Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.574485Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.247615Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.371506Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.384486Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.417359Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.341174Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.490664Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.367946Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.124594Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.119831Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.166683Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.340247Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.256327Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.994959Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.291931Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.394667Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.431423Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.730614Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.480324Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.544947Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.581680Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.621224Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.671190Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.705408Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.573151Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.894299Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.520545Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.929285Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.660003Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.702110Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.011378Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.145566Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.232469Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.097837Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.316334Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.472383Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.432455Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.192661Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.389927Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.278479Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.821815Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.739772Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.614806Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.970839Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.858906Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:42.607887Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:42.608361Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:42.608663Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:42.607980Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:42.608135Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:42.608053Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:42.062177Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:42.607723Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:42.608583Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.757777Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.628644Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.535862Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.465609Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.951710Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.669230Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.819430Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.714545Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.895209Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.489270Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:43.392785Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:43.821298Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:43.645564Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:43.306515Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:42.701707Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.048021Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:43.769312Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:43.528244Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:43.106758Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.793075Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.780792Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.752378Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.181798Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.181696Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.056741Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.240089Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:36.248868Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:36.895951Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:36.186392Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:36.808075Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:35.871141Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:37.355195Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:36.640259Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:36.502001Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:35.984425Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.165534Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.199397Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.252463Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.824768Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.998121Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.751490Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.941492Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.898991Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.297415Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.035620Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:38.862528Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:39.071931Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:40.546724Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:41.188455Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.321737Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.254721Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.351481Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.288007Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.338906Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.170258Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.528317Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.887814Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.778473Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:45.133619Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.963044Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:45.011229Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-23T04:16:44.384272Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 20 November and 05:30 on 23 November, Copenhagen time: 2,747 articles, 1,268 of them from Danish publishers. All 132 feeds at 17 publishers polled."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-23-0430",
+      "sha256": "sha256:c57ff7cfbd740e6641c390a1b28dc5648a307c8a8bbb9601c4788836c1a72268"
+    }
+  ],
+  "stories": [
+    {
+      "id": "cop31-ends-without-agreement",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Climate",
+      "copy": {
+        "headline": "UN climate summit ends without a deal after the EU blocks the final text",
+        "body": {
+          "extended": [
+            {
+              "text": "COP31, the UN climate summit, ended in Antalya, a Turkish resort town, on Sunday afternoon without a joint agreement. It had been due to close on Friday evening with a declaration on more electrification. Instead it ran more than 44 hours over time, the longest overtime in the 31-year history of the summits.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "information"
+              ]
+            },
+            {
+              "text": "The EU and Denmark blocked the final drafts from the Turkish and Australian hosts because they did not mention phasing out fossil fuels. 'We will not accept a COP that greenwashes fossil fuels,' said Darragh O'Brien, the Irish climate minister, whose country holds the EU presidency. Panama also refused to back the text.",
+              "sources": [
+                "kristeligt_dagblad",
+                "altinget"
+              ]
+            },
+            {
+              "text": "Samira Nawa, Denmark's climate minister, said Saudi Arabia had 'a back door into the presidency'. She called the collapse 'a much-needed restart of multilateralism'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "John Nordbo, climate adviser at the NGO Care, says the EU shares the blame. In his view, it arrived with no plan to keep old promises of more climate aid to the poorest countries.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "COP31, the UN climate summit, ended in Antalya, a Turkish resort town, on Sunday afternoon without a joint agreement. It had been due to close on Friday and ran more than 44 hours over time, the longest overtime in the 31-year history of the summits.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "information"
+              ]
+            },
+            {
+              "text": "The EU and Denmark blocked the final drafts from the Turkish and Australian hosts because they did not mention phasing out fossil fuels. 'We will not accept a COP that greenwashes fossil fuels,' said Darragh O'Brien, the Irish climate minister, whose country holds the EU presidency.",
+              "sources": [
+                "kristeligt_dagblad",
+                "altinget"
+              ]
+            },
+            {
+              "text": "Samira Nawa, Denmark's climate minister, called the collapse 'a much-needed restart of multilateralism'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "COP31, the UN climate summit in Turkey, ended on Sunday without a joint agreement after more than 44 hours of overtime. The EU and Denmark blocked the final text because it did not mention phasing out fossil fuels.",
+              "sources": [
+                "kristeligt_dagblad",
+                "information",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Climate summit ends without a deal",
+        "deck": "Talks in Turkey ran more than 44 hours over time; the EU and Denmark rejected a text that did not mention phasing out fossil fuels."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "We will not accept a COP that greenwashes fossil fuels.",
+          "attribution": "Darragh O'Brien, Ireland's climate minister",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "How it unfolded",
+          "rows": [
+            {
+              "date": "Tuesday",
+              "text": "Nawa says the EU will 'draw a line in the sand'"
+            },
+            {
+              "date": "Friday",
+              "text": "Summit due to end with a declaration on electrification"
+            },
+            {
+              "date": "Sunday",
+              "text": "The EU rejects the hosts' latest drafts"
+            },
+            {
+              "date": "Sunday afternoon",
+              "text": "Murat Kurum, the summit's Turkish president, concedes there is no agreement"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "257ace39-f7f4-498a-b56b-b323555fc407",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Trods historisk lange forhandlinger ender COP31 uden en aftale",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trods-historisk-lange-forhandlinger-ender-cop31-uden-en-aftale",
+          "published_at": "2026-11-22T15:00:02.000000Z",
+          "content_hash": "sha256:0779ba2fb9d5f9d2fcbccada55846616ae3af119400e11159b228174b7bcbaaf",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3219e842-b520-4e93-8a2c-08bfdbb1bea7",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "COP31 er tæt på sammenbrud efter EU-afvisning af sent forslag",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/eu-afviser-de-sidste-udkast-paa-cop31-efter-over-40-timers-overtid",
+          "published_at": "2026-11-22T11:09:57.000000Z",
+          "content_hash": "sha256:1cbde7e69c5c8f481ecf3ad89736e55e6d66bbea555963917ac14781d25005eb",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/klima/artikel/eu-lader-klimatopmoede-falde-vi-kan-ikke-stoette-en-beslutning-der-greenwasher-fossile-braendstoffer",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "EU lader klimatopmøde falde: \"Vi kan ikke støtte en beslutning, der greenwasher fossile brændstoffer\"",
+          "url": "https://www.altinget.dk/klima/artikel/eu-lader-klimatopmoede-falde-vi-kan-ikke-stoette-en-beslutning-der-greenwasher-fossile-braendstoffer",
+          "published_at": "2026-11-22T12:30:00.000000Z",
+          "content_hash": "sha256:4ab29a111fd0205fa7c4ce6700a994043b94383d990ce6722dcf119cf6352cd5",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "844277 at https://www.information.dk",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "COP31 er brudt sammen: »Vi træffer denne beslutning med et tungt hjerte«",
+          "url": "https://www.information.dk/udland/2026/11/cop31-brudt-sammen-traeffer-beslutning-tungt-hjerte",
+          "published_at": "2026-11-22T12:00:15.000000Z",
+          "content_hash": "sha256:d90adb03952925d63d04a730835220acc79228ee0a07689f8cc6015d86e6a1d6",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15302451/?publisherId=9426318&lang=da",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "COP31: Danmark, EU og andre ambitiøse lande afviser uambitiøs aftale",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15302451/cop31-danmark-eu-og-andre-ambitiose-lande-afviser-uambitios-aftale?lang=da",
+          "published_at": "2026-11-22T13:04:01.000000Z",
+          "content_hash": "sha256:1a102179af0e922d734362d0ceb7d012a1664b4483db6902fdfb7d3115008488",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:73fb10c5-dcad-54d1-807a-3094ad9797d3",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Klimatopmødet COP31 ender uden aftale",
+          "url": "https://www.berlingske.dk/politik/klimatopmoedet-cop31-ender-uden-aftale",
+          "published_at": "2026-11-22T13:10:43.000000Z",
+          "content_hash": "sha256:29da3b347a957a4f43849347d9a8a0ac97ea27474c5237d7cc7abdac03c69b84",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/baeredygtig/klimaforhandlinger-bryder-sammen",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Klimaforhandlinger bryder sammen",
+          "url": "https://borsen.dk/nyheder/baeredygtig/klimaforhandlinger-bryder-sammen",
+          "published_at": "2026-11-22T11:39:09.000000Z",
+          "content_hash": "sha256:0d2fb3c3675da718ca0f308c4e45e7bcb29ff6789214a3e478d934a23d12d3f2",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:reel:6f7a670e-4536-4b40-a411-c4c1a58b3d3c",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "'Ladeport for olielande': Danmark og EU-lande forlader salen",
+          "url": "https://www.dr.dk/nyheder/viden/klima/reels/ladeport-olielande-danmark-og-eu-lande-forlader-salen",
+          "published_at": "2026-11-22T11:48:43.000000Z",
+          "content_hash": "sha256:d4666a815cbdd38cdbce20fa904b1828765dd1b822a68eac5172a7bb5cdf2dce",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cqwy06zrd26lo",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "COP31 fails to reach major climate deal as talks expose deep divisions",
+          "url": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-23T00:50:35.000000Z",
+          "content_hash": "sha256:716b2f0a1f9e0815ea3540d719361523bc6184d91e7f4aa7c5212dfd280fcf75",
+          "primary": false
+        },
+        {
+          "source": "economist",
+          "source_id": "8a1b4ca8-30f0-497b-812c-8ce89448083e",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "The messy breakdown of the UN’s latest climate conference",
+          "url": "https://www.economist.com/international/2026/11/22/the-messy-breakdown-of-the-uns-latest-climate-conference",
+          "published_at": "2026-11-22T22:26:59.000000Z",
+          "content_hash": "sha256:1dbc53744238958a83ca8f6619b7bba73ed042868cdc500b1e38b32d3c114dc7",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cr1ewge81q4qo",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "What's next after no deal at COP31 climate talks?",
+          "url": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-22T18:57:24.000000Z",
+          "content_hash": "sha256:6d7f2e870218ca51650beb361e03b86a62fd235af94330c3bd8f2fc6c7e6ed6a",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cx987g7q019go",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "What's next after no deal at COP31 climate summit?",
+          "url": "https://www.bbc.co.uk/news/videos/cx987g7q019go?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-22T18:28:48.000000Z",
+          "content_hash": "sha256:4cf9ddf6a08595a5524f354f6897b971ba59efbc1a8978879aa42501c04e9175",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/environment/live/2026/nov/22/cop31-climate-crisis-talks-turkey-latest-news-updates",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Cop31 as it happened: EU and others reject deal as longest climate summit comes to fractious end",
+          "url": "https://www.theguardian.com/environment/live/2026/nov/22/cop31-climate-crisis-talks-turkey-latest-news-updates",
+          "published_at": "2026-11-22T16:45:37.000000Z",
+          "content_hash": "sha256:21b5029a6e7a102d85c20f3c61aad0a4d70b73a1051e8e07bbe0356de7d0aca5",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "rwanda-centre-russians-first",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Russians are among 120 rejected asylum seekers Denmark could send to Rwanda",
+        "body": {
+          "standard": [
+            {
+              "text": "The Immigration and Integration Ministry says 120 rejected asylum seekers in Denmark meet the criteria to be sent to a departure centre in Rwanda, in East Africa, next year. Syrians, Iranians and Russians are the three largest groups and together make up 41 per cent.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The first group covers adults without minor children who do not cooperate in going home. Foreigners expelled after a criminal conviction are left out.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Denmark, Germany, the Netherlands, Austria and Greece presented the plan on 16 November and are negotiating with Rwanda over an open centre with about 100 places, which they would share. Morten Bødskov, the immigration minister, expects the first transfers before the end of 2027.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The Immigration and Integration Ministry says 120 rejected asylum seekers in Denmark meet the criteria to be sent to a departure centre in Rwanda, in East Africa, next year; Syrians, Iranians and Russians make up 41 per cent of them.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Denmark names first group for Rwanda",
+        "deck": "Syrians, Iranians and Russians make up 41 per cent of the group; the first transfers are expected before the end of 2027."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "76b5ca73-8dfc-46bd-beeb-9cab4c1e2f1d",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Danmark vil sende russere til udrejsecenter i Rwanda",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/danmark-vil-sende-russere-til-udrejsecenter-i-rwanda",
+          "published_at": "2026-11-22T20:33:54.000000Z",
+          "content_hash": "sha256:8b14acf3ae29ebbf5108f8a923831af3ca665abe5f2d1689cdfe17f896090494",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11063359",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Danmark vil sende russere til Rwanda",
+          "url": "https://politiken.dk/danmark/politik/art11063359/Danmark-vil-sende-russere-til-Rwanda",
+          "published_at": "2026-11-22T20:00:14.000000Z",
+          "content_hash": "sha256:3b71e91efc32587a7d35c76310bc0a89d68a9802e3dcbe8c44967868aaff18f1",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:27ac9406-35f4-5f65-96a3-9c06ccb3ca2a",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Danmark vil sende russere til udrejsecenter i Rwanda",
+          "url": "https://www.berlingske.dk/politik/danmark-vil-sende-russere-til-udrejsecenter-i-rwanda",
+          "published_at": "2026-11-22T20:59:43.000000Z",
+          "content_hash": "sha256:012be2c6d447c0442bb86f4209a1cb1dffff3d96843be19542007267306efbb9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "valuation-agency-must-fix-all-errors",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Tax minister orders every error in property valuations corrected",
+        "body": {
+          "standard": [
+            {
+              "text": "Vurderingsstyrelsen, the state agency that values property, must now correct any error in a valuation, whatever its size, says Jakob Engel-Schmidt, the tax minister. Until now the agency rejected homeowners' complaints unless a correction would change the valuation by more than 20 per cent. The change applies at once.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "dr"
+              ]
+            },
+            {
+              "text": "'It will not do that you cannot get obviously incorrect information corrected,' Engel-Schmidt told Politiken.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Delays in the system mean property tax for 2025 and 2026 was based on provisional valuations. A unit the minister set up in September to help homeowners with wrong valuations heard from 1,500 of them in just under two months.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Vurderingsstyrelsen, the state agency that values property, must now correct any error in a valuation, whatever its size, says Jakob Engel-Schmidt, the tax minister. Until now the agency rejected complaints unless a correction would change the valuation by more than 20 per cent.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Valuation errors must be fixed",
+        "deck": "Complaints were rejected unless the error moved a valuation by more than 20 per cent; the change applies at once."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ed9ecc5b-a0fa-4403-834d-0e15562d6bb0",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Skatteminister vil tvinge styrelse til at rette fejl i vurderinger",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/skatteminister-vil-tvinge-styrelse-til-rette-fejl-i-vurderinger",
+          "published_at": "2026-11-22T22:16:46.000000Z",
+          "content_hash": "sha256:17ae2171242713caf85d07f4c150f0365367b55cf161510cefc78f382e8b22d8",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11068197",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Minister gennemtvinger ændring: Åbenlyse fejl i ejendomsvurderinger skal rettes",
+          "url": "https://politiken.dk/danmark/art11068197/%C3%85benlyse-fejl-i-ejendomsvurderinger-skal-rettes",
+          "published_at": "2026-11-22T20:55:25.000000Z",
+          "content_hash": "sha256:70679c8ba487ff18cd417b750d85caf7164fb117f61fa5ac9a3b210c4fc3efd6",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:eba429fc-b88e-434e-bca2-09d61d1e3156",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Skatteminister: Styrelse skal til at rette alle fejl i ejendomsvurderinger",
+          "url": "https://www.dr.dk/nyheder/indland/skatteminister-styrelse-skal-til-rette-alle-fejl-i-ejendomsvurderinger",
+          "published_at": "2026-11-23T03:45:00.000000Z",
+          "content_hash": "sha256:f15afd69b65dd435c4dcedbb79b9cca33c6216eb4f6f54d332bd096733d96611",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "anthropic-riemann-proof-claim",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Science",
+      "copy": {
+        "headline": "Anthropic mathematician says AI helped him prove the Riemann hypothesis",
+        "body": {
+          "standard": [
+            {
+              "text": "A mathematician at Anthropic, an American artificial-intelligence company, says he has proved the Riemann hypothesis with the help of Claude, a language model. The hypothesis, a conjecture about the distribution of prime numbers, has stood unsolved for 167 years. Verifying the proof will take some time.",
+              "sources": [
+                "dr",
+                "politiken",
+                "bbc",
+                "nytimes"
+              ]
+            },
+            {
+              "text": "The claim comes in a year in which AI has solved other hard problems in mathematics. The Financial Times calls a confirmed proof potentially the most spectacular AI advance in the field.",
+              "sources": [
+                "bbc",
+                "politiken",
+                "ft"
+              ]
+            },
+            {
+              "text": "Two mathematics professors who spoke to TV 2 met the news with both enthusiasm and scepticism. A professor quoted by Berlingske says it may lead to practical uses that nobody has yet imagined.",
+              "sources": [
+                "tv2",
+                "berlingske"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "A mathematician at Anthropic, an American artificial-intelligence company, says he has used Claude, a language model, to prove the Riemann hypothesis, a conjecture about the distribution of prime numbers that has stood unsolved for 167 years. Verifying the proof will take some time.",
+              "sources": [
+                "dr",
+                "politiken",
+                "bbc"
+              ]
+            }
+          ]
+        },
+        "headline_short": "AI-aided Riemann proof claimed",
+        "deck": "The problem has gone unsolved for 167 years; checking the proof will take time."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d77a2e88-2b91-4757-ad53-6c2765f51ed1",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "I 167 år har ingen løst det. Nu har matematiker knækket koden med AI",
+          "url": "https://www.dr.dk/nyheder/udland/i-167-aar-har-ingen-loest-det-nu-har-matematiker-knaekket-koden-med-ai",
+          "published_at": "2026-11-22T07:15:00.000000Z",
+          "content_hash": "sha256:507d2def2a627f9a4cd94d203632b593713607579c55037fb95bcac0f1de458c",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:6bc9d326-b6d7-52ea-8ba5-941b5d6aaa24",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "AI løser matematikkens mest berømte mysterium. Matematikprofessor vurderer, hvad det kan bruges til",
+          "url": "https://www.berlingske.dk/indland/ai-loeser-matematikkens-mest-beroemte-mysterium-matematikprofessor-vurderer-hvad-det-kan-bruges-til",
+          "published_at": "2026-11-22T13:32:41.000000Z",
+          "content_hash": "sha256:906f218570122faaeb8e427a5f491964b25ed17f9801b07a53152c24c52fbb98",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11069935",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Ansat hos Anthropic hævder at have bevist en af matematikkens største gåder: Riemann-hypotesen",
+          "url": "https://politiken.dk/viden/art11069935/Ansat-hos-Anthropic-h%C3%A6vder-at-have-bevist-en-af-matematikkens-st%C3%B8rste-g%C3%A5der-Riemann-hypotesen",
+          "published_at": "2026-11-22T15:10:30.000000Z",
+          "content_hash": "sha256:b5255dfe7aeba6e7394207de5c835538b6f046f2f73ea37c75b576f009a168dc",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-22-matematiker-haevder-at-have-knaekket-167-aar-gammel-hypotese-med-ai",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Anthropic-ansat vækker opsigt – hævder at have løst stor matematisk gåde",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-22-matematiker-haevder-at-have-knaekket-167-aar-gammel-hypotese-med-ai",
+          "published_at": "2026-11-22T16:57:35.000000Z",
+          "content_hash": "sha256:379db37840c523c7dd16c67612ec1b342d71de6a4aab68baa12387a72c888d8a",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6pqr2g7w059o",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "In a year of AI solving maths problems, an Anthropic worker says he may have cracked the biggest",
+          "url": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-20T23:08:57.000000Z",
+          "content_hash": "sha256:dfdcbe92c3a74dd89905b46ba6cd78ae90922456751933e718b2dafb8d7e3afd",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "fa8eeb49-2cb4-4286-8131-03db15383d87",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Anthropic staffer claims solution to mathematics’ Riemann hypothesis",
+          "url": "https://www.ft.com/content/fa8eeb49-2cb4-4286-8131-03db15383d87",
+          "published_at": "2026-11-20T18:11:30.000000Z",
+          "content_hash": "sha256:e6b0e81aa7cdcc61029328b8cbd71b9fd9706c0c582040c37322bf5df282f7d0",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/20/science/anthropic-ai-math-riemann-hypothesis.html",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Anthropic Mathematician Claims to Solve Riemann Hypothesis With Help From Claude",
+          "url": "https://www.nytimes.com/2026/11/20/science/anthropic-ai-math-riemann-hypothesis.html",
+          "published_at": "2026-11-21T16:52:42.000000Z",
+          "content_hash": "sha256:96b89a8a989bb1acbdd9dae69c2a013e6420daf6f16b5a15ecc6d720b23577ac",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "shopkeepers-petrol-duty-cut-warning",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Prices",
+      "copy": {
+        "headline": "Shopkeepers fear losses as petrol duty falls in December",
+        "body": {},
+        "lede": {
+          "text": "Shopkeepers in North Jutland fear selling fuel they paid dearly for at a loss when duty on petrol and diesel falls in December; one small shop has urged customers to buy before then.",
+          "sources": [
+            "tv2",
+            "dr",
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-11-22-koebmaend-i-noedraab-om-benzinafgift",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Købmænd i nødråb om benzinafgift",
+          "url": "https://nyheder.tv2.dk/samfund/2026-11-22-koebmaend-i-noedraab-om-benzinafgift",
+          "published_at": "2026-11-22T08:32:39.000000Z",
+          "content_hash": "sha256:43795996c54af6ee69229cebaafa0471bdd1deda457b9f10f094c36ed7c5f17b",
+          "primary": true
+        },
+        {
+          "source": "jp",
+          "source_id": "19856700",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Hjælp os. NU! Købmænd står til økonomisk lussing ved afgiftsnedsættelse på benzin",
+          "url": "https://jyllands-posten.dk/indland/ECE19856700/nyhedsoverblik/",
+          "published_at": "2026-11-21T20:06:41.000000Z",
+          "content_hash": "sha256:e70ec0ebff9746b501dbfc9d34fadff7c0ec9021c8f7be055003d2a63813f583",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:937bd66a-824b-409e-8980-51d006279c98",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Lille brugs i opråb: Køb vores benzin, inden den bliver billigere",
+          "url": "https://www.dr.dk/nyheder/indland/lille-brugs-i-opraab-koeb-vores-benzin-inden-den-bliver-billigere",
+          "published_at": "2026-11-20T20:42:00.000000Z",
+          "content_hash": "sha256:a740c50df331297641be69d59b7b2b56cd9fd3caaf306050f4eccce809936707",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "zelensky-tells-benjamin-hav-father",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Zelensky tells a Danish musician he cannot be a good father now",
+        "body": {},
+        "lede": {
+          "text": "Volodymyr Zelensky, Ukraine's president, told Benjamin Hav, a Danish musician, in a YouTube interview that he 'cannot be a particularly good father' to his two children.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "tv2"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8b534a05-b795-4a8f-88c0-a966adf2379a",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Zelenskyj: Jeg kan ikke være en særlig god far",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/zelenskyj-jeg-kan-ikke-vaere-en-saerlig-god-far",
+          "published_at": "2026-11-22T10:02:03.000000Z",
+          "content_hash": "sha256:0440d1dbcd7d3d0a66f0abe6347c294210b955a8751ff09784980da94af6e848",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:be7ddf3e-3ee3-42c7-b79d-56f6a2c31985",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Zelenskyj til Benjamin Hav i nyt interview: 'Lige nu kan jeg ikke være en god far'",
+          "url": "https://www.dr.dk/nyheder/udland/zelenskyj-til-benjamin-hav-i-nyt-interview-lige-nu-kan-jeg-ikke-vaere-en-god-far",
+          "published_at": "2026-11-22T11:58:49.000000Z",
+          "content_hash": "sha256:490058e4dae32a021d0c2ca4c687cabed1327e59b708f3ecc015b1bfcdf4f10c",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/udland/2026-11-22-jeg-kan-ikke-vaere-en-saerlig-god-far-siger-zelenskyj-i-benjamin-hav-interview",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Zelenskyj afslører detaljer om svært privatliv i Benjamin Hav-interview",
+          "url": "https://nyheder.tv2.dk/udland/2026-11-22-jeg-kan-ikke-vaere-en-saerlig-god-far-siger-zelenskyj-i-benjamin-hav-interview",
+          "published_at": "2026-11-22T07:12:55.000000Z",
+          "content_hash": "sha256:a1fbe6fd0ea5df1db09415b81ab1be24056f90c9f534ac5ca52c1aa2cc645ae2",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "fanoe-supermarket-burns-down",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Fanø's largest supermarket burns down and other shops open longer",
+        "body": {},
+        "lede": {
+          "text": "Other shops on Fanø, a Danish island in the North Sea, have extended their hours after the island's largest supermarket, a SuperBrugsen, burned down on Saturday; none of its 80 staff was hurt.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6c3d19c8-1569-4d98-b090-ba491915696c",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Små butikker udvider åbningstid efter nedbrændt SuperBrugsen på Fanø",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/smaa-butikker-udvider-aabningstid-efter-nedbraendt-superbrugsen-paa-fanoe",
+          "published_at": "2026-11-22T09:05:31.000000Z",
+          "content_hash": "sha256:90969c67c10b2245503515e4cfd3ca3ffbdac0657a5bb96e96444d37cef65427",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:5c2c1181-66e7-43ee-a208-ffead4dc8450",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Fanøs største supermarked er brændt: Beboere på øen er i chok",
+          "url": "https://www.dr.dk/nyheder/regionale/syd/fanoes-stoerste-supermarked-er-braendt-beboere-paa-oeen-er-i-chok",
+          "published_at": "2026-11-22T12:55:00.000000Z",
+          "content_hash": "sha256:df445608ed0f6b1cfb1f9b1699a604cee27d4d77aa429cc0ec2c1dec997f8ca7",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:30bb9609-68f7-5daf-bb4b-ea6f04bf6dab",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Små butikker udvider åbningstid efter nedbrændt SuperBrugsen på Fanø",
+          "url": "https://www.berlingske.dk/danmark/smaa-butikker-udvider-aabningstid-efter-nedbraendt-superbrugsen-paa-fanoe",
+          "published_at": "2026-11-22T09:12:46.000000Z",
+          "content_hash": "sha256:1557c7c69a3a6a3ef7dd732143fdbf66106a964463ad14503537654bd1c89a69",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "aabyhoej-stairwell-explosion",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Explosion smashes windows in Aarhus stairwell; no one hurt",
+        "body": {},
+        "lede": {
+          "text": "No one was hurt when an explosion of some kind hit a stairwell in Åbyhøj, in western Aarhus, on Sunday evening and broke windows; East Jutland Police were still investigating overnight.",
+          "sources": [
+            "kristeligt_dagblad",
+            "tv2",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "78b1c23e-f112-409e-872d-c6f11f988e8d",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Politi undersøger eksplosion i det vestlige Aarhus",
+          "url": "https://www.kristeligt-dagblad.dk/politi-undersoeger-eksplosion-i-det-vestlige-aarhus",
+          "published_at": "2026-11-23T00:44:16.000000Z",
+          "content_hash": "sha256:abecb0416ed72dbf9c3afa3ec8ca0223da6bf9e8b9d25e6f4d90ad79719a537b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/krimi/2026-11-22-vinduer-smadret-efter-eksplosionslyde-i-aarhus",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Opgang og vinduer smadret efter mulig eksplosion i Aarhus",
+          "url": "https://nyheder.tv2.dk/krimi/2026-11-22-vinduer-smadret-efter-eksplosionslyde-i-aarhus",
+          "published_at": "2026-11-22T22:16:15.000000Z",
+          "content_hash": "sha256:9a6eac03610927cd92102438450d77ada1f8f9eb05ac1847a9f8ae6d6bfea3bd",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:cacc68b7-faab-54a8-9443-9479d54a63e3",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Politi undersøger eksplosion i det vestlige Aarhus",
+          "url": "https://www.berlingske.dk/indland/politi-undersoeger-eksplosion-i-det-vestlige-aarhus",
+          "published_at": "2026-11-23T00:47:49.000000Z",
+          "content_hash": "sha256:9998c9bf39f44259941b1570a27c4cc784be55cf80f4efbe53f2a62808425a67",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "dog-anxiety-prescriptions-tripled",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Anxiety prescriptions for dogs more than triple in five years",
+        "body": {},
+        "lede": {
+          "text": "Danish vets wrote almost 14,000 prescriptions for anxiety medicine approved for dogs in 2025, up from just over 4,000 in 2020, according to figures from the Danish Veterinary and Food Administration.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c8205ec5-a68a-45f5-bb06-ac7cffccbbca",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Salg af angstdæmpende medicin til hunde er tredoblet på fem år",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/salg-af-angstdaempende-medicin-til-hunde-er-tredoblet-paa-fem-aar",
+          "published_at": "2026-11-22T07:59:37.000000Z",
+          "content_hash": "sha256:e9fbd27b04f04eef36b2b98940737c0497e0fde8f20a1e51f6879471f0334c20",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:5d900514-12d8-408e-b7c6-d2b78be9ca40",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Hunden Oscar fik angstmedicin. Og det er der flere hunde, der får",
+          "url": "https://www.dr.dk/nyheder/indland/hunden-oscar-fik-angstmedicin-og-det-er-der-flere-hunde-der-faar",
+          "published_at": "2026-11-22T07:30:00.000000Z",
+          "content_hash": "sha256:2b55768a7ba0e0b116258d93494dccf9fe13fddfccd3fbc3251468777a9e9d90",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:e1565991-2f5a-5e4f-8709-81a0a2a65c1b",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Salg af angstdæmpende medicin til hunde er tredoblet på fem år",
+          "url": "https://www.berlingske.dk/danmark/salg-af-angstdaempende-medicin-til-hunde-er-tredoblet-paa-fem-aar",
+          "published_at": "2026-11-22T08:14:44.000000Z",
+          "content_hash": "sha256:b2313ccfded428ce1526cc52fcd100d8c7e162d54778c56eba46189ab9517f12",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "anholt-whale-timmy-starved",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Humpback whale found dead off Anholt starved, German weekly finds",
+        "body": {},
+        "lede": {
+          "text": "Timmy, a humpback whale that washed up dead off the Danish island of Anholt in mid-May, starved after months with a fishing net in its mouth, Die Zeit, a German weekly, found.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e9ea96b8-108a-44f6-bcdb-61f47b979052",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Pukkelhvalen Timmy fra Anholt døde af sult",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/pukkelhvalen-timmy-fra-anholt-doede-af-sult",
+          "published_at": "2026-11-22T16:41:12.000000Z",
+          "content_hash": "sha256:ffe979b4433a3fea66a270608d923ff79c417539afc3a9194a1cb36d31282ddb",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f6d59d28-d134-5188-b0a1-54c374facade",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Pukkelhvalen Timmy fra Anholt døde af sult",
+          "url": "https://www.berlingske.dk/danmark/pukkelhvalen-timmy-fra-anholt-doede-af-sult",
+          "published_at": "2026-11-22T16:58:47.000000Z",
+          "content_hash": "sha256:d8bb49d285f6a842b911d67274eaecee247464bb61576e8d1575483fe2795b1d",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:4257714c-a2af-4b46-9856-a958856e1bce",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Pukkelhvalen Timmy døde af sult",
+          "url": "https://www.dr.dk/nyheder/indland/pukkelhvalen-timmy-doede-af-sult",
+          "published_at": "2026-11-22T17:05:54.000000Z",
+          "content_hash": "sha256:d36bae56b261e6763386ce6f9b95073bee456c21b2314af1aa046dcbd4565abc",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "student-dagpenge-model-criticised",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Government's unpublished model for student unemployment benefits draws criticism",
+        "body": {},
+        "lede": {
+          "text": "The government's new model finds 3,300 extra workers from tighter unemployment-benefit rules for students; AE, an economic think tank, and Akademikerne, a confederation of graduates' unions, say they were promised sight of it first.",
+          "sources": [
+            "altinget"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/kommunal/artikel/regeringen-aendrer-beregninger-af-dagpenge-uden-at-forklare-hvordan",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Regeringen ændrer beregninger af dagpenge uden at forklare hvordan",
+          "url": "https://www.altinget.dk/kommunal/artikel/regeringen-aendrer-beregninger-af-dagpenge-uden-at-forklare-hvordan",
+          "published_at": "2026-11-23T03:00:00.000000Z",
+          "content_hash": "sha256:f0f5e3330646f71d568bdbbf5de2c812c6922269f2cf08cc3e2888662f58b9a0",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "sweden-left-rejects-inner-cabinet",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Sweden's left-wing party turns down a place in an inner cabinet",
+        "body": {},
+        "lede": {
+          "text": "Vänsterpartiet, Sweden's left-wing party, on Sunday rejected an offer from Magdalena Andersson, the Social Democrat leader, of a place in an inner cabinet, holding out for ministerial posts.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "berlingske",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d861b48c-50b4-4c95-9ed5-2209f13e5c48",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Sveriges venstreparti takker nej til nyt udspil fra S-leder",
+          "url": "https://www.kristeligt-dagblad.dk/udland/sveriges-venstreparti-takker-nej-til-nyt-udspil-fra-s-leder",
+          "published_at": "2026-11-22T17:48:40.000000Z",
+          "content_hash": "sha256:cd0b7c3998f5fdbad0416f052278695d2fcb07c507f16e0ee3e554dda2c841d1",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11070189",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "»Tak, men nej tak«: Sveriges venstreparti afviser nyt udspil fra S-leder",
+          "url": "https://politiken.dk/internationalt/art11070189/Sveriges-venstreparti-afviser-nyt-udspil-fra-S-leder",
+          "published_at": "2026-11-22T18:00:32.000000Z",
+          "content_hash": "sha256:fe2b3a6ecc228296654bfbf2b3f5f10c7df3b3fd0aafcb81b0c4fa68df33bf10",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:fd462009-57d0-5574-9140-4ce6f2b15038",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Sveriges venstreparti takker nej til nyt udspil fra S-leder",
+          "url": "https://www.berlingske.dk/internationalt/sveriges-venstreparti-takker-nej-til-nyt-udspil-fra-s-leder",
+          "published_at": "2026-11-22T18:13:47.000000Z",
+          "content_hash": "sha256:0a4817dc2a06372f987dc4e394370dee82571ff27b101bd9c3b8ad1ae18ebada",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/sveriges-venstreparti-takker-nej-til-nyt-udspil-fra-s-leder",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Sveriges venstreparti takker nej til nyt udspil fra S-leder",
+          "url": "https://borsen.dk/nyheder/udland/sveriges-venstreparti-takker-nej-til-nyt-udspil-fra-s-leder",
+          "published_at": "2026-11-22T17:53:56.000000Z",
+          "content_hash": "sha256:8e2bd5f312f10129b883d8c251332d0bda74a939d5aa703b7fa26b7de919d0c9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "kyiv-region-drone-toll-12",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Death toll from drone attacks around Kyiv rises to 12",
+        "body": {},
+        "lede": {
+          "text": "Russian drone attacks around Kyiv on Saturday night killed at least 12 people, nine of them when a five-storey building was hit in Dymer, about 45 kilometres north of the capital.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "050d7a46-0418-4a51-b3f4-324f08fc906a",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Dødstal stiger efter angreb omkring Ukraines hovedstad",
+          "url": "https://www.kristeligt-dagblad.dk/udland/doedstal-stiger-efter-angreb-omkring-ukraines-hovedstad",
+          "published_at": "2026-11-23T01:54:04.000000Z",
+          "content_hash": "sha256:4cd6196e68420bf53db291b3a28f04836e0300a0d9895c23e1e6a3801e81400c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:29bc1c9f-d8cc-5b96-85d1-cc2347a5b071",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Dødstal stiger efter angreb omkring Ukraines hovedstad",
+          "url": "https://www.berlingske.dk/internationalt/doedstal-stiger-efter-angreb-omkring-ukraines-hovedstad",
+          "published_at": "2026-11-23T02:16:48.000000Z",
+          "content_hash": "sha256:bb9d753d7d8ee37498f41c79b43f0903ceff75d025e0e6a16d47e9c0a0a12397",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "huang-affair-woman-mss-contact",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Woman in Nvidia chief's affair was in contact with China's spy agency, New York Times reports",
+        "body": {},
+        "lede": {
+          "text": "Alice Huang, whose affair led Jensen Huang to quit as Nvidia's chief, was in contact with China's intelligence service for more than a year, sources familiar with US intelligence told the New York Times.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "bff299b7-2233-48e1-8a58-8f54047ae598",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Kilder: Nvidia-chefs elskerinde var i kontakt med efterretningstjeneste",
+          "url": "https://www.kristeligt-dagblad.dk/udland/kilder-nvidia-chefs-elskerinde-var-i-kontakt-med-efterretningstjeneste",
+          "published_at": "2026-11-23T02:38:04.000000Z",
+          "content_hash": "sha256:13f0efe94ca9b8ede0d72d463bfdd77ae106ee8926bd6b9219bf402918e91b1b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:405b014b-5c04-58dd-9172-650087e657c3",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Kilder: Nvidia-chefs elskerinde var i kontakt med efterretningstjeneste",
+          "url": "https://www.berlingske.dk/internationalt/kilder-nvidia-chefs-elskerinde-var-i-kontakt-med-efterretningstjeneste",
+          "published_at": "2026-11-23T03:00:47.000000Z",
+          "content_hash": "sha256:e32068d57f23379a0d63925fff386d66ed48410267ef07d1a69fe6905b5de85d",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/22/us/politics/alice-huang-china-spy-agency-nvidia.html",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "U.S. Tracked Alice Huang’s Contacts With China Spy Agency During Nvidia Affair",
+          "url": "https://www.nytimes.com/2026/11/22/us/politics/alice-huang-china-spy-agency-nvidia.html",
+          "published_at": "2026-11-23T02:17:16.000000Z",
+          "content_hash": "sha256:675af604b1eee2d827258a55792b40d1632c1302e276000f42aff21e07772e9a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "democrats-house-majority-258",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Democrats win their largest House majority since 1992",
+        "body": {},
+        "lede": {
+          "text": "Democrats have won at least 258 seats in the US House of Representatives in the midterm elections, their largest majority since 1992, after flipping a North Carolina seat on Sunday.",
+          "sources": [
+            "dr",
+            "borsen",
+            "bbc",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ca6b8d43-b687-4eee-82e6-8364402934dd",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Demokraterne har største flertal i 34 år i Repræsentanternes Hus",
+          "url": "https://www.dr.dk/nyheder/udland/demokraterne-har-stoerste-flertal-i-34-aar-i-repraesentanternes-hus",
+          "published_at": "2026-11-22T19:57:34.000000Z",
+          "content_hash": "sha256:935151a64690986fa84177dff9bbfa19a401e1bd9bd15f7c92574599d716c299",
+          "primary": true
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/demokraterne-snupper-republikansk-plads-i-repraesentanternes-hus",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Demokraterne snupper republikansk plads i Repræsentanternes Hus",
+          "url": "https://borsen.dk/nyheder/udland/demokraterne-snupper-republikansk-plads-i-repraesentanternes-hus",
+          "published_at": "2026-11-22T18:51:29.000000Z",
+          "content_hash": "sha256:47d1df1ca54a1639ce128c1bfd8f4f5503cc6c133a9dfccee4ccdf2b95fad106",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6vg29g7dlyno",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Democrats win largest House majority since 1992 after flipping North Carolina seat",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-23T01:23:43.000000Z",
+          "content_hash": "sha256:56992894957eaac0f1f54eb3afea4f0f37d8afe9ffffc0a88f5de97fa0301399",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/22/house-democrats-historic-sweep",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Democrats capture at least 258 House seats in largest sweep since 1992",
+          "url": "https://www.theguardian.com/us-news/2026/nov/22/house-democrats-historic-sweep",
+          "published_at": "2026-11-22T19:17:56.000000Z",
+          "content_hash": "sha256:9693ccca869e5b4b4c449b089bf5dbd1fd446de5d973554790374b2d00037592",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "home-guard-aircraft-to-frontex",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Home Guard aircraft head to Spain to help guard EU borders",
+        "body": {},
+        "lede": {
+          "text": "Aircraft from the Home Guard, Denmark's volunteer military force, are heading to Spain, where its volunteers will support the EU's border agency for two months.",
+          "sources": [
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:85a1a437-4461-4783-ad83-c93c8859f3f1",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Hjemmeværnsfly har kurs mod Spanien for at beskytte EU's grænser",
+          "url": "https://www.dr.dk/nyheder/indland/hjemmevaernsfly-har-kurs-mod-spanien-beskytte-eu-s-graenser",
+          "published_at": "2026-11-22T09:54:20.000000Z",
+          "content_hash": "sha256:dc9286500f2b9c984ac66ec03395979385253d89913cf82b3617f4847e5c4568",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "russian-ship-hit-benghazi",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Suspected drone attack hits Russian ship in Libyan port",
+        "body": {},
+        "lede": {
+          "text": "A suspected drone attack hit a Russian ship docked at Benghazi, in eastern Libya, on Sunday, lightly injuring ten people; nobody has claimed it.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d6c068c3-c3bf-407a-93c8-66fb2de451ba",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Russisk skib ramt i formodet droneangreb i Libyen",
+          "url": "https://www.kristeligt-dagblad.dk/udland/russisk-skib-ramt-i-formodet-droneangreb-i-libyen",
+          "published_at": "2026-11-22T15:28:15.000000Z",
+          "content_hash": "sha256:ead77d3d06539989a33c90963d289dd666c191b61d1359d9160a3aa4801f5aa9",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "68762d84-291c-4b69-b4cf-e155c00294f7",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "20 maritime droner er blevet opsnappet ud for Libyens kyst",
+          "url": "https://www.kristeligt-dagblad.dk/udland/12-maritime-droner-er-blevet-opsnappet-ud-libyens-kyst",
+          "published_at": "2026-11-22T17:50:38.000000Z",
+          "content_hash": "sha256:ea06501f347d682c901b36e626d7b9648ca2a8388c6a8103931465b9df8c760f",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:74e0bfbd-43ae-58cf-a54a-8cf13c7466fb",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "20 maritime droner er blevet opsnappet ud for Libyens kyst",
+          "url": "https://www.berlingske.dk/internationalt/20-maritime-droner-er-blevet-opsnappet-ud-for-libyens-kyst",
+          "published_at": "2026-11-22T19:08:45.000000Z",
+          "content_hash": "sha256:8925006fb52a5f166edd5fe56703fc46f6fe991c44728adbfc54540f863ce038",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cr894gjz0j0yo",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Explosion on Russian ship at Libya port caused by suspected drone attack, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-23T02:59:35.000000Z",
+          "content_hash": "sha256:f06c3fe50921e0cc07b566bc0bb4977005ea00d440c5239930b0bd1eb6fa40e9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "bepicolombo-enters-mercury-orbit",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Science",
+      "copy": {
+        "headline": "European-Japanese probe enters orbit around Mercury after eight years",
+        "body": {},
+        "lede": {
+          "text": "BepiColombo, a European-Japanese space probe launched in October 2018, entered orbit around Mercury on Sunday; its European and Japanese parts are due to separate on 9 and 10 December.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1634d83f-03ce-482d-8df6-bb086a7f4b36",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Japansk-europæisk rumsonde går i kredsløb om Merkur efter otte år",
+          "url": "https://www.kristeligt-dagblad.dk/udland/japansk-europaeisk-rumsonde-gaar-i-kredsloeb-om-merkur-efter-otte-aar",
+          "published_at": "2026-11-22T13:23:27.000000Z",
+          "content_hash": "sha256:e03a1cc860aa79dc729da486e16626cb4bfc516aae1001dcf8f4281377b56bbe",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b45ba058-834b-5e4a-baf3-b62aec9644c7",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Japansk-europæisk rumsonde går i kredsløb om Merkur efter otte år",
+          "url": "https://www.berlingske.dk/internationalt/japansk-europaeisk-rumsonde-gaar-i-kredsloeb-om-merkur-efter-otte-aar",
+          "published_at": "2026-11-22T13:44:43.000000Z",
+          "content_hash": "sha256:6053cef60cefc8d180f54d7ecf4696bf6e59ea83aecd3406655272f2b30e340a",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c0bdd3a6-6eaa-4e06-8dfc-8620709bdbeb",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Rumsonde er gået i kredsløb om Merkur",
+          "url": "https://www.dr.dk/nyheder/seneste/rumsonde-er-gaaet-i-kredsloeb-om-merkur",
+          "published_at": "2026-11-22T13:42:44.000000Z",
+          "content_hash": "sha256:c7c154bffff9ec0a96b0c879a13a4212c42386541cb466de2c8b240379c02ef2",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c39w9l4v1p9ro",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "Mysterious Mercury gets a visitor - after spacecraft's eight-year epic voyage",
+          "url": "https://www.bbc.co.uk/news/articles/c39w9l4v1p9ro?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-22T10:44:12.000000Z",
+          "content_hash": "sha256:c58bd5eb584e9f64b96d3f19450529fa626fdae7f98ae75fe2f2a611460009bb",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "fcn-thrash-fck-5-0",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Sport",
+      "copy": {
+        "headline": "FC Nordsjælland beat ten-man FC Copenhagen 5-0",
+        "body": {},
+        "lede": {
+          "text": "FC Nordsjælland, a Danish football club based in Farum, north-west of Copenhagen, beat FC Copenhagen 5-0 on Sunday, scoring four goals after a red card the visitors would not discuss.",
+          "sources": [
+            "berlingske",
+            "dr",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:07acf945-00d4-5d05-8198-8de2dfef09b3",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "FCK falder sammen efter udvisning og får store stryg i Farum",
+          "url": "https://www.berlingske.dk/sport/fck-falder-sammen-efter-udvisning-og-faar-store-stryg-i-farum",
+          "published_at": "2026-11-22T19:29:46.000000Z",
+          "content_hash": "sha256:22ebea56c8a48fa1f88c7b2e9a208f7f9e8381c4bd9f3384d65fc1cd89fc795f",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:906cd663-5f77-413d-a42a-bdabe7ca2ed1",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "FCK-lejr har lært af fortiden og vil ikke udtale sig om rødt kort",
+          "url": "https://www.dr.dk/sporten/fodbold/superliga/fck-lejr-har-laert-af-fortiden-og-vil-ikke-udtale-sig-om-roedt-kort",
+          "published_at": "2026-11-22T20:38:28.000000Z",
+          "content_hash": "sha256:569724cd1aeabf2c6958da6e612f1a31ec1dfcc6562b9999bb062866ea479424",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11070211",
+          "input_id": "export-2026-11-23-0430",
+          "original_title": "FCK falder sammen efter udvisning og taber stort i Farum",
+          "url": "https://politiken.dk/sport/fodbold/superligaen/art11070211/FCK-falder-sammen-efter-udvisning-og-taber-stort-i-Farum",
+          "published_at": "2026-11-22T19:25:14.000000Z",
+          "content_hash": "sha256:2aa65d734ede69e2c9b218c7124bd675da9a76d597c40d842834d416b7828d33",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "rwanda-centre-russians-first",
+      "valuation-agency-must-fix-all-errors",
+      "anthropic-riemann-proof-claim",
+      "shopkeepers-petrol-duty-cut-warning",
+      "zelensky-tells-benjamin-hav-father",
+      "fanoe-supermarket-burns-down",
+      "aabyhoej-stairwell-explosion",
+      "dog-anxiety-prescriptions-tripled",
+      "anholt-whale-timmy-starved",
+      "student-dagpenge-model-criticised",
+      "sweden-left-rejects-inner-cabinet",
+      "kyiv-region-drone-toll-12",
+      "huang-affair-woman-mss-contact",
+      "democrats-house-majority-258",
+      "home-guard-aircraft-to-frontex",
+      "russian-ship-hit-benghazi",
+      "bepicolombo-enters-mercury-orbit",
+      "fcn-thrash-fck-5-0"
+    ]
+  }
+}
