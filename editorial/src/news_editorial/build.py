@@ -117,13 +117,19 @@ class Resolver:
         return hits[0]
 
 
+def _https(url: str) -> str:
+    # Block 1 keeps the scheme a feed gave, and some feeds link their own https pages over http
+    # (Jyllands-Posten's Ritzau imports). The edition cites every source over https.
+    return "https://" + url[len("http://"):] if url.startswith("http://") else url
+
+
 def _source(article: dict[str, Any], input_id: str, primary: bool, wire: dict[str, str]) -> dict[str, Any]:
     source = {
         "source": article["source"],
         "source_id": article["source_id"],
         "input_id": input_id,
         "original_title": article["title"],
-        "url": article["canonical_url"],
+        "url": _https(article["canonical_url"]),
         "published_at": _ts(article["published_at"]),
         "content_hash": article["content_hash"],
         "primary": primary,

@@ -118,6 +118,21 @@ def test_a_wire_article_is_credited_to_its_agency_and_links_to_its_carrier():
     assert all("wire" not in s for s in sources if s is not wire)
 
 
+def test_an_article_the_feed_linked_over_http_is_cited_over_https():
+    spec = golden_spec()
+    bundle = load_bundle(BUNDLE)
+    brief = next(s for s in spec["stories"] if s["role"] == "brief")
+    publisher, suffix = brief["sources"][0].split(":", 1)
+    article = next(a for a in bundle.articles if a["source"] == publisher and a["source_id"].endswith(suffix))
+    secure = article["canonical_url"]
+    assert secure.startswith("https://")
+    article["canonical_url"] = "http://" + secure.removeprefix("https://")
+    edition = build_edition(spec, bundle, feeds=read_json(GOLDEN / "feeds.json"))
+    assert validate_edition(edition) == []
+    built = next(s for s in edition["stories"] if s["id"] == brief["id"])
+    assert built["sources"][0]["url"] == secure
+
+
 def test_story_copy_may_declare_definitions_but_the_spec_entry_never_carries_them():
     from news_editorial.build import spec_story, validate_story_copy
 
