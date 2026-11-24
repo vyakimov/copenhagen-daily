@@ -179,6 +179,41 @@ def test_send_back_revises_once_then_finalises(policy, tmp_path):
     assert check["send_back"] == ["russian-frigate-flares-gedser"] and check["rounds"] == 2
 
 
+def test_the_final_round_judges_only_the_stories_that_were_sent_back(policy, tmp_path):
+    fakes = Fakes(tmp_path, strikes_first=True)
+    seen = []
+
+    def fickle_checker(run_dir, timeout):
+        """Passes every other story in round one, then would strike each of their openings if asked again."""
+        fakes.checker(run_dir, timeout)
+        check = read_json(run_dir / "check-input.json")
+        seen.append([s["id"] for s in check["stories"]])
+        if fakes.checker_calls == 2:
+            doc = read_json(run_dir / "verdicts.json")
+            for story in doc["stories"]:
+                if story["id"] != "russian-frigate-flares-gedser":
+                    for sentence in story["sentences"]:
+                        sentence.update(verdict="unsupported", reason="changed its mind")
+            (run_dir / "verdicts.json").write_text(json.dumps(doc))
+        return {"tool": "fake"}
+
+    runner = make_runner(policy, tmp_path, fakes, checker=fickle_checker)
+    status = runner.run()
+    assert status["outcome"] == "published", status["failure"]
+    everyone = [s["id"] for s in read_json(GOLDEN / "spec.json")["stories"]]
+    assert sorted(seen[0]) == sorted(everyone) and seen[1] == ["russian-frigate-flares-gedser"]
+    check = next(p for p in status["phases"] if p["name"] == "check")
+    assert check["rounds"] == 2 and check["fallen"] == [] and check["struck"] == 0
+    # The record left behind covers the whole edition: round one's verdicts for the stories that
+    # stood, the second round's for the story that was rewritten.
+    final = read_json(runner.run_dir / "verdicts.json")
+    assert sorted(s["id"] for s in final["stories"]) == sorted(everyone)
+    assert sorted(s["id"] for s in read_json(runner.run_dir / "check-input.json")["stories"]) == sorted(everyone)
+    first = read_json(runner.run_dir / "verdicts-round1.json")
+    lead = next(s for s in first["stories"] if s["id"] == "russian-frigate-flares-gedser")
+    assert any(v["verdict"] == "unsupported" for v in lead["sentences"])
+
+
 def test_rerun_reuses_verdicts_when_the_check_input_is_unchanged(policy, tmp_path):
     fakes = Fakes(tmp_path, strikes_first=True, send_back_fails=True)
     status = make_runner(policy, tmp_path, fakes).run()

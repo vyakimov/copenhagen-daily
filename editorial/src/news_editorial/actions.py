@@ -220,7 +220,7 @@ def build_action(args: argparse.Namespace) -> dict[str, Any]:
 @action("apply-verdicts")
 def apply_verdicts_action(args: argparse.Namespace) -> dict[str, Any]:
     from .contract import validate_edition
-    from .verdicts import apply_verdicts
+    from .verdicts import apply_verdicts, send_back_doc
 
     policy = _policy()
     run_dir = _run_dir(args.run)
@@ -243,8 +243,15 @@ def apply_verdicts_action(args: argparse.Namespace) -> dict[str, Any]:
         raise ActionError("verdicts_invalid", f"the verdicts are malformed: {exc}") from exc
     if any(coverage.values()):
         raise ActionError("verdicts_invalid", "the verdicts do not cover the check input sentence for sentence", {k: v[:20] for k, v in coverage.items()})
+    # The explanations each story declared, as the runner left them beside the story.
+    references = {}
+    for lookups_path in sorted((run_dir / "stories").glob("*/lookups.json")):
+        try:
+            references[lookups_path.parent.name] = json.loads(lookups_path.read_text(encoding="utf8"))
+        except json.JSONDecodeError:
+            continue
     try:
-        result = apply_verdicts(edition, verdicts, min_words=policy.limits.story_stands_min_words, final=args.final)
+        result = apply_verdicts(edition, verdicts, min_words=policy.limits.story_stands_min_words, final=args.final, references=references)
     except ValueError as exc:
         raise ActionError("verdicts_invalid", str(exc)) from exc
     problems = validate_edition(result["edition"])
@@ -253,27 +260,7 @@ def apply_verdicts_action(args: argparse.Namespace) -> dict[str, Any]:
     output = Path(args.output) if args.output else run_dir / "edition-checked.json"
     output.write_text(json.dumps(result["edition"], ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     send_back_path = run_dir / "send-back.json"
-    send_back_path.write_text(
-        json.dumps(
-            {
-                "schema_version": 1,
-                "edition_id": edition["edition"]["id"],
-                "send_back": result["send_back"],
-                "fallen": result["fallen"],
-                "stories": {sid: r for sid, r in result["stories"].items() if not r["stands"]},
-                "strikes": [
-                    {"story": s["id"], **v}
-                    for s in verdicts["stories"]
-                    for v in s["sentences"]
-                    if v["verdict"] == "unsupported"
-                ],
-            },
-            ensure_ascii=False,
-            indent=1,
-        )
-        + "\n",
-        encoding="utf8",
-    )
+    send_back_path.write_text(json.dumps(send_back_doc(edition["edition"]["id"], result), ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     return {
         "edition": str(output),
         "struck": result["struck"],

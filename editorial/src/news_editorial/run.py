@@ -43,7 +43,7 @@ from .notify import notify
 from .memory import build_memory, load_registry, save_registry, write_memory
 from .paths import EDITORIAL, REPO, RUNS, VAR
 from .policy import Policy
-from .verdicts import apply_verdicts, check_input, coverage_problems, strict_verdicts_schema, validate_verdicts, without_nulls
+from .verdicts import apply_verdicts, check_input, coverage_problems, send_back_doc, strict_verdicts_schema, validate_verdicts, without_nulls
 from .window import build_window, write_window
 
 DESK_CONFIG = EDITORIAL / "config" / "desk.yaml"
@@ -1066,7 +1066,7 @@ class Runner:
         for sid in story_ids:
             strikes = [
                 {"location": v["location"], "sentence": v["sentence"], "text": text_by.get((sid, v["location"], v["sentence"])), "reason": v.get("reason")}
-                for v in send_back["strikes"] if v["story"] == sid
+                for v in [*send_back["strikes"], *send_back.get("glosses_removed", [])] if v["story"] == sid
             ]
             previous = json.loads((self.run_dir / "stories" / sid / "story.json").read_text(encoding="utf8"))
             extra[sid] = {"strikes": strikes, "previous": previous}
@@ -1127,9 +1127,15 @@ class Runner:
             references[story["id"]] = rows
         return references
 
-    def _check_once(self, edition: dict[str, Any], final: bool, resume: bool = False) -> dict[str, Any]:
+    def _check_once(self, edition: dict[str, Any], final: bool, resume: bool = False, carried: dict[str, Any] | None = None, only: list[str] | None = None) -> dict[str, Any]:
+        """One round of the check. The first round reads the whole edition. A round after a send-back
+        reads only the stories that were written again (`only`); every other story keeps the verdicts
+        it already has (`carried`), so a story that stood cannot fall to a second reading of copy
+        nobody changed."""
         window = self._read("window.json")
-        check_input_doc = check_input(edition, window, self._references(edition))
+        references = self._references(edition)
+        whole = check_input(edition, window, references)
+        check_input_doc = whole if only is None else {**whole, "stories": [s for s in whole["stories"] if s["id"] in only]}
         if resume and self._verdicts_on_disk_for(check_input_doc):
             self.resumed_checks += 1
             self._record_inputs()
@@ -1148,16 +1154,22 @@ class Runner:
             raise RunFailure("verdicts_invalid", f"the verdicts are malformed: {exc}") from exc
         if any(coverage.values()):
             raise RunFailure("verdicts_invalid", "the verdicts do not cover the check input sentence for sentence, once each", {k: v[:20] for k, v in coverage.items()})
+        if only is not None and carried is not None:
+            # The record left on disk is the whole edition's: its check input, and one verdict per
+            # sentence, the carried ones for the stories that were not read again.
+            by_id = {s["id"]: s for s in carried["stories"] if s["id"] not in only} | {s["id"]: s for s in verdicts["stories"]}
+            verdicts = {**verdicts, "stories": [by_id[s["id"]] for s in whole["stories"] if s["id"] in by_id]}
+            if any(coverage_problems(whole, verdicts).values()):
+                raise RunFailure("verdicts_invalid", "the carried verdicts no longer cover the edition sentence for sentence")
+            self._write("check-input.json", whole)
+            self._record_inputs()
+            self._write("verdicts.json", verdicts)
         try:
-            result = apply_verdicts(edition, verdicts, min_words=self.policy.limits.story_stands_min_words, final=final)
+            result = apply_verdicts(edition, verdicts, min_words=self.policy.limits.story_stands_min_words, final=final, references=references)
         except ValueError as exc:
             raise RunFailure("verdicts_invalid", str(exc)) from exc
-        self._write("send-back.json", {
-            "schema_version": 1, "edition_id": edition["edition"]["id"], "send_back": result["send_back"], "fallen": result["fallen"],
-            "stories": {sid: r for sid, r in result["stories"].items() if not r["stands"]},
-            "strikes": [{"story": s["id"], **v} for s in verdicts["stories"] for v in s["sentences"] if v["verdict"] == "unsupported"],
-        })
-        return result
+        self._write("send-back.json", send_back_doc(edition["edition"]["id"], result))
+        return {**result, "verdicts": verdicts, "references": references}
 
     def _check(self) -> None:
         edition = self._read("edition.json")
@@ -1171,7 +1183,12 @@ class Runner:
             if not result["send_back"]:
                 break
             before = edition
-            self._rewrite(list(result["send_back"]))
+            rewritten = list(result["send_back"])
+            # Kept for the record. A resumed run may be reading verdicts a second round already
+            # merged, and those must not replace the first round's.
+            if rounds == 1 and not (self.resumed_checks and (self.run_dir / "verdicts-round1.json").is_file()):
+                self._write("verdicts-round1.json", result["verdicts"])
+            self._rewrite(rewritten)
             edition = self._read("edition.json")
             problems = validate_edition(edition)
             if problems:
@@ -1185,12 +1202,11 @@ class Runner:
             missing = sorted(sid for sid in untouched if sid not in after)
             if changed or missing:
                 raise RunFailure("send_back_overreach", "the send-back changed stories that were not sent back", {"changed": changed[:20], "missing": missing[:20]})
-            result = self._check_once(edition, final=True)
+            result = self._check_once(edition, final=True, carried=result["verdicts"], only=rewritten)
             rounds += 1
         if result["send_back"]:
             # The send-back budget is spent: the stories that still do not stand fall to a headline.
-            verdicts = self._read("verdicts.json")
-            result = apply_verdicts(edition, verdicts, min_words=self.policy.limits.story_stands_min_words, final=True)
+            result = apply_verdicts(edition, result["verdicts"], min_words=self.policy.limits.story_stands_min_words, final=True, references=result["references"])
         problems = validate_edition(result["edition"])
         if problems:
             raise RunFailure("contract_invalid", "the struck edition fails the contract", {"problems": problems[:10]})
@@ -1226,7 +1242,7 @@ class Runner:
     # made beside evidence that can no longer be trusted.
     MODEL_OUTPUTS = (
         "clusters.json", "clusters-checked.json", "ranking.json", "selection.json", "spec.json",
-        "edition.json", "edition-checked.json", "NOTES.md", "verdicts.json", "send-back.json", "stories",
+        "edition.json", "edition-checked.json", "NOTES.md", "verdicts.json", "verdicts-round1.json", "send-back.json", "stories",
     )
 
     def _input_digests(self) -> dict[str, str | None]:

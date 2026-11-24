@@ -617,6 +617,35 @@ is left for later, because it backs the exact reconstruction migration 005 verif
 
 ---
 
+## The check gets leeway on glosses, and one reading per story (24 November 2026)
+
+The 24 November lead, the Supreme Court's ruling on the Nøjsomhed evictions, was published as a bare
+headline. Its first sentence called Helsingør "a town north of Copenhagen"; the Wikipedia summary says
+"a coastal city in northeastern Denmark". The checker passed the sentence in the first round. Another
+story was sent back, the second round read the whole edition again, and this time the checker struck
+the same unchanged sentence. The second round is final, so the lead fell with no rewrite. Three
+changes follow.
+
+**A round after a send-back reads only the rewritten stories.** Every other story keeps its
+first-round verdicts. The checker is not consistent between readings, and a second reading of
+unchanged copy could only take a story away, never give it a rewrite. Giving such a story its own
+send-back was the alternative; it adds a third round to the morning run and leaves the inconsistency
+deciding things.
+
+**Where a place is and what kind of thing something is are judged with the checker's own knowledge.**
+Such a description passes when the evidence or the reference shows it is the same thing, nothing
+contradicts it, and the checker knows the rest to be true. This holds with or without a reference
+row. The risk accepted is a wrong gloss that the writer and the checker both believe and Wikipedia
+does not contradict; for settled geography that is rare and costs little. Offices and titles are
+excluded because a model's memory of them goes stale, and numbers, labels and events stay under the
+strict rule.
+
+**A declared explanation that fails is cut, and its sentence stays** (`gloss_unsupported`). The
+writer declares each explanation, so the tool knows the exact words to remove. A wrong gloss in an
+opening sentence now costs six words and not the story.
+
+---
+
 ## The evidence trail stops showing publishers' headlines (12 October 2026)
 
 **A source is shown as a linked credit and a time, never as its original headline. Settled 12 October

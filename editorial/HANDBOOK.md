@@ -94,9 +94,10 @@ no speaker, the sources disagree and the copy does not. The checker marks; it ne
 can catch a mistake; it is not proof of truth.
 
 The repair is a strike, not a rewrite. Unsupported sentences are struck by the desk tool, and nothing
-new enters. A story still stands if its opening sentence survived and at least two thirds of its words
+new enters. A declared explanation that fails costs only itself: the tool cuts it and the sentence stays. A story still stands if its opening sentence survived and at least two thirds of its words
 remain. A story that stands ships as struck. A story that does not stand is written once more, in its
-own session, with the strikes and their reasons in the brief, and the rewrite is checked once more. A story that fails
+own session, with the strikes and their reasons in the brief, and the rewrite is checked once more. Only the
+rewritten stories are read again; a story that stood keeps the verdicts it has. A story that fails
 again falls to its headline and a link to the primary. The failure mode is a shorter story, never an
 invented one, and a missing paragraph is preferable to a confident invention.
 

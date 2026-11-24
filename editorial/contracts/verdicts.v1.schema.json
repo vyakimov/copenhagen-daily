@@ -35,7 +35,8 @@
                 },
                 "sentence": {"type": "integer", "minimum": 0, "description": "Sentence index within the location; 0 for headline, deck, and callouts."},
                 "text": {"type": "string", "description": "The sentence as read, for the log."},
-                "verdict": {"enum": ["supported", "unsupported"]},
+                "verdict": {"enum": ["supported", "unsupported", "gloss_unsupported"], "description": "gloss_unsupported: the sentence is supported except for the declared explanation of `term`; the tool removes the explanation and keeps the sentence."},
+                "term": {"type": "string", "description": "With gloss_unsupported: the term whose declared explanation fails, exactly as the reference row gives it."},
                 "reason": {"type": "string"},
                 "passage": {"type": "string", "description": "The source passage that supports the sentence, when supported."},
                 "cites": {"type": "array", "items": {"type": "string"}}

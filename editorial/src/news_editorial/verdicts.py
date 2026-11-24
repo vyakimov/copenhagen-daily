@@ -68,9 +68,54 @@ def _brief_capable(story: dict[str, Any]) -> bool:
     return story["role"] == "brief" or story.get("fallback_role") == "brief"
 
 
-def _strike_text(text: str, indexes: set[int]) -> str:
-    kept = [s for i, s in enumerate(sentences_of(text)) if i not in indexes]
+def _strike_text(text: str, indexes: set[int], cuts: dict[int, str] | None = None) -> str:
+    """The text without the struck sentences, and with each cut sentence in its shortened form. The
+    text is split once, so every index means the sentence the checker read."""
+    cuts = cuts or {}
+    kept = [cuts.get(i, s) for i, s in enumerate(sentences_of(text)) if i not in indexes]
     return " ".join(kept)
+
+
+def _sentences_at(story: dict[str, Any], location: str) -> list[str] | None:
+    """The sentences at a location, as the checker was handed them, for the places a gloss can be cut from."""
+    copy_ = story["copy"]
+    if location == "deck" and copy_.get("deck"):
+        return [copy_["deck"]]
+    if location == "lede" and copy_.get("lede"):
+        return sentences_of(copy_["lede"]["text"])
+    match = _LOCATION.match(location)
+    if match and match.group(1) != "callouts":
+        paragraphs = copy_["body"].get(match.group(1)) or []
+        if int(match.group(2)) < len(paragraphs):
+            return sentences_of(paragraphs[int(match.group(2))]["text"])
+    return None
+
+
+def _without_gloss(sentence: str, term: str, definition: str) -> str | None:
+    """The sentence without the explanation that follows the term, or None when the explanation is
+    not there word for word and whole: "Helsingør, a town north of Copenhagen, ..." with its closing
+    comma or at the end of a clause, or "Helsingør (a town north of Copenhagen)"."""
+    for pattern in (
+        rf"{re.escape(term)}, {re.escape(definition)}(?:,(?=\s)|(?=[.;:!?)]|$))",
+        rf"{re.escape(term)} \({re.escape(definition)}\)",
+    ):
+        cut, count = re.subn(pattern, lambda _: term, sentence, count=1)
+        if count:
+            return cut
+    return None
+
+
+def _cut_gloss(story: dict[str, Any], verdict: dict[str, Any], definitions: dict[str, str]) -> tuple[str, str] | None:
+    """For a `gloss_unsupported` verdict: the sentence it names without the declared explanation, and
+    the explanation. None when the explanation cannot be found, and the verdict is then a strike.
+    Nothing is changed here; the cut is applied with the strikes, against the same split."""
+    term = verdict.get("term")
+    definition = definitions.get(term) if term else None
+    parts = _sentences_at(story, verdict["location"])
+    if not definition or parts is None or verdict["sentence"] >= len(parts):
+        return None
+    cut = _without_gloss(parts[verdict["sentence"]], term, definition)
+    return None if cut is None else (cut, definition)
 
 
 def _fall_to_headline(story: dict[str, Any], headline_struck: bool = False) -> None:
@@ -92,7 +137,13 @@ def _fall_to_headline(story: dict[str, Any], headline_struck: bool = False) -> N
         story["limitations"].append("headline_only")
 
 
-def apply_verdicts(edition: dict[str, Any], verdicts: dict[str, Any], min_words: float, final: bool = False) -> dict[str, Any]:
+def apply_verdicts(
+    edition: dict[str, Any], verdicts: dict[str, Any], min_words: float, final: bool = False,
+    references: dict[str, list[dict[str, Any]]] | None = None,
+) -> dict[str, Any]:
+    """Strike what the checker refused. `references` is what `check_input` was given: the explanations
+    each story declared. A `gloss_unsupported` verdict removes the named explanation and keeps the
+    sentence; when the explanation cannot be found in it, the verdict strikes like `unsupported`."""
     problems = validate_verdicts(verdicts)
     if problems:
         raise ValueError("verdicts do not match their schema: " + "; ".join(problems[:5]))
@@ -102,19 +153,36 @@ def apply_verdicts(edition: dict[str, Any], verdicts: dict[str, Any], min_words:
     struck_total = 0
     send_back: list[str] = []
     fallen: list[str] = []
+    all_strikes: list[dict[str, Any]] = []
+    glosses_removed: list[dict[str, Any]] = []
     for entry in verdicts["stories"]:
         story = stories.get(entry["id"])
         if story is None:
             continue
-        strikes = [s for s in entry["sentences"] if s["verdict"] == "unsupported"]
         words_before = _story_words(story)
+        definitions = {r["term"]: r["definition"] for r in (references or {}).get(story["id"], []) if r.get("term") and r.get("definition")}
+        strikes = []
+        cuts: dict[str, dict[int, str]] = {}
+        for verdict in entry["sentences"]:
+            if verdict["verdict"] == "supported":
+                continue
+            removed = _cut_gloss(story, verdict, definitions) if verdict["verdict"] == "gloss_unsupported" else None
+            if removed is None:
+                strikes.append(verdict)
+            else:
+                cuts.setdefault(verdict["location"], {})[verdict["sentence"]] = removed[0]
+                glosses_removed.append({"story": story["id"], **verdict, "definition": removed[1]})
+        glosses = sum(len(c) for c in cuts.values())
+        all_strikes += [{"story": story["id"], **s} for s in strikes]
         opening = _opening(story)
         headline_struck = False
         opening_struck = False
         by_location: dict[str, set[int]] = {}
         for strike in strikes:
             by_location.setdefault(strike["location"], set()).add(strike["sentence"])
-        for location, indexes in by_location.items():
+        for location in [*by_location, *(c for c in cuts if c not in by_location)]:
+            indexes = by_location.get(location, set())
+            cut = cuts.get(location, {})
             struck_total += len(indexes)
             if location == "headline":
                 headline_struck = True
@@ -123,14 +191,17 @@ def apply_verdicts(edition: dict[str, Any], verdicts: dict[str, Any], min_words:
                 story["copy"].pop("headline_short", None)
                 continue
             if location == "deck":
-                story["copy"].pop("deck", None)
+                if indexes:
+                    story["copy"].pop("deck", None)
+                elif 0 in cut:
+                    story["copy"]["deck"] = cut[0]
                 continue
             if location == "lede":
                 if opening == ("lede", 0) and 0 in indexes:
                     opening_struck = True
                 lede = story["copy"].get("lede")
                 if lede:
-                    text = _strike_text(lede["text"], indexes)
+                    text = _strike_text(lede["text"], indexes, cut)
                     if text:
                         lede["text"] = text
                     else:
@@ -149,7 +220,7 @@ def apply_verdicts(edition: dict[str, Any], verdicts: dict[str, Any], min_words:
                 continue
             if opening == (kind, index) and 0 in indexes:
                 opening_struck = True
-            text = _strike_text(paragraphs[index]["text"], indexes)
+            text = _strike_text(paragraphs[index]["text"], indexes, cut)
             paragraphs[index] = {**paragraphs[index], "text": text} if text else None
         story["callouts"] = [c for c in story["callouts"] if c is not None]
         for variant in list(story["copy"]["body"]):
@@ -166,6 +237,7 @@ def apply_verdicts(edition: dict[str, Any], verdicts: dict[str, Any], min_words:
         report[story["id"]] = {
             "stands": stands,
             "strikes": len(strikes),
+            "glosses_removed": glosses,
             "words_before": words_before,
             "words_after": words_after,
             "headline_struck": headline_struck,
@@ -178,7 +250,20 @@ def apply_verdicts(edition: dict[str, Any], verdicts: dict[str, Any], min_words:
                 fallen.append(story["id"])
             else:
                 send_back.append(story["id"])
-    return {"edition": edition, "struck": struck_total, "stories": report, "send_back": send_back, "fallen": fallen}
+    return {
+        "edition": edition, "struck": struck_total, "stories": report, "send_back": send_back, "fallen": fallen,
+        "strikes": all_strikes, "glosses_removed": glosses_removed,
+    }
+
+
+def send_back_doc(edition_id: str, result: dict[str, Any]) -> dict[str, Any]:
+    """send-back.json: what the check did to the copy, and which stories do not stand."""
+    return {
+        "schema_version": 1, "edition_id": edition_id, "send_back": result["send_back"], "fallen": result["fallen"],
+        "stories": {sid: r for sid, r in result["stories"].items() if not r["stands"]},
+        "strikes": result["strikes"],
+        "glosses_removed": result["glosses_removed"],
+    }
 
 
 def _callout_text(callout: dict[str, Any]) -> str:

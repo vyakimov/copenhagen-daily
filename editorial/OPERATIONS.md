@@ -198,7 +198,8 @@ The phases, in order: `reconcile` (ask block 3 whether the edition is already ac
 session: clusters, ranking, selection, the log), `write` (one read-only session per story, a few at a
 time, then the spec and the contract assembled by the runner), `check`
 (the checker session and the strikes, with at most one send-back, which rewrites only the stories sent
-back, each in its own session again), `preflight`, `publish`, `receipt`,
+back, each in its own session again, and has the checker read only those again; the first round's
+verdicts stay in the run directory as `verdicts-round1.json`), `preflight`, `publish`, `receipt`,
 `threads`, `deliver`, `archive` (the commit). With `device: true` in `config/desk.yaml`,
 as it is, the publish also renders the device page from the same contract; the desk makes no device
 decisions. On the final check a story that no longer stands falls to a headline, and a struck

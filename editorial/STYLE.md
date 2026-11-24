@@ -100,7 +100,11 @@ to use your judgement.
 
 An explanation is the one thing the writer may take from its own knowledge. Each one is declared with
 the copy, naming the Wikipedia article that confirms it, and the checker verifies it against that
-article; an explanation the article does not bear out is struck like any invention. So prefer the
+article. Where a place is and what kind of thing something is pass when the article shows it is the
+same thing, contradicts nothing, and the checker knows the rest to be true; an office, a title, a
+number or a label must be in the article. An explanation that fails is cut from its sentence, set
+out after the name and between commas as it should be; written any other way, its whole sentence is
+struck like any invention. So prefer the
 explanation the evidence gives when it gives one, and a description that cannot go stale (**a
 military firing range**) to one that can (**the chief executive**) when the stable one serves.
 

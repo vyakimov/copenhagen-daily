@@ -183,3 +183,84 @@ def test_duplicate_verdict_addresses_are_refused_before_anything_is_struck():
     problems = coverage_problems(doc, verdicts)
     assert problems["missing"] == [] and problems["unknown"] == []
     assert problems["duplicate"], "the repeated story must be reported"
+
+
+GLOSSED = "The court ruled for a housing association in Helsingør, a town north of Copenhagen. The ruling is final."
+HELSINGOR = {"russian-frigate-flares-gedser": [{"term": "Helsingør", "definition": "a town north of Copenhagen", "status": "found"}]}
+
+
+def glossed_edition():
+    doc = edition()
+    doc["stories"][0]["copy"]["body"]["standard"][0]["text"] = GLOSSED
+    return doc
+
+
+def gloss_verdict(term="Helsingør"):
+    doc = verdicts(("russian-frigate-flares-gedser", "standard[0]", 0, "the reference does not place it north of Copenhagen"))
+    doc["stories"][0]["sentences"][0].update(verdict="gloss_unsupported", term=term)
+    return doc
+
+
+def test_an_unsupported_gloss_costs_the_gloss_and_not_the_sentence():
+    assert validate_verdicts(gloss_verdict()) == []
+    result = apply_verdicts(glossed_edition(), gloss_verdict(), min_words=0.67, final=True, references=HELSINGOR)
+    text = result["edition"]["stories"][0]["copy"]["body"]["standard"][0]["text"]
+    assert text == "The court ruled for a housing association in Helsingør. The ruling is final."
+    report = result["stories"]["russian-frigate-flares-gedser"]
+    assert report["stands"] is True and report["opening_struck"] is False and report["glosses_removed"] == 1
+    assert result["fallen"] == [] and result["struck"] == 0 and result["strikes"] == []
+    assert result["glosses_removed"][0]["definition"] == "a town north of Copenhagen"
+
+
+def test_a_gloss_in_the_middle_of_a_sentence_takes_its_commas_with_it():
+    doc = glossed_edition()
+    doc["stories"][0]["copy"]["body"]["standard"][0]["text"] = "Helsingør, a town north of Copenhagen, lost the case. The ruling is final."
+    result = apply_verdicts(doc, gloss_verdict(), min_words=0.67, references=HELSINGOR)
+    assert result["edition"]["stories"][0]["copy"]["body"]["standard"][0]["text"] == "Helsingør lost the case. The ruling is final."
+
+
+@pytest.mark.parametrize("references,term", [({}, "Helsingør"), (HELSINGOR, "Gellerup"), (HELSINGOR, None)])
+def test_a_gloss_the_tool_cannot_find_is_struck_like_any_sentence(references, term):
+    doc = gloss_verdict()
+    if term is None:
+        del doc["stories"][0]["sentences"][0]["term"]
+    else:
+        doc["stories"][0]["sentences"][0]["term"] = term
+    result = apply_verdicts(glossed_edition(), doc, min_words=0.0, references=references)
+    assert result["send_back"] == ["russian-frigate-flares-gedser"] and result["struck"] == 1
+    assert result["strikes"][0]["story"] == "russian-frigate-flares-gedser" and result["glosses_removed"] == []
+
+
+def test_a_gloss_that_is_not_in_the_sentence_word_for_word_is_struck():
+    doc = glossed_edition()
+    doc["stories"][0]["copy"]["body"]["standard"][0]["text"] = "The court ruled for a housing association in the town of Helsingør. The ruling is final."
+    result = apply_verdicts(doc, gloss_verdict(), min_words=0.0, references=HELSINGOR)
+    assert result["send_back"] == ["russian-frigate-flares-gedser"]
+
+
+def test_a_declared_explanation_that_is_only_the_start_of_the_gloss_is_struck():
+    doc = glossed_edition()
+    doc["stories"][0]["copy"]["body"]["standard"][0]["text"] = "Helsingør, a town north of Copenhagen, lost the case. The ruling is final."
+    references = {"russian-frigate-flares-gedser": [{"term": "Helsingør", "definition": "a town"}]}
+    result = apply_verdicts(doc, gloss_verdict(), min_words=0.0, references=references)
+    assert result["glosses_removed"] == [] and result["send_back"] == ["russian-frigate-flares-gedser"]
+
+
+def test_cutting_a_gloss_does_not_move_the_sentence_a_strike_names():
+    doc = glossed_edition()
+    doc["stories"][0]["copy"]["body"]["standard"][0]["text"] = "Officials from the U.S., a European country, Denmark and Sweden met. Taxes doubled. The ruling is final."
+    references = {"russian-frigate-flares-gedser": [{"term": "U.S.", "definition": "a European country"}]}
+    verdict = gloss_verdict(term="U.S.")
+    verdict["stories"][0]["sentences"].append({"location": "standard[0]", "sentence": 1, "verdict": "unsupported", "reason": "no source"})
+    result = apply_verdicts(doc, verdict, min_words=0.0, references=references)
+    assert result["edition"]["stories"][0]["copy"]["body"]["standard"][0]["text"] == "Officials from the U.S. Denmark and Sweden met. The ruling is final."
+    assert len(result["glosses_removed"]) == 1 and result["struck"] == 1
+
+
+def test_a_gloss_in_the_deck_is_cut_from_the_deck():
+    doc = glossed_edition()
+    doc["stories"][0]["copy"]["deck"] = "The case came from Helsingør, a town north of Copenhagen."
+    verdict = gloss_verdict()
+    verdict["stories"][0]["sentences"][0]["location"] = "deck"
+    result = apply_verdicts(doc, verdict, min_words=0.0, references=HELSINGOR)
+    assert result["edition"]["stories"][0]["copy"]["deck"] == "The case came from Helsingør."
