@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-11-25-morning",
+ "cutoff_at": "2026-11-25T04:30:00.000000Z",
+ "started_at": "2026-11-25T04:30:04.255760Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-11-25T04:30:04.595521Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-11-25T04:30:04.595883Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-11-25T04:30:04.949160Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-11-25T04:15:21.884154Z",
+   "age_minutes": 14.7
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-11-25T04:30:57.450778Z",
+   "articles": 3269,
+   "feeds": 132,
+   "failed_feeds": 0
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-11-25T04:30:57.692724Z",
+   "editions": [
+    "2026-11-24-morning",
+    "2026-11-23-morning",
+    "2026-11-22-morning",
+    "2026-11-21-morning",
+    "2026-11-20-morning",
+    "2026-11-19-morning",
+    "2026-11-18-morning",
+    "2026-11-17-morning",
+    "2026-11-16-morning",
+    "2026-11-15-morning",
+    "2026-11-14-morning",
+    "2026-11-13-morning",
+    "2026-11-12-morning",
+    "2026-11-11-morning"
+   ],
+   "threads": 21,
+   "next_edition_number": 51
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-11-25T04:39:02.413538Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 484.0,
+    "session_id": "02fe2d5d-8200-4504-b142-d0279a82355d",
+    "num_turns": 69,
+    "duration_ms": 479512,
+    "total_cost_usd": 5.192808399999998,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01Jn6VW88GifKqQpsGQxo4nh",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --help",
+       "description": "Show wrapper usage"
+      }
+     }
+    ],
+    "result": "I've finished the desk work for edition 2026-11-25-morning, and the runner takes over from here. Clustering and scoring both completed, and the selection is 22 stories, under the 24-story limit: one lead, five secondaries and 16 briefs.\n\n**What runs:**\n- **Lead:** Mette Frederiksen refuses to retract \"befolkningsudskiftning\" (\"population replacement\"), defending the word on Facebook and again in the Folketing's questions hour. Seven scoring publishers carried it. The ranking put it second behind DR Congo's objection to the Rwanda deal. I moved it up because it has more than twice the coverage and puts pressure on the government's majority.\n- **The same row, split in three:** Alternativet's threat to withdraw its support is a secondary, and the European Parliament socialists' planned discussion of her migration stance is a brief. That keeps the lead and the secondary from repeating each other.\n- **Other secondaries:** DR Congo's foreign minister on the Rwanda money, Nordea's 155 million kroner fine standing after prosecutors dropped their appeal, the Health Authority's verdict on Rigshospitalet's transplant unit, and about a billion kroner of health funding moved out of Region Østdanmark.\n\n**Departures from the ranking:**\n- The Denmark section held 17 of the top 24, against a cap of half the page. I dropped five Danish crime and accident items and took four world briefs and the H.C. Andersen tinderbox from outside the budget.\n- The school bomb threats were eligible again because the count rose to 800. I left them out, since they ran as yesterday's secondary and the count is the only new fact.\n- I kept two Nvidia briefs (the share fall and the further affairs) and dropped four more Nvidia clusters.\n\n**Things to check:**\n- The cluster check made two splits that I didn't trace. The selected stories I looked at in the ranking came back whole, but I didn't confirm members for the Huawei, Russian casualties and Cartagena hostage briefs.\n- The check also removed article 941 from the film-school story. That was right: I had put it there by mistake, and it is Politiken's copy of the bomb-threat report.\n- Articles 577 and 315 were matched to both the Nvidia and Anthropic stories by the subagent that matched foreign outlets to stories. I kept them under Nvidia only.\n- Every world brief today is a departure, because world stories score so far below domestic wire items. That is noted in the log as something that felt wrong.\n\nThe run directory holds `clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json` and the editorial log, `NOTES.md`.",
+    "auth": "token"
+   },
+   "stories": 22
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-11-25T04:41:23.837640Z",
+   "stories": 22,
+   "sessions": 22,
+   "cost_usd": 4.1824,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-11-25T04:46:23.984629Z",
+   "rounds": 1,
+   "struck": 0,
+   "send_back": [],
+   "fallen": [],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-11-25T04:46:24.239111Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-11-25T04:46:32.979224Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-11-25T04:46:33.160874Z",
+   "activated": true,
+   "web_stories": 22
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-11-25T04:46:33.166821Z",
+   "touched": 9,
+   "total": 43
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-11-25T04:46:36.739181Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-11-25T04:46:36.770052Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-11-25-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:55babc30714b20ba509904de1ec27b978ce3ce02047a1d3f19e5087c888e953e",
+   "path": "n/2026-11-25-morning/"
+  },
+  "receipt": {
+   "sequence": 51,
+   "manifest_sha256": "sha256:55babc30714b20ba509904de1ec27b978ce3ce02047a1d3f19e5087c888e953e",
+   "web_story_ids": [
+    "frederiksen-will-not-retract-befolkningsudskiftning",
+    "alternativet-threatens-to-drop-support",
+    "drc-fears-danish-money-funds-rwanda-war",
+    "nordea-155-million-fine-stands",
+    "rigshospitalet-transplant-staffing-vulnerable",
+    "health-billion-moves-from-east-denmark",
+    "eu-socialists-to-discuss-frederiksen",
+    "film-school-petrol-card-police-report",
+    "vanopslagh-wants-venstre-conservative-merger",
+    "limfjord-crossing-3-5-billion-overrun",
+    "chlamydia-falls-third-year",
+    "borup-crash-two-teenagers-critical",
+    "ten-years-for-38-kilos-of-cocaine",
+    "ribe-cathedral-dig-begins",
+    "jfm-berlingske-free-for-under-23s",
+    "nvidia-shares-fall-after-huang-rally",
+    "huang-admitted-further-affairs",
+    "riksdag-votes-on-kristersson-monday",
+    "huawei-guilty-of-trade-secret-theft",
+    "russian-war-dead-leak",
+    "cartagena-supermarket-hostages",
+    "hc-andersen-tinderbox-varde"
+   ]
+  }
+ },
+ "updated_at": "2026-11-25T04:46:36.770209Z",
+ "elapsed_s": 992.5
+}
