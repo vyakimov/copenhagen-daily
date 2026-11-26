@@ -1,0 +1,2636 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-26-morning",
+    "number": 52,
+    "name": "Thursday edition",
+    "date": "2026-11-26",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-26T04:30:00.000000Z",
+    "generated_at": "2026-11-26T04:40:56.991149Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: no AI before year 7, the Alzheimer's drug refused, a 15 per cent US tariff on Europe"
+  },
+  "coverage": {
+    "status": "complete",
+    "checked_from": "2026-11-23T04:30:00.000000Z",
+    "checked_until": "2026-11-26T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.052872Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.231688Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.912318Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.950452Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.879569Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.133800Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.982858Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.165227Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.015372Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.195821Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.603417Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:34.101308Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.554046Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.820745Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.920144Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.760617Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.721184Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.450274Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.508560Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.562618Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.591323Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.523549Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.660848Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.548546Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.366446Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.361743Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.417043Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.566124Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.456792Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.246760Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.523114Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.620143Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.650694Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.982511Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.687670Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.725110Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.823811Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.865707Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.917955Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.957453Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.730183Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.064836Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.686820Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.098752Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.817832Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.857085Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.175820Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.294126Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.386081Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.250639Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.467368Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.619083Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.581744Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.346200Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.541435Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.431497Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.988646Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.895246Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.774538Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.139880Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.026183Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:34.681942Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:34.683161Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:34.683452Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:34.682013Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:34.682145Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:34.682078Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:34.198264Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:34.681816Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:34.683389Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.056174Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:29.938055Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:29.839745Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:29.760000Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.199562Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:29.974541Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.117369Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.018295Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:30.195435Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:29.791975Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:35.427295Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:35.918073Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:35.662615Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:35.335898Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:34.767598Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.121965Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:35.792141Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:35.554561Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:35.131585Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.874619Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.863790Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.836425Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.298318Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.264719Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:29.407622Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:29.580492Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:28.854253Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:29.269931Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:28.797647Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:29.200731Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:28.458177Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:29.664371Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:29.090889Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:28.980686Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:28.583026Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.366092Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.398360Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.450077Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.040151Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.232839Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.004291Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.188528Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.146362Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.488170Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.260863Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.117900Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:31.291430Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:32.685068Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:33.362671Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.398102Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.322159Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.428262Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.365778Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.413475Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.285926Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.686923Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.939527Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.821177Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:37.104566Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.997586Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:37.036814Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-26T04:21:36.482888Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 23 November and 05:30 on 26 November, Copenhagen time. All 132 feeds at 17 publishers polled."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-26-0430",
+      "sha256": "sha256:e2320cdcbab388cb81151ab7b4da9a148df430c2c5f75e03e0f9685658b736c9"
+    }
+  ],
+  "stories": [
+    {
+      "id": "lidegaard-agrees-with-racism-letter",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Minister broadly backs letter calling Frederiksen's remarks racist",
+        "body": {
+          "extended": [
+            {
+              "text": "Martin Lidegaard, the minister for business and competitiveness, is 'broadly in agreement with the messages put forward in the letter', he told TV 2 in a text message. The open letter calls remarks by Mette Frederiksen, the prime minister, 'racist' and 'Islamophobic'. More than 500 Danes signed it in Berlingske, 16 of them with ties to Radikale Venstre, a social-liberal party that Lidegaard leads.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "jp"
+              ]
+            },
+            {
+              "text": "Last week Frederiksen told a podcast from B.T., a Danish tabloid, that she is not in favour of 'a large population replacement'. The phrase is often linked to a conspiracy theory that a hidden elite is deliberately replacing Western populations through immigration. She did not claim any such plot.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "On Tuesday she would not repeat the phrase and said only that she stands by her immigration policy. Lars Løkke Rasmussen, the foreign minister, welcomed a Facebook post in which she rejected comparison with the far right.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Alternativet, a green party that supports the government, has threatened to withdraw that support if she uses the phrase again. The government would keep its majority with Enhedslisten, a far-left party.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Martin Lidegaard, the minister for business and competitiveness, is 'broadly in agreement with the messages put forward in the letter', he told TV 2. The open letter, signed by more than 500 Danes in Berlingske, calls remarks by Mette Frederiksen, the prime minister, 'racist' and 'Islamophobic'. Lidegaard leads Radikale Venstre, a social-liberal party.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Last week Frederiksen told a podcast from B.T., a Danish tabloid, that she is not in favour of 'a large population replacement', a phrase often linked to a conspiracy theory. She did not claim any such plot, and on Tuesday she would not repeat the phrase.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Alternativet, a green party that supports the government, has threatened to withdraw that support if she uses the phrase again.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Martin Lidegaard, the minister for business and competitiveness, is 'broadly in agreement' with an open letter, signed by more than 500 Danes, that calls remarks by Mette Frederiksen, the prime minister, 'racist' and 'Islamophobic'. Frederiksen had said she is not in favour of 'a large population replacement'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Minister backs letter against Frederiksen's remarks",
+        "deck": "More than 500 Danes signed the letter after the prime minister spoke of 'a large population replacement'; she has not repeated the phrase."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "Broadly in agreement with the messages put forward in the letter.",
+          "attribution": "Martin Lidegaard, minister for business and competitiveness",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "How it unfolded",
+          "rows": [
+            {
+              "date": "Last week",
+              "text": "Frederiksen says she is not in favour of 'a large population replacement'"
+            },
+            {
+              "date": "Tuesday",
+              "text": "She declines to repeat the phrase and stands by her immigration policy"
+            },
+            {
+              "date": "Wednesday",
+              "text": "Berlingske prints the open letter signed by more than 500 Danes"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "757e1429-75ae-40cd-b188-b59236c6b966",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Lidegaard er i store træk enig i budskaber i protestbrev til statsministeren",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/lidegaard-er-i-store-traek-enig-i-budskaber-i-protestbrev-til-statsministeren",
+          "published_at": "2026-11-25T19:13:16.000000Z",
+          "content_hash": "sha256:b81983e31a770ff1e9df0c0709fd733825f09f707cfe33feea71e291aa9996f7",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a4cc16d4-d426-5b63-b9c8-5de298f9b971",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Lidegaard er i store træk enig i budskaber i protestbrev til statsministeren",
+          "url": "https://www.berlingske.dk/politik/lidegaard-er-i-store-traek-enig-i-budskaber-i-protestbrev-til-statsministeren",
+          "published_at": "2026-11-25T19:41:45.000000Z",
+          "content_hash": "sha256:ebc57a6530a6fd9abee441f475b04ef16828e5d9efb22f72d6b146f1acdf14f5",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19867848",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Flere hundrede kendte og kreative sender åbent bekymringsbrev til Mette Frederiksen",
+          "url": "https://jyllands-posten.dk/politik/ECE19867848/flere-hundrede-kendte-og-kreative-sender-aabent-bekymringsbrev-til-mette-frederiksen/",
+          "published_at": "2026-11-25T14:43:33.000000Z",
+          "content_hash": "sha256:786112cdfce048632b57a488273fa406d3db7eda6f56f0ee4530f510f99192f9",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:42d72fee-789b-55ad-9c84-bf5e925f63d9",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Anna Lin, Kristian Leth, Katherine Diez og flere hundrede andre kalder Mette Frederiksens udtalelser for islamofobiske og racistiske",
+          "url": "https://www.berlingske.dk/synspunkter/anna-lin-kristian-leth-katherine-diez-og-flere-hundrede-andre-kalder-mette-frederiksens-udtalelser-for-islamofobiske-og-racistiske",
+          "published_at": "2026-11-25T12:12:08.000000Z",
+          "content_hash": "sha256:bb2cc3c8911d1191c1511ba411c57fb4667c80fa38d716ed351e9812e72ad926",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "no-generative-ai-before-year-7",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Education",
+      "copy": {
+        "headline": "Ministry tells Danish schools to keep AI out of lessons until seventh grade",
+        "body": {
+          "standard": [
+            {
+              "text": "Pupils in Danish schools should not use generative AI, such as ChatGPT, in schoolwork before seventh grade, and then only when it helps them learn the subject, under national guidelines the Education Ministry announced on Wednesday. From fourth grade they should learn about the technology. The guidelines are not a ban.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "'Children and young people must learn to read, write and do sums themselves,' said Magnus Heunicke, the education minister. According to a ministry survey, 44 per cent of pupils in sixth and eighth grade use AI for schoolwork.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Politiken writes that the ministry moved its age limit by a year in three months, so that it now matches the tech giants'. Teachers quoted by Børsen want to pause; DI, a business organisation, wants faster progress.",
+              "sources": [
+                "politiken",
+                "borsen"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Pupils in Danish schools should not use generative AI, such as ChatGPT, in schoolwork before seventh grade, under national guidelines the Education Ministry announced on Wednesday. They are guidelines, not a ban. According to a ministry survey, 44 per cent of pupils in sixth and eighth grade already use AI for schoolwork.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "via_ritzau"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Schools told to hold off on AI",
+        "deck": "The guidelines are not a ban; 44 per cent of pupils in sixth and eighth grade already use AI for schoolwork."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3a6658f6-a736-495d-a1fb-1cd90d174b03",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Minister: Undervisning i grundskolen bør foregå uden kunstig intelligens",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/minister-undervisning-i-grundskolen-boer-foregaa-uden-kunstig-intelligens",
+          "published_at": "2026-11-25T05:27:55.000000Z",
+          "content_hash": "sha256:3506b003f29a83eeb1a60fbd192998c550f7d67106457119fc9af3d38f584450",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:2eaf2723-f9ec-46fa-9632-99e3383524b9",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Nye retningslinjer for folkeskolen: Undervisningen bør som udgangspunkt foregå uden AI",
+          "url": "https://www.dr.dk/nyheder/indland/nye-retningslinjer-folkeskolen-undervisningen-boer-som-udgangspunkt-foregaa-uden-ai",
+          "published_at": "2026-11-25T07:07:11.000000Z",
+          "content_hash": "sha256:896f7ede62e6524b3103dd5f45e684a025b05085ec425b4cc9e6d6f9dc6db41c",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:695ce4e3-7977-4001-8b65-072286004b28",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Elever tror ikke retningslinjer vil gøre en forskel",
+          "url": "https://www.dr.dk/nyheder/indland/elever-tror-ikke-retningslinjer-vil-goere-en-forskel",
+          "published_at": "2026-11-25T12:45:00.000000Z",
+          "content_hash": "sha256:705f17b6033a88705a5bb427cacfad4122b03afa4542a23e2c48d9cc822e69ef",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/samfund/hvornar-skal-dit-barn-bruge-ai-i-folkeskolen-erhvervsliv-og-laerere-er-uenige",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Hvornår skal dit barn bruge AI i folkeskolen? Erhvervsliv og lærere er uenige",
+          "url": "https://borsen.dk/nyheder/samfund/hvornar-skal-dit-barn-bruge-ai-i-folkeskolen-erhvervsliv-og-laerere-er-uenige",
+          "published_at": "2026-11-25T18:32:00.000000Z",
+          "content_hash": "sha256:1d7b32b0ce58fbeed636dd2bdd20d334ad010af4aae7988b28bdb15290fe55af",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11073466",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Ministeriums regler for elevers brug af ai blev flyttet, så de flugter med big tech",
+          "url": "https://politiken.dk/danmark/art11073466/Ministeriums-regler-for-elevers-brug-af-ai-blev-flyttet-s%C3%A5-de-flugter-med-big-tech",
+          "published_at": "2026-11-25T17:15:02.000000Z",
+          "content_hash": "sha256:4e1f7efe5214a25a9c32e7cb0806f153fde2dcf7c7095230e5c6adf0155d85a8",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15308741/?publisherId=13559324&lang=da",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Strakspakke 2: Undervisning i grundskolen bør foregå uden generativ AI",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15308741/strakspakke-2-undervisning-i-grundskolen-bor-forega-uden-generativ-ai?lang=da",
+          "published_at": "2026-11-25T05:00:00.000000Z",
+          "content_hash": "sha256:08d00354d27a201245441d8544b35398339f283f657e839e17c44109ab53e78e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "medicines-council-refuses-donanemab",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Health",
+      "copy": {
+        "headline": "Denmark's medicines council refuses an Alzheimer's drug",
+        "body": {
+          "standard": [
+            {
+              "text": "Medicinrådet, which decides whether a medicine becomes standard treatment in Denmark, refused donanemab on Wednesday. The drug, for early Alzheimer's disease, is made by Eli Lilly, an American drugmaker.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "borsen"
+              ]
+            },
+            {
+              "text": "Donanemab removes beta-amyloid, a protein that builds up in the brains of Alzheimer's patients. The council estimates that it delays the disease by three to six months in its early stages. Birgitte Klindt Poulsen, the council's chair, called its effect on cognition 'small' and said the costs were not acceptable given that effect and the risk of serious side effects.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Mette Raun Fjordside, director of Alzheimerforeningen, a Danish Alzheimer's association, says the refusal may make health less equal, because some patients can travel abroad for the drug and others cannot afford to.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Medicinrådet, which decides whether a medicine becomes standard treatment in Denmark, refused Eli Lilly's Alzheimer's drug donanemab on Wednesday. It estimates that the drug delays early Alzheimer's by three to six months but judges the cost too high for that effect and the risk of serious side effects.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Denmark refuses an Alzheimer's drug",
+        "deck": "Eli Lilly's donanemab may delay the disease by three to six months; the council says that does not justify the cost."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "876d3afd-8632-432d-96bc-c8539dc7f592",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Medicinrådet anbefaler ikke Eli Lilly-medicin mod Alzheimers",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/medicinraadet-anbefaler-ikke-eli-lilly-medicin-mod-alzheimers",
+          "published_at": "2026-11-25T17:10:45.000000Z",
+          "content_hash": "sha256:ede9e4f6f5f86428746d5e90b6ccfa9919518d11a0eae834e1898f67b820595c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ae1c5851-84b3-4ee5-85f1-13352701ec69",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Medicinrådet anbefaler ikke amerikansk lægemiddel til patienter med Alzheimers",
+          "url": "https://www.dr.dk/nyheder/indland/medicinraadet-anbefaler-ikke-amerikansk-laegemiddel-til-patienter-med-alzheimers",
+          "published_at": "2026-11-25T17:01:12.000000Z",
+          "content_hash": "sha256:8ad2dd9d2a3216eadecbd1ae8105c1b86d17b162b0a9856c5af605988de0ba65",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11074486",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "»Banebrydende« medicin mod Alzheimers afvises i Danmark",
+          "url": "https://politiken.dk/danmark/sundhed/art11074486/%C2%BBBanebrydende%C2%AB-medicin-mod-Alzheimers-afvises-i-Danmark",
+          "published_at": "2026-11-25T18:01:50.000000Z",
+          "content_hash": "sha256:70be804de53d71c5cf17bf9110d9924a3eed853134c535838b2349d38c394606",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/medicinradet-anbefaler-ikke-eli-lilly-medicin-mod-alzheimers",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Medicinrådet anbefaler ikke Eli Lilly-medicin mod Alzheimers",
+          "url": "https://borsen.dk/nyheder/virksomheder/medicinradet-anbefaler-ikke-eli-lilly-medicin-mod-alzheimers",
+          "published_at": "2026-11-25T17:49:08.000000Z",
+          "content_hash": "sha256:db4ac77440a244f68272a9bf99c270fe94fe2f4a7f810739b481cbf19e59b154",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "slower-trains-until-january-2027",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Slower trains and cancellations across Denmark will last into 2027",
+        "body": {
+          "standard": [
+            {
+              "text": "Banedanmark, the state agency that maintains Denmark's railways, said on Wednesday that slower trains and fewer regional services will last into 2027. They were due to end on 29 November. It expects full service from the fifth week of the year, unless the winter is hard.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau",
+                "borsen"
+              ]
+            },
+            {
+              "text": "Banedanmark is rebuilding a burnt-out equipment hut on Funen, which trains need to cross the island at full speed. It has also cut speeds elsewhere because of faulty rails. Journeys between regions and on Zealand's regional lines take about 15 minutes longer. All regional trains between Odense, on Funen, and Fredericia, in Jutland, are cancelled.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "DSB, the state railway company, says the plan will not change the number of trains or seats over Christmas.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Slower trains and fewer regional services will last into 2027, Banedanmark, the state agency that maintains Denmark's railways, said on Wednesday. Journeys between regions take about 15 minutes longer.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Train delays extended into 2027",
+        "deck": "Journeys between regions take about 15 minutes longer; full service is expected from the fifth week of 2027."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "23a7b922-33c7-44b1-b5a4-fcc9e77d2d77",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "DSB's nødkøreplan på tværs af landet forlænges til ind i det nye år",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/dsbs-noedkoereplan-paa-tvaers-af-landet-forlaenges-til-ind-i-det-nye-aar",
+          "published_at": "2026-11-25T08:14:41.000000Z",
+          "content_hash": "sha256:a3a908a14f86c6fbb017f565475d41f1295c6ba4d122b672b917f7368dba490c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/samfund/ja-du-laeste-rigtigt-forsinkelser-og-faerre-tog-fortsaetter-ind-i-2027",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Ja, du læste rigtigt: Forsinkelser og færre tog fortsætter ind i 2027",
+          "url": "https://borsen.dk/nyheder/samfund/ja-du-laeste-rigtigt-forsinkelser-og-faerre-tog-fortsaetter-ind-i-2027",
+          "published_at": "2026-11-25T15:10:00.000000Z",
+          "content_hash": "sha256:ca84f0fa12cf574ba043f96a326048d4694f000aa67817ba69bfd0279beea725",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:reel:e63fab12-0b21-4094-b311-de12a1fff3e2",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "'Det må de lige få fikset': DSB varsler forsinkelser",
+          "url": "https://www.dr.dk/nyheder/indland/reels/det-maa-de-lige-faa-fikset-dsb-varsler-om-forsinkelser",
+          "published_at": "2026-11-25T13:43:02.000000Z",
+          "content_hash": "sha256:486a34a48e797890b1d059f16f635c70dc4bc3c0628991d4f73d08617da97612",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15310847/?publisherId=13562702&lang=da",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Længere rejsetid på tværs af landet fortsætter",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15310847/laengere-rejsetid-pa-tvaers-af-landet-fortsaetter?lang=da",
+          "published_at": "2026-11-25T08:02:07.000000Z",
+          "content_hash": "sha256:9c20e46e1d99badabb86f165c989627b00c07b0501bc5303406bd83a67759c03",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "us-puts-15-per-cent-tariff-on-eu",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "US proposes new tariffs on 14 trading partners, including the EU",
+        "body": {
+          "standard": [
+            {
+              "text": "The United States has proposed new tariffs on 14 trading partners, including the EU, China and Japan, from early next year. Chinese goods would pay another 20 per cent on top of the 25 per cent they already face.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "wsj"
+              ]
+            },
+            {
+              "text": "The EU's rate is unclear, Ritzau reports; Børsen puts it at 15 per cent. Peter Bay Kirkegaard of Dansk Industri, a Danish business lobby, expects at most 5 per cent more, which would reach the 15 per cent ceiling agreed with the US last year. Anything higher would breach that deal, he told Ritzau.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen"
+              ]
+            },
+            {
+              "text": "'The so-called overcapacity is built on a false premise,' said Guo Jiakun, a spokesperson for China's foreign ministry.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The United States has proposed new tariffs on 14 trading partners, including the EU and China, from early next year. Chinese goods would pay another 20 per cent. Dansk Industri, a Danish business lobby, expects the EU's extra rate to be at most 5 per cent.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "US plans new tariffs on the EU and China",
+        "deck": "Chinese goods face another 20 per cent; Danish industry expects the EU to stay within its 15 per cent ceiling."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "53465ce9-eda4-4643-b66a-1c43a8db5a23",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "USA varsler yderligere told på varer fra EU og Kina",
+          "url": "https://www.kristeligt-dagblad.dk/udland/usa-varsler-yderligere-told-paa-varer-fra-eu-og-kina",
+          "published_at": "2026-11-25T13:29:00.000000Z",
+          "content_hash": "sha256:75dee8b15300185cfb71c727a4331a1a6a36f090631d2ee46878b587255d0635",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/trump-indforer-15-pct-told-pa-eu",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Trump indfører 15 pct. told på EU",
+          "url": "https://borsen.dk/nyheder/okonomi/trump-indforer-15-pct-told-pa-eu",
+          "published_at": "2026-11-25T13:36:42.000000Z",
+          "content_hash": "sha256:ede4b0a917a21911063d6cdff838ef5d7bc461deb813690d0f7fa8f6876a654d",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:1ec6766f-1705-4b8f-ac7b-005bee54f161",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "USA foreslår ny told mod blandt andet EU",
+          "url": "https://www.dr.dk/nyheder/udland/usa-foreslaar-ny-told-mod-blandt-andet-eu",
+          "published_at": "2026-11-25T14:14:23.000000Z",
+          "content_hash": "sha256:9314bb8d9207ac952b4685470e14160e571487c423d6564fa1b8ba29203bf08d",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:9a808163-9317-41d4-a0e7-58393c6181b1",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Dansk Industri: Amerikanerne bliver de store tabere, hvis Trump indfører endnu en straftold",
+          "url": "https://www.dr.dk/nyheder/penge/dansk-industri-amerikanerne-bliver-de-store-tabere-hvis-trump-indfoerer-endnu-en-straftold",
+          "published_at": "2026-11-25T16:12:26.000000Z",
+          "content_hash": "sha256:2a32693537699568c3dba7396a250df8169c1bddbd4cc250924d7ff2e465d461",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "367c746a-289b-4024-9c36-8765bd0ed824",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Kina med opfordring til USA efter meldinger om nye toldsatser",
+          "url": "https://www.kristeligt-dagblad.dk/udland/kina-advarer-usa-efter-meldinger-om-nye-toldsatser",
+          "published_at": "2026-11-25T09:08:57.000000Z",
+          "content_hash": "sha256:79703f320dbb7e5a23f83fc739dad74eb2c2c37c8a600f03e57435f6e6c9fcef",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19867926",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Analytiker: Trumps nye toldsatser kan »dæmpe verdenshandlen« og ramme transportvirksomheder",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19867926/analytiker-trumps-nye-toldsatser-kan-daempe-verdenshandlen-og-ramme-transportvirksomheder/",
+          "published_at": "2026-11-25T17:15:00.000000Z",
+          "content_hash": "sha256:777832c55337bc1d5ae07b81d4995fa6333ed12dcd7d9c04d7b9bece30ef958f",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c893r9ke5p97o",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "US announces new tariff proposals on EU, China, and other trade partners",
+          "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-26T04:10:58.000000Z",
+          "content_hash": "sha256:12a0db188d16e3250cdc57d923288574b566289bf56481f96a5743089d1f12ab",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Trump tariff threat ‘unacceptable’, says Brazil, as China denounces levies as baseless",
+          "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
+          "published_at": "2026-11-26T03:54:24.000000Z",
+          "content_hash": "sha256:67dff06b4e9298b88f11297f572542179c4948f2c7bdf08e91fb9d2af9c17510",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c3x29v11ed1xo",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "What we know about Trump's Thanksgiving tariffs",
+          "url": "https://www.bbc.co.uk/news/videos/c3x29v11ed1xo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-25T19:38:05.000000Z",
+          "content_hash": "sha256:58a91e380dcf3fe9ee8dd6f6b87bc4474ae374e06fdef0331df6bf655888de33",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/11/25/trump-proposes-new-tariffs-china-europe-other-trade-partners/",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Trump proposes new tariffs on China, Europe and other trade partners",
+          "url": "https://www.washingtonpost.com/politics/2026/11/25/trump-proposes-new-tariffs-china-europe-other-trade-partners/",
+          "published_at": "2026-11-25T17:24:25.000000Z",
+          "content_hash": "sha256:4f10b9b2208384a7794b93bd54d2fb95059fbcea388de1d9076724be5fe43421",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/business/live/2026/nov/25/rise-energy-bills-britain-2166-impossible-high-millions-households-stocks-tumble-as-ai-rally-fizzles-live-updates",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "US proposes new tariffs on 14 trading partners, including China, Japan and the EU – as it happened",
+          "url": "https://www.theguardian.com/business/live/2026/nov/25/rise-energy-bills-britain-2166-impossible-high-millions-households-stocks-tumble-as-ai-rally-fizzles-live-updates",
+          "published_at": "2026-11-25T17:19:11.000000Z",
+          "content_hash": "sha256:b5575cf3f404f4f7ae4b2136d48bec46d44183db8fd249f011c6182c2b8d6ba8",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Trump Administration Unveils New Tariffs for China, EU and More, Citing Unfair Practices",
+          "url": "https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html",
+          "published_at": "2026-11-25T15:58:36.000000Z",
+          "content_hash": "sha256:3fbedc5b4bfaac2e395d8be8cbc1bc7d6c03a6bb9a47e51ff6468f32d3458a0a",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Trump proposing new tariffs on 14 partners including China and EU",
+          "url": "https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe",
+          "published_at": "2026-11-25T14:59:44.000000Z",
+          "content_hash": "sha256:1197fb84c0005e8946fe6b6cf578d900c5c3501fce01b01e4d0e4876e80348ce",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "335b593d-1478-4550-ab0a-71fec6280eb0",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Trump announces raft of new tariffs on major economies",
+          "url": "https://www.ft.com/content/335b593d-1478-4550-ab0a-71fec6280eb0",
+          "published_at": "2026-11-25T14:00:55.000000Z",
+          "content_hash": "sha256:04cfbce7028c1e917c94bdd88cf7b6bf5ac463b729a30a81533d16916b8fa8b4",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004093797",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "The U.S. said it would propose new tariffs on China and dozens of other countries",
+          "url": "https://www.wsj.com/economy/trade/u-s-set-to-raise-tariffs-on-china-eu-and-others-e991efdb",
+          "published_at": "2026-11-25T13:36:00.000000Z",
+          "content_hash": "sha256:cda8ace0ab62de3c0652ea76afcbbeb7062c734533f1777e8a6c20de44ee98ed",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004092682",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
+          "url": "https://www.wsj.com/logistics-report/china-and-other-countries-face-higher-u-s-tariffs-over-industrial-subsidies-399e2747",
+          "published_at": "2026-11-25T11:56:00.000000Z",
+          "content_hash": "sha256:fdea0271623f31b17154a9f2bfd08eef2d56a7ef219d5a63d659b670ac869274",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "pig-farm-reported-over-plastic-feed",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Pig producer reported to police over plastic in feed",
+        "body": {
+          "standard": [
+            {
+              "text": "The Danish Veterinary and Food Administration has reported Peter Kjær Knudsen ApS, which sends about 200,000 pigs a year to Danish Crown's slaughterhouses, to the police after finding plastic and metal clips from bread bags in its pig feed. Kohberg, the food company that supplied the bread, has ended its agreement with the producer, which was supposed to remove the bags and clips first.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Inspectors found plastic at one of the company's farms in Lejre Municipality, on Zealand, in June, and found it again nine days later. The authority thinks pigs may have been fed plastic for years. Peter Kjær Knudsen, the owner, says his pigs have not eaten plastic, though he mentions a fault in the plant that may have let it in.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The Danish Veterinary and Food Administration has reported Peter Kjær Knudsen ApS, a large pig producer, to the police after finding plastic and metal clips from bread bags in its pig feed. Kohberg, which supplied the bread, has ended its agreement with the producer.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Pig farm reported to police",
+        "deck": "Kohberg, the food company that supplied the bread, has ended its contract; inspectors think pigs may have eaten plastic for years."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5f912bcc-538f-438c-8f04-14ffd42e632e",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Kohberg dropper aftale med svineproducent efter fund af plastik i foder",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/kohberg-dropper-aftale-med-svineproducent-efter-fund-af-plastik-i-foder",
+          "published_at": "2026-11-25T12:57:13.000000Z",
+          "content_hash": "sha256:c4caee25523869293a111c52e11f9de840ac95498ea8b0796f8f448ff416772e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:3015f71e-c0ac-4de6-9155-0c2af2c4a248",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Dansk svinegigant politianmeldt efter fund af plastik og metalclips i foderproduktion",
+          "url": "https://www.dr.dk/nyheder/indland/dansk-svinegigant-politianmeldt-efter-fund-af-plastik-og-metalclips-i-foderproduktion",
+          "published_at": "2026-11-25T05:00:00.000000Z",
+          "content_hash": "sha256:16abb5afa33a77e8515b18fffb83c64a9d7c76059933ece5bd5aeeaa4ce93bf7",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:8806ba5b-6198-44c0-9ebd-a9f611c210ca",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Forsker bakker styrelsen op: Grise har sandsynligvis spist plastik på stor dansk svinebedrift",
+          "url": "https://www.dr.dk/nyheder/indland/forsker-bakker-styrelsen-op-grise-har-sandsynligvis-spist-plastik-paa-stor-dansk-svinebedrift",
+          "published_at": "2026-11-25T08:00:00.000000Z",
+          "content_hash": "sha256:4269a0d45931d9531b0083d13ef721b8917bc49f8fa1ea00380eb8add635a419",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:d375c46b-d98f-5c28-8ef6-896554a379a5",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Kohberg dropper aftale med svineproducent efter fund af plastik i foder",
+          "url": "https://www.berlingske.dk/danmark/kohberg-dropper-aftale-med-svineproducent-efter-fund-af-plastik-i-foder",
+          "published_at": "2026-11-25T14:28:45.000000Z",
+          "content_hash": "sha256:f0d464b81d1e2ac7eb2c4f7a95bd9a6bc14958e4fb3ff87faf8ea5037ab4c948",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "bisca-and-coop-recall-agro-flour",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Danish firms recall biscuits and bagels over grain from a rat-infested warehouse",
+        "body": {},
+        "lede": {
+          "text": "Bisca, a Danish food group, recalled biscuits and Coop, a grocery group, recalled bagels on Wednesday after rat droppings and mould were found at a grain warehouse owned by Danish Agro, an agricultural group.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b3af2894-0aeb-4185-b813-d6094ca39f44",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Bisca tilbagekalder æbleskiver og kiks i sag om forurenet korn",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/bisca-tilbagekalder-aebleskiver-og-kiks-i-sag-om-forurenet-korn",
+          "published_at": "2026-11-25T13:41:05.000000Z",
+          "content_hash": "sha256:6cdbcc0beec6d321b2d57c41e9e2d31737dfbc43bf8a1e53828f073de1b5ab36",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "726bef7e-59b2-4a21-90a6-60fb4d0c9e9a",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Coop tilbagekalder bagels efter sag om rotteplaget lager",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/coop-tilbagekalder-bagels-efter-sag-om-rotteplaget-lager",
+          "published_at": "2026-11-25T17:09:45.000000Z",
+          "content_hash": "sha256:8d9029884edac43c834884fad9b407c75e29d039befc99c9ecf1c4998860eade",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11074118",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Endnu et firma kalder produkter tilbage efter fund af rottelort og døde mus. Her er listen",
+          "url": "https://politiken.dk/danmark/art11074118/Endnu-et-firma-kalder-produkter-tilbage-efter-fund-af-rottelort-og-d%C3%B8de-mus.-Her-er-listen",
+          "published_at": "2026-11-25T13:33:11.000000Z",
+          "content_hash": "sha256:186d3d0073270098dc95b006b17de4dd6578cc29644eda6e6d6634d9a6dedb3a",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ded60d98-a20d-4520-b3e3-d1a94be6c891",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Æbleskiver og kiks tilbagekaldes i sag om korn-lager med rottelort",
+          "url": "https://www.dr.dk/nyheder/seneste/aebleskiver-og-kiks-tilbagekaldes-i-sag-om-korn-lager-med-rottelort",
+          "published_at": "2026-11-25T14:18:10.000000Z",
+          "content_hash": "sha256:e168350d18c3a128f08a97b2a141a8b311e8c4b9ffcbac2b3c57df1748433de8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "pig-producers-warned-on-competition",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Competition authority warns pig producers over public calls to cut output",
+        "body": {},
+        "lede": {
+          "text": "The Danish Competition and Consumer Authority has warned several pig producers that publicly urging rivals to cut production to raise prices may breach the ban on anti-competitive agreements.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f6205f9b-6f44-4757-8a13-4ba8b4433b60",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Griseproducenter kan have hæmmet konkurrence med presseudtalelser",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/griseproducenter-kan-have-haemmet-konkurrence-med-presseudtalelser",
+          "published_at": "2026-11-25T09:31:23.000000Z",
+          "content_hash": "sha256:35fefe3ccfb1df0ec47cfe4fd02a35195f985085a9273a76c343cec9bd91fff0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/griseproducenter-far-advarsel-fra-konkurrencemyndigheder",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Griseproducenter får advarsel fra konkurrencemyndigheder",
+          "url": "https://borsen.dk/nyheder/virksomheder/griseproducenter-far-advarsel-fra-konkurrencemyndigheder",
+          "published_at": "2026-11-25T12:32:21.000000Z",
+          "content_hash": "sha256:e8be70e9639441a3c3faa6d4d4d9860881e41cd5c5379a8a01e722ede9bf01d2",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "average-wealth-2-36-million-kroner",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Danish adults' average net wealth rises 6.6 per cent to 2.36 million kroner",
+        "body": {},
+        "lede": {
+          "text": "Danes over 18 had an average net wealth of 2.36 million kroner in 2025, 6.6 per cent more than a year earlier, Statistics Denmark says, crediting in part a rising housing market.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "66c6e4d4-6b08-4b00-989f-6e60f641fa8f",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Danskernes gennemsnitlige formue er på over to millioner kroner",
+          "url": "https://www.kristeligt-dagblad.dk/danskernes-gennemsnitlige-formue-er-paa-over-millioner-kroner",
+          "published_at": "2026-11-25T08:07:43.000000Z",
+          "content_hash": "sha256:faa598f1fdd8cc34cebf5ffb4c5a51782fb12c09ba4cacea5939374693a9c992",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:5938be68-1fba-5947-a228-ea243cae4737",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Gennemsnitsdanskeren er god for over 2,3 millioner – men virkeligheden er mere beskeden",
+          "url": "https://www.berlingske.dk/virksomheder/gennemsnitsdanskeren-er-god-for-over-23-millioner--men-virkeligheden-er-mere-beskeden",
+          "published_at": "2026-11-25T11:33:48.000000Z",
+          "content_hash": "sha256:c8ece6090875b31cbf94c7920eb0d8f1bd1b3d0b2bb0aad7c2541ee8a7947670",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19865444",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Danskernes formue har sat rekord, men chefanalytiker peger på et paradoks",
+          "url": "https://jyllands-posten.dk/okonomi/ECE19865444/danskernes-formue-saetter-rekord-men-alligevel-haenger-vi-med-mulen/",
+          "published_at": "2026-11-25T12:00:00.000000Z",
+          "content_hash": "sha256:0555bb8abda94dabcc49df83b28ec3cbcb5ee8a77fd567cb357a077f33170245",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "performing-arts-reform-agreed",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Parties back 75.6 million kroner more a year for the performing arts",
+        "body": {},
+        "lede": {
+          "text": "Every party in parliament but Liberal Alliance, a libertarian party, backs a performing-arts reform presented on Wednesday that adds 75.6 million kroner a year from 2028 and makes theatre cheaper for children.",
+          "sources": [
+            "kristeligt_dagblad",
+            "altinget"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "cfb8c375-ee3a-40e4-9a38-8a0c165a023f",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Millionløft skal sende børn og unge i teater mindst en gang om året",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/millionloeft-skal-sende-boern-og-unge-i-teater-mindst-en-gang-om-aaret",
+          "published_at": "2026-11-25T09:05:45.000000Z",
+          "content_hash": "sha256:32b0f2405807af47424b730c976cfa52b4f84370ad17b55d0d3506c3fe2de725",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/kommunal/artikel/teaterfolkene-klappede-da-zenia-stampe-endelig-praesenterede-laenge-ventet-reform",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Teaterfolkene klappede, da Zenia Stampe endelig præsenterede længe ventet reform",
+          "url": "https://www.altinget.dk/kommunal/artikel/teaterfolkene-klappede-da-zenia-stampe-endelig-praesenterede-laenge-ventet-reform",
+          "published_at": "2026-11-25T17:51:00.000000Z",
+          "content_hash": "sha256:7ff50dfce5bfb5dbfe40fae8d9ac22febefa8f7d0e2a0a3823194c721a69f455",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:de9a2db3-a6e0-4233-8f6d-530d40e31851",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Teater får titlen 'hovedscene'. Direktør havde håbet på mere",
+          "url": "https://www.dr.dk/nyheder/indland/teater-faar-titlen-hovedscene-direktoer-havde-haabet-paa-mere",
+          "published_at": "2026-11-25T19:12:56.000000Z",
+          "content_hash": "sha256:2d03f7781350cd2554aeb6248aaf6b098f902ec9f96d18d7aea36abea3341b76",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11073402",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Se danmarkskortet: Her er de teatre, politikere udpeger som hovedscener",
+          "url": "https://politiken.dk/kultur/art11073402/Se-danmarkskortet-Her-er-de-teatre-politikere-udpeger-som-hovedscener",
+          "published_at": "2026-11-25T09:05:28.000000Z",
+          "content_hash": "sha256:54895e39306cb57e995526f27287275d9ba7ee28cd6296840877005a8fbcd751",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "prosecutors-barred-from-headscarves",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Justice",
+      "copy": {
+        "headline": "Minister moves to bar prosecutors from wearing headscarves in court",
+        "body": {},
+        "lede": {
+          "text": "Public prosecutors will no longer be allowed to wear headscarves or other religious symbols in court, under guidelines Nicolai Wammen, the justice minister, requested on Wednesday; judges have been barred since 2009.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "bb88ec7a-67a0-45b8-8303-a133a1956a7d",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Minister beder Rigsadvokaten indføre tørklædeforbud for offentlige anklagere",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/minister-beder-rigsadvokaten-indfoere-toerklaedeforbud-i-retten",
+          "published_at": "2026-11-25T07:21:00.000000Z",
+          "content_hash": "sha256:a7d1a31561482659d546aed48d999313a94b12d30ab5d9e4e941136ab28c5f89",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:8feb64c2-72ce-4e86-8077-550dc98a832d",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Minister strammer reglerne: Offentlige anklagere må ikke bære religiøse tørklæder",
+          "url": "https://www.dr.dk/nyheder/politik/minister-strammer-reglerne-offentlige-anklagere-maa-ikke-baere-religioese-toerklaeder",
+          "published_at": "2026-11-25T07:25:25.000000Z",
+          "content_hash": "sha256:1431dfb6b7dea4f467323b6cad5ff25091c382fdf205a9ccad06119dffe2e86a",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5b27f648-2e3c-408a-8ce7-9a7309208d4d",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Religiøse symboler forbydes for anklagere i retssale: Vil man ikke følge det, må man lave noget andet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/religioese-symboler-forbydes-anklagere-i-retssale-vil-man-ikke-foelge-det-maa-man-lave",
+          "published_at": "2026-11-25T15:00:00.000000Z",
+          "content_hash": "sha256:8a200936a320be63d6f80c75cfccc7b09b98f4da556232e8ad6b691690f922d4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "storstrom-bridge-trains-pushed-to-february",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Trains on the new Storstrøm Bridge delayed until February",
+        "body": {},
+        "lede": {
+          "text": "Trains will not cross the new Storstrøm Bridge, which links Zealand and Falster, until February 2027 rather than 13 December, so buses will replace trains between Vordingborg and Nykøbing from 3 December.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "52d181ee-f755-4fe7-9047-5af5a8811f9a",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Togtrafik over ny Storstrømsbro udskydes efter optimistisk fremrykning",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/togtrafik-over-ny-storstroemsbro-udskydes-efter-optimistisk-fremrykning",
+          "published_at": "2026-11-25T07:17:51.000000Z",
+          "content_hash": "sha256:161cdd57684d4678e1da7059aae288faea4952d200f0f7dbc008763dcf6b859c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:71eab4f2-41e1-45d3-90c6-d1329abbef60",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Togturen over den nye Storstrømsbro bliver forsinket",
+          "url": "https://www.dr.dk/nyheder/seneste/togturen-over-den-nye-storstroemsbro-bliver-forsinket",
+          "published_at": "2026-11-25T08:13:01.000000Z",
+          "content_hash": "sha256:e9ef4fe291b272a0c7b35fce6d3234adb10870851aeacf8c97ff7f5ca3e1a4f6",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15305292/?publisherId=13559844&lang=da",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Åbning for jernbanetrafik på Dronning Margrethe II’s Bro",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15305292/abning-for-jernbanetrafik-pa-dronning-margrethe-iis-bro?lang=da",
+          "published_at": "2026-11-25T07:00:00.000000Z",
+          "content_hash": "sha256:b5e173c833477ea587ac1bf63f68f81b6b196a98479debf9100df5021a94a7fd",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "energinet-framework-under-review",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Energy",
+      "copy": {
+        "headline": "Ministry tenders an outside review of the rules for Denmark's grid company",
+        "body": {},
+        "lede": {
+          "text": "The Climate, Energy and Utilities Ministry is tendering an outside review of the rules governing Energinet, the state company that owns and develops Denmark's power and gas grids, due before summer 2027.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9a3d0521-66c1-4698-afb6-5c89ab8b59df",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Analyse om Energinets udfordringer skal være klar før næste sommer",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/analyse-om-energinets-udfordringer-skal-vaere-klar-foer-naeste-sommer",
+          "published_at": "2026-11-25T12:28:51.000000Z",
+          "content_hash": "sha256:25ec77c857818e2343335f66e5732781accfa399c5e8302014a0b2afa27c5649",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/baeredygtig/efter-massiv-kritik-energinets-rammer-skal-under-lup",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Efter massiv kritik: Energinets rammer skal under lup",
+          "url": "https://borsen.dk/nyheder/baeredygtig/efter-massiv-kritik-energinets-rammer-skal-under-lup",
+          "published_at": "2026-11-25T15:00:00.000000Z",
+          "content_hash": "sha256:fc229e9b9cd23e12b12be016187cd7464294effdaed5f2c9397288c54aa6ae93",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15311240/?publisherId=9426318&lang=da",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Ny analyse skal belyse, om Energinet har de rette rammer til fremtidens opgaver",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15311240/ny-analyse-skal-belyse-om-energinet-har-de-rette-rammer-til-fremtidens-opgaver?lang=da",
+          "published_at": "2026-11-25T11:00:00.000000Z",
+          "content_hash": "sha256:33efd60f613dc9d4e6f70425dbe4809041c51e094b99d313882ad7994c36afd8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ai-shares-slide-again-wednesday",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Markets",
+      "copy": {
+        "headline": "Nvidia and tech shares fall again on Wall Street",
+        "body": {},
+        "lede": {
+          "text": "Nvidia, the chipmaker, fell about 8 per cent soon after American markets opened on Wednesday, two days after a 31.5 per cent rise, and the tech-heavy Nasdaq index fell almost 4 per cent.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e5e0cf25-7943-41b8-b620-ab11acbd0fd6",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Flere teknologitunge aktier dykker onsdag efter børsåbning",
+          "url": "https://www.kristeligt-dagblad.dk/nvidia-og-anthropic-aktier-dykker-onsdag",
+          "published_at": "2026-11-25T15:13:49.000000Z",
+          "content_hash": "sha256:0edc4d0138087a006ad7b9132075a476eaa9b4871246c93d18af7dc28822de4e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/investor/aktiefald-fortsaetter-i-usa-nye-kursfald-rammer-nvidia-og-anthropic",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Aktiefald fortsætter i USA – nye kursfald rammer Nvidia og Anthropic",
+          "url": "https://borsen.dk/nyheder/investor/aktiefald-fortsaetter-i-usa-nye-kursfald-rammer-nvidia-og-anthropic",
+          "published_at": "2026-11-25T14:53:17.000000Z",
+          "content_hash": "sha256:594113d413ae9e029939fa0cd124d5ec3af24bf583355b9008966a9241917d06",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:37072b2d-494e-4ebd-8635-17d601cef0d0",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Teknologiaktier oplever store fald ved børsåbning i New York",
+          "url": "https://www.dr.dk/nyheder/penge/teknologiaktier-oplever-store-fald-ved-boersaabning-i-new-york",
+          "published_at": "2026-11-25T15:38:19.000000Z",
+          "content_hash": "sha256:7adabab509d4f68956dcbadc2b08c62d33b2bd76109eba326824e16cefc67394",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/business/2026-11-25-amerikanske-aktier-styrtdykker-nvidia-i-nyt-stort-fald",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Amerikanske aktier styrtdykker – Nvidia i nyt stort fald",
+          "url": "https://nyheder.tv2.dk/business/2026-11-25-amerikanske-aktier-styrtdykker-nvidia-i-nyt-stort-fald",
+          "published_at": "2026-11-25T14:45:39.000000Z",
+          "content_hash": "sha256:8af184b5d124dbe2b50e1421efcaf2166c86bda893ccdf98d70f8ce05bb72f2b",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004094959",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "U.S. Stocks Mixed as Nvidia, AI Rout Continues",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-nvidia-ai-rout-continues-35d59863",
+          "published_at": "2026-11-25T22:21:00.000000Z",
+          "content_hash": "sha256:8e6c8d4ec583692c79d757729d7bd20caf3b9e7d48337e5948fb70f71d29fb41",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cq0md8g14zryo",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "US stocks fall further as fears over AI intensify",
+          "url": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-25T21:43:18.000000Z",
+          "content_hash": "sha256:00f61df95eb57a907973ec1c1b356e901f0f51c29f7349d8f1a5b06875d7cad2",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/25/business/stocks-sp500-nvidia-ai.html",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Stocks Slump Again as Investors Fret About A.I., Tariffs and Inflation",
+          "url": "https://www.nytimes.com/2026/11/25/business/stocks-sp500-nvidia-ai.html",
+          "published_at": "2026-11-25T21:32:42.000000Z",
+          "content_hash": "sha256:43dbedd60a6a25742160b5df74a6a1c854145e530a7eec5967812467228539ae",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "705eb84c-801d-4a96-b908-e366511e886a",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "US stocks close lower in volatile session as AI trade remains under pressure",
+          "url": "https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a",
+          "published_at": "2026-11-25T21:26:33.000000Z",
+          "content_hash": "sha256:f0c068b818e99057e567a619b1c48fbae84a8279f3cb574ef284e619e6730cc9",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004095168",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Stocks Finish Lower After Wild Session",
+          "url": "https://www.wsj.com/finance/stocks/stocks-finish-lower-after-wild-session-df50cdeb",
+          "published_at": "2026-11-25T21:23:00.000000Z",
+          "content_hash": "sha256:02e9c07dd74cf3fcd7beab1e673ae1b17b814d859050ed397335115145abce10",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "rockwool-shares-fall-15-6-per-cent",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Rockwool shares fall 15.6 per cent as energy prices hit profits",
+        "body": {},
+        "lede": {
+          "text": "Shares in Rockwool, a Danish stone wool insulation maker, closed 15.6 per cent lower on Wednesday after third-quarter results missed forecasts and the company cut its outlook, blaming high energy prices.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4f5fa104-cbbb-44de-a022-f91bb11b2d48",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Rockwool-aktien sendt i bund af skuffende regnskab",
+          "url": "https://www.kristeligt-dagblad.dk/hoeje-energipriser-presser-rockwools-indtjening",
+          "published_at": "2026-11-25T14:52:39.000000Z",
+          "content_hash": "sha256:6d161c8e0b5e603d5baac7707abb921d270ab71c226bf13765e61e820fe7f2a4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/rockwool-ramt-af-hoje-energipriser-kommer-slojt-ud-af-tredje-kvartal",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Rockwool ramt af høje energipriser: kommer sløjt ud af tredje kvartal",
+          "url": "https://borsen.dk/nyheder/virksomheder/rockwool-ramt-af-hoje-energipriser-kommer-slojt-ud-af-tredje-kvartal",
+          "published_at": "2026-11-25T16:15:00.000000Z",
+          "content_hash": "sha256:e0dcdae05d8238f578c6c9c1eb191f018ee547313f0fdd4d48deac921a2b247f",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19859750",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Topchef efter nedtur på børsen: »Jeg vil simpelt hen ikke kloge mig på, hvorfor aktiemarkedet reagerer, som det gør«",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19859750/topchef-efter-nedtur-paa-boersen-ingen-havde-forestillet-sig-at-prisen-paa-gas-ville-stige-saa-voldsomt/",
+          "published_at": "2026-11-25T19:15:00.000000Z",
+          "content_hash": "sha256:d76fd0d011cd07e044dcea255bf851400b822f1023cf3f6064fe34055c761bbf",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "fuel-duty-cut-vote-thursday",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Prices",
+      "copy": {
+        "headline": "Two-kroner cut in petrol and diesel duty set to pass on Thursday",
+        "body": {},
+        "lede": {
+          "text": "A bill cutting the duty on petrol and diesel by two kroner a litre is expected to pass on Thursday morning, taking effect on 1 December, a month earlier than planned.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b0c56737-7a2f-4de3-8673-d12bae6bb9ad",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Minister håber på at alle tankstationer sænker prisen fra tirsdag",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/minister-haaber-paa-alle-tankstationer-saenker-prisen-fra-tirsdag",
+          "published_at": "2026-11-26T04:00:01.000000Z",
+          "content_hash": "sha256:304f1ec2c75c2de6dc0ca4774afdbd02ef3b414895e15dbf742cfd1679cc0bae",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:daa7645f-9870-5b43-ab50-96a983b5438f",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Minister håber på at alle tankstationer sænker prisen fra tirsdag",
+          "url": "https://www.berlingske.dk/politik/minister-haaber-paa-at-alle-tankstationer-saenker-prisen-fra-tirsdag",
+          "published_at": "2026-11-26T04:03:47.000000Z",
+          "content_hash": "sha256:2df0c408a9bc6c8fa9b7aff8e32aaec262d01d452e3a0bf5c78dba10dcd5e2b8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "foster-boy-death-charges-dropped",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Prosecutors drop charges over death of two-year-old foster boy",
+        "body": {},
+        "lede": {
+          "text": "Prosecutors on Wednesday dropped charges against a foster mother, 54, and a man, 30, over a two-year-old boy's death in December 2024, saying violence killed him but no one can be held criminally responsible.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9016f266-3b4e-49df-9cb3-babad63bcbd5",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Statsadvokat kan ikke placere ansvar for toårigt plejebarns død",
+          "url": "https://www.kristeligt-dagblad.dk/statsadvokat-kan-ikke-placere-ansvar-toaarigt-plejebarns-doed",
+          "published_at": "2026-11-25T09:46:09.000000Z",
+          "content_hash": "sha256:6cfce7e4146ee1dfe497262dcc6a58fe778e663a8aa9bfd7be1a8020ea5187ad",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:9f1fe8b6-4def-5c34-ae23-3052b4db10a1",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Statsadvokat kan ikke placere ansvar for toårigt plejebarns død",
+          "url": "https://www.berlingske.dk/indland/statsadvokat-kan-ikke-placere-ansvar-for-toaarigt-plejebarns-doed",
+          "published_at": "2026-11-25T12:37:44.000000Z",
+          "content_hash": "sha256:788baa6e9e91025b6ada663fd92d6fb468606a2631e0a3d693935feea6afc1c3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "denmark-helps-fund-f16-equipment-sale",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Denmark helps pay for 622 million dollars of F-16 equipment for Ukraine",
+        "body": {},
+        "lede": {
+          "text": "The United States has approved a sale of 622 million dollars of equipment for Ukraine's F-16 fighter jets, paid for with money from Belgium, Denmark, the Netherlands and Norway, the State Department says.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d5bfabcd-214f-4c49-94e5-223d8dcecb61",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "USA godkender milliardsalg af udstyr til ukrainske kampfly",
+          "url": "https://www.kristeligt-dagblad.dk/udland/usa-godkender-milliardsalg-af-udstyr-til-ukrainske-kampfly",
+          "published_at": "2026-11-26T04:12:12.000000Z",
+          "content_hash": "sha256:af31d40e6a8d7ab460d809119c39d875d47870f48aefd3f497b21ddc45a7cb35",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:eb871afd-a0b2-5b2b-80c9-771502fc1a4c",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "USA godkender milliardsalg af udstyr til ukrainske kampfly",
+          "url": "https://www.berlingske.dk/internationalt/usa-godkender-milliardsalg-af-udstyr-til-ukrainske-kampfly",
+          "published_at": "2026-11-26T04:13:46.000000Z",
+          "content_hash": "sha256:5af1d83ff69ca22351dc20d51075e18aa33f05c9bddcdc7458a948f3407bcf62",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "eu-budget-summit-begins",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "EU leaders meet over the next budget and aid to Ukraine",
+        "body": {},
+        "lede": {
+          "text": "EU leaders meet in Brussels on Thursday and Friday to negotiate the next seven-year budget; Friedrich Merz, Germany's chancellor, wants it smaller and every member state backing Ukraine.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ff5eafc8-3c56-4e00-82fe-d5e6cfddd760",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Merz vil slå i bordet for at få opbakning til Ukraine og EU-budget",
+          "url": "https://www.kristeligt-dagblad.dk/udland/merz-vil-slaa-i-bordet-faa-opbakning-til-ukraine-og-eu-budget",
+          "published_at": "2026-11-25T14:30:01.000000Z",
+          "content_hash": "sha256:3e3ce4bbc9039ff6a55899362114e395dc5c9c5c3ca3a67499883d8f297d40db",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c32cfa40-715b-4db6-9ab1-ac66af8da505",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Merz er på tværs og Macron kræver handling - svært EU-topmøde i vente",
+          "url": "https://www.dr.dk/nyheder/udland/merz-er-paa-tvaers-og-macron-kraever-handling-svaert-eu-topmoede-i-vente",
+          "published_at": "2026-11-26T03:45:00.000000Z",
+          "content_hash": "sha256:ad2b3896d463a9c2b8b69fee766bae16eaca20409d0f3855b1a4463115328819",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "844358 at https://www.information.dk",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Stort rivegilde i vente om Europas støtte til Ukraine og det næste milliardbudget",
+          "url": "https://www.information.dk/udland/2026/11/stort-rivegilde-vente-europas-stoette-ukraine-naeste-milliardbudget",
+          "published_at": "2026-11-25T10:20:45.000000Z",
+          "content_hash": "sha256:b07935f82cf1cc485fa0ad257789c9d9c8c618ac7da728e8af32b8e13c73707b",
+          "primary": false
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/eu/artikel/torsdag-toerner-eus-ledere-sammen-paa-ekstraordinaert-topmoede-det-skal-du-vide-om-deres-pengeslagsmaal",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Torsdag tørner EU’s ledere sammen på ekstraordinært topmøde. Det skal du vide om deres pengeslagsmål",
+          "url": "https://www.altinget.dk/eu/artikel/torsdag-toerner-eus-ledere-sammen-paa-ekstraordinaert-topmoede-det-skal-du-vide-om-deres-pengeslagsmaal",
+          "published_at": "2026-11-25T16:52:00.000000Z",
+          "content_hash": "sha256:66fc08591fde6ce651fe1ef9942bdb7d0c1b1088b36b989c8a650dc4ee1bae3f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "cute-wins-top-reviews",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Debut film about a paedophile wins top marks from Danish critics",
+        "body": {},
+        "lede": {
+          "text": "'Cute', the Norwegian director Marlene Emilie Lyngstad's first feature, about a paedophile trying to suppress his urges, opens in Danish cinemas on Thursday with top marks from critics at Kristeligt Dagblad and Berlingske.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c0a29a12-45da-49be-b04c-e887b4d637f1",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Debutfilm om pædofili scorer topkarakterer hos anmeldere",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/debutfilm-om-paedofili-scorer-topkarakterer-hos-anmeldere",
+          "published_at": "2026-11-25T20:21:00.000000Z",
+          "content_hash": "sha256:a432fd4e44fde3607efa6d9c956b0f9446b0654303ace9afbb4b1e5afb8dfd0a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:54e7c47c-3f88-52f8-b49e-ec504d093f60",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Aldrig har jeg givet seks stjerner til så ubehagelig en film",
+          "url": "https://www.berlingske.dk/skaerm/aldrig-har-jeg-givet-seks-stjerner-til-saa-ubehagelig-en-film",
+          "published_at": "2026-11-25T14:06:39.000000Z",
+          "content_hash": "sha256:0cb9b662c2bfa8f6e0c54b36afd949ff8201aed9716d7346bb4f5cff14cf4e82",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "844372 at https://www.information.dk",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "’Cute’ rummer en af de mest modbydelige og helt igennem sørgelige sexscener, jeg har set",
+          "url": "https://www.information.dk/kultur/anmeldelse/2026/11/cute-rummer-mest-modbydelige-helt-igennem-soergelige-sexscener-set",
+          "published_at": "2026-11-25T13:16:00.000000Z",
+          "content_hash": "sha256:aa7af32aabc69b0060b1555db2d90dca6c72864c8a83c5e780f4fff0038f0a60",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11049435",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Vigtigt, veludført og væmmeligt",
+          "url": "https://politiken.dk/kultur/film_og_tv/art11049435/Vigtigt-veludf%C3%B8rt-og-v%C3%A6mmeligt",
+          "published_at": "2026-11-25T06:58:18.000000Z",
+          "content_hash": "sha256:e49a7385cefc5355063c0afeb7f4c7576e5a7cb5961f918c1703525d64f20d10",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "flu-and-covid-season-declared",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Health",
+      "copy": {
+        "headline": "Flu and covid-19 season begins in Denmark",
+        "body": {},
+        "lede": {
+          "text": "The flu and covid-19 season has begun, Statens Serum Institut, Denmark's infectious-disease agency, said on Wednesday; cases of both have risen to a medium level but hospital admissions remain low.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a4acce89-f9ce-4002-91a0-fd6c0a257a2c",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Influenza- og covid-19-sæsonen er officielt begyndt",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/influenza-og-covid-19-saesonen-er-officielt-begyndt",
+          "published_at": "2026-11-25T13:58:47.000000Z",
+          "content_hash": "sha256:2c391820f170b85f018bd9ac7800c7730bc1e5e469191440b746105884e2eae5",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:db119fc4-6054-41d5-89ea-af09461e2bc4",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Statens Serum Institut: Influenza-sæsonen er startet",
+          "url": "https://www.dr.dk/nyheder/indland/statens-serum-institut-influenza-saesonen-er-startet",
+          "published_at": "2026-11-25T13:49:12.000000Z",
+          "content_hash": "sha256:68491a801460dce2189890dfd31cd96e047e345e6a976db41099bc74b903453c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "kujalleq-lifts-alcohol-ban",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Greenland lifts alcohol ban in its southern municipality",
+        "body": {},
+        "lede": {
+          "text": "Greenland's government on Wednesday lifted, at the local council's request, the ban on alcohol sales in Kujalleq, a municipality in southern Greenland, but drinks over 22.09 per cent may still not be sold.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2b990e36-4683-489a-af82-f63454e80728",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Grønlandsk kommune ophæver forbud mod salg af alkohol",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/groenlandsk-kommune-ophaever-forbud-mod-salg-af-alkohol",
+          "published_at": "2026-11-25T17:50:00.000000Z",
+          "content_hash": "sha256:24488684b3461ae04193d49a629f253079efbee620dc55eb1ba2d4af497e2d14",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:461c5360-bc10-4780-a023-81453c0964d6",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Sydgrønland åbner for alkohol igen - men med skærpede krav",
+          "url": "https://www.dr.dk/nyheder/indland/groenland/sydgroenland-aabner-alkohol-igen-men-med-skaerpede-krav",
+          "published_at": "2026-11-25T20:48:22.000000Z",
+          "content_hash": "sha256:d76bcf5fcb12f3d6400492d530b138378d1c5c94242ac9d53a27d9611bfcc93c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "munk-knudsen-to-lead-lundbeck-foundation",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Novo's outgoing finance chief will run the Lundbeck Foundation",
+        "body": {},
+        "lede": {
+          "text": "Karsten Munk Knudsen, Novo's outgoing finance director, will run the Lundbeck Foundation, which owns 69 per cent of the drugmaker Lundbeck, from 1 January, succeeding Lene Skole.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "80866cca-a897-4e69-baea-e678b9eaff2c",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Afgående Novo-direktør skal lede Lundbeckfonden",
+          "url": "https://www.kristeligt-dagblad.dk/afgaaende-novo-direktoer-skal-lede-lundbeckfonden",
+          "published_at": "2026-11-25T09:41:09.000000Z",
+          "content_hash": "sha256:5efaceb27ca185fbff1352f3c31e214f8a8f815298b58f46d0d1156740f0d314",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/novos-afgaende-finansdirektor-bliver-topchef-i-lundbeckfonden",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Novos afgående finansdirektør bliver topchef i Lundbeckfonden",
+          "url": "https://borsen.dk/nyheder/virksomheder/novos-afgaende-finansdirektor-bliver-topchef-i-lundbeckfonden",
+          "published_at": "2026-11-25T09:32:37.000000Z",
+          "content_hash": "sha256:40e2c8cb7795004409b36c810c813d71847c9f3eafa96115cdfcb291c364f089",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "cartagena-hostages-all-freed",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Colombian forces free all hostages held in a Cartagena supermarket",
+        "body": {},
+        "lede": {
+          "text": "Colombian security forces stormed a supermarket in Cartagena, a tourist city on the Caribbean coast, on Wednesday and freed all the hostages; one man police called a hostage-taker was killed.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "guardian",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9ebe2993-bb90-4e54-a829-f54a8d022bbb",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Colombias præsident melder alle gidsler i supermarked befriet",
+          "url": "https://www.kristeligt-dagblad.dk/udland/medie-melder-om-eksplosioner-naer-supermarked-med-gidsler-i-colombia",
+          "published_at": "2026-11-25T06:29:39.000000Z",
+          "content_hash": "sha256:f70ca673c6c65291353e7832244439c0cfdf90dc282c858466357d42bd9d61b4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:91c01d7f-7c2f-4fb3-9aa8-10678cec8d05",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Colombias præsident: Alle gidsler i supermarked er befriet",
+          "url": "https://www.dr.dk/nyheder/seneste/colombias-praesident-alle-gidsler-i-supermarked-er-befriet",
+          "published_at": "2026-11-25T07:40:19.000000Z",
+          "content_hash": "sha256:3b2c2deefc8e75e4f903ea75690daed64dae784b047fb75d47f8cceb6003bb4d",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "All hostages rescued after Colombian security forces storm supermarket, police say",
+          "url": "https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
+          "published_at": "2026-11-25T20:20:23.000000Z",
+          "content_hash": "sha256:3a6c4a4d76f609f2a2122de19d80c72ab70dd4dd1d3dc4e3cfe7eb62fe427f11",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "ckp80mjr9emyo",
+          "input_id": "export-2026-11-26-0430",
+          "original_title": "Colombian police storm supermarket to free 76 held hostage for 17 hours",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80mjr9emyo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-25T18:41:33.000000Z",
+          "content_hash": "sha256:b3c6adb015d45b45f1ea1dc5516acf447c1220959af8e46662884b8982b8a8f3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "no-generative-ai-before-year-7",
+      "medicines-council-refuses-donanemab",
+      "slower-trains-until-january-2027",
+      "us-puts-15-per-cent-tariff-on-eu",
+      "pig-farm-reported-over-plastic-feed",
+      "bisca-and-coop-recall-agro-flour",
+      "pig-producers-warned-on-competition",
+      "average-wealth-2-36-million-kroner",
+      "performing-arts-reform-agreed",
+      "prosecutors-barred-from-headscarves",
+      "storstrom-bridge-trains-pushed-to-february",
+      "energinet-framework-under-review",
+      "ai-shares-slide-again-wednesday",
+      "rockwool-shares-fall-15-6-per-cent",
+      "fuel-duty-cut-vote-thursday",
+      "foster-boy-death-charges-dropped",
+      "denmark-helps-fund-f16-equipment-sale",
+      "eu-budget-summit-begins",
+      "cute-wins-top-reviews",
+      "flu-and-covid-season-declared",
+      "kujalleq-lifts-alcohol-ban",
+      "munk-knudsen-to-lead-lundbeck-foundation",
+      "cartagena-hostages-all-freed"
+    ]
+  }
+}
