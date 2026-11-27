@@ -103,9 +103,13 @@ message to the owner.
 
 ## This deployment's names
 
-`config/desk.yaml` is committed and holds the shape and the defaults. The names that belong to this
-deployment alone, the bucket, the distribution id, the CLI profile, live in `var/desk.local.yaml`, which git ignores and which is laid over the committed file key
-by key when the desk starts. Without it, delivery is skipped.
+`config/desk.yaml` is committed and holds the shape and the defaults (`providers`, `editor`,
+`writer`, `checker`, plus `delivery` and `notify`). The names that belong to this deployment alone,
+the bucket, the distribution id, the CLI profile, or a local model override, live in
+`var/desk.local.yaml`, which git ignores and which is laid over the committed file when the desk
+starts: `delivery`, `notify`, and each `providers.<name>` block merge one level deep, while an
+`editor`, `writer`, or `checker` block replaces the committed role wholesale so switching provider
+never carries over the old provider's model. Without `delivery` it is skipped.
 
 ## The desk's own login
 
@@ -121,44 +125,53 @@ chmod 600 editorial/var/claude-oauth.env
 ```
 
 The file holds the bare token, or `CLAUDE_CODE_OAUTH_TOKEN=...`. The runner passes it as
-`CLAUDE_CODE_OAUTH_TOKEN` to the desk, writer, and Claude checker sessions and to nothing else; the
-codex checker never sees it. The token expires a year after it is minted.
+`CLAUDE_CODE_OAUTH_TOKEN` to every role configured on `claude` (by default the editor and writers,
+plus the checker when switched to Claude) and to nothing else; Codex sessions never see it. The
+token expires a year after it is minted.
 
 An API key in `var/claude-api-key.env` (the bare key, or `ANTHROPIC_API_KEY=...`, owner-readable
 only) is the fallback. Every run tries the token first. When the token file is missing, or a session
 is refused on the token, the run moves to the key and stays on it for the rest of that run. A refusal
 is a failed login or the plan's rate or usage limit (`Failed to authenticate`, `rate_limit`,
 `usage limit`, `hit your limit`, a 429); a model error such as an overload is not one, and such a
-session fails as before. On the key the run: the failed session is run once more on the key, both attempts are kept under `sessions/` (the
-second one named `-api-key`), and `sessions/auth-fallback.json` records why and when. The owner is
-notified the first time a run moves to the key, through the usual channel ("Being told"), because the
-key is billed per token (a morning's sessions cost on the order of ten dollars) and the token needs
-renewing; if that notification cannot be delivered, the text goes to the job's stderr log and the
-fallback record remains. The next run tries the token again, so a renewed token takes effect on its
-own. A session that fails for any other reason is not rerun on the key. With neither file the
-sessions use the CLI's own login, which under launchd is the keychain entry.
+session fails as before. On the key the failed session is run once more on the key, both attempts
+are kept under `sessions/` (the second one named `-api-key`), and `sessions/auth-fallback.json`
+records why and when. The owner is notified the first time a run moves to the key, through the usual
+channel ("Being told"), because the key is billed per token (a morning's sessions cost on the order
+of ten dollars) and the token needs renewing; if that notification cannot be delivered, the text goes
+to the job's stderr log and the fallback record remains. The next run tries the token again, so a
+renewed token takes effect on its own. A session that fails for any other reason is not rerun on the
+key. With neither file the sessions use the CLI's own login, which under launchd is the keychain
+entry.
 
-The codex checker has the same arrangement. It runs on the owner's ChatGPT login in `~/.codex`
-and ignores an API key in the environment, so the fallback is a second codex home,
-`var/codex-api-home/`, which the runner logs in with the key from `var/codex-api-key.env`
-(`OPENAI_API_KEY=...` or the bare key, owner-readable only) through `codex login --with-api-key`
-and gives a copy of `~/.codex/config.toml`, so the model settings are the same. A checker that fails
-on its login or its quota (a 401, "Quota exceeded", "usage limit") is run once more in that home, the
-run stays there, `sessions/auth-fallback-codex.json` records it, and the owner is notified once. The
-next run starts over on the ChatGPT login; `codex login` at the keyboard restores it. The key's
-OpenAI project needs billing enabled, or every call on it answers "Quota exceeded".
+Codex sessions (the checker by default, or the writer when configured on `codex`) have the same
+arrangement. Codex runs on the owner's ChatGPT login in `~/.codex` and ignores an API key in the
+environment, so the fallback is a second codex home, `var/codex-api-home/`, which the runner logs in
+with the key from `var/codex-api-key.env` (`OPENAI_API_KEY=...` or the bare key, owner-readable
+only) through `codex login --with-api-key` under an advisory file lock and gives a copy of
+`~/.codex/config.toml`, so the model settings are the same. A Codex session that fails on its login
+or its quota (a 401, "Quota exceeded", "usage limit") is run once more in that home, the run stays
+there, `sessions/auth-fallback-codex.json` records it, and the owner is notified once. The next run
+starts over on the ChatGPT login; `codex login` at the keyboard restores it. The key's OpenAI
+project needs billing enabled, or every call on it answers "Quota exceeded".
 
-The 22:00 preflight job makes that check every evening: one request with each model the desk is
-configured to use (`editor_model`, `writer_model`, `checker_model`; the cheapest model when none is
-set) with the token, then with the API key if the token failed, and the same for the codex checker's
-ChatGPT login and key, so a retired model is found the night before as well. The notice says `ready`
-when every tool answers on its first choice, `will use an API key` when a tool only answers on its
-key, and `CANNOT log in` when a tool has nothing that works; the last exits non-zero. The same notice
-names every feed that has failed more than twenty polls running, with its last error, which is how
-a moved, renamed, or deleted feed is noticed; one feed's failure never stops the paper, it only
-narrows the window. `edit_news.sh preflight` runs it by hand (`--notify` to post the result). The
-feed check reads block 1's `health`, which answers in moments; `gather_news.sh health --deep` adds the
-SQLite integrity check, minutes on a large database, and is not part of any scheduled job.
+The 22:00 preflight job makes that check every evening for every provider active in the configured
+`editor`, `writer`, and `checker` roles (inactive providers are skipped): one request with each
+configured model (or the CLI's own default when a role's `model` is omitted/`null`) on the primary
+login, then with the API key if the primary failed, so a retired model is found the night before as
+well. For every provider running a `text_only` role (the checker, and the writer when on `codex`),
+preflight also runs a containment canary in a temp directory outside the repository to verify that
+the CLI's tool-disabling flags still block file reads and emit zero tool calls. The notice says
+`ready` when every active provider answers on its first choice, `will use an API key` when one only
+answers on its key, and `CANNOT log in` when a provider has nothing that works or fails its
+containment check; the last exits non-zero. If writer and checker resolve to the same provider,
+preflight notes that cross-provider checking is off. The same notice names every feed that has
+failed more than twenty polls running, with its last error, which is how a moved, renamed, or
+deleted feed is noticed; one feed's failure never stops the paper, it only narrows the window.
+`edit_news.sh preflight` runs it by hand (`--notify` to post the result, and `--writer`,
+`--writer-model`, `--checker`, `--checker-model` to check an alternative pairing). The feed check
+reads block 1's `health`, which answers in moments; `gather_news.sh health --deep` adds the SQLite
+integrity check, minutes on a large database, and is not part of any scheduled job.
 
 To check the login the jobs will actually use, probe from launchd, not from a Claude Code shell: a
 sandboxed shell cannot read the keychain and falls back to `~/.claude/.credentials.json`, so it can
@@ -204,14 +217,17 @@ verdicts stay in the run directory as `verdicts-round1.json`), `preflight`, `pub
 as it is, the publish also renders the device page from the same contract; the desk makes no device
 decisions. On the final check a story that no longer stands falls to a headline, and a struck
 headline is replaced by the primary source's own title. Each phase appends to `runs/<id>/status.json`,
-so `status` says where a run is or where it stopped. The sessions are bounded by `limits` in
-`policy.yaml`: each by wall clock in minutes; `editor_turns` bounds the desk session, `writer_turns`
-each writing session, and `checker_turns` the checker only when it is Claude, since the Codex checker
-takes no turn bound; `writer_concurrency` says how many stories are written at once. A limit hit
-stops the run and leaves the last activated edition in place. The desk session may run only
-`check-clusters` and `score` through the wrapper, has no web tools and no MCP servers; a writing
-session has the Read tool and nothing else; and a change any session makes anywhere in the repository
-outside its run directory stops the run before `publish`.
+so `status` says where a run is or where it stopped. The sessions are bounded by `limits` in `policy.yaml`: each by wall clock in minutes;
+`editor_turns` bounds the desk session, `writer_turns` bounds Claude writing sessions, and
+`checker_turns` bounds Claude checker sessions (Codex takes no turn bound); `writer_concurrency`
+says how many stories are written at once. A limit hit stops the run and leaves the last activated
+edition in place. The desk session runs on Claude, may run only `check-clusters` and `score` through
+the wrapper, and has no web tools and no MCP servers; a Claude writing session has the Read tool and
+nothing else inside that story's brief directory; a Codex writing session and every checker session
+(Claude or Codex) run `text_only` in an empty temp directory outside the repository with all tools
+disabled, their inputs on stdin, and fail-closed verification that zero tool calls occurred; and a
+change any session makes anywhere in the repository outside its run directory stops the run before
+`publish`.
 
 The runner records what it writes for the sessions (`window.json`, `window.md`, `window-linked.md`,
 `memory.json`, `feeds.json`, `check-input.json`, the writers' briefs and Wikipedia lookups under `stories/`, and the bundle)

@@ -11,7 +11,8 @@ the rules are deterministic tools behind `edit_news.sh`. The design is
 ./edit_news.sh list-actions
 ./edit_news.sh run --dry-run                 # today's edition: inputs, collect, window, memory, editor, check, preflight, publish --dry-run
 ./edit_news.sh run                           # reconcile, inputs, collect, window, memory, editor, check, preflight, publish, receipt, threads, deliver, archive
-./edit_news.sh run [--cutoff <RFC 3339 UTC>] [--edition <id>] [--publish-root <dir>] [--no-collect] [--checker claude|codex] [--retry]
+./edit_news.sh run [--cutoff <RFC 3339 UTC>] [--edition <id>] [--publish-root <dir>] [--no-collect] [--writer claude|codex] [--writer-model <id>] [--checker claude|codex] [--checker-model <id>] [--retry]
+./edit_news.sh preflight [--writer claude|codex] [--writer-model <id>] [--checker claude|codex] [--checker-model <id>] [--notify]
 ./edit_news.sh status
 ./edit_news.sh window --run runs/<id> --cutoff 2026-09-24T03:30:00Z [--previous-cutoff <ts>] [--bundle <dir>] [--feeds <file>]
 ./edit_news.sh memory --run runs/<id> --publish-root ../publisher/var/evaluation/site [--registry <file>]
@@ -39,9 +40,10 @@ schedule and what to do when a run fails.
 - `HANDBOOK.md`: the working method for the editor, person or model, and the hard rules.
 - `STYLE.md`: spelling, numbers, time, names, and attribution forms, drafted from the first editions.
 - `VERIFIER.md`: the checker's brief, tool-agnostic.
-- `config/desk.yaml`: where block 3's publish root is, which tools and models run the sessions
-  (`checker`, `editor_model`), whether the device page is rendered (`device`), the AWS `delivery` settings, how the owner is told (`notify`), and
-  `max_edition_age_hours` for the freshness check.
+- `config/desk.yaml`: where block 3's publish root is, which providers and models run each role
+  (`providers`, `editor`, `writer`, `checker`), whether the device page is rendered (`device`), the
+  AWS `delivery` settings, how the owner is told (`notify`), and `max_edition_age_hours` for the
+  freshness check.
 - `contracts/`: the spec schema and the verdicts schema, the two files the sessions must satisfy.
 - `runs/<edition-id>/`: one directory per run, the editorial record. The small files are committed
   after an activated publish; the bundle, the window, and the session records stay on disk.

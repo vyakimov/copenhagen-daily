@@ -598,3 +598,67 @@ being buried, across at least several weeks of real editions. Prominence carries
 weight, the restriction to two ranked surfaces has only run in production since the desk was scheduled
 and has not been measured against the editions it produced, and building an acquisition subsystem for
 the smallest term before that evidence exists is the wrong order.
+
+---
+
+## Shell-free editor for non-Claude desk providers
+
+**Status: designed, not scheduled.** Recorded 27 November 2026, from the design review of the
+modular model providers plan (`plans/modular-model-providers-review.md`, finding C1).
+
+### The gap
+
+Block 2's `writer` and `checker` roles are portable across `claude` and `codex` because both run
+as tool-free (`text_only`) sessions with zero shell or filesystem access. The `editor` (desk)
+session stays locked to Claude because today it executes two shell actions (`edit_news.sh
+check-clusters` and `edit_news.sh score`), writes files inside the run directory, and dispatches a
+subagent to read `window-linked.md`. On Codex (`-s workspace-write`), granting shell execution opens
+an unrestricted shell with whole-disk read over untrusted RSS text—exposing `~/.aws/credentials`
+and `editorial/var/*.env` to prompt-injected exfiltration into `selection.edition.note` (published
+live) or `NOTES.md` (committed to git). On Antigravity (`agy`), stripping web/browser tools for an
+in-repo desk session requires a root `.agents/` custom agent (claiming the repo root) and verifying
+subagent permission inheritance.
+
+### The approach
+
+Remove shell and subagent privileges from the editor entirely by splitting the desk phase into
+runner-orchestrated deterministic steps around three pure `text_only` sessions:
+
+1. **Cluster pass (`text_only`):** runner supplies `policy.yaml`, `HANDBOOK.md`, `memory.json`, and
+   `window.md` to a `text_only` session and writes its JSON output atomically to `clusters.json`.
+2. **Attach-linked pass (`text_only`):** runner extracts `id: event` lines from `clusters.json`,
+   supplies them with `window-linked.md` to a second `text_only` session, and merges the returned
+   linked article numbers into `clusters.json` in Python—replacing the desk's Step 4 subagent tool
+   completely.
+3. **Deterministic validation and scoring:** runner calls `check_clusters()` and `rank()` directly in
+   Python, writing `clusters-checked.json` and `ranking.json` with no shell tool exposed to any
+   model.
+4. **Selection and log pass (`text_only`):** runner supplies `clusters-checked.json`, `ranking.json`,
+   `memory.json`, `feeds.json`, and the golden `NOTES.md` to a `text_only` session, parses its
+   JSON output (`selection` + `notes`), and writes `selection.json` and `NOTES.md` atomically.
+
+Once the editor needs no shell, no file-write tools, and no subagent tool, it uses the exact same
+`text_only` provider profile and runtime zero-tool enforcement as `writer` and `checker`, making
+`editor` safely portable across `claude`, `codex`, Antigravity (`agy`), or a direct HTTP backend.
+
+### Also deferred alongside it: Antigravity (`agy`) provider rollout
+
+Adding `editorial/src/news_editorial/providers/antigravity.py` (`capabilities = {"text_only"}`) for
+Antigravity-served Gemini models (`gemini-4-neon-*`, `gemini-4-carbon-*`, etc.) on `writer` and
+`checker` is deferred until Phase 1 (`claude` + `codex`) has baked. Its pre-implementation gate is
+verifying live via `agy`: (a) custom-agent `tools: []` or staged `PreToolUse` hook removes
+`search_web` and `browser_*` from `stream-json` `init.tools`, (b) no cross-conversation memory or
+Knowledge Items leak between story writers, (c) 4-way concurrent writers hit no local lock
+contention, and (d) unattended `launchd` Keychain auth works cleanly if scheduled at 05:30.
+
+### What it costs
+
+Roughly a day for the shell-free editor split: three `text_only` prompt builders, deterministic
+merge/check/score orchestration in `Runner._editor`, schema validation on `clusters.json` and the
+selection+notes payload, and resume checkpoints for each sub-phase.
+
+### The gate
+
+Wanting to run the `editor` (desk) role on a non-Claude provider (Codex, Antigravity, or HTTP API),
+or finding that the current single-session desk subagent/shell loop becomes a reliability or
+containment bottleneck.

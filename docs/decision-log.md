@@ -646,6 +646,52 @@ opening sentence now costs six words and not the story.
 
 ---
 
+## Modular model providers for writers and checkers (27 November 2026)
+
+**In-repo `Provider` layer, no framework.** Evaluated HTTP LLM frameworks (LiteLLM, PydanticAI,
+LangChain), vendor CLI-wrapping agent SDKs (`claude-agent-sdk`, `@openai/codex-sdk`,
+`google-antigravity`), and ACP shims. HTTP frameworks cannot ride flat-rate CLI subscriptions;
+vendor SDKs add three incompatible API shapes and runtime dependencies while bypassing
+`blocks.run_in_group`'s process-group termination; ACP does not abstract subscription-to-API-key
+fallback, containment flags, or preflight probes. Instead, `editorial/src/news_editorial/providers/`
+implements one `Provider.run(SessionSpec)` method parameterized by capability profile (`desk`,
+`read_dir`, `text_only`), plus `probe` and `version`, with all role logic (prompts, JSON parsing,
+schema validation, atomic writes) kept once in the runner. Because `writer` and `checker` run on
+the `text_only` profile, a direct HTTP backend can still plug in later with stdlib `urllib` and no
+runner changes.
+
+**`editor` stays on Claude; `writer` and `checker` are portable across `claude` and `codex`.**
+Code review caught that running the desk (`editor`) on Codex `-s workspace-write` would replace
+Claude's two-command Bash allowlist with an unrestricted shell carrying whole-disk read over
+untrusted RSS text—putting `~/.aws/credentials` and `editorial/var/*.env` within reach of
+exfiltration into `selection.edition.note` (published live) or `NOTES.md` (committed). Provider
+capabilities enforce this at startup (`invalid_config`). Making the editor shell-free first is
+recorded on the [roadmap](roadmap.md#shell-free-editor-for-non-claude-desk-providers); adding
+Antigravity (`agy`) as a `text_only` provider is deferred until Phase 1 bakes.
+
+**Tool-free `text_only` isolation with runtime verification, Measured 27 November 2026.** Live
+probes on `codex-cli 0.163.0` and Claude Code verified:
+- `codex exec` fails closed (exit 1) on unknown `--disable` feature flags.
+- `codex exec` with `shell_tool`, `unified_exec`, `browser_use`, `browser_use_external`, `apps`,
+  `plugins`, and `multi_agent` disabled, `-c web_search="disabled"`, `-c mcp_servers={}`, `--json`,
+  and stdin (`-`) in an empty temporary directory outside the repository refused to read an outside
+  sentinel file and emitted zero tool items.
+- Under `--json`, Codex auth failures arrive as `{"type": "turn.failed", "error": {"message": ...}}`
+  JSONL events rather than `ERROR`-prefixed stderr lines; `CodexAuth.rejected` now inspects parsed
+  JSONL errors as well as stderr/stdout.
+- `claude -p --tools "" --strict-mcp-config --no-session-persistence --setting-sources "" --json-schema ...`
+  authenticates via OAuth, strips user-level hooks/plugins, blocks tool execution, and still returns
+  `structured_output` alongside `modelUsage`.
+
+Both `codex` writers and all checkers (`codex` and `claude`) now run in `text_only` mode in an
+empty temp directory with stdin payloads, failing closed if any tool-call event appears, and
+`preflight` runs a sentinel-file containment canary using the exact production flags. The runner
+stamps `verdicts["checker"]` authoritatively from the session record rather than asking the model
+to emit it; session environments use a strict allowlist; and concurrent writer auth fallback is
+keyed on the credential each attempt carried and guarded by thread and file locks.
+
+---
+
 ## The evidence trail stops showing publishers' headlines (12 October 2026)
 
 **A source is shown as a linked credit and a time, never as its original headline. Settled 12 October
