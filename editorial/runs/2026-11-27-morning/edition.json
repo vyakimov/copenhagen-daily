@@ -1,0 +1,2568 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-11-27-morning",
+    "number": 53,
+    "name": "Friday edition",
+    "date": "2026-11-27",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-11-27T04:30:00.000000Z",
+    "generated_at": "2026-11-27T04:40:09.229382Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: TV 2 charged over 'Den sorte svane', a second CPR breach, the farm climate gap"
+  },
+  "coverage": {
+    "status": "complete",
+    "checked_from": "2026-11-24T04:30:00.000000Z",
+    "checked_until": "2026-11-27T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.564731Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.713773Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.438687Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.471655Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.354616Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.595178Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.504576Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.622948Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.533508Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.680976Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:54.031744Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:54.462412Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.990295Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:54.274098Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:54.369750Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:54.162969Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:54.122929Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.856723Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.908771Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.154417Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.180591Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.112251Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.204944Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.137915Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.011571Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.006741Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.060210Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.208101Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.134909Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.904469Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.166819Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.261450Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.290401Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.581648Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.328990Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.366797Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.444125Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.480800Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.526705Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.557637Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.326821Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.634082Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.228698Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.665820Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.411593Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.448796Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.734198Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.834048Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.916308Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.762979Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.984706Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.135710Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.097938Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.877743Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.019222Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.949835Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.516619Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.482807Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.371500Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.701913Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.599097Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.019890Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.020367Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.020487Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.019958Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.020083Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.020017Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:54.595537Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.019763Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.020430Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.699812Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.588551Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.508676Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.434765Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.860284Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.627814Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.751038Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.667354Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.814013Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.462641Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.702377Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:56.198503Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.937589Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.616084Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.104585Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:56.398864Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:56.071504Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.827390Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:55.439533Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.349589Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.339016Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.315816Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.779447Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.742799Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.122838Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.271507Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:49.621705Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:49.989049Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:49.562539Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:49.916304Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:49.272697Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:50.350591Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:49.818349Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:49.734879Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:49.381913Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.924553Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.990929Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.041757Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.635614Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.827832Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.601147Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.784612Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.749056Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:52.075512Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.855746Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.697285Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:51.885078Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.196796Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:53.816480Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:56.645439Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:56.587505Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:56.665997Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:56.627969Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:56.655547Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:56.553101Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:56.907302Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:57.163975Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:57.038889Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:57.324474Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:57.221063Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:57.258997Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-11-27T04:26:56.714497Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 24 November and 05:30 on 27 November 2026, Copenhagen time: 3,898 articles, 1,889 of them from Danish publishers. All 132 feeds at 17 publishers polled."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-11-27-0430",
+      "sha256": "sha256:be2be42801d4b48fcd193af33056e1e3ecdb23e4772a43d6b7e5592e2110fd3c"
+    }
+  ],
+  "stories": [
+    {
+      "id": "eu-summit-breaks-up-without-budget-deal",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "EU leaders end budget summit a day early without a deal",
+        "body": {
+          "extended": [
+            {
+              "text": "EU leaders gave up after 11 hours on Thursday and ended an extraordinary summit in Brussels a day early, with no deal on the bloc's next long-term budget. António Costa, president of the European Council, still believes one can be reached at the December summit, in time for a new budget from 1 January 2028.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "dr"
+              ]
+            },
+            {
+              "text": "'A few countries wanted to cut the proposal. A majority of countries did not want that, and some countries wanted a higher proposal,' Costa said. Denmark and the six other countries pressing for a smaller budget, among them Germany and the Netherlands, skipped a second round of small-group talks, according to Costa.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken"
+              ]
+            },
+            {
+              "text": "The Finance Ministry puts the extra yearly cost of Costa's proposal to Danish taxpayers at 12.1 billion kroner. 'What is on the table now, we will not say yes to,' Mette Frederiksen, the prime minister, said on Thursday.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Emmanuel Macron, France's president, demanded an end to rebates for net contributors, a red line for Denmark's group, and will not negotiate past 31 December. Friedrich Merz, Germany's chancellor, wants the proposal lowered.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "EU leaders gave up after 11 hours on Thursday and ended an extraordinary summit in Brussels a day early, with no deal on the bloc's next long-term budget. António Costa, president of the European Council, still believes one can be reached at the December summit, in time for a new budget from 1 January 2028.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "dr"
+              ]
+            },
+            {
+              "text": "Denmark and the six other countries pressing for a smaller budget, among them Germany and the Netherlands, skipped a second round of small-group talks, according to Costa.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken"
+              ]
+            },
+            {
+              "text": "The Finance Ministry puts the extra yearly cost of Costa's proposal to Danish taxpayers at 12.1 billion kroner. 'What is on the table now, we will not say yes to,' Mette Frederiksen, the prime minister, said on Thursday.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "EU leaders ended an extraordinary summit in Brussels a day early on Thursday without a deal on the bloc's next long-term budget. António Costa, president of the European Council, still believes in an agreement in December, but Mette Frederiksen, the prime minister, says Denmark will not accept his proposal, which the Finance Ministry says would cost Danish taxpayers an extra 12.1 billion kroner a year.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "EU budget summit ends without a deal",
+        "deck": "Denmark and its allies skipped a second round of talks; Costa still hopes for agreement in December."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "Germany pays a quarter of the EU budget, but receives only eight per cent of the payments from the EU budget.",
+          "attribution": "Friedrich Merz, Germany's chancellor",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "Where the talks stand",
+          "rows": [
+            {
+              "date": "Saturday",
+              "text": "Costa presents his budget proposal"
+            },
+            {
+              "date": "Thursday",
+              "text": "Leaders give up after 11 hours, a day early"
+            },
+            {
+              "date": "December",
+              "text": "Next summit, where Costa hopes for a deal"
+            },
+            {
+              "date": "31 December",
+              "text": "Macron's deadline for negotiations"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9fee0c54-39c5-42ee-8745-7890aaa09bd8",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Costa tror fortsat på budgetaftale efter dybt splittet EU-topmøde",
+          "url": "https://www.kristeligt-dagblad.dk/udland/costa-tror-fortsat-paa-budgetaftale-efter-dybt-splittet-eu-topmoede",
+          "published_at": "2026-11-27T00:28:03.000000Z",
+          "content_hash": "sha256:b8beabb1ddd574defd961ae8ceb7b3d1b90178e9cbd455caefa3d4400babda97",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:068146fa-4c79-4c32-9bcc-ef6296cf92bd",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Forhandlingskollaps: Afbryder EU-topmøde en dag før tid",
+          "url": "https://www.dr.dk/nyheder/udland/eu/forhandlingskollaps-afbryder-eu-topmoede-en-dag-foer-tid",
+          "published_at": "2026-11-26T21:18:07.000000Z",
+          "content_hash": "sha256:851989c2cdadea76a0e9c8e31f1c2a7248266238e15ea443cb75a41c026aa124",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/analyse-efter-11-timer-matte-eus-ledere-give-op-nu-har-de-tre-uger-til-at-lande-to-kaempeaftaler",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Analyse: Efter 11 timer måtte EU’s ledere give op. Nu har de tre uger til at lande to kæmpeaftaler",
+          "url": "https://borsen.dk/nyheder/udland/analyse-efter-11-timer-matte-eus-ledere-give-op-nu-har-de-tre-uger-til-at-lande-to-kaempeaftaler",
+          "published_at": "2026-11-27T02:49:47.000000Z",
+          "content_hash": "sha256:44068ab42ef0ef83b9841ff1f38e40608f4858d9da7af546563ee6e990d94895",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11075285",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Ingen vil give sig i kæmpe europæisk slagsmål om penge",
+          "url": "https://politiken.dk/internationalt/art11075285/Ingen-vil-give-sig-i-k%C3%A6mpe-europ%C3%A6isk-slagsm%C3%A5l-om-penge",
+          "published_at": "2026-11-26T19:57:07.000000Z",
+          "content_hash": "sha256:421c45449167f1a7ab09be7aec4d9f0c17f3fdb5545e6d08fb50c91f581c29cd",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ea925106-eae3-4df4-a6c3-efda9e45fb8f",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Mette Frederiksen siger nej til ekstra EU-regning på 12 milliarder",
+          "url": "https://www.kristeligt-dagblad.dk/udland/mette-f-afviser-eu-budgetudspil-der-vil-udloese-dansk-milliardregning",
+          "published_at": "2026-11-26T10:01:40.000000Z",
+          "content_hash": "sha256:1d775ea14bdf2c0a2c190db72637e0ca32c6f902f5cb0866cd6e10bd4ee21d2d",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6243a658-c9d7-4512-8585-68e660ad168f",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Danmarks EU-bidrag risikerer at stige med 12,1 milliard kroner",
+          "url": "https://www.kristeligt-dagblad.dk/udland/danmarks-eu-bidrag-risikerer-stige-med-121-milliard-kroner",
+          "published_at": "2026-11-26T08:05:38.000000Z",
+          "content_hash": "sha256:0ba2ef76ea7ed70285ff167ed92e8cac0433124022638675e3141ff8d4b837a0",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "aa1f3d6c-45a9-4373-bb27-05681dbf6eaa",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Holland vil have nyt udspil til EU-budget efter fastlåste forhandlinger",
+          "url": "https://www.kristeligt-dagblad.dk/udland/holland-vil-have-nyt-udspil-til-eu-budget-efter-fastlaaste-forhandlinger",
+          "published_at": "2026-11-26T22:58:31.000000Z",
+          "content_hash": "sha256:ff4c7eb46213be50ab8f03872d71efad11c5aee02897811dccc5ea3bdb10fd29",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "91c4fdc1-858c-479e-b082-d1211cd0780c",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Macron stiller tårnhøje krav til EU-budgetaftale",
+          "url": "https://www.kristeligt-dagblad.dk/udland/macron-stiller-taarnhoeje-krav-til-eu-budgetaftale",
+          "published_at": "2026-11-26T20:21:52.000000Z",
+          "content_hash": "sha256:5d8dd4a30fdbdb524e77b2b56a8b014ba2c7f755477d67011db3a8dd7ab7429d",
+          "primary": false,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "tv2-charged-over-den-sorte-svane",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Police charge TV 2 with complicity in crimes over a documentary series",
+        "body": {
+          "standard": [
+            {
+              "text": "Funen Police have charged TV 2, Denmark's largest television station, with complicity in crimes connected with the documentary series 'Den sorte svane' ('The Black Swan'). The station confirmed the charges on Thursday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "politiken",
+                "tv2"
+              ]
+            },
+            {
+              "text": "Berlingske has learned that the charges are for complicity in money laundering and for passing on confidential information. TV 2 has not confirmed that.",
+              "sources": [
+                "berlingske",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The station calls the charges expected. Earlier this year the police said TV 2 could no longer be regarded as 'not a suspect'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Funen Police have charged TV 2, Denmark's largest television station, with complicity in crimes connected with the documentary series 'Den sorte svane'. The station confirmed the charges on Thursday and called them expected.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "politiken",
+                "tv2"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Police charge TV 2",
+        "deck": "Berlingske has learned that the charges include complicity in money laundering; TV 2 calls them expected."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "67fdfe19-4ac6-45d1-a462-3861d03d7d60",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "TV 2 bekræfter sigtelser forbundet til Den sorte svane",
+          "url": "https://www.kristeligt-dagblad.dk/tv-2-bekraefter-sigtelser-forbundet-til-den-sorte-svane",
+          "published_at": "2026-11-26T16:53:40.000000Z",
+          "content_hash": "sha256:e192a18f27334885a434935075372232a6697e2df9d1e56dbb8d5efc57491d9d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c8cc746c-dbd1-5a3d-8e78-5e46e1b72663",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Berlingske erfarer: TV 2 sigtet for kriminalitet i »Den sorte svane«",
+          "url": "https://www.berlingske.dk/kultur/berlingske-erfarer-tv-2-sigtet-for-kriminalitet-i-den-sorte-svane",
+          "published_at": "2026-11-26T16:25:39.000000Z",
+          "content_hash": "sha256:72e8ae9ae27b530fa2937465a11496df9e29c353fd217407bdb92bc230782576",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11076510",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "TV 2 bekræfter: Vi er blevet sigtet af politiet",
+          "url": "https://politiken.dk/kultur/medier/art11076510/TV-2-bekr%C3%A6fter-Vi-er-blevet-sigtet-af-politiet",
+          "published_at": "2026-11-26T16:56:50.000000Z",
+          "content_hash": "sha256:504c020ba63d7e59f7db29e2caf0937141f6d43414f8a72cb800eb0f6e185bbe",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/krimi/2026-11-26-tv-2-sigtet-i-forbindelse-med-den-sorte-svane",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "TV 2 sigtet i forbindelse med 'Den sorte svane'",
+          "url": "https://nyheder.tv2.dk/krimi/2026-11-26-tv-2-sigtet-i-forbindelse-med-den-sorte-svane",
+          "published_at": "2026-11-26T17:12:35.000000Z",
+          "content_hash": "sha256:f7a8db60b8e9357dbf790b647014c8e16fe42788e41fef9b191ee37762bc5772",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "cpr-register-second-breach-11000",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Second breach of Denmark's personal data register exposes 11,000 people",
+        "body": {
+          "standard": [
+            {
+              "text": "Unauthorised users gained access to the records of 11,000 people in the Central Person Register, or CPR, the Research, Education and Digitalisation Ministry said on Thursday. The breach was discovered on Monday, and it was stopped by new monitoring of look-ups. That monitoring was introduced after a breach found in early October, which exposed names, addresses and CPR numbers of about 8.8 million people. People registered with name and address protection were not affected.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr"
+              ]
+            },
+            {
+              "text": "On Tuesday East Jutland Police arrested and charged an 18-year-old who lives with his parents in a small town south of Aarhus. He was released soon after.",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2"
+              ]
+            },
+            {
+              "text": "Christina Egelund, the minister, says the whole system must be modernised and access to it tightened. Her review of the CPR is due before Christmas.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau",
+                "dr"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Unauthorised users gained access to the records of 11,000 people in the Central Person Register, or CPR, the Research, Education and Digitalisation Ministry said on Thursday. New monitoring of look-ups stopped the breach. On Tuesday police charged an 18-year-old from a small town south of Aarhus.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "tv2"
+              ]
+            }
+          ]
+        },
+        "headline_short": "18-year-old charged over new data leak",
+        "deck": "New monitoring stopped the breach; police have charged an 18-year-old from near Aarhus."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6f6df37e-d6de-4911-9431-1883ad39106d",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Endnu et CPR-læk med 11.000 personer er blevet opdaget",
+          "url": "https://www.kristeligt-dagblad.dk/endnu-et-cpr-laek-med-11000-personer-er-blevet-opdaget",
+          "published_at": "2026-11-26T09:11:23.000000Z",
+          "content_hash": "sha256:83eae972472b8366951952837f71de7c0dcf715b033f68bc66c8d39358a34c57",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ad28a900-0bbd-4db5-a270-da010e77c663",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Hjemmeboende 18-årig sigtes for ulovligt at hente 11.000 CPR-numre",
+          "url": "https://www.kristeligt-dagblad.dk/teenager-er-sigtet-efter-laek-af-11000-cpr-numre",
+          "published_at": "2026-11-26T09:43:48.000000Z",
+          "content_hash": "sha256:b064df4983311696261fd74230a899508ac1cc5ce7299a8243a9905378902b2e",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:30e54c52-75ea-564d-90a0-a90cf034ddc1",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Nyt sikkerhedsbrud i CPR-registret: Uvedkommende har skaffet adgang til oplysninger om 11.000 personer",
+          "url": "https://www.berlingske.dk/indland/nyt-sikkerhedsbrud-i-cpr-registretuvedkommende-har-skaffet-adgang-til-oplysninger-om-11000-personer",
+          "published_at": "2026-11-26T06:24:33.000000Z",
+          "content_hash": "sha256:29993b0a2a618b71b7243a18dce1e6070221b24963375337a69d6e0daeb92394",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/18-arig-sigtet-for-nyt-cpr-laek-ekspert-ser-lyspunkt-i-sagen",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "18-årig sigtet for nyt cpr-læk: Ekspert ser lyspunkt i sagen",
+          "url": "https://borsen.dk/nyheder/virksomheder/18-arig-sigtet-for-nyt-cpr-laek-ekspert-ser-lyspunkt-i-sagen",
+          "published_at": "2026-11-26T15:10:26.000000Z",
+          "content_hash": "sha256:6cdb108db6e398ee2ae8320afc17d52fc180f6353e3feb0ca2ddd56c65f13e83",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/2026-11-26-18-aarig-sigtet-for-at-skaffe-sig-adgang-til-11000-cpr-numre",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Teenager sigtet for at skaffe sig adgang til 11.000 CPR-numre",
+          "url": "https://nyheder.tv2.dk/2026-11-26-18-aarig-sigtet-for-at-skaffe-sig-adgang-til-11000-cpr-numre",
+          "published_at": "2026-11-26T09:36:25.000000Z",
+          "content_hash": "sha256:45b1dd6ebdd3a6930f7de2d6a17b1ed5086fcc5ab4ddfdce404d361b70e9438f",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:3eb60f60-e1b2-4772-914e-76666b872977",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Ny hændelse med CPR-læk: Uvedkommende fik adgang til 11.000 personers data",
+          "url": "https://www.dr.dk/nyheder/indland/ny-haendelse-i-cpr-registret-minister-varsler-skaerpede-krav",
+          "published_at": "2026-11-26T06:20:06.000000Z",
+          "content_hash": "sha256:c6d54cba7ced8ced3ab7b53eba8d00dd8c79b34bf0f5b5f6d8ce07d5b4acb8ad",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15313498/?publisherId=2869389&lang=da",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Trusselsbilledet skærper krav til CPR-systemet",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15313498/trusselsbilledet-skaerper-krav-til-cpr-systemet?lang=da",
+          "published_at": "2026-11-26T06:00:21.000000Z",
+          "content_hash": "sha256:18d5bcbcfa28c9598b9af2004f8a2bd78b0033d2759c72f1bbdf84d11f161567",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "three-states-refuse-ukraine-loan",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "Three EU countries withhold support for a 45-billion-euro Ukraine loan",
+        "body": {
+          "standard": [
+            {
+              "text": "Only 24 of the EU's 27 members backed a European Commission proposal to lend Ukraine 45 billion euros at an extraordinary summit in Brussels on Thursday, said António Costa, president of the European Council. One of the 24, Bulgaria, will join only the loan's non-military part. Leaders will return to the loan in December.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Friedrich Merz, Germany's chancellor, has threatened to halt talks on the EU's next long-term budget unless every country backs the loan. That could hit Hungary, the Czech Republic, Slovakia and Bulgaria, which receive cohesion funds, EU money for its poorest regions. All four say they do not want to support a continuation of the war.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Only 24 of the EU's 27 members backed a 45-billion-euro loan to Ukraine at a summit on Thursday. Leaders will return to it in December.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Ukraine loan lacks three EU backers",
+        "deck": "Germany's chancellor has threatened to hold up the EU budget unless all 27 take part; talks resume in December."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ac46dfde-9415-470c-9e32-35cf3cb4705a",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Kun 24 EU-lande stiller sig bag Ukraine-lån på topmøde",
+          "url": "https://www.kristeligt-dagblad.dk/udland/kun-24-eu-lande-stiller-sig-bag-ukraine-laan-paa-topmoede",
+          "published_at": "2026-11-27T00:43:49.000000Z",
+          "content_hash": "sha256:24dc392113340aaa36d2f2a5ba2d9ae1152382cdf05ff9262048c7b445fcf7db",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c516c1e4-c0a0-4c43-bbd5-83d90125c47f",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Mette Frederiksen vil have alle EU-lande til at støtte Ukraine",
+          "url": "https://www.kristeligt-dagblad.dk/udland/mette-frederiksen-vil-have-alle-eu-lande-til-stoette-ukraine",
+          "published_at": "2026-11-26T11:03:06.000000Z",
+          "content_hash": "sha256:988aa9a9d7fbcc88be78ade57211391710f71e88a66fdb132edc66459479de11",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e0ee504a-2e63-465a-b130-7afd3417174d",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Tjekkiet siger blankt nej til Merz om Ukraine-støtte",
+          "url": "https://www.kristeligt-dagblad.dk/udland/tjekkiet-siger-blankt-nej-til-merz-om-ukraine-stoette",
+          "published_at": "2026-11-26T08:49:16.000000Z",
+          "content_hash": "sha256:3a507b8544658a2595573e41dc8abc2f974bbb980f9723b32175a57e2a71b52b",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:a19cc9b9-2a52-44be-abf0-42d8884b442f",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Slagsmål om vitalt Ukraine-lån spidser til: 'Ingen mulighed' for kompromisser i år, siger Merz",
+          "url": "https://www.dr.dk/nyheder/udland/slagsmaal-om-vitalt-ukraine-laan-spidser-til-ingen-mulighed-kompromisser-i-aar-siger-merz",
+          "published_at": "2026-11-26T21:00:00.000000Z",
+          "content_hash": "sha256:eae8a2348703a10fb5b0de1bb3951c5d9b8c5506fa78d955780e9db9f2377ce2",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "844394 at https://www.information.dk",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Statsministeren kræver støtte til Ukraine på plads for at lave nyt EU-budget",
+          "url": "https://www.information.dk/udland/2026/11/statsministeren-kraever-stoette-ukraine-paa-plads-lave-nyt-eu-budget",
+          "published_at": "2026-11-26T10:23:55.000000Z",
+          "content_hash": "sha256:10d13b0ed630cac2ccbfb61cbf210ed6543327a92ffe368e207012bcd0a99bd9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "climate-council-farm-target-gap",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Climate",
+      "copy": {
+        "headline": "Climate council says Denmark's farm climate deal may fall 1.4 million tonnes short",
+        "body": {
+          "standard": [
+            {
+              "text": "The green tripartite agreement, a political deal from November 2024, is meant to cut Danish farm emissions by at least 2.2 million tonnes of CO2 in 2030. It may fall about 1.4 million tonnes short, according to an analysis on Thursday by Klimarådet, the government's independent climate council. Neither more forest nor better barn technology can close the gap, the council says; that needs a smaller livestock sector, other livestock or new ways of farming.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau",
+                "politiken",
+                "altinget"
+              ]
+            },
+            {
+              "text": "The Folketing, Denmark's parliament, revisits the deal in 2027; the council wants the livestock tax due in 2030 reopened then, not in 2032. Christian Rabjerg Madsen, the minister for nature and animal welfare, takes the analysis 'very seriously'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The green tripartite agreement, meant to cut Danish farm emissions by at least 2.2 million tonnes of CO2 in 2030, may fall about 1.4 million tonnes short, according to Klimarådet, the government's independent climate council. Closing the gap needs changes to livestock farming, the council said on Thursday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Farm climate deal falls short, council says",
+        "deck": "Closing the gap will take changes to livestock farming, not just technology; the minister says he takes the warning 'very seriously'."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b88bb6d8-19b3-4c04-8a24-7ebd915f3db9",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Klimarådet foreslår færre husdyr for at nå klimamål i grøn trepart",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/klimaraadet-foreslaar-faerre-husdyr-naa-klimamaal-i-groen-trepart",
+          "published_at": "2026-11-26T11:00:01.000000Z",
+          "content_hash": "sha256:631d98a4440bc17b59c6afde5de3129abc3df0f47fc92e25924b25d9227fb2b2",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/klima/artikel/landbruget-naar-ikke-klimamaal-regeringens-eksperter-vil-have-co2-afgift-paa-bordet",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Landbruget når ikke klimamål – regeringens eksperter vil have CO2-afgift på bordet",
+          "url": "https://www.altinget.dk/klima/artikel/landbruget-naar-ikke-klimamaal-regeringens-eksperter-vil-have-co2-afgift-paa-bordet",
+          "published_at": "2026-11-26T11:30:00.000000Z",
+          "content_hash": "sha256:c03d3e1b850c87ac264787e8279688993fb3ba1f11eafc57089614104d81c795",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11071818",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Det så smart ud på papiret. Nu hænger regnestykket ikke sammen",
+          "url": "https://politiken.dk/klima/art11071818/Det-s%C3%A5-smart-ud-p%C3%A5-papiret.-Nu-h%C3%A6nger-regnestykket-ikke-sammen",
+          "published_at": "2026-11-26T11:00:22.000000Z",
+          "content_hash": "sha256:c1e6c9de5228eed4c1d6842ef953cc71691c37d74b4ab59245ae5c45f4faf9b5",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15313118/?publisherId=13559626&lang=da",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Klimarådet: Fremryk genbesøg af husdyrafgift, og sæt klar retning for landbruget",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15313118/klimaradet-fremryk-genbesog-af-husdyrafgift-og-saet-klar-retning-for-landbruget?lang=da",
+          "published_at": "2026-11-26T11:00:00.000000Z",
+          "content_hash": "sha256:5b293991ca0cc2c085419e4bd0fd858a3cd80321394db3b6d507c1fd7be26423",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15314358/?publisherId=13559978&lang=da",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "L&F: Klimarådets rapport kalder på handling fra alle parter",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15314358/landf-klimaradets-rapport-kalder-pa-handling-fra-alle-parter?lang=da",
+          "published_at": "2026-11-26T11:05:07.000000Z",
+          "content_hash": "sha256:bfead545e6c12cc01ba6592cb9f3af7063e42579c46929b3fcc37cd6706b5733",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15314319/?publisherId=13559520&lang=da",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Danmarks Naturfredningsforening: Ingen vej uden om færre landbrugsdyr",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15314319/danmarks-naturfredningsforening-ingen-vej-uden-om-faerre-landbrugsdyr?lang=da",
+          "published_at": "2026-11-26T11:03:52.000000Z",
+          "content_hash": "sha256:048b621681cff7bf9ac367bd2852bd4fd2a583d95c9e16c979602550589b155e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "finance-bill-final-vote-pushed-back",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Government asks for another week to settle the budget",
+        "body": {
+          "standard": [
+            {
+              "text": "The government has asked the Folketing, Denmark's parliament, to hold the third reading of the 2027 finance bill, the state budget, on 16 and 17 December instead of 9 and 10 December. Peter Hummelgaard, the finance minister, wrote to Henrik Frandsen, the Folketing's speaker, that negotiations could not be finished in the time first planned.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "It is the first budget of the four-party government formed after the election in March, which is expected to agree it with Enhedslisten, a far-left party, and Alternativet, a green party. Last year's budget passed on 11 December.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Bent Winther writes in a Berlingske analysis that a central promise Enhedslisten made to young people is now in doubt.",
+              "sources": [
+                "berlingske"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The government has asked the Folketing, Denmark's parliament, to move the third reading of the 2027 finance bill a week later, to 16 and 17 December, because negotiations have not finished.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Government seeks budget delay",
+        "deck": "Peter Hummelgaard, the finance minister, says talks on the 2027 budget have run past their timetable."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5c8e0e74-f66d-4eb6-8fbc-03c1a637e1ca",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Regeringen beder om en uge mere til at lande finansloven",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/regeringen-beder-om-en-uge-mere-til-lande-finansloven",
+          "published_at": "2026-11-26T12:50:11.000000Z",
+          "content_hash": "sha256:42b669d9de49e3aed69c4a137ac2b17c0ff8e8d25a6453ce9acae3bda725471e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a7e75199-4f3e-5eae-8c5e-a2c1f4b6d6d1",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Mail afslører: Tidsplanen for ny finanslov skrider",
+          "url": "https://www.berlingske.dk/politik/mail-afsloerer-tidsplanen-for-ny-finanslov-skrider",
+          "published_at": "2026-11-26T12:30:19.000000Z",
+          "content_hash": "sha256:d97ca90cc9f66a3bf4e73a4286815cec46bc8b8f1916fb7c538c1c607d506b03",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:288eaf3f-da96-5737-bc82-198604029c5c",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Ud med cyklen, ind i bussen. Ny finanslov skulle få de røde til at juble. Nu er den stødt på problemer",
+          "url": "https://www.berlingske.dk/politik/ud-med-cyklen-ind-i-bussen-ny-finanslov-skulle-faa-de-roede-til-at-juble-nu-er-den-stoedt-paa-problemer",
+          "published_at": "2026-11-26T18:50:31.000000Z",
+          "content_hash": "sha256:c34aca1b04e0bda1b4d4c6febf02b9c12bc4ac2920a8c7de6c395587d45bc996",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "youth-free-transport-in-doubt",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Many young people look set to keep paying for buses and trains despite a promise of free travel",
+        "body": {},
+        "lede": {
+          "text": "Many under-22s look set to keep paying for buses, trains and the metro, as free travel from 2027, a main demand of Enhedslisten, a far-left party, proves costlier and harder than expected.",
+          "sources": [
+            "dr",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11070431",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Trafikeksperter advarer om kaos, hvis de unge får, hvad de blev lovet",
+          "url": "https://politiken.dk/danmark/politik/art11070431/Trafikeksperter-advarer-om-kaos-hvis-de-unge-f%C3%A5r-hvad-de-blev-lovet",
+          "published_at": "2026-11-26T06:00:36.000000Z",
+          "content_hash": "sha256:d7cabb5f204d526e0d7836eb3c32d6a0428b2aef822f85ba32b53e55b7a9b035",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:5d1d8a81-2f3f-4405-8cc2-a353a90a8fb7",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Børn og unge blev lovet gratis offentlig transport: Men nu ser det ud til, at mange stadig skal betale billet",
+          "url": "https://www.dr.dk/nyheder/politik/boern-og-unge-blev-lovet-gratis-offentlig-transport-men-nu-ser-det-ud-til-mange-stadig-skal-betale",
+          "published_at": "2026-11-26T13:07:38.000000Z",
+          "content_hash": "sha256:a507cce93ca1b41c7e6a24cd1b4f3dd9a9f1df4aff9abf26a60da1be0585a078",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "pokemon-robbery-five-arrested",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Three held in custody over Pokémon card robbery",
+        "body": {},
+        "lede": {
+          "text": "A court on Thursday remanded three of five people charged over the robbery of Pokémon cards worth at least 700,000 kroner from a shop in Lyngby Storcenter, a shopping centre north of Copenhagen.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d46d9897-3ceb-4d0d-8952-ab3d8595b223",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Fire mænd og en kvinde er blandt formodede gerningsmænd til Pokémon-røveri",
+          "url": "https://www.kristeligt-dagblad.dk/fire-maend-og-en-kvinde-er-blandt-formodede-gerningsmaend-til-pokemon-roeveri",
+          "published_at": "2026-11-26T13:13:59.000000Z",
+          "content_hash": "sha256:fdf042f01090c465b78004dcb1644e78e4273671da343328c40096ff24de9f30",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "13da9839-901d-4728-b91f-23202e8b7452",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Tre varetægtsfængslet efter Pokémon-røveri i Lyngby",
+          "url": "https://www.kristeligt-dagblad.dk/tre-varetaegtsfaengslet-efter-pokemon-roeveri-i-lyngby",
+          "published_at": "2026-11-26T17:41:52.000000Z",
+          "content_hash": "sha256:d205eb4965c2f9065e8017bb78a30057d6087d1e939d4958c21a56640861f413",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a8beeb4a-d872-5375-b2df-f4f6dd507e32",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Formodede Pokémon-røvere er anholdt",
+          "url": "https://www.berlingske.dk/indland/formodede-pokemon-roevere-er-anholdt",
+          "published_at": "2026-11-26T10:45:49.000000Z",
+          "content_hash": "sha256:5ebb7118d8f9c1ff47f5aea7815b5fe1fcace4a81cc167d413316a6692bdfbf2",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:b4af8a84-c4c7-447c-83c6-4097aa04e83c",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Tre er fængslet i forbindelse med Pokémon-røveri i storcenter",
+          "url": "https://www.dr.dk/nyheder/indland/tre-er-faengslet-i-forbindelse-med-pokemon-roeveri-i-storcenter",
+          "published_at": "2026-11-26T18:03:04.000000Z",
+          "content_hash": "sha256:4db7635d22c3a715c3778fcbc6da83f6d218e89d0cca359f5dc0d96b1df8ab4d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "bank-deposits-record-october",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Danes' bank deposits reach a record 1,325 billion kroner",
+        "body": {},
+        "lede": {
+          "text": "Danes held a record 1,325 billion kroner in bank deposits in October, up 15.7 billion after falls in August and September, according to figures from Nationalbanken, Denmark's central bank.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1a08684c-bd79-4d63-94a6-13d36465c94b",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Danskerne har aldrig haft flere penge stående i banken",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/danskerne-har-aldrig-haft-flere-penge-staaende-i-banken",
+          "published_at": "2026-11-26T08:41:46.000000Z",
+          "content_hash": "sha256:bc60a6ee2ae57012826c9db3b74d5eef82e4e460be07baddb61c958ccae006c7",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/vi-har-1325-mia-kr-i-banken",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Vi har 1325 mia. kr. i banken",
+          "url": "https://borsen.dk/nyheder/okonomi/vi-har-1325-mia-kr-i-banken",
+          "published_at": "2026-11-26T09:11:19.000000Z",
+          "content_hash": "sha256:e92c86c0c7a7fb25e73d422f4f5172d2955136753af7e16041e6e90da455b8b4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "plastic-slurry-spread-for-years",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Environment",
+      "copy": {
+        "headline": "Food agency warns that a pig farm may have spread plastic in its slurry for years",
+        "body": {},
+        "lede": {
+          "text": "Denmark's food safety agency has warned Lejre Municipality, on Zealand, that there is a high risk that a pig farm there spread slurry containing plastic on its fields for years, an email obtained by DR shows.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1ef6495b-c4c9-4fbe-af9b-93dd64ed16de",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Fødevarestyrelse advarer om årelang spredning af gylle med plastikrester",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/foedevarestyrelse-advarer-om-aarelang-spredning-af-gylle-med-plastikrester",
+          "published_at": "2026-11-26T06:00:50.000000Z",
+          "content_hash": "sha256:7d600179144e6361d3425e80ff4bdca1e3ffc1181d69b3ce824808e40cdbedfe",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:b3d67135-22e6-4fa6-9147-98ac6348399b",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Fødevarestyrelsen advarer: Gylle med plastikrester kan i årevis være blevet spredt på markerne",
+          "url": "https://www.dr.dk/nyheder/indland/foedevarestyrelsen-advarer-gylle-med-plastikrester-kan-i-aarevis-vaere-blevet-spredt-paa-markerne",
+          "published_at": "2026-11-26T05:15:00.000000Z",
+          "content_hash": "sha256:76c308e291a83c36ce328272a5de3c9ce4e32a62908613e2b825b317c964bda6",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15315020/?publisherId=13561562&lang=da",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Griseproducent: DR har tegnet et forkert billede af vores brødmaskine",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15315020/griseproducent-dr-har-tegnet-et-forkert-billede-af-vores-brodmaskine?lang=da",
+          "published_at": "2026-11-26T16:12:59.000000Z",
+          "content_hash": "sha256:2083eb36ced3070181bee90ccb8b0c7a182c3fa404ae28fc59e424bcc9af7561",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "morkhoj-killing-three-life-terms",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Three men get life sentences for killing a man beside his 12-year-old niece",
+        "body": {},
+        "lede": {
+          "text": "Glostrup District Court on Thursday sentenced three men to life for the killing of a 35-year-old man, shot in a car in Mørkhøj, Copenhagen, beside his 12-year-old niece in May 2025; all three appealed.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c7e87fa5-47e3-46ff-8037-ed239a4f5c9b",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Likvidering af 35-årig udløser tre livstidsdomme",
+          "url": "https://www.kristeligt-dagblad.dk/likvidering-af-35-aarig-udloeser-tre-livstidsdomme",
+          "published_at": "2026-11-26T11:37:50.000000Z",
+          "content_hash": "sha256:eadb1d20b9aac126864765f07687961dbc47dc8a065783970ada1ed9cf26ddd5",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "829981f7-16f5-4ac7-aa5a-1f26b63a6a7e",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Tre fundet skyldige i likvidering af mand foran 12-årig pige",
+          "url": "https://www.kristeligt-dagblad.dk/tre-fundet-skyldige-i-likvidering-af-mand-foran-12-aarig-pige",
+          "published_at": "2026-11-26T09:51:04.000000Z",
+          "content_hash": "sha256:54bd3943400cf181841e4f689e98fd2bb50cdf94f21f47da27c4531c8297a523",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:49d902af-27f2-50b7-942c-45b6549f1f2d",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Likvidering af 35-årig udløser tre livstidsdomme",
+          "url": "https://www.berlingske.dk/indland/likvidering-af-35-aarig-udloeser-tre-livstidsdomme",
+          "published_at": "2026-11-26T11:51:44.000000Z",
+          "content_hash": "sha256:c71e693ce15fd340e16ac0fe486dc23af21b8a432dfb1f3526182b88b9f414b1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nationalmuseet-23-posts-cut",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Denmark's national museum cuts 23 posts in its second round of cuts this year",
+        "body": {},
+        "lede": {
+          "text": "Nationalmuseet, Denmark's national museum, gave notice to 20 staff on Thursday and agreed voluntary departures with three more, its second round of cuts this year, partly because of fewer visitors.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7baba2cc-b8a2-40e9-98d0-ffd38c9eaf16",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Spareplan koster 23 stillinger på Nationalmuseet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/spareplan-koster-23-stillinger-paa-nationalmuseet",
+          "published_at": "2026-11-26T14:58:02.000000Z",
+          "content_hash": "sha256:9210285e2a02a145c4ece54743310145a773c748fbce8440342650f847f4cf72",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11074370",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Nationalmuseet i krise: Rane Willerslev deler fyresedler ud igen",
+          "url": "https://politiken.dk/kultur/art11074370/Nationalmuseet-i-krise-Rane-Willerslev-deler-fyresedler-ud-igen",
+          "published_at": "2026-11-26T14:08:23.000000Z",
+          "content_hash": "sha256:435ca7873088b760ac479c108ce0d319f56859870621ff4aaab03c83105fb458",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:3b7e8469-abd5-5a02-9d0f-92d621ec81df",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "»Utrolig dårlig stemning« på Nationalmuseet efter ny fyringsrunde: »Man svækker museets evne til at formidle vores nationalarv«",
+          "url": "https://www.berlingske.dk/kultur/utrolig-daarlig-stemning-paa-nationalmuseet-efter-ny-fyringsrunde-man-svaekker-museets-evne-til-at-formidle-vores-nationalarv",
+          "published_at": "2026-11-26T14:38:37.000000Z",
+          "content_hash": "sha256:86dd22d1a931ef0b96eec9aaeb85570db668837459cbebc8fa0100c8b5242e73",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "non-western-employment-70-per-cent",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Employment among non-Western immigrants rises to 70 per cent",
+        "body": {},
+        "lede": {
+          "text": "Statistics Denmark, the national statistics agency, says 70 per cent of non-Western immigrants aged 30 to 59 were employed in 2025, up 18 points from 2015, against 84.8 per cent of people of Danish origin.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "fcd0b494-c3ee-4ec3-b052-2c76614b518b",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Flere ikke-vestlige indvandrere er i beskæftigelse",
+          "url": "https://www.kristeligt-dagblad.dk/flere-ikke-vestlige-indvandrere-er-i-beskaeftigelse",
+          "published_at": "2026-11-26T07:42:02.000000Z",
+          "content_hash": "sha256:46b88f283aedfa870001c5b801535425d9b81dadd190bdf712fa8a3c801ff9ee",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:432247e9-eb4b-58c9-9549-089161c00178",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Flere ikke-vestlige indvandrere er i beskæftigelse",
+          "url": "https://www.berlingske.dk/business/flere-ikke-vestlige-indvandrere-er-i-beskaeftigelse",
+          "published_at": "2026-11-26T08:09:44.000000Z",
+          "content_hash": "sha256:3bfa96afe5f76fdfdb502be6919efe4b6550b091646caa9748df5de9d74202c3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nationalbanken-storm-surge-bill",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Central bank warns one extreme storm surge could triple the bill",
+        "body": {},
+        "lede": {
+          "text": "Nationalbanken, Denmark's central bank, warns that the bill from one extreme storm surge could triple and that coastal homeowners face large costs unless the storm-surge scheme is strengthened.",
+          "sources": [
+            "dr",
+            "borsen",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:8de01a91-0aca-443d-9515-612e7ff0c1b5",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Nationalbanken varsler tredoblet regning ved én ekstrem stormflod",
+          "url": "https://www.dr.dk/nyheder/penge/nationalbanken-varsler-tredoblet-regning-ved-en-ekstrem-stormflod",
+          "published_at": "2026-11-26T10:29:00.000000Z",
+          "content_hash": "sha256:6262dc3d83190560744a5fbf19b905e6d645c7d47087b46746c12b9656c22dcc",
+          "primary": true
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/finans/se-kortet-disse-boligejere-risikerer-stor-regning-ved-stormflod-i-fremtiden",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Se kortet: Disse boligejere risikerer stor regning ved stormflod i fremtiden",
+          "url": "https://borsen.dk/nyheder/finans/se-kortet-disse-boligejere-risikerer-stor-regning-ved-stormflod-i-fremtiden",
+          "published_at": "2026-11-26T05:00:00.000000Z",
+          "content_hash": "sha256:e118ee0c8360427cefb0d24716e6639cb1af7434c584bc2bbb42b0757795682d",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:e28f3b00-9f52-590b-8ae6-2f6bf40fd2ef",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Her er skrækscenariet for fremtidens stormfloder. Se de områder, hvor risikoen er størst",
+          "url": "https://www.berlingske.dk/business/her-er-skraekscenariet-for-fremtidens-stormfloder-se-de-omraader-hvor-risikoen-er-stoerst",
+          "published_at": "2026-11-26T05:08:25.000000Z",
+          "content_hash": "sha256:0b577b8c74d60a11eb3467e5d29785b0065a545c139c2a3d3cd568c3fcffedaf",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "tv2-sune-roland-programme-director",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "TV 2 names acting programme director after hidden-camera show",
+        "body": {},
+        "lede": {
+          "text": "TV 2, a Danish broadcaster, has named Sune Roland, its former content chief, acting programme director from 1 December, after firing Dorthe Thirstrup over a hidden-camera show that duped a comedian.",
+          "sources": [
+            "kristeligt_dagblad",
+            "via_ritzau",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9d7d5f8a-a6ee-43c9-83f8-6c18180d8f63",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Tidligere TV 2-chef bliver ny programdirektør efter programkritik",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/tv-2-finder-ny-konstitueret-programdirektoer-efter-programkritik",
+          "published_at": "2026-11-26T14:09:14.000000Z",
+          "content_hash": "sha256:ef05b7b22dc2c0bbc48e4e938e9b81ff3873339cefa962e1bfa04f342af0b942",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11076120",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "TV 2 finder ny programdirektør efter massiv kritik",
+          "url": "https://politiken.dk/kultur/medier/art11076120/TV-2-finder-ny-programdirekt%C3%B8r-efter-massiv-kritik",
+          "published_at": "2026-11-26T14:29:31.000000Z",
+          "content_hash": "sha256:d7264b90b165c6e8dc24c2abf46b09fb728574b78eec63574bb95727f15160e4",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15314803/?publisherId=2298764&lang=da",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Sune Roland konstitueres som programdirektør på TV 2",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15314803/sune-roland-konstitueres-som-programdirektor-pa-tv-2?lang=da",
+          "published_at": "2026-11-26T14:00:00.000000Z",
+          "content_hash": "sha256:b968eb86ae141ae0f1f2bdf7236ac392047d2e5581c1c87abe49744d9bf3f232",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "kerteminde-votes-down-odense-port",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Funen council rejects Odense port expansion by one vote",
+        "body": {},
+        "lede": {
+          "text": "The council of Kerteminde, a municipality on Funen, voted 13 to 12 on Thursday to stop planning a roughly two-billion-kroner expansion of Odense's port, after a stand-in Social Democrat broke with her party.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "37e9b0a1-631d-4b5d-b74f-eb69e0fcdf45",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Kerteminde Byråd stemmer milliardudvidelse af Odense Havn ned",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/kerteminde-byraad-stemmer-milliardudvidelse-af-odense-havn-ned",
+          "published_at": "2026-11-26T19:47:52.000000Z",
+          "content_hash": "sha256:66aed017b83f7d4ac204371f39826b4c9167450087afbec65e0880f8d129d75e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:2d06eea6-5d58-4a02-9690-1f07b217e031",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Havnedrama afgjort: 'Nu skal vi hjem og have champagne'",
+          "url": "https://www.dr.dk/nyheder/indland/havnedrama-afgjort-nu-skal-vi-hjem-og-have-champagne",
+          "published_at": "2026-11-26T20:34:19.000000Z",
+          "content_hash": "sha256:c242636b7437d9857125407f7c3a47e460f7fee53d7ece8e6d7667e3839d488b",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15315133/?publisherId=10473774&lang=da",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "DI Fyn efter nej til havneudvidelse: En trist dag for Fyns industri og arbejdspladser",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15315133/di-fyn-efter-nej-til-havneudvidelse-en-trist-dag-for-fyns-industri-og-arbejdspladser?lang=da",
+          "published_at": "2026-11-26T17:46:11.000000Z",
+          "content_hash": "sha256:063076da93d23693386fde5a5a9f6ea0ba7060151f5e973805414bd10494cc90",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "military-sites-security-still-poor",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Security at Danish military sites has not improved, auditors find",
+        "body": {},
+        "lede": {
+          "text": "Rigsrevisionen, the national audit office, said on Thursday that security at military sites has not improved since its report last year; 14 of 16 Defence Ministry authorities rated theirs less than satisfactory in 2025.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b32ef7bd-4d22-4835-a69c-8801de029f93",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Sikkerheden halter fortsat på danske militære områder",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/sikkerheden-halter-fortsat-paa-danske-militaere-omraader",
+          "published_at": "2026-11-26T09:33:26.000000Z",
+          "content_hash": "sha256:fb7f0ab2496f538b8b12caf1cdcecf787e18586cf5ca2f9517dbd9ada4154ab2",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b93a7f2f-191e-5347-bf53-4d465d38f139",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Vagthund: Der er fortsat alvorlige sikkerhedsmangler på militære områder",
+          "url": "https://www.berlingske.dk/indland/vagthund-der-er-fortsat-alvorlige-sikkerhedsmangler-paa-militaere-omraader",
+          "published_at": "2026-11-26T09:47:55.000000Z",
+          "content_hash": "sha256:84508bb2c78bcc22e0e684280454d71402d4bbb881996bdbf5796418df1b494f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "centre-party-backs-kristersson",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Sweden's Centre Party backs Kristersson for prime minister",
+        "body": {},
+        "lede": {
+          "text": "Sweden's Centre Party will vote for Ulf Kristersson, the centre-right candidate, when he stands for prime minister on Monday after 74 days of negotiations, its leader says.",
+          "sources": [
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:05f5add6-c384-5ef9-9956-7380ca06b12c",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Centerpartiet vil støtte Ulf Kristersson som svensk statsminister",
+          "url": "https://www.berlingske.dk/internationalt/centerpartiet-vil-stoette-ulf-kristersson-som-svensk-statsminister",
+          "published_at": "2026-11-26T18:34:49.000000Z",
+          "content_hash": "sha256:ba023bd62d6070fc3954e3c3e18b465bcd5e9ba99498b169879af316dbbb1e47",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:181a515a-5b66-56c5-b546-8e60a4900eac",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Afgørende svensk midterparti støtter nu blå statsminister: Det vil komme til at koste stemmer, siger korrespondent",
+          "url": "https://www.berlingske.dk/internationalt/afgoerende-svensk-midterparti-stoetter-nu-blaa-statsminister-det-vil-komme-til-at-koste-stemmer-siger-korrespondent",
+          "published_at": "2026-11-26T20:19:27.000000Z",
+          "content_hash": "sha256:b6c6bde9a04d822f6847a07d7fdeb1d8eadc9bd4605e823b9c43d4179c39016f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "sweden-summons-russian-envoy-danish-plot",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Sweden summons Russia's ambassador over assassination plot in Denmark",
+        "body": {},
+        "lede": {
+          "text": "Sweden summoned Russia's ambassador on Thursday over a Russian violation of Polish airspace and a failed assassination attempt in Denmark on Kyivstoner, a Ukrainian-American rapper, that Danish authorities link to Russia.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "235a3620-3dad-48f8-83bf-53658371e845",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Sverige indkalder russisk ambassadør efter attentatplaner i Danmark",
+          "url": "https://www.kristeligt-dagblad.dk/udland/sverige-indkalder-russisk-ambassadoer-efter-attentatplaner-i-danmark",
+          "published_at": "2026-11-26T18:01:22.000000Z",
+          "content_hash": "sha256:a32cfc041255c1362b9187a017ce7eda809b3bba9ad2bc644d81b5b236a48ae4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7e290206-3375-4371-8ca4-0db8618317a7",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Sverige har haft russisk ambassadør til møde efter attentatplaner i Danmark",
+          "url": "https://www.dr.dk/nyheder/udland/sverige-har-haft-russisk-ambassadoer-til-moede-efter-attentatplaner-i-danmark",
+          "published_at": "2026-11-26T19:05:07.000000Z",
+          "content_hash": "sha256:1e8dfabcfcc6316d18452f7dcbb934d815d066bb9fb700cde99859ba12642729",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ecb-hernandez-de-cos-nominated",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "EU leaders nominate a Spaniard to succeed Lagarde at the European Central Bank",
+        "body": {},
+        "lede": {
+          "text": "EU leaders on Thursday nominated Pablo Hernández de Cos, a former Bank of Spain governor, to succeed Christine Lagarde at the European Central Bank after his Dutch rival, Klaas Knot, withdrew.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "ft"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1e028c03-99ca-4a8a-a634-b6e0f0b15d78",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "EU-lande enige om nominering af ny ECB-formand",
+          "url": "https://www.kristeligt-dagblad.dk/udland/eu-lande-enige-om-nominering-af-ny-ecb-formand",
+          "published_at": "2026-11-26T15:41:10.000000Z",
+          "content_hash": "sha256:feb73cc8a318bb8270063e13ce5a1af69cbab0b6a3b38242ea407f1381067616",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/eurolande-enige-her-er-lagardes-afloser-i-ecb",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Eurolande enige: Her er Lagardes afløser i ECB",
+          "url": "https://borsen.dk/nyheder/okonomi/eurolande-enige-her-er-lagardes-afloser-i-ecb",
+          "published_at": "2026-11-26T14:27:53.000000Z",
+          "content_hash": "sha256:69080af72893f063c9b3bfc7f54f38885873954af3132e18cc846980de691b9d",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "844398 at https://www.information.dk",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Ny centralbankchef bliver en spansk ugle efter fransk-tysk lokumsaftale",
+          "url": "https://www.information.dk/udland/2026/11/ny-centralbankchef-spansk-ugle-fransk-tysk-lokumsaftale",
+          "published_at": "2026-11-26T10:58:14.000000Z",
+          "content_hash": "sha256:06bc55a63286bb1c73fbcf57b39a4d2343043ee548ad32ce70e4f3fd99ae8da6",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "88a0691a-6ce8-4c97-abf4-7aee0351fd51",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Pablo Hernández de Cos wins race for ECB presidency",
+          "url": "https://www.ft.com/content/88a0691a-6ce8-4c97-abf4-7aee0351fd51",
+          "published_at": "2026-11-26T17:36:51.000000Z",
+          "content_hash": "sha256:a16d0bef7e44aacb6356d3bf824e8bcf257fa4ed94039126024902793e82553a",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "1fda901a-222a-4b3e-8e20-ea80c3fbf1d2",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Pablo Hernández de Cos: the ‘consensus-builder’ taking over the ECB",
+          "url": "https://www.ft.com/content/1fda901a-222a-4b3e-8e20-ea80c3fbf1d2",
+          "published_at": "2026-11-26T16:02:36.000000Z",
+          "content_hash": "sha256:e35f73088fdb94d8d63e1ca7d3843b078e474a239458b0f3b47b462a5605827c",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
+          "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
+          "published_at": "2026-11-26T17:50:54.000000Z",
+          "content_hash": "sha256:945fa05ee1d1d2235a8ac0314933112f7e18f30bcee31a1da98459fe708549de",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/26/business/ecb-pablo-hernandez-de-cos.html",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "European Central Bank Chooses Pablo Hernández de Cos as Next President",
+          "url": "https://www.nytimes.com/2026/11/26/business/ecb-pablo-hernandez-de-cos.html",
+          "published_at": "2026-11-26T19:41:34.000000Z",
+          "content_hash": "sha256:47145b105d1e76d915914edfa32199711cf912812a23371f1bd0bd69c85d098f",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004097239",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Europe Has Picked a New Central Bank Chief. He’s in for a Bumpy Ride.",
+          "url": "https://www.wsj.com/world/europe/europe-has-picked-a-new-central-bank-chief-hes-in-for-a-bumpy-ride-7d6f7fea",
+          "published_at": "2026-11-26T18:00:00.000000Z",
+          "content_hash": "sha256:24ab450b51e925f3b53f4fc700660e08e52afa5c2b49cec67c02f8455e792c24",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "norse-atlantic-cancels-all-flights",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Norwegian airline suspends all flights and faces bankruptcy",
+        "body": {},
+        "lede": {
+          "text": "Norse Atlantic, a Norwegian budget airline, suspended all flights on Thursday and says it will file for bankruptcy unless it finds short-term funding soon; it is in talks with investors about a takeover.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1cb0210d-c8b4-46ef-b0c7-0cc469278d77",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Norsk flyselskab er tæt på konkurs og aflyser alle flyvninger",
+          "url": "https://www.kristeligt-dagblad.dk/norsk-flyselskab-er-taet-paa-konkurs-og-aflyser-alle-flyvninger",
+          "published_at": "2026-11-26T09:56:52.000000Z",
+          "content_hash": "sha256:02b135d0854c5313edd3e50f9d254695e1388fc65c6c25656170b1f80e928b86",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/flyselskab-pa-randen-af-konkurs",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Flyselskab på randen af konkurs",
+          "url": "https://borsen.dk/nyheder/virksomheder/flyselskab-pa-randen-af-konkurs",
+          "published_at": "2026-11-26T09:28:50.000000Z",
+          "content_hash": "sha256:3a801d12c3734f4e4d1e51893406d95bd6b9e420558b32f7a3013bb5bc7bf5af",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:9ceefd48-180d-44c5-8ba4-b26b094a1d7e",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Norsk flyselskab kæmper for overlevelse - aflyser flyvninger",
+          "url": "https://www.dr.dk/nyheder/seneste/norsk-flyselskab-kaemper-overlevelse-aflyser-flyvninger",
+          "published_at": "2026-11-26T08:15:18.000000Z",
+          "content_hash": "sha256:101739921076d199b078b4e4df00b61d286a8874c100b313671d7be17a20f345",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c9kgmd0ldy0lo",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Norse Atlantic suspends all flights as it faces potential collapse",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-11-26T14:28:22.000000Z",
+          "content_hash": "sha256:5bae873b6ba81f7b57066921d5d799057ea7e33817234d158ab56a34b21d1a6e",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/business/2026/nov/26/norse-atlantic-airways-suspends-all-flights-urgent-funding-plea",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Norse Atlantic Airways suspends all flights as it makes urgent funding plea",
+          "url": "https://www.theguardian.com/business/2026/nov/26/norse-atlantic-airways-suspends-all-flights-urgent-funding-plea",
+          "published_at": "2026-11-26T10:15:18.000000Z",
+          "content_hash": "sha256:f8f99cc7e5ecce20b14a70372470a5cc90b11337ae82aa0e8d4378ca7a2de044",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004097113",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "The Five-Year-Old Budget Airline That Halted Operations on Thanksgiving",
+          "url": "https://www.wsj.com/business/airlines/the-five-year-old-budget-airliner-that-halted-operations-on-thanksgiving-adca4a2f",
+          "published_at": "2026-11-26T13:17:00.000000Z",
+          "content_hash": "sha256:f2b6a481f5fd56b91b39c1672f3d03b03946442bb941a18e33d4bfb58afcd55b",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "c4affa94-263d-4bab-959a-b26fc7cc8077",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "European airlines brace for more bankruptcies after Norse suspends flights",
+          "url": "https://www.ft.com/content/c4affa94-263d-4bab-959a-b26fc7cc8077",
+          "published_at": "2026-11-26T15:51:41.000000Z",
+          "content_hash": "sha256:7685581bc58d49115f1ad90ea521a377b97fef348af5a61965734f822a790c8a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nvidia-stops-servers-southeast-asia",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Technology",
+      "copy": {
+        "headline": "Nvidia halts server shipments to four South-East Asian countries",
+        "body": {},
+        "lede": {
+          "text": "Nvidia, the chipmaker, has halted shipments of servers carrying its chips to Malaysia, Singapore, Thailand and Indonesia, after a new American rule requiring companies there to get licences to buy advanced AI chips.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "885439a1-b625-468f-ab32-40d2937958d3",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Nvidia stopper levering af servere til fire lande i Asien",
+          "url": "https://www.kristeligt-dagblad.dk/udland/nvidia-stopper-levering-af-servere-til-fire-lande-i-asien",
+          "published_at": "2026-11-26T09:52:00.000000Z",
+          "content_hash": "sha256:85741a6324c642ddab91c6f4b9c0e57e28099c2bbad2f4e1049d2f76fc91ed85",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/nvidia-stopper-chipleverancer-til-lande-i-sydostasien",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Nvidia stopper chipleverancer til lande i Sydøstasien",
+          "url": "https://borsen.dk/nyheder/virksomheder/nvidia-stopper-chipleverancer-til-lande-i-sydostasien",
+          "published_at": "2026-11-26T09:29:06.000000Z",
+          "content_hash": "sha256:11f65425f638e2afebe9f8e9d2b947fdc93d0000725bdc021b61d7c76ca062a4",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004097405",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
+          "url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0",
+          "published_at": "2026-11-26T17:06:00.000000Z",
+          "content_hash": "sha256:379368dd31f7668da25a7cdf9fe97baa83b6725ae24a7dfd76f3328d69d1d1e9",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "1beb609f-b125-402a-a4a4-0fb09bea8584",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "FirstFT: Nvidia halts chip shipments to south-east Asia",
+          "url": "https://www.ft.com/content/1beb609f-b125-402a-a4a4-0fb09bea8584",
+          "published_at": "2026-11-26T05:33:25.000000Z",
+          "content_hash": "sha256:6ea71c07f1dee649dbdc3dc631d3ca307b3a1d98d4e235fb59c5d2c7c1c4b111",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "7838a715-07d4-4605-aa60-21f5af2b2370",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Nvidia halts chip shipments to south-east Asia",
+          "url": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370",
+          "published_at": "2026-11-26T05:00:19.000000Z",
+          "content_hash": "sha256:24efab01ddbd81e281c951e8e64a37dec107efbdd52d2436ba50a8c545cad470",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
+          "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
+          "published_at": "2026-11-27T02:45:41.000000Z",
+          "content_hash": "sha256:273095293e3f1ba39513cbf305d0f392871bdb19aee0c9d36e0ec95c5960ea59",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-asks-putin-end-europe-aggression",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump says he asked Putin to end military aggression against Europe",
+        "body": {},
+        "lede": {
+          "text": "Donald Trump says he asked Vladimir Putin, Russia's president, at their meeting in China last week to 'pull back all military aggression' in Europe, so that Russia and Ukraine can reach a deal.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ce0ebefb-736a-49e9-8292-a8914d988274",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Trump opfordrer Putin til at stoppe aggressioner mod Europa",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-opfordrer-putin-til-stoppe-aggressioner-mod-europa",
+          "published_at": "2026-11-26T15:22:42.000000Z",
+          "content_hash": "sha256:cbe3354896637f6db5a2ecd3c0ecb5554b593743452edd8343d5b0263fcf3c9b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/trump-opfordrer-putin-til-at-traekke-sig-militaert-fra-europa",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Trump opfordrer Putin til at trække sig militært fra Europa",
+          "url": "https://borsen.dk/nyheder/udland/trump-opfordrer-putin-til-at-traekke-sig-militaert-fra-europa",
+          "published_at": "2026-11-26T15:23:23.000000Z",
+          "content_hash": "sha256:5a88f11d87e6abdedb62607c7d11e488606cc41f4c237b70bc6959c5bf123f27",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/live/2026/nov/26/eu-budget-summit-ukraine-russia-spain-serbia-elections-latest-news-updates",
+          "input_id": "export-2026-11-27-0430",
+          "original_title": "Trump says he wants Putin to ‘pull back all military aggression’ in Europe – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/nov/26/eu-budget-summit-ukraine-russia-spain-serbia-elections-latest-news-updates",
+          "published_at": "2026-11-26T15:59:13.000000Z",
+          "content_hash": "sha256:08ed091d2e1f319a222f573c59f1e8f854667dc729fb87e6314db3a9f9c70af7",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "tv2-charged-over-den-sorte-svane",
+      "cpr-register-second-breach-11000",
+      "three-states-refuse-ukraine-loan",
+      "climate-council-farm-target-gap",
+      "finance-bill-final-vote-pushed-back",
+      "youth-free-transport-in-doubt",
+      "pokemon-robbery-five-arrested",
+      "bank-deposits-record-october",
+      "plastic-slurry-spread-for-years",
+      "morkhoj-killing-three-life-terms",
+      "nationalmuseet-23-posts-cut",
+      "non-western-employment-70-per-cent",
+      "nationalbanken-storm-surge-bill",
+      "tv2-sune-roland-programme-director",
+      "kerteminde-votes-down-odense-port",
+      "military-sites-security-still-poor",
+      "centre-party-backs-kristersson",
+      "sweden-summons-russian-envoy-danish-plot",
+      "ecb-hernandez-de-cos-nominated",
+      "norse-atlantic-cancels-all-flights",
+      "nvidia-stops-servers-southeast-asia",
+      "trump-asks-putin-end-europe-aggression"
+    ]
+  }
+}

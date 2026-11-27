@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-11-27-morning",
+ "cutoff_at": "2026-11-27T04:30:00.000000Z",
+ "started_at": "2026-11-27T04:30:06.321190Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-11-27T04:30:06.684157Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-11-27T04:30:06.684519Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-11-27T04:30:06.977269Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-11-27T04:26:49.272697Z",
+   "age_minutes": 3.3
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-11-27T04:31:07.612403Z",
+   "articles": 3898,
+   "feeds": 132,
+   "failed_feeds": 0
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-11-27T04:31:07.886602Z",
+   "editions": [
+    "2026-11-26-morning",
+    "2026-11-25-morning",
+    "2026-11-24-morning",
+    "2026-11-23-morning",
+    "2026-11-22-morning",
+    "2026-11-21-morning",
+    "2026-11-20-morning",
+    "2026-11-19-morning",
+    "2026-11-18-morning",
+    "2026-11-17-morning",
+    "2026-11-16-morning",
+    "2026-11-15-morning",
+    "2026-11-14-morning",
+    "2026-11-13-morning"
+   ],
+   "threads": 22,
+   "next_edition_number": 53
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-11-27T04:38:01.209229Z",
+   "session": {
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 413.0,
+    "session_id": "e167019f-540f-4bf3-8918-4801404040f0",
+    "num_turns": 59,
+    "duration_ms": 412079,
+    "total_cost_usd": 5.521386999999999,
+    "is_error": false,
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "Edition 53 (2026-11-27-morning) has been selected: 23 stories, at most 24 allowed. `clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json` and `NOTES.md` are all written in the run directory, and `check-clusters` and `score` ran cleanly. The runner takes over from here for writing, checking and publishing.\n\n- **Lead:** the extraordinary EU budget summit broke up a day early without a deal. Before it, Frederiksen rejected Costa's draft budget, which the finance ministry says would raise Denmark's EU payments by 12.1 billion kroner a year.\n- **Secondaries:**\n  - TV 2 charged by police over the documentary \"Den sorte svane\".\n  - A second breach of the CPR register, exposing 11,000 people, with an 18-year-old charged.\n  - Only 24 of 27 EU states backing the 45 billion euro Ukraine loan.\n  - The Climate Council finding a 1.4 million tonne gap in the farm climate deal.\n  - The final vote on the 2027 finance bill pushed back a week.\n- **Briefs:** 17, from the Pokémon robbery arrests and record bank deposits to the ECB nomination, Norse Atlantic and Sweden's Centre Party backing Kristersson.\n\n**Departures from the ranking:**\n- **Too much Denmark:** 21 of the ranking's top 24 were in the Denmark section, against the handbook's half-page cap. I dropped eight lighter domestic items: holiday pay, the wine thieves, the Hövding helmet, the veterans' home, the Brønshøj robbery, the Copenhagen Central Station power failure, the nutcrackers and Queen Mary in Colombia.\n- **Promoted world stories:** I brought in eight stories that ranked low (25th to 85th) mostly because world-only stories are scored at 0.7. Norse Atlantic, for example, was carried by seven Danish outlets.\n\n**Two things to know:**\n- **Summit cluster:** the validator dissolved my first cluster (37 articles) as too large. I split it, then folded the Danish 12.1 billion figure back in. At 23 articles it passed.\n- **No foreign sources on the lead:** the subagent found no foreign coverage of the summit at all, which seems unlikely, so the lead cites Danish outlets only. I didn't open `window-linked.md` myself, as the desk instructions say.\n\nThe coverage note says all 132 feeds at 17 publishers were polled. The previous note's form said 22 publishers, but `feeds.json` today lists 17.",
+    "auth": "token"
+   },
+   "stories": 23
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-11-27T04:40:09.379451Z",
+   "stories": 23,
+   "sessions": 23,
+   "cost_usd": 4.2984,
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-11-27T04:45:10.615813Z",
+   "rounds": 1,
+   "struck": 1,
+   "send_back": [],
+   "fallen": [],
+   "resumed": false
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-11-27T04:45:10.910666Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-11-27T04:45:20.398234Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-11-27T04:45:20.586300Z",
+   "activated": true,
+   "web_stories": 23
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-11-27T04:45:20.592929Z",
+   "touched": 11,
+   "total": 43
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-11-27T04:45:23.940035Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-11-27T04:45:23.959776Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-11-27-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:fec98d9219ef9b4eccd80950b76f637b384a1fd9d4d1daece53050843137feef",
+   "path": "n/2026-11-27-morning/"
+  },
+  "receipt": {
+   "sequence": 53,
+   "manifest_sha256": "sha256:fec98d9219ef9b4eccd80950b76f637b384a1fd9d4d1daece53050843137feef",
+   "web_story_ids": [
+    "eu-summit-breaks-up-without-budget-deal",
+    "tv2-charged-over-den-sorte-svane",
+    "cpr-register-second-breach-11000",
+    "three-states-refuse-ukraine-loan",
+    "climate-council-farm-target-gap",
+    "finance-bill-final-vote-pushed-back",
+    "youth-free-transport-in-doubt",
+    "pokemon-robbery-five-arrested",
+    "bank-deposits-record-october",
+    "plastic-slurry-spread-for-years",
+    "morkhoj-killing-three-life-terms",
+    "nationalmuseet-23-posts-cut",
+    "non-western-employment-70-per-cent",
+    "nationalbanken-storm-surge-bill",
+    "tv2-sune-roland-programme-director",
+    "kerteminde-votes-down-odense-port",
+    "military-sites-security-still-poor",
+    "centre-party-backs-kristersson",
+    "sweden-summons-russian-envoy-danish-plot",
+    "ecb-hernandez-de-cos-nominated",
+    "norse-atlantic-cancels-all-flights",
+    "nvidia-stops-servers-southeast-asia",
+    "trump-asks-putin-end-europe-aggression"
+   ]
+  }
+ },
+ "updated_at": "2026-11-27T04:45:23.959908Z",
+ "elapsed_s": 917.7
+}
