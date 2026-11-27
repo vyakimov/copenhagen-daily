@@ -39,6 +39,15 @@ class ConfigError(Exception):
 class ProviderConfig(BaseModel):
     model_config = ConfigDict(extra="forbid")
     command: str
+    default_model: str | None = None
+    default_effort: str | None = None
+
+    @field_validator("default_effort")
+    @classmethod
+    def _validate_default_effort(cls, value: str | None) -> str | None:
+        if value is not None and not EFFORT_RE.fullmatch(value):
+            raise ValueError(f"default_effort {value!r} must match ^[a-z0-9_-]+$")
+        return value
 
 
 class RoleConfig(BaseModel):
@@ -68,6 +77,12 @@ class DeskModels(BaseModel):
             return self.providers[provider].command
         return DEFAULT_COMMANDS.get(provider, provider)
 
+    def defaults_for(self, provider: str) -> tuple[str | None, str | None]:
+        cfg = self.providers.get(provider)
+        if cfg is None:
+            return None, None
+        return cfg.default_model, cfg.default_effort
+
     @property
     def same_provider_check(self) -> bool:
         return self.writer.provider == self.checker.provider
@@ -90,14 +105,16 @@ class DeskModels(BaseModel):
         checker_model: str | None = None,
         supported_providers: dict[str, frozenset[str]] | None = None,
     ) -> DeskModels:
-        """Apply CLI overrides. Switching a role's provider clears its desk.yaml model and effort
-        unless a new model is also supplied, so a Claude model is never sent to Codex (or vice versa)."""
+        """Apply CLI overrides. Switching a role's provider replaces its old model and effort with
+        the target provider's configured defaults (unless a new model is supplied), so a Claude
+        model is never sent to Codex (or vice versa)."""
 
         def apply(role: RoleConfig, new_provider: str | None, new_model: str | None) -> RoleConfig:
             provider = new_provider or role.provider
             if new_provider and new_provider != role.provider:
-                model = new_model
-                effort = None
+                default_model, default_effort = self.defaults_for(provider)
+                model = new_model if new_model is not None else default_model
+                effort = default_effort
             else:
                 model = new_model if new_model is not None else role.model
                 effort = role.effort
@@ -218,9 +235,9 @@ def parse_desk_models(
             providers[name] = entry
 
     defaults = {
-        "editor": {"provider": "claude", "model": None, "effort": None},
-        "writer": {"provider": "claude", "model": None, "effort": None},
-        "checker": {"provider": "codex", "model": None, "effort": None},
+        "editor": {"provider": "claude"},
+        "writer": {"provider": "claude"},
+        "checker": {"provider": "codex"},
     }
     payload: dict[str, Any] = {"providers": providers}
     for role_name, default_role in defaults.items():
@@ -230,9 +247,20 @@ def parse_desk_models(
                     f"{role_name} cannot be null; omit it to inherit the default or provide a mapping with `provider`",
                     {"role": role_name},
                 )
-            payload[role_name] = config[role_name]
+            raw_role = config[role_name]
         else:
-            payload[role_name] = default_role
+            raw_role = default_role
+        if isinstance(raw_role, dict):
+            role_dict = dict(raw_role)
+            prov_entry = providers.get(role_dict.get("provider"))
+            if isinstance(prov_entry, dict):
+                if "model" not in role_dict and prov_entry.get("default_model") is not None:
+                    role_dict["model"] = prov_entry["default_model"]
+                if "effort" not in role_dict and prov_entry.get("default_effort") is not None:
+                    role_dict["effort"] = prov_entry["default_effort"]
+            payload[role_name] = role_dict
+        else:
+            payload[role_name] = raw_role
 
     try:
         models = DeskModels.model_validate(payload)

@@ -69,10 +69,42 @@ def test_unknown_provider_or_unsupported_editor_provider_fails_fast():
 
 def test_committed_desk_yaml_parses_with_production_defaults():
     models = parse_desk_models(load_desk_config(local=load_desk_config.__defaults__[0].with_name("nonexistent.yaml")))
-    assert models.editor.provider == "claude" and models.editor.model == "claude-opus-5-5"
-    assert models.writer.provider == "claude" and models.writer.model == "claude-opus-5-5"
-    assert models.checker.provider == "codex" and models.checker.model is None
+    assert models.editor.provider == "claude" and models.editor.model == "claude-opus-5-5" and models.editor.effort == "medium"
+    assert models.writer.provider == "claude" and models.writer.model == "claude-opus-5-5" and models.writer.effort == "medium"
+    assert models.checker.provider == "codex" and models.checker.model == "gpt-6.2-astra" and models.checker.effort == "low"
+    assert models.defaults_for("antigravity") == ("gemini-4-neon-medium", None)
     assert models.same_provider_check is False
+
+
+def test_provider_defaults_apply_on_cli_switch_and_local_overlay(tmp_path):
+    base = load_desk_config(local=tmp_path / "nonexistent.yaml")
+    models = parse_desk_models(base)
+
+    # CLI switches without explicit --*-model pick up each target provider's configured default.
+    codex_writer = models.with_overrides(writer_provider="codex")
+    assert codex_writer.writer.provider == "codex" and codex_writer.writer.model == "gpt-6.2-astra" and codex_writer.writer.effort == "low"
+
+    claude_checker = models.with_overrides(checker_provider="claude")
+    assert claude_checker.checker.provider == "claude" and claude_checker.checker.model == "claude-opus-5-5" and claude_checker.checker.effort == "medium"
+
+    agy_writer = models.with_overrides(writer_provider="antigravity")
+    assert agy_writer.writer.provider == "antigravity" and agy_writer.writer.model == "gemini-4-neon-medium" and agy_writer.writer.effort is None
+
+    agy_high = models.with_overrides(checker_provider="antigravity", checker_model="gemini-4-neon-high")
+    assert agy_high.checker.provider == "antigravity" and agy_high.checker.model == "gemini-4-neon-high" and agy_high.checker.effort is None
+
+    # Local overlay omitting model/effort inherits from providers.<name>; explicit null stays null.
+    local = tmp_path / "desk.local.yaml"
+    local.write_text("writer:\n  provider: antigravity\nchecker:\n  provider: codex\n  model: null\n")
+    overlaid = parse_desk_models(load_desk_config(local=local))
+    assert overlaid.writer.model == "gemini-4-neon-medium" and overlaid.writer.effort is None
+    assert overlaid.checker.model is None and overlaid.checker.effort == "low"
+
+    # Omitted role blocks also inherit from their default provider's defaults.
+    omitted = parse_desk_models(
+        {"providers": {"codex": {"command": "codex", "default_model": "gpt-6.2-astra", "default_effort": "low"}}}
+    )
+    assert omitted.checker.provider == "codex" and omitted.checker.model == "gpt-6.2-astra" and omitted.checker.effort == "low"
 
 
 def test_legacy_config_keys_null_role_and_unsafe_effort_fail_fast():

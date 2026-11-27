@@ -109,7 +109,9 @@ the bucket, the distribution id, the CLI profile, or a local model override, liv
 `var/desk.local.yaml`, which git ignores and which is laid over the committed file when the desk
 starts: `delivery`, `notify`, and each `providers.<name>` block merge one level deep, while an
 `editor`, `writer`, or `checker` block replaces the committed role wholesale so switching provider
-never carries over the old provider's model. Without a `delivery.bucket`, delivery is skipped.
+never carries over the old provider's model (omitted `model` or `effort` fields inherit from
+`providers.<name>.default_model` and `default_effort`, while explicit `null` keeps the CLI default).
+Without a `delivery.bucket`, delivery is skipped.
 
 ## The desk's own login
 

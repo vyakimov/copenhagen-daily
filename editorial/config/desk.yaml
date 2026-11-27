@@ -2,32 +2,39 @@
 # says where things are and which providers and models run the sessions.
 publish_root: publisher/var/evaluation/site   # block 3's publish root; relative paths are from the repository root
 
-# CLI binaries per provider.
+# CLI binaries and per-provider default model/reasoning level (used whenever a role selects or
+# switches to that provider without specifying its own `model` or `effort`).
 providers:
   claude:
     command: claude
+    default_model: claude-opus-5-5
+    default_effort: medium
   codex:
     command: codex
+    default_model: gpt-6.2-astra
+    default_effort: low
   antigravity:
     command: agy
+    default_model: gemini-4-neon-medium
+    default_effort: null
 
 # Role assignments. Each role picks a provider (claude, codex, or antigravity), an optional model
 # (null keeps that provider's CLI default), and an optional reasoning effort passed through to the
 # CLI (null keeps the CLI default). `editor` requires a provider with `desk` capability (currently `claude`).
 # In var/desk.local.yaml a role block replaces the whole block here so switching provider never
-# inherits the old provider's model.
+# inherits the old provider's model; omitted `model`/`effort` fields inherit from `providers.<name>`.
 editor:
   provider: claude
   model: claude-opus-5-5
-  effort: null
+  effort: medium
 writer:
   provider: claude
   model: claude-opus-5-5
-  effort: null
+  effort: medium
 checker:
   provider: codex
-  model: null
-  effort: null
+  model: gpt-6.2-astra
+  effort: low
 
 collect_before_export: true                    # poll block 1 once before exporting the window
 commit_runs: true                              # git-commit the run directory after an activated publish
