@@ -16,37 +16,63 @@ from __future__ import annotations
 import concurrent.futures
 import datetime as dt
 import fcntl
-import re
-import threading
 import hashlib
 import json
-import os
+import re
 import subprocess
-import traceback
 import sys
+import tempfile
+import threading
 import time
+import traceback
 import zoneinfo
 from pathlib import Path
 from typing import Any, Callable
-
-import yaml
 
 from . import blocks
 from .blocks import BlockError
 from .build import BuildError, build_edition, spec_story, validate_story_copy, write_edition
 from .bundle import BundleError, load_bundle
 from .clusters import check_clusters, write_checked  # noqa: F401 -- re-exported for the desk
+from .config import (  # noqa: F401 -- load_desk_config re-exported for callers/tests
+    DESK_CONFIG,
+    DESK_LOCAL_CONFIG,
+    DeskModels,
+    RoleConfig,
+    load_desk_config,
+    parse_desk_models,
+)
 from .contract import validate_edition
 from .deliver import deliver
 from .lookups import wikipedia_summary
-from .notify import notify
 from .memory import build_memory, load_registry, save_registry, write_memory
+from .notify import notify
 from .paths import EDITORIAL, REPO, RUNS, VAR
 from .policy import Policy
-from .verdicts import apply_verdicts, check_input, coverage_problems, send_back_doc, strict_verdicts_schema, validate_verdicts, without_nulls
+from .providers import build_provider_pool
+from .providers.base import (
+    ProviderPool,
+    SessionFailure,
+    SessionResult,
+    SessionSpec,
+    now_utc,
+    parse_json_object,
+    read_secret,  # noqa: F401 -- re-exported
+    run_raw_command,
+)
+from .providers.claude import ClaudeAuth, ClaudeProvider, claude_oauth_token  # noqa: F401
+from .providers.codex import CodexAuth, CodexProvider  # noqa: F401
+from .verdicts import (
+    apply_verdicts,
+    check_input,
+    coverage_problems,
+    send_back_doc,
+    strict_verdicts_schema,
+    validate_verdicts,
+    without_nulls,
+)
 from .window import build_window, write_window
 
-DESK_CONFIG = EDITORIAL / "config" / "desk.yaml"
 LOCK_PATH = VAR / "run.lock"
 # The desk actions an editor session may call. `run` is deliberately absent: a session must never
 # start another run, publish, or reach block 1 or block 3 through the wrapper.
@@ -62,32 +88,7 @@ SMALL_FILES = [
     "NOTES.md", "status.json", "stories",
 ]
 
-
-class RunFailure(Exception):
-    def __init__(self, error_type: str, message: str, details: dict[str, Any] | None = None):
-        super().__init__(message)
-        self.error_type = error_type
-        self.details = details or {}
-
-
-DESK_LOCAL_CONFIG = VAR / "desk.local.yaml"
-
-
-def load_desk_config(path: Path = DESK_CONFIG, local: Path = DESK_LOCAL_CONFIG) -> dict[str, Any]:
-    """config/desk.yaml, with var/desk.local.yaml laid over it one level deep. The committed file
-    holds the shape and the defaults; the local file, which git ignores, holds this deployment's
-    names: the bucket, the distribution, the CLI profile, the kitchen screen's host and path."""
-    with path.open(encoding="utf8") as handle:
-        config = yaml.safe_load(handle) or {}
-    if local.is_file():
-        with local.open(encoding="utf8") as handle:
-            overlay = yaml.safe_load(handle) or {}
-        for key, value in overlay.items():
-            if isinstance(value, dict) and isinstance(config.get(key), dict):
-                config[key] = {**config[key], **value}
-            else:
-                config[key] = value
-    return config
+RunFailure = SessionFailure
 
 
 def _digest(path: Path) -> str | None:
@@ -98,7 +99,7 @@ def _digest(path: Path) -> str | None:
 
 
 def _now() -> str:
-    return dt.datetime.now(dt.UTC).strftime("%Y-%m-%dT%H:%M:%S.%fZ")
+    return now_utc()
 
 
 def cutoff_for(date: str, policy: Policy) -> str:
@@ -118,321 +119,220 @@ def edition_date_for(cutoff: str, policy: Policy) -> str:
 # The sessions
 
 
-def _session_record(run_dir: Path, name: str, record: dict[str, Any]) -> None:
-    sessions = run_dir / "sessions"
-    sessions.mkdir(exist_ok=True)
-    (sessions / f"{name}.json").write_text(json.dumps(record, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+def _write_json_atomic(path: Path, doc: Any) -> None:
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+    tmp.replace(path)
 
 
-OAUTH_TOKEN_PATH = VAR / "claude-oauth.env"
-CLAUDE_REJECTIONS = ("Failed to authenticate", "authentication_error", "rate_limit", "rate limit", "usage limit", "hit your limit", "429")
-API_KEY_PATH = VAR / "claude-api-key.env"
-AUTH_FALLBACK_RECORD = "auth-fallback.json"
+def _to_record(result: SessionResult | dict[str, Any]) -> dict[str, Any]:
+    return result.to_record() if isinstance(result, SessionResult) else result
 
 
-def read_secret(path: Path, key: str) -> str | None:
-    """A secret kept in var: the bare value on its own line, or `KEY=value`. None without the file or a value."""
-    if not path.is_file():
-        return None
-    for line in path.read_text(encoding="utf8").splitlines():
-        line = line.strip()
-        if not line or line.startswith("#"):
-            continue
-        if "=" in line:
-            name, value = line.split("=", 1)
-            if name.strip() != key:
-                continue
-            line = value.strip().strip('"').strip("'")
-        return line or None
-    return None
+def _resolve_role(
+    role_name: str,
+    config: dict[str, Any] | None,
+    models: DeskModels | None,
+    pool: ProviderPool | None,
+    *,
+    claude_auth: ClaudeAuth | None = None,
+    codex_auth: CodexAuth | None = None,
+) -> tuple[RoleConfig, Any]:
+    resolved = models if models is not None else parse_desk_models(config or load_desk_config())
+    active_pool = (
+        pool
+        if pool is not None
+        else build_provider_pool(resolved, claude_auth=claude_auth, codex_auth=codex_auth)
+    )
+    role = resolved.role(role_name)
+    return role, active_pool.get(role.provider)
 
 
-def claude_oauth_token(path: Path | None = None) -> str | None:
-    """The long-lived token from `claude setup-token`, kept in var/claude-oauth.env."""
-    return read_secret(OAUTH_TOKEN_PATH if path is None else path, "CLAUDE_CODE_OAUTH_TOKEN")
-
-
-
-
-class ClaudeAuth:
-    """Which credential the Claude sessions of one run carry.
-
-    The token from var/claude-oauth.env comes first. The API key from var/claude-api-key.env is the
-    fallback, used only when there is no token or a session failed to authenticate with it, and from
-    then on for the rest of the run: one invalid token is invalid for every session. A new run starts
-    over with the token. The owner is told the first time a run moves to the key, since the key is
-    billed and the token needs renewing. The codex checker never sees either credential."""
-
-    def __init__(self, token_path: Path | None = None, key_path: Path | None = None, notifier: Callable[[str, str], Any] | None = None, edition_id: str = ""):
-        self.token_path = token_path
-        self.key_path = key_path
-        self.notifier = notifier
-        self.edition_id = edition_id
-        self.on_key = False
-
-    def token(self) -> str | None:
-        return read_secret(OAUTH_TOKEN_PATH if self.token_path is None else self.token_path, "CLAUDE_CODE_OAUTH_TOKEN")
-
-    def key(self) -> str | None:
-        return read_secret(API_KEY_PATH if self.key_path is None else self.key_path, "ANTHROPIC_API_KEY")
-
-    @staticmethod
-    def rejected(record: dict[str, Any]) -> bool:
-        """Whether a session's record says the credential, not the work, was refused: a failed login,
-        or the plan's rate or usage limit, which the key is not subject to."""
-        result = str(record.get("result") or "")
-        return bool(record.get("is_error")) and any(mark in result for mark in CLAUDE_REJECTIONS)
-
-    def env(self, run_dir: Path | None = None, session: str = "") -> dict[str, str] | None:
-        """The session's environment: the runner's plus one credential, or None to inherit as is."""
-        base = {k: v for k, v in os.environ.items() if k not in ("CLAUDE_CODE_OAUTH_TOKEN", "ANTHROPIC_API_KEY")}
-        if not self.on_key:
-            token = self.token()
-            if token:
-                return {**base, "CLAUDE_CODE_OAUTH_TOKEN": token}
-            if self.fall_back("token_missing", run_dir, session):
-                return {**base, "ANTHROPIC_API_KEY": str(self.key())}
-            return None
-        key = self.key()
-        return {**base, "ANTHROPIC_API_KEY": key} if key else None
-
-    def fall_back(self, reason: str, run_dir: Path | None, session: str, detail: str = "") -> bool:
-        """Move the run to the API key if there is one; tell the owner the first time. False without a key."""
-        key = self.key()
-        if not key:
-            return False
-        if self.on_key:
-            return True
-        self.on_key = True
-        if run_dir is not None:
-            _session_record(run_dir, AUTH_FALLBACK_RECORD.removesuffix(".json"), {"reason": reason, "session": session, "detail": detail, "at": _now()})
-        self._tell(reason, detail)
-        return True
-
-    def _tell(self, reason: str, detail: str = "") -> None:
-        if not self.notifier:
-            return
-        edition = self.edition_id or "today's edition"
-        subject = f"Copenhagen Daily: {edition} is running on the API key"
-        why = "there is no token in editorial/var/claude-oauth.env" if reason == "token_missing" else f"a session was refused on the token in editorial/var/claude-oauth.env ({detail or 'login, rate or usage limit'})"
-        body = (
-            f"The Claude sessions of {edition} are using the API key from editorial/var/claude-api-key.env because {why}. "
-            "The run goes on, billed to the key. Mint a new token at the keyboard with `claude setup-token > editorial/var/claude-oauth.env` "
-            "so the next run is back on the subscription; every run tries the token first."
-        )
-        try:
-            self.notifier(subject, body)
-        except Exception as exc:  # noqa: BLE001 -- a failed notification must not stop the paper; the record in the run directory remains.
-            sys.stderr.write(f"notification failed: {exc}\nNOTIFY {subject}\n{body}\n")
-
-
-AUTH = ClaudeAuth()
-
-CODEX_KEY_PATH = VAR / "codex-api-key.env"
-CODEX_KEY_HOME = VAR / "codex-api-home"
-CODEX_REJECTIONS = ("401 Unauthorized", "Missing bearer", "403 Forbidden", "Quota exceeded", "usage limit", "rate limit", "429", "not logged in", "Not logged in")
-
-
-class CodexAuth:
-    """Which login the codex checker runs under.
-
-    Codex reads its login from `$CODEX_HOME/auth.json` (by default `~/.codex`), the owner's ChatGPT
-    login, and ignores an API key in the environment. The fallback is a second codex home in var,
-    logged in once with the key from var/codex-api-key.env through `codex login --with-api-key` and
-    carrying a copy of the owner's config.toml so the model settings are the same. A checker that
-    fails on its login or its quota is run once more in that home, and the run stays there; the next
-    run starts over with the ChatGPT login. The owner is told the first time, since the key is billed."""
-
-    def __init__(self, key_path: Path | None = None, key_home: Path | None = None, notifier: Callable[[str, str], Any] | None = None, edition_id: str = "", codex_command: str = "codex"):
-        self.key_path = CODEX_KEY_PATH if key_path is None else key_path
-        self.key_home = CODEX_KEY_HOME if key_home is None else key_home
-        self.notifier = notifier
-        self.edition_id = edition_id
-        self.codex_command = codex_command
-        self.on_key = False
-
-    def key(self) -> str | None:
-        return read_secret(self.key_path, "OPENAI_API_KEY")
-
-    @staticmethod
-    def rejected(record: dict[str, Any]) -> bool:
-        text = str(record.get("stderr_tail") or "") + str(record.get("stdout") or "")
-        return record.get("exit_code") != 0 and any(mark in text for mark in CODEX_REJECTIONS)
-
-    def env(self, run_dir: Path | None = None, session: str = "") -> dict[str, str] | None:
-        if not self.on_key:
-            return None
-        return {**os.environ, "CODEX_HOME": str(self.key_home)}
-
-    def fall_back(self, reason: str, run_dir: Path | None, session: str, detail: str = "") -> bool:
-        key = self.key()
-        if not key:
-            return False
-        if self.on_key:
-            return True
-        self.log_in(key)
-        self.on_key = True
-        if run_dir is not None:
-            _session_record(run_dir, "auth-fallback-codex", {"reason": reason, "session": session, "detail": detail, "at": _now()})
-        self._tell(detail)
-        return True
-
-    def log_in(self, key: str) -> None:
-        """Log the key into its own codex home, fresh each time, with the owner's config beside it."""
-        self.key_home.mkdir(parents=True, exist_ok=True)
-        (self.key_home / "auth.json").unlink(missing_ok=True)
-        subprocess.run(
-            [self.codex_command, "login", "--with-api-key"], input=key, text=True, check=True, capture_output=True, timeout=60,
-            env={**os.environ, "CODEX_HOME": str(self.key_home)},
-        )
-        owner_home = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
-        config = owner_home / "config.toml"
-        if config.is_file():
-            (self.key_home / "config.toml").write_text(config.read_text(encoding="utf8"), encoding="utf8")
-
-    def _tell(self, detail: str = "") -> None:
-        if not self.notifier:
-            return
-        edition = self.edition_id or "today's edition"
-        subject = f"Copenhagen Daily: the codex checker of {edition} is running on the API key"
-        body = (
-            f"The codex checker of {edition} was refused on the ChatGPT login ({detail or 'login, rate or usage limit'}), so it is running on the API key from "
-            "editorial/var/codex-api-key.env, in its own codex home under editorial/var. The run goes on, billed to the key. "
-            "Run `codex login` at the keyboard to restore the ChatGPT login; every run tries it first."
-        )
-        try:
-            self.notifier(subject, body)
-        except Exception as exc:  # noqa: BLE001 -- a failed notification must not stop the paper; the record in the run directory remains.
-            sys.stderr.write(f"notification failed: {exc}\nNOTIFY {subject}\n{body}\n")
-
-
-CODEX_AUTH = CodexAuth()
-
-
-def _headless(command: list[str], cwd: Path, timeout: int, name: str, run_dir: Path, limit: str, auth: ClaudeAuth | CodexAuth | None = None) -> dict[str, Any]:
-    """Run a session once; a session whose credential was rejected is run once more on the API key
-    when `auth` can fall back, and both attempts are on record."""
-    env = auth.env(run_dir, name) if auth is not None else None
-    record = _headless_once(command, cwd, timeout, name, run_dir, limit, env)
-    if auth is not None and auth.rejected(record) and not auth.on_key:
-        reason = "login_rejected" if isinstance(auth, CodexAuth) else "token_rejected"
-        detail = str(record.get("result") or "")[:200] if isinstance(auth, ClaudeAuth) else next((line for line in str(record.get("stderr_tail") or "").splitlines() if line.startswith("ERROR")), "")[:200]
-        if auth.fall_back(reason, run_dir, name, detail):
-            record = _headless_once(command, cwd, timeout, f"{name}-api-key", run_dir, limit, auth.env(run_dir, name))
-    if record["exit_code"] != 0 or record.get("is_error"):
-        raise RunFailure(f"{name.split('-')[0]}_failed", f"{name} exited {record['exit_code']}", {"record": record})
-    if auth is not None:
-        record["auth"] = "api_key" if auth.on_key else ("chatgpt" if isinstance(auth, CodexAuth) else "token")
-    return record
-
-
-def _headless_once(command: list[str], cwd: Path, timeout: int, name: str, run_dir: Path, limit: str, env: dict[str, str] | None) -> dict[str, Any]:
-    started = time.monotonic()
-    try:
-        proc = blocks.run_in_group(command, cwd=cwd, timeout=timeout, env=env)
-    except subprocess.TimeoutExpired as exc:
-        _session_record(run_dir, name, {"command": command[:2], "timed_out_after_s": timeout})
-        raise RunFailure(f"{limit}_timeout", f"{name} ran past its wall clock of {timeout}s", {"limit": limit}) from exc
-    elapsed = round(time.monotonic() - started, 1)
-    if proc.stderr:
-        sys.stderr.write(proc.stderr[-4000:])
-    record: dict[str, Any] = {"command": command[:2], "exit_code": proc.returncode, "elapsed_s": elapsed}
-    if proc.returncode != 0 and proc.stderr:
-        record["stderr_tail"] = proc.stderr[-1500:]
-    try:
-        result = json.loads(proc.stdout) if proc.stdout.strip().startswith("{") else {"stdout": proc.stdout[-4000:]}
-    except json.JSONDecodeError:
-        result = {"stdout": proc.stdout[-4000:]}
-    for key in ("session_id", "num_turns", "duration_ms", "total_cost_usd", "is_error", "subtype", "permission_denials", "result"):
-        if key in result:
-            record[key] = result[key]
-    _session_record(run_dir, name, record)
-    return record
-
-
-def invoke_editor(mode: str, run_dir: Path, timeout: int, config: dict[str, Any] | None = None, max_turns: int | None = None, auth: ClaudeAuth | None = None) -> dict[str, Any]:
-    config = config or load_desk_config()
-    wrapper = EDITORIAL / "edit_news.sh"
+def invoke_editor(
+    mode: str,
+    run_dir: Path,
+    timeout: int,
+    config: dict[str, Any] | None = None,
+    max_turns: int | None = None,
+    *,
+    models: DeskModels | None = None,
+    pool: ProviderPool | None = None,
+    auth: ClaudeAuth | None = None,
+) -> SessionResult:
+    role, provider = _resolve_role("editor", config, models, pool, claude_auth=auth)
     prompt = (
         f"Read {REPO / 'skills' / 'editorial-desk' / 'SKILL.md'} and follow it exactly. "
         f"Run directory: {run_dir}. Edition id: {run_dir.name}. Mode: {mode}."
     )
-    command = [
-        config.get("editor_command", "claude"), "-p", prompt,
-        "--output-format", "json", "--permission-mode", "acceptEdits", "--add-dir", str(REPO),
-        "--allowedTools", ",".join(f"Bash({wrapper} {action} *)" for action in EDITOR_ACTIONS),
-        "--disallowedTools", "WebFetch,WebSearch",
-        "--strict-mcp-config", "--no-session-persistence",
-    ]
-    if max_turns:
-        command += ["--max-turns", str(max_turns)]
-    if config.get("editor_model"):
-        command += ["--model", config["editor_model"]]
-    return _headless(command, cwd=run_dir, timeout=timeout, name=f"editor-{mode}-{_now()[:19]}", run_dir=run_dir, limit="editor", auth=AUTH if auth is None else auth)
-
-
-def invoke_writer(brief: Path, timeout: int, config: dict[str, Any] | None = None, max_turns: int | None = None, auth: ClaudeAuth | None = None) -> dict[str, Any]:
-    """One story's writing session: it may read, and only read, and its final message is the copy.
-
-    Its working directory is the story's own, holding the brief and nothing else, and no other
-    directory is added, so a headless session is denied any read outside it: the whole window, the
-    other stories' briefs and the desk's files are out of reach, not merely out of the prompt. The
-    skill text, the style guide and the guidelines travel inside the brief for the same reason."""
-    config = config or load_desk_config()
-    run_dir = brief.parents[2]
-    prompt = (
-        f"Read {brief.name} in your working directory and follow its `skill` text exactly. "
-        "Your final message is the story JSON and nothing else."
+    spec = SessionSpec(
+        name=f"editor-{mode}-{_now()[:19]}",
+        limit="editor",
+        profile="desk",
+        prompt=prompt,
+        cwd=run_dir,
+        run_dir=run_dir,
+        timeout=timeout,
+        model=role.model,
+        effort=role.effort,
+        max_turns=max_turns,
+        add_dirs=(REPO,),
+        allowed_desk_actions=EDITOR_ACTIONS,
     )
-    command = [
-        config.get("editor_command", "claude"), "-p", prompt,
-        "--output-format", "json", "--tools", "Read",
-        "--disallowedTools", "Bash,Write,Edit,MultiEdit,NotebookEdit,WebFetch,WebSearch,Agent,Task",
-        "--strict-mcp-config", "--no-session-persistence",
-    ]
-    if max_turns:
-        command += ["--max-turns", str(max_turns)]
-    model = config.get("writer_model") or config.get("editor_model")
-    if model:
-        command += ["--model", model]
-    return _headless(command, cwd=brief.parent, timeout=timeout, name=f"writer-{brief.parent.name}-{_now()[:19]}", run_dir=run_dir, limit="writer", auth=AUTH if auth is None else auth)
+    return provider.run(spec)
 
 
-def invoke_checker(run_dir: Path, timeout: int, config: dict[str, Any] | None = None, max_turns: int | None = None, auth: ClaudeAuth | None = None, codex_auth: CodexAuth | None = None) -> dict[str, Any]:
-    config = config or load_desk_config()
-    tool = config.get("checker", "claude")
-    session_auth: ClaudeAuth | CodexAuth | None = None
-    if tool == "codex":
-        session_auth = CODEX_AUTH if codex_auth is None else codex_auth
-        session_auth.codex_command = config.get("codex_command", "codex")
+def invoke_writer(
+    brief: Path,
+    timeout: int,
+    config: dict[str, Any] | None = None,
+    max_turns: int | None = None,
+    *,
+    models: DeskModels | None = None,
+    pool: ProviderPool | None = None,
+    auth: ClaudeAuth | None = None,
+    codex_auth: CodexAuth | None = None,
+) -> SessionResult:
+    """One story's writing session: isolated to that story's brief alone, answering with JSON copy.
+
+    On Claude, the default uses `--tools Read` inside `stories/<id>/` with no other directory added.
+    On non-Claude providers (e.g. Codex), the brief travels inline on stdin into an empty temp
+    directory outside the repository with all tools disabled (`text_only`), so the writer has zero
+    filesystem or shell access."""
+    role, provider = _resolve_role(
+        "writer", config, models, pool, claude_auth=auth, codex_auth=codex_auth
+    )
+    run_dir = brief.parents[2]
+    name = f"writer-{brief.parent.name}-{_now()[:19]}"
+    if provider.name == "claude":
+        prompt = (
+            f"Read {brief.name} in your working directory and follow its `skill` text exactly. "
+            "Your final message is the story JSON and nothing else."
+        )
+        spec = SessionSpec(
+            name=name,
+            limit="writer",
+            profile="read_dir",
+            prompt=prompt,
+            cwd=brief.parent,
+            run_dir=run_dir,
+            timeout=timeout,
+            model=role.model,
+            effort=role.effort,
+            max_turns=max_turns,
+        )
+        return provider.run(spec)
+
+    brief_text = brief.read_text(encoding="utf8")
+    prompt = (
+        "Follow the `skill` text inside the JSON brief below exactly. "
+        "Your final message must be the story copy as one JSON object and nothing else."
+    )
+    with tempfile.TemporaryDirectory(prefix="writer-") as empty_dir:
+        spec = SessionSpec(
+            name=name,
+            limit="writer",
+            profile="text_only",
+            prompt=prompt,
+            stdin_text=brief_text,
+            cwd=Path(empty_dir),
+            run_dir=run_dir,
+            timeout=timeout,
+            model=role.model,
+            effort=role.effort,
+            max_turns=max_turns,
+        )
+        return provider.run(spec)
+
+
+def invoke_checker(
+    run_dir: Path,
+    timeout: int,
+    config: dict[str, Any] | None = None,
+    max_turns: int | None = None,
+    *,
+    models: DeskModels | None = None,
+    pool: ProviderPool | None = None,
+    auth: ClaudeAuth | None = None,
+    codex_auth: CodexAuth | None = None,
+    codex_text_only: bool = False,
+) -> SessionResult:
+    """Verify every sentence in `check-input.json` against its evidence, writing `verdicts.json`
+    atomically from the runner so no checker session ever needs write permission."""
+    role, provider = _resolve_role(
+        "checker", config, models, pool, claude_auth=auth, codex_auth=codex_auth
+    )
+    schema_path = run_dir / "sessions" / "verdicts.strict.schema.json"
+    schema_path.parent.mkdir(exist_ok=True)
+    schema_path.write_text(json.dumps(strict_verdicts_schema(), indent=1) + "\n", encoding="utf8")
+    name = f"checker-{_now()[:19]}"
+
+    if provider.name == "codex" and not codex_text_only:
         prompt = (
             f"Read {EDITORIAL / 'VERIFIER.md'} and follow it exactly. Read {run_dir / 'check-input.json'}. "
             "Your final message is the verdicts JSON and nothing else."
         )
-        schema_path = run_dir / "sessions" / "verdicts.strict.schema.json"
-        schema_path.parent.mkdir(exist_ok=True)
-        schema_path.write_text(json.dumps(strict_verdicts_schema(), indent=1) + "\n", encoding="utf8")
-        command = [
-            config.get("codex_command", "codex"), "exec", "--skip-git-repo-check", "-s", "read-only", "--ephemeral",
-            "--output-schema", str(schema_path), "-o", str(run_dir / "verdicts.json"), "-C", str(run_dir),
-        ]
-        if config.get("checker_model"):
-            command += ["-m", config["checker_model"]]
-        command.append(prompt)
+        spec = SessionSpec(
+            name=name,
+            limit="checker",
+            profile="read_dir",
+            prompt=prompt,
+            cwd=run_dir,
+            run_dir=run_dir,
+            timeout=timeout,
+            model=role.model,
+            effort=role.effort,
+            output_schema=schema_path,
+        )
+        result = provider.run(spec)
     else:
-        prompt = f"Read {REPO / 'skills' / 'editorial-checker' / 'SKILL.md'} and follow it exactly. Run directory: {run_dir}."
-        command = [
-            config.get("editor_command", "claude"), "-p", prompt,
-            "--output-format", "json", "--permission-mode", "acceptEdits", "--add-dir", str(REPO),
-            "--disallowedTools", "WebFetch,WebSearch,Bash",
-            "--strict-mcp-config", "--no-session-persistence",
-        ]
-        if max_turns:
-            command += ["--max-turns", str(max_turns)]
-        if config.get("checker_model"):
-            command += ["--model", config["checker_model"]]
-        session_auth = AUTH if auth is None else auth
-    return _headless(command, cwd=run_dir, timeout=timeout, name=f"checker-{_now()[:19]}", run_dir=run_dir, limit="checker", auth=session_auth)
+        verifier_text = (EDITORIAL / "VERIFIER.md").read_text(encoding="utf8")
+        check_input_text = (run_dir / "check-input.json").read_text(encoding="utf8")
+        prompt = (
+            "Follow the verifier brief below exactly against the `check-input.json` payload that follows it. "
+            "Your final message is the verdicts JSON object and nothing else."
+        )
+        payload = f"{verifier_text}\n\n---\n\n# check-input.json\n\n```json\n{check_input_text}\n```"
+        with tempfile.TemporaryDirectory(prefix="checker-") as empty_dir:
+            spec = SessionSpec(
+                name=name,
+                limit="checker",
+                profile="text_only",
+                prompt=prompt,
+                stdin_text=payload,
+                cwd=Path(empty_dir),
+                run_dir=run_dir,
+                timeout=timeout,
+                model=role.model,
+                effort=role.effort,
+                max_turns=max_turns,
+                output_schema=schema_path,
+            )
+            result = provider.run(spec)
+
+    if isinstance(result.structured_output, dict):
+        verdicts_doc: dict[str, Any] = result.structured_output
+    else:
+        try:
+            verdicts_doc = parse_json_object(str(result.text or ""))
+        except ValueError as exc:
+            raise RunFailure(
+                "verdicts_invalid",
+                "the checker's answer is not a JSON object",
+                {"record": result.to_record()},
+            ) from exc
+    _write_json_atomic(run_dir / "verdicts.json", verdicts_doc)
+    return result
+
+
+def _headless(
+    command: list[str],
+    cwd: Path,
+    timeout: float,
+    name: str,
+    run_dir: Path,
+    limit: str,
+) -> dict[str, Any]:
+    return run_raw_command(command, cwd=cwd, timeout=timeout, name=name, run_dir=run_dir, limit=limit)
 
 
 def _git(*args: str) -> None:
@@ -480,11 +380,15 @@ class Runner:
         collect_max_attempts: int = 20,
         collect_max_age_minutes: int = 20,
         now: Callable[[], str] = _now,
+        models: DeskModels | None = None,
+        cli_versions: dict[str, str | None] | None = None,
     ):
         self.collect_wait_seconds = collect_wait_seconds
         self.collect_max_attempts = collect_max_attempts
         self.collect_max_age_minutes = collect_max_age_minutes
         self.now = now
+        self.models = models
+        self.cli_versions = cli_versions
         self.repo = repo
         self.notifier = notifier
         self.deliverer = deliverer
@@ -522,6 +426,14 @@ class Runner:
             "failure": None,
             "published": None,
         }
+        if models is not None:
+            self.status["roles"] = {
+                name: models.role(name).model_dump() for name in ("editor", "writer", "checker")
+            }
+            if models.same_provider_check:
+                self.status["same_provider_check"] = True
+        if cli_versions is not None:
+            self.status["cli_versions"] = cli_versions
 
     # -- bookkeeping ---------------------------------------------------------------------------------
 
@@ -814,9 +726,15 @@ class Runner:
         if self._desk_on_disk_is_usable():
             self._phase("editor", resumed=True)
             return
-        record = self._session(lambda: self.editor("desk", self.run_dir, self._budget(self.policy.limits.editor_minutes)))
+        raw = self._session(lambda: self.editor("desk", self.run_dir, self._budget(self.policy.limits.editor_minutes)))
+        record = _to_record(raw)
         selection = self._selection()
-        self._phase("editor", session=record, stories=len(selection["stories"]))
+        extra: dict[str, Any] = {}
+        if record.get("provider"):
+            extra["provider"] = record["provider"]
+        if record.get("resolved_model") or record.get("model"):
+            extra["model"] = record.get("resolved_model") or record.get("model")
+        self._phase("editor", session=record, stories=len(selection["stories"]), **extra)
 
     # -- the writers ---------------------------------------------------------------------------------
 
@@ -873,28 +791,12 @@ class Runner:
 
     @staticmethod
     def _write_json_atomic(path: Path, doc: Any) -> None:
-        tmp = path.with_name(path.name + ".tmp")
-        tmp.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
-        tmp.replace(path)
+        _write_json_atomic(path, doc)
 
     @staticmethod
     def _parse_copy(text: str) -> dict[str, Any]:
         """The writer's final message, as JSON: bare, or fenced, or with words around it."""
-        candidates = [text.strip()]
-        fenced = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.DOTALL)
-        if fenced:
-            candidates.insert(0, fenced.group(1))
-        start, end = text.find("{"), text.rfind("}")
-        if start >= 0 < end:
-            candidates.append(text[start:end + 1])
-        for candidate in candidates:
-            try:
-                doc = json.loads(candidate)
-            except json.JSONDecodeError:
-                continue
-            if isinstance(doc, dict):
-                return doc
-        raise ValueError("the answer is not a JSON object")
+        return parse_json_object(text)
 
     def _record_one_input(self, path: Path) -> None:
         """Add one runner-written file to the record without re-reading the rest: the baseline the
@@ -920,7 +822,8 @@ class Runner:
                 path = brief_path.with_name("brief-retry.json")
                 path.write_text(json.dumps(brief, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
                 self._record_one_input(path)
-            record = self.writer(path, self._budget(self.policy.limits.writer_minutes))
+            raw = self.writer(path, self._budget(self.policy.limits.writer_minutes))
+            record = _to_record(raw)
             records.append(record)
             try:
                 copy = self._parse_copy(str(record.get("result") or ""))
@@ -963,11 +866,29 @@ class Runner:
                     raise failure
 
         self._session(run_all)
-        return {
+        flat = [r for v in sessions.values() for r in v]
+        costs = [r["total_cost_usd"] for r in flat if r.get("total_cost_usd") is not None]
+        usage_totals: dict[str, int] = {}
+        for r in flat:
+            for k, val in (r.get("usage") or {}).items():
+                if isinstance(val, int):
+                    usage_totals[k] = usage_totals.get(k, 0) + val
+        summary: dict[str, Any] = {
             "stories": len(rows),
-            "sessions": sum(len(v) for v in sessions.values()),
-            "cost_usd": round(sum(r.get("total_cost_usd", 0) or 0 for v in sessions.values() for r in v), 4),
+            "sessions": len(flat),
+            "cost_usd": round(sum(costs), 4) if costs else None,
         }
+        if usage_totals:
+            summary["usage"] = usage_totals
+        if self.models is not None:
+            summary["provider"] = self.models.writer.provider
+            if self.models.writer.model:
+                summary["model"] = self.models.writer.model
+        elif flat and flat[0].get("provider"):
+            summary["provider"] = flat[0]["provider"]
+            if flat[0].get("resolved_model") or flat[0].get("model"):
+                summary["model"] = flat[0].get("resolved_model") or flat[0].get("model")
+        return summary
 
     def _assemble_and_build(self) -> dict[str, Any]:
         """spec.json from the selection and the stories on disk, then the contract, in the runner's hands."""
@@ -1136,6 +1057,8 @@ class Runner:
         references = self._references(edition)
         whole = check_input(edition, window, references)
         check_input_doc = whole if only is None else {**whole, "stories": [s for s in whole["stories"] if s["id"] in only]}
+        check_record: dict[str, Any] | None = None
+        check_started_at: str | None = None
         if resume and self._verdicts_on_disk_for(check_input_doc):
             self.resumed_checks += 1
             self._record_inputs()
@@ -1143,8 +1066,18 @@ class Runner:
             self._write("check-input.json", check_input_doc)
             self._record_inputs()
             (self.run_dir / "verdicts.json").unlink(missing_ok=True)
-            self._session(lambda: self.checker(self.run_dir, self._budget(self.policy.limits.checker_minutes)))
+            check_started_at = _now()
+            raw = self._session(lambda: self.checker(self.run_dir, self._budget(self.policy.limits.checker_minutes)))
+            check_record = _to_record(raw)
         verdicts = without_nulls(self._read("verdicts.json"))
+        if check_record and check_record.get("provider"):
+            checker_meta: dict[str, Any] = {"tool": check_record["provider"]}
+            resolved_model = check_record.get("resolved_model") or check_record.get("model")
+            if resolved_model:
+                checker_meta["model"] = resolved_model
+            if check_started_at:
+                checker_meta["started_at"] = check_started_at
+            verdicts["checker"] = checker_meta
         self._write("verdicts.json", verdicts)
         if verdicts.get("edition_id") != edition["edition"]["id"]:
             raise RunFailure("verdicts_invalid", "the verdicts name a different edition")
@@ -1211,7 +1144,13 @@ class Runner:
         if problems:
             raise RunFailure("contract_invalid", "the struck edition fails the contract", {"problems": problems[:10]})
         self._write("edition-checked.json", result["edition"])
-        self._phase("check", rounds=rounds, struck=result["struck"], send_back=sent_back, fallen=result["fallen"], resumed=self.resumed_checks > 0)
+        check_extra: dict[str, Any] = {}
+        checker_meta = (result.get("verdicts") or {}).get("checker") or {}
+        if checker_meta.get("tool"):
+            check_extra["provider"] = checker_meta["tool"]
+        if checker_meta.get("model"):
+            check_extra["model"] = checker_meta["model"]
+        self._phase("check", rounds=rounds, struck=result["struck"], send_back=sent_back, fallen=result["fallen"], resumed=self.resumed_checks > 0, **check_extra)
 
     def _preflight(self) -> None:
         self.publisher("validate", "--edition", str(self.run_dir / "edition-checked.json"), timeout=self._budget(2))
@@ -1470,6 +1409,12 @@ class Runner:
 
 def run_edition(args: Any, policy: Policy) -> dict[str, Any]:
     config = load_desk_config()
+    models = parse_desk_models(config).with_overrides(
+        writer_provider=getattr(args, "writer", None),
+        writer_model=getattr(args, "writer_model", None),
+        checker_provider=getattr(args, "checker", None),
+        checker_model=getattr(args, "checker_model", None),
+    )
     cutoff = args.cutoff or cutoff_for(dt.datetime.now(zoneinfo.ZoneInfo(policy.timezone)).date().isoformat(), policy)
     if "." not in cutoff:
         cutoff = cutoff.replace("Z", ".000000Z")
@@ -1478,8 +1423,8 @@ def run_edition(args: Any, policy: Policy) -> dict[str, Any]:
     if not publish_root.is_absolute():
         publish_root = REPO / publish_root
     notifier = lambda subject, body: notify(subject, body, config.get("notify") or {})  # noqa: E731
-    auth = ClaudeAuth(notifier=notifier, edition_id=edition_id)
-    codex_auth = CodexAuth(notifier=notifier, edition_id=edition_id)
+    pool = build_provider_pool(models, notifier=notifier, edition_id=edition_id)
+    cli_versions = {name: prov.version() for name, prov in pool.providers.items()}
     runner = Runner(
         policy=policy,
         run_dir=RUNS / edition_id,
@@ -1487,9 +1432,15 @@ def run_edition(args: Any, policy: Policy) -> dict[str, Any]:
         cutoff=cutoff,
         publish_root=publish_root,
         registry=VAR / "threads.json",
-        editor=lambda mode, run_dir, timeout: invoke_editor(mode, run_dir, timeout, config, max_turns=policy.limits.editor_turns, auth=auth),
-        writer=lambda brief, timeout: invoke_writer(brief, timeout, config, max_turns=policy.limits.writer_turns, auth=auth),
-        checker=lambda run_dir, timeout: invoke_checker(run_dir, timeout, {**config, "checker": args.checker or config.get("checker", "claude")}, max_turns=policy.limits.checker_turns, auth=auth, codex_auth=codex_auth),
+        editor=lambda mode, run_dir, timeout: invoke_editor(
+            mode, run_dir, timeout, config, max_turns=policy.limits.editor_turns, models=models, pool=pool
+        ),
+        writer=lambda brief, timeout: invoke_writer(
+            brief, timeout, config, max_turns=policy.limits.writer_turns, models=models, pool=pool
+        ),
+        checker=lambda run_dir, timeout: invoke_checker(
+            run_dir, timeout, config, max_turns=policy.limits.checker_turns, models=models, pool=pool
+        ),
         collect=config.get("collect_before_export", True) and not args.no_collect,
         dry_run=args.dry_run,
         commit=config.get("commit_runs", True),
@@ -1497,5 +1448,7 @@ def run_edition(args: Any, policy: Policy) -> dict[str, Any]:
         deliverer=lambda root: deliver(root, config.get("delivery") or {}),
         device=bool(config.get("device", False)),
         retry=getattr(args, "retry", False),
+        models=models,
+        cli_versions=cli_versions,
     )
     return runner.run()

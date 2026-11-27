@@ -39,3 +39,16 @@ def test_verify_live_is_listed_and_parses_its_flags():
     assert ACTIONS["verify-live"]["mutates"] is False
     args = build_parser().parse_args(["verify-live", "--fix", "--notify", "--site-url", "https://example.test"])
     assert args.fix and args.notify and args.site_url == "https://example.test"
+
+
+def test_run_and_preflight_parse_writer_and_checker_overrides():
+    from news_editorial.cli import build_parser
+
+    parser = build_parser()
+    run_args = parser.parse_args(
+        ["run", "--dry-run", "--writer", "codex", "--writer-model", "gpt-6", "--checker", "claude", "--checker-model", "claude-opus-5-5"]
+    )
+    assert run_args.writer == "codex" and run_args.writer_model == "gpt-6"
+    assert run_args.checker == "claude" and run_args.checker_model == "claude-opus-5-5"
+    pf_args = parser.parse_args(["preflight", "--writer", "codex", "--checker", "claude", "--checker-model", "claude-opus-5-5"])
+    assert pf_args.writer == "codex" and pf_args.checker == "claude" and pf_args.checker_model == "claude-opus-5-5"

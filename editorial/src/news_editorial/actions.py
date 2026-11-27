@@ -273,12 +273,13 @@ def apply_verdicts_action(args: argparse.Namespace) -> dict[str, Any]:
 
 @action("run")
 def run_action(args: argparse.Namespace) -> dict[str, Any]:
+    from .config import ConfigError
     from .run import RunFailure, run_edition
 
     policy = _policy()
     try:
         status = run_edition(args, policy)
-    except RunFailure as exc:
+    except (RunFailure, ConfigError) as exc:
         raise ActionError(exc.error_type, str(exc), exc.details) from exc
     if status["outcome"] == "failed":
         failure = status["failure"]
@@ -336,13 +337,22 @@ def freshness_action(args: argparse.Namespace) -> dict[str, Any]:
 
 @action("preflight")
 def preflight_action(args: argparse.Namespace) -> dict[str, Any]:
-    """Probe tomorrow's logins with one cheap request each; tell the owner the result either way."""
+    """Probe tomorrow's logins with one request per active model; tell the owner the result either way."""
+    from .config import ConfigError, load_desk_config
     from .notify import notify
     from .preflight import preflight, summary
-    from .run import load_desk_config
 
     config = load_desk_config()
-    report = preflight(config, checker=args.checker)
+    try:
+        report = preflight(
+            config,
+            writer=args.writer,
+            writer_model=args.writer_model,
+            checker=args.checker,
+            checker_model=args.checker_model,
+        )
+    except ConfigError as exc:
+        raise ActionError(exc.error_type, str(exc), exc.details) from exc
     if args.notify:
         subject, body = summary(report)
         try:

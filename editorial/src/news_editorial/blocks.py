@@ -5,9 +5,9 @@ from __future__ import annotations
 import json
 import os
 import signal
-import time
 import subprocess
 import sys
+import time
 from pathlib import Path
 from typing import Any
 
@@ -21,15 +21,33 @@ class BlockError(Exception):
         self.details = details or {}
 
 
-def run_in_group(command: list[str], *, timeout: float, cwd: Path | None = None, env: dict[str, str] | None = None) -> subprocess.CompletedProcess[str]:
+def run_in_group(
+    command: list[str],
+    *,
+    timeout: float,
+    cwd: Path | None = None,
+    env: dict[str, str] | None = None,
+    stdin_text: str | None = None,
+) -> subprocess.CompletedProcess[str]:
     """Run a command in its own process group and, on timeout, take the whole group down.
 
     `subprocess.run(timeout=...)` kills only the direct child; a wrapper's or a session's
     descendants would go on writing after the runner had recorded a timeout and released its lock.
-    Stdin is /dev/null, as under launchd: a session never needs it, and codex waits on an open pipe."""
-    proc = subprocess.Popen(command, cwd=cwd, env=env, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True)
+    Without `stdin_text`, stdin is /dev/null, as under launchd: a session never needs an open pipe,
+    and codex waits on one. With `stdin_text`, `communicate` writes the payload and closes stdin."""
+    stdin = subprocess.PIPE if stdin_text is not None else subprocess.DEVNULL
+    proc = subprocess.Popen(
+        command,
+        cwd=cwd,
+        env=env,
+        stdin=stdin,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+        start_new_session=True,
+    )
     try:
-        stdout, stderr = proc.communicate(timeout=timeout)
+        stdout, stderr = proc.communicate(input=stdin_text, timeout=timeout)
     except subprocess.TimeoutExpired:
         _end_group(proc)
         raise
@@ -71,7 +89,7 @@ def _end_group(proc: subprocess.Popen[str]) -> None:
         if not _group_alive(pgid):
             break
     proc.poll()
-    for stream in (proc.stdout, proc.stderr):
+    for stream in (proc.stdin, proc.stdout, proc.stderr):
         if stream:
             stream.close()
 

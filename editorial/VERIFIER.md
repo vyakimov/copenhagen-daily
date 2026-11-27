@@ -7,7 +7,7 @@ verdicts are applied by a deterministic tool that strikes unsupported sentences,
 
 ## What you are given
 
-One file, `check-input.json` in the run directory:
+One JSON document, `check-input.json` (either read from disk or supplied inline with this brief):
 
 - `edition_id`.
 - `stories`: for each story, its `id`, `role`, and two lists.
@@ -105,11 +105,11 @@ the answer, a budget exceeded. These are advisory and are never strikes. One lin
 
 ## The output
 
-A single JSON document matching `editorial/contracts/verdicts.v1.schema.json`:
+A single JSON document in the verdicts format below (the runner records the checker metadata itself,
+so do not include a `checker` key):
 
 ```json
 {"schema_version": 1, "edition_id": "2026-09-15-morning",
- "checker": {"tool": "codex", "model": "<model id>"},
  "stories": [
    {"id": "russian-frigate-flares-gedser",
     "sentences": [

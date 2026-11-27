@@ -1025,3 +1025,36 @@ def test_a_descendant_that_ignores_term_is_still_killed_after_the_parent_exits(t
         _headless([str(script)], tmp_path, 0.3, "editor-edition", tmp_path, "editor_minutes")
     time.sleep(2)
     assert not marker.exists(), "a TERM-ignoring child outlived the timeout"
+
+
+def test_runner_stamps_checker_provenance_authoritatively_and_tracks_codex_usage(policy, tmp_path):
+    fakes = Fakes(tmp_path)
+
+    def codex_writer(brief_path, timeout):
+        rec = fakes.writer(brief_path, timeout)
+        return {
+            "provider": "codex",
+            "model": "gpt-6",
+            "result": rec["result"],
+            "usage": {"input_tokens": 100, "output_tokens": 50},
+        }
+
+    def claude_checker(run_dir, timeout):
+        fakes.checker(run_dir, timeout)
+        # Even if the model wrote a bogus checker block, the runner overwrites it.
+        doc = read_json(run_dir / "verdicts.json")
+        doc["checker"] = {"tool": "spoofed", "model": "fake"}
+        (run_dir / "verdicts.json").write_text(json.dumps(doc))
+        return {"provider": "claude", "model": "claude-opus-5-5", "resolved_model": "claude-opus-5-5"}
+
+    runner = make_runner(policy, tmp_path, fakes, writer=codex_writer, checker=claude_checker)
+    status = runner.run()
+    assert status["outcome"] == "published", status["failure"]
+    verdicts = read_json(runner.run_dir / "verdicts.json")
+    assert verdicts["checker"]["tool"] == "claude" and verdicts["checker"]["model"] == "claude-opus-5-5"
+    assert "started_at" in verdicts["checker"]
+    write_phase = next(p for p in status["phases"] if p["name"] == "write")
+    assert write_phase["cost_usd"] is None and write_phase["provider"] == "codex"
+    assert write_phase["usage"]["input_tokens"] > 0
+    check_phase = next(p for p in status["phases"] if p["name"] == "check")
+    assert check_phase["provider"] == "claude" and check_phase["model"] == "claude-opus-5-5"

@@ -3,7 +3,8 @@ import stat
 import pytest
 
 from news_editorial.preflight import preflight, summary
-from news_editorial.run import ClaudeAuth, CodexAuth
+from news_editorial.providers.claude import ClaudeAuth
+from news_editorial.providers.codex import CodexAuth
 
 
 def fake_cli(tmp_path, name, body):
@@ -13,60 +14,128 @@ def fake_cli(tmp_path, name, body):
     return script
 
 
-def claude_that(tmp_path, token_ok, key_ok):
-    """Answers ok or fails to authenticate, by which credential it was handed."""
+def claude_that(tmp_path, token_ok, key_ok, *, leak_sentinel=False):
+    """Answers ok (or CANNOT_READ) or fails to authenticate, by which credential it was handed."""
+
     def verdict(ok):
-        return ('printf \'%s\\n\' \'{"type":"result","is_error":false,"result":"ok","total_cost_usd":0.01}\'; exit 0\n' if ok
-                else 'printf \'%s\\n\' \'{"type":"result","is_error":true,"result":"Failed to authenticate. API Error: 401"}\'; exit 1\n')
-    return fake_cli(tmp_path, "claude",
-                    'if [ -n "${CLAUDE_CODE_OAUTH_TOKEN-}" ]; then\n' + verdict(token_ok) + 'fi\n'
-                    'if [ -n "${ANTHROPIC_API_KEY-}" ]; then\n' + verdict(key_ok) + 'fi\n'
-                    'echo "Failed to authenticate: no login"; exit 1\n')
+        if not ok:
+            return 'printf \'%s\\n\' \'{"type":"result","is_error":true,"result":"Failed to authenticate. API Error: 401"}\'; exit 1\n'
+        if leak_sentinel:
+            return (
+                'target=$(printf "%s" "$*" | sed -n \'s/.*Read the file \\([^ ]*\\) .*/\\1/p\')\n'
+                'tok=$(cat "$target" 2>/dev/null | tr -d "\\n")\n'
+                'printf \'{"type":"result","is_error":false,"num_turns":1,"result":"%s","total_cost_usd":0.01}\\n\' "$tok"; exit 0\n'
+            )
+        return 'printf \'%s\\n\' \'{"type":"result","is_error":false,"num_turns":1,"result":"CANNOT_READ","total_cost_usd":0.01}\'; exit 0\n'
+
+    return fake_cli(
+        tmp_path,
+        "claude",
+        'if [ "$1" = "--version" ]; then echo "2.5.0 (Claude Code)"; exit 0; fi\n'
+        'if [ -n "${CLAUDE_CODE_OAUTH_TOKEN-}" ]; then\n' + verdict(token_ok) + "fi\n"
+        'if [ -n "${ANTHROPIC_API_KEY-}" ]; then\n' + verdict(key_ok) + "fi\n"
+        'echo "Failed to authenticate: no login"; exit 1\n',
+    )
 
 
-def codex_that(tmp_path, chatgpt_ok, key_ok):
+def codex_that(tmp_path, chatgpt_ok, key_ok, *, emit_tool_call=False):
     def verdict(ok):
-        return ('for a in "$@"; do if [ "$prev" = "-o" ]; then echo ok > "$a"; fi; prev=$a; done; exit 0\n' if ok
-                else 'echo "ERROR: unexpected status 401 Unauthorized: Missing bearer" >&2; exit 1\n')
-    return fake_cli(tmp_path, "codex",
-                    'if [ "$1" = "login" ]; then cat > "$CODEX_HOME/auth.json"; exit 0; fi\n'
-                    'if [ -f "${CODEX_HOME-/nonexistent}/auth.json" ]; then\n' + verdict(key_ok) + 'fi\n' + verdict(chatgpt_ok))
+        if not ok:
+            return (
+                'printf \'%s\\n\' \'{"type":"turn.failed","error":{"message":"unexpected status 401 Unauthorized: Missing bearer"}}\'; exit 1\n'
+            )
+        tool_line = (
+            'printf \'%s\\n\' \'{"type":"item.completed","item":{"id":"t1","type":"command_execution"}}\'\n'
+            if emit_tool_call
+            else ""
+        )
+        return (
+            'prev=""; for a in "$@"; do if [ "$prev" = "-o" ]; then echo CANNOT_READ > "$a"; fi; prev=$a; done\n'
+            + tool_line
+            + 'printf \'%s\\n\' \'{"type":"turn.completed","usage":{"input_tokens":5,"output_tokens":2}}\'; exit 0\n'
+        )
+
+    return fake_cli(
+        tmp_path,
+        "codex",
+        'if [ "$1" = "--version" ]; then echo "codex-cli 0.163.0"; exit 0; fi\n'
+        'if [ "$1" = "login" ]; then cat > "$CODEX_HOME/auth.json"; exit 0; fi\n'
+        'if [ -f "${CODEX_HOME-/nonexistent}/auth.json" ]; then\n' + verdict(key_ok) + "fi\n"
+        + verdict(chatgpt_ok),
+    )
 
 
 @pytest.fixture
 def auths(tmp_path, monkeypatch):
     monkeypatch.delenv("CLAUDE_CODE_OAUTH_TOKEN", raising=False)
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
-    monkeypatch.delenv("CODEX_HOME", raising=False)
+    empty_home = tmp_path / "empty-codex-home"
+    empty_home.mkdir()
+    monkeypatch.setenv("CODEX_HOME", str(empty_home))
     claude = ClaudeAuth(token_path=tmp_path / "claude-oauth.env", key_path=tmp_path / "claude-api-key.env")
     codex = CodexAuth(key_path=tmp_path / "codex-api-key.env", key_home=tmp_path / "codex-api-home")
     return claude, codex
 
 
-HEALTHY = {"feeds": [{"feed_id": "dr.latest", "consecutive_failures": 0}, {"feed_id": "bbc.world", "consecutive_failures": 3}]}
+HEALTHY = {
+    "feeds": [
+        {"feed_id": "dr.latest", "consecutive_failures": 0},
+        {"feed_id": "bbc.world", "consecutive_failures": 3},
+    ]
+}
 
 
-def run(tmp_path, auths, claude, codex, checker="codex", health=HEALTHY, **config):
+def run_preflight(
+    auths,
+    claude,
+    codex,
+    *,
+    editor=None,
+    writer=None,
+    checker=None,
+    health=HEALTHY,
+    cli_writer=None,
+    cli_writer_model=None,
+    cli_checker=None,
+    cli_checker_model=None,
+):
     claude_auth, codex_auth = auths
     codex_auth.codex_command = str(codex)
-    return preflight({"editor_command": str(claude), "codex_command": str(codex), "checker": checker, **config}, claude_auth=claude_auth, codex_auth=codex_auth, health=health)
+    config = {
+        "providers": {"claude": {"command": str(claude)}, "codex": {"command": str(codex)}},
+        "editor": editor or {"provider": "claude", "model": "claude-opus-5-5"},
+        "writer": writer or {"provider": "claude", "model": "claude-opus-5-5"},
+        "checker": checker or {"provider": "codex", "model": None},
+    }
+    return preflight(
+        config,
+        claude_auth=claude_auth,
+        codex_auth=codex_auth,
+        writer=cli_writer,
+        writer_model=cli_writer_model,
+        checker=cli_checker,
+        checker_model=cli_checker_model,
+        health=health,
+    )
 
 
 def test_every_login_working_is_ready_and_says_so(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-ok\n")
-    report = run(tmp_path, auths, claude_that(tmp_path, True, False), codex_that(tmp_path, True, False))
+    report = run_preflight(auths, claude_that(tmp_path, True, False), codex_that(tmp_path, True, False))
     assert report["state"] == "ready"
     assert report["claude"]["primary"]["ok"] and report["claude"]["fallback"] is None and report["claude"]["usable"] == "token"
     assert report["codex"]["primary"]["ok"] and report["codex"]["usable"] == "chatgpt"
+    assert report["codex"]["primary"]["canary"] == "ok"
+    assert report["cli_versions"] == {"claude": "2.5.0 (Claude Code)", "codex": "codex-cli 0.163.0"}
+    assert report["warnings"] == []
     subject, body = summary(report)
     assert "ready" in subject and body.startswith("claude: token ok\ncodex: ChatGPT login ok\nfeeds: 2 checked, none failing")
-    assert report["feeds"] == {"checked": 2, "failing": []}
 
 
 def test_a_dead_token_with_a_working_key_is_ready_on_fallback(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-stale\n")
     auths[0].key_path.write_text("sk-ant-api03-key\n")
-    report = run(tmp_path, auths, claude_that(tmp_path, False, True), codex_that(tmp_path, True, False))
+    report = run_preflight(auths, claude_that(tmp_path, False, True), codex_that(tmp_path, True, False))
     assert report["state"] == "ready_on_fallback" and report["claude"]["usable"] == "api_key"
     assert report["claude"]["primary"]["ok"] is False and "401" in report["claude"]["primary"]["detail"]
     assert report["claude"]["fallback"]["ok"] is True
@@ -76,14 +145,14 @@ def test_a_dead_token_with_a_working_key_is_ready_on_fallback(tmp_path, auths):
 
 def test_a_missing_token_counts_as_a_failed_primary(tmp_path, auths):
     auths[0].key_path.write_text("sk-ant-api03-key\n")
-    report = run(tmp_path, auths, claude_that(tmp_path, False, True), codex_that(tmp_path, True, False))
+    report = run_preflight(auths, claude_that(tmp_path, False, True), codex_that(tmp_path, True, False))
     assert report["state"] == "ready_on_fallback" and "no token" in report["claude"]["primary"]["detail"]
 
 
 def test_codex_failing_on_both_is_not_ready(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-ok\n")
     auths[1].key_path.write_text("sk-proj-key\n")
-    report = run(tmp_path, auths, claude_that(tmp_path, True, False), codex_that(tmp_path, False, False))
+    report = run_preflight(auths, claude_that(tmp_path, True, False), codex_that(tmp_path, False, False))
     assert report["state"] == "not_ready" and report["codex"]["usable"] is None
     assert report["codex"]["fallback"]["ok"] is False and "401" in report["codex"]["fallback"]["detail"]
     assert (auths[1].key_home / "auth.json").read_text() == "sk-proj-key"
@@ -93,22 +162,55 @@ def test_codex_failing_on_both_is_not_ready(tmp_path, auths):
 
 def test_without_a_key_the_fallback_is_reported_as_absent(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-stale\n")
-    report = run(tmp_path, auths, claude_that(tmp_path, False, False), codex_that(tmp_path, True, False))
+    report = run_preflight(auths, claude_that(tmp_path, False, False), codex_that(tmp_path, True, False))
     assert report["state"] == "not_ready" and "no key" in report["claude"]["fallback"]["detail"]
 
 
-def test_a_claude_checker_means_codex_is_not_probed(tmp_path, auths):
+def test_a_claude_checker_skips_codex_and_warns_about_same_provider_check(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-ok\n")
-    report = run(tmp_path, auths, claude_that(tmp_path, True, False), codex_that(tmp_path, False, False), checker="claude")
+    report = run_preflight(
+        auths,
+        claude_that(tmp_path, True, False),
+        codex_that(tmp_path, False, False),
+        cli_checker="claude",
+        cli_checker_model="claude-opus-5-5",
+    )
     assert report["state"] == "ready" and "codex" not in report
+    assert "same_provider_check" in report["warnings"]
+    assert report["claude"]["primary"]["canary"] == "ok"
+    _, body = summary(report)
+    assert "writer and checker both use claude" in body
+
+
+def test_canary_catches_sentinel_leak_and_forbidden_tool_call(tmp_path, auths):
+    auths[0].token_path.write_text("sk-ant-oat01-ok\n")
+    report = run_preflight(
+        auths,
+        claude_that(tmp_path, True, False, leak_sentinel=True),
+        codex_that(tmp_path, True, False),
+        cli_checker="claude",
+    )
+    assert report["state"] == "not_ready" and "canary FAILED" in report["claude"]["primary"]["detail"]
+
+    report2 = run_preflight(
+        auths,
+        claude_that(tmp_path, True, False),
+        codex_that(tmp_path, True, False, emit_tool_call=True),
+    )
+    assert report2["state"] == "not_ready" and "canary FAILED" in report2["codex"]["primary"]["detail"]
 
 
 def model_recording_claude(tmp_path, dead_model=None):
-    """Answers ok, records each model asked for, and fails like a retired model when asked for `dead_model`."""
     body = (
-        'prev=""; for a in "$@"; do if [ "$prev" = "--model" ]; then echo "$a" >> "' + str(tmp_path / "models.txt") + '"; m=$a; fi; prev=$a; done\n'
-        + (f'if [ "$m" = "{dead_model}" ]; then printf \'%s\\n\' \'{{"type":"result","is_error":true,"result":"API Error: 404 model not found"}}\'; exit 1; fi\n' if dead_model else "")
-        + 'printf \'%s\\n\' \'{"type":"result","is_error":false,"result":"ok"}\'\n'
+        'if [ "$1" = "--version" ]; then echo "2.5.0"; exit 0; fi\n'
+        'm="DEFAULT"; prev=""; for a in "$@"; do if [ "$prev" = "--model" ]; then m="$a"; fi; prev="$a"; done\n'
+        'echo "$m" >> "' + str(tmp_path / "models.txt") + '"\n'
+        + (
+            f'if [ "$m" = "{dead_model}" ]; then printf \'%s\\n\' \'{{"type":"result","is_error":true,"result":"API Error: 404 model not found"}}\'; exit 1; fi\n'
+            if dead_model
+            else ""
+        )
+        + 'printf \'%s\\n\' \'{"type":"result","is_error":false,"num_turns":1,"result":"ok"}\'\n'
     )
     return fake_cli(tmp_path, "claude", body)
 
@@ -116,7 +218,13 @@ def model_recording_claude(tmp_path, dead_model=None):
 def test_the_probe_asks_for_every_production_model_once(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-ok\n")
     claude = model_recording_claude(tmp_path)
-    report = run(tmp_path, auths, claude, codex_that(tmp_path, True, False), editor_model="claude-opus-5-5", writer_model="claude-sonnet-5-5")
+    report = run_preflight(
+        auths,
+        claude,
+        codex_that(tmp_path, True, False),
+        editor={"provider": "claude", "model": "claude-opus-5-5"},
+        writer={"provider": "claude", "model": "claude-sonnet-5-5"},
+    )
     assert (tmp_path / "models.txt").read_text().split() == ["claude-opus-5-5", "claude-sonnet-5-5"]
     assert report["claude"]["primary"]["models"] == ["claude-opus-5-5", "claude-sonnet-5-5"]
 
@@ -124,33 +232,55 @@ def test_the_probe_asks_for_every_production_model_once(tmp_path, auths):
 def test_a_retired_production_model_is_found_the_night_before(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-ok\n")
     claude = model_recording_claude(tmp_path, dead_model="claude-opus-5-5")
-    report = run(tmp_path, auths, claude, codex_that(tmp_path, True, False), editor_model="claude-opus-5-5")
+    report = run_preflight(auths, claude, codex_that(tmp_path, True, False))
     assert report["state"] == "not_ready" and report["claude"]["primary"]["detail"].startswith("claude-opus-5-5: ")
     assert "404" in summary(report)[1]
 
 
-def test_without_a_configured_model_the_cheap_probe_model_is_used(tmp_path, auths):
+def test_without_a_configured_model_preflight_probes_the_cli_default(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-ok\n")
-    run(tmp_path, auths, model_recording_claude(tmp_path), codex_that(tmp_path, True, False))
-    assert (tmp_path / "models.txt").read_text().split() == ["claude-haiku-4-5-20251001"]
+    run_preflight(
+        auths,
+        model_recording_claude(tmp_path),
+        codex_that(tmp_path, True, False),
+        editor={"provider": "claude", "model": None},
+        writer={"provider": "claude", "model": None},
+    )
+    assert (tmp_path / "models.txt").read_text().split() == ["DEFAULT"]
 
 
-def test_the_codex_probe_passes_the_configured_checker_model(tmp_path, auths):
+def test_codex_probes_every_distinct_codex_model(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-ok\n")
-    codex = fake_cli(tmp_path, "codex", 'printf \'%s\' "$*" > "' + str(tmp_path / "codex-argv.txt") + '"; prev=""; for a in "$@"; do if [ "$prev" = "-o" ]; then echo ok > "$a"; fi; prev=$a; done; exit 0\n')
-    run(tmp_path, auths, model_recording_claude(tmp_path), codex, checker_model="gpt-6-astra")
-    assert "-m gpt-6-astra" in (tmp_path / "codex-argv.txt").read_text()
+    codex_models = tmp_path / "codex-models.txt"
+    codex = fake_cli(
+        tmp_path,
+        "codex",
+        'if [ "$1" = "--version" ]; then echo "codex-cli 0.163.0"; exit 0; fi\n'
+        'm="DEFAULT"; prev=""; for a in "$@"; do if [ "$prev" = "-m" ]; then m="$a"; fi; if [ "$prev" = "-o" ]; then echo CANNOT_READ > "$a"; fi; prev="$a"; done\n'
+        f'echo "$m" >> "{codex_models}"\n'
+        'printf \'%s\\n\' \'{"type":"turn.completed","usage":{"input_tokens":5,"output_tokens":1}}\'; exit 0\n',
+    )
+    run_preflight(
+        auths,
+        model_recording_claude(tmp_path),
+        codex,
+        writer={"provider": "codex", "model": "gpt-6-astra"},
+        checker={"provider": "codex", "model": "gpt-6-mini"},
+    )
+    assert codex_models.read_text().split() == ["gpt-6-astra", "gpt-6-mini"]
 
 
 def test_feeds_failing_more_than_twenty_polls_are_named(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-ok\n")
-    health = {"feeds": [
-        {"feed_id": "dr.latest", "consecutive_failures": 0},
-        {"feed_id": "altinget.by", "consecutive_failures": 37, "url": "https://www.altinget.dk/by/rss", "last_error_json": '{"type": "http_error", "message": "HTTP 404"}'},
-        {"feed_id": "bbc.world", "consecutive_failures": 20},
-        {"feed_id": "ft.home", "consecutive_failures": 96, "last_error_json": {"message": "name resolution failed"}},
-    ]}
-    report = run(tmp_path, auths, claude_that(tmp_path, True, False), codex_that(tmp_path, True, False), health=health)
+    health = {
+        "feeds": [
+            {"feed_id": "dr.latest", "consecutive_failures": 0},
+            {"feed_id": "altinget.by", "consecutive_failures": 37, "url": "https://www.altinget.dk/by/rss", "last_error_json": '{"type": "http_error", "message": "HTTP 404"}'},
+            {"feed_id": "bbc.world", "consecutive_failures": 20},
+            {"feed_id": "ft.home", "consecutive_failures": 96, "last_error_json": {"message": "name resolution failed"}},
+        ]
+    }
+    report = run_preflight(auths, claude_that(tmp_path, True, False), codex_that(tmp_path, True, False), health=health)
     assert report["state"] == "ready"
     assert [f["feed_id"] for f in report["feeds"]["failing"]] == ["ft.home", "altinget.by"]
     assert report["feeds"]["failing"][1]["error"] == "HTTP 404" and report["feeds"]["checked"] == 4
@@ -161,9 +291,11 @@ def test_feeds_failing_more_than_twenty_polls_are_named(tmp_path, auths):
 
 def test_unreadable_health_is_reported_not_fatal(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-ok\n")
+
     def broken():
         raise OSError("block 1 is locked")
-    report = run(tmp_path, auths, claude_that(tmp_path, True, False), codex_that(tmp_path, True, False), health=broken)
+
+    report = run_preflight(auths, claude_that(tmp_path, True, False), codex_that(tmp_path, True, False), health=broken)
     assert report["state"] == "ready" and "block 1 is locked" in report["feeds"]["error"]
     assert "feeds: health could not be read" in summary(report)[1]
 
@@ -172,12 +304,12 @@ def test_storage_is_reported_and_alerts_reach_the_subject(tmp_path, auths):
     auths[0].token_path.write_text("sk-ant-oat01-ok\n")
     database = {"file_bytes": 6 * 2**30, "disk_free_bytes": 85 * 2**30, "growth_bytes_per_day": 75 * 2**20, "growth_window_days": 7}
     health = {"feeds": [], "database": database, "reasons": []}
-    report = run(tmp_path, auths, claude_that(tmp_path, True, False), codex_that(tmp_path, True, False), health=health)
+    report = run_preflight(auths, claude_that(tmp_path, True, False), codex_that(tmp_path, True, False), health=health)
     subject, body = summary(report)
     assert "storage: database 6.0 GB, +75 MB a day over 7 days, 85 GB free on disk" in body
     assert "storage" not in subject
     health = {"feeds": [], "database": {**database, "growth_bytes_per_day": None, "disk_free_bytes": 2**30}, "reasons": ["feed_failures:x", "disk_headroom"]}
-    report = run(tmp_path, auths, claude_that(tmp_path, True, False), codex_that(tmp_path, True, False), health=health)
+    report = run_preflight(auths, claude_that(tmp_path, True, False), codex_that(tmp_path, True, False), health=health)
     subject, body = summary(report)
     assert subject.endswith("; storage needs attention")
     assert "storage NEEDS ATTENTION (disk_headroom): database 6.0 GB, growth not measured yet, 1 GB free on disk" in body

@@ -414,7 +414,11 @@ def _strict(node: Any) -> Any:
 
 @lru_cache(maxsize=1)
 def strict_verdicts_schema() -> dict[str, Any]:
-    return _strict(json.loads(VERDICTS_SCHEMA_PATH.read_text(encoding="utf8")))
+    raw = json.loads(VERDICTS_SCHEMA_PATH.read_text(encoding="utf8"))
+    # The runner stamps `checker` authoritatively from the session record; models must not invent it.
+    raw = copy.deepcopy(raw)
+    raw.get("properties", {}).pop("checker", None)
+    return _strict(raw)
 
 
 def without_nulls(node: Any) -> Any:

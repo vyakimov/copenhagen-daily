@@ -127,6 +127,7 @@ def test_strict_schema_for_codex_types_every_property_and_requires_all():
 
     schema = strict_verdicts_schema()
     assert schema["properties"]["schema_version"]["type"] == "integer"
+    assert "checker" not in schema["properties"]
     assert sorted(schema["required"]) == sorted(schema["properties"])
     sentence = schema["properties"]["stories"]["items"]["properties"]["sentences"]["items"]
     assert sorted(sentence["required"]) == sorted(sentence["properties"])
