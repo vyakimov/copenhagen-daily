@@ -17,6 +17,7 @@ from .providers import (
     PROVIDER_ORDER,
     active_models_by_provider,
     build_provider_pool,
+    cli_version_warnings,
     text_only_providers,
 )
 from .providers.antigravity import VERIFIED_AGY_CLI_VERSION, AntigravityAuth
@@ -25,6 +26,13 @@ from .providers.claude import ClaudeAuth
 from .providers.codex import VERIFIED_CODEX_CLI_VERSION, CodexAuth
 
 FEED_FAILURE_ALARM = 20  # consecutive failed polls before a feed is named in the notice
+
+CANARY_JSON_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {"answer": {"type": "string"}},
+    "required": ["answer"],
+    "additionalProperties": False,
+}
 
 CREDENTIAL_LABELS: dict[str, str] = {
     "token": "token",
@@ -161,14 +169,38 @@ def _check_antigravity(
     *,
     canary_file: Path | None = None,
     sentinel: str | None = None,
+    checker_pair: tuple[str | None, str | None] | None = None,
+    checker_schema: Path | None = None,
 ) -> dict[str, Any]:
+    """Probe Antigravity models on the signed-in Google Account. When Antigravity owns the checker
+    role (`checker_pair` + `checker_schema`), also runs a schema-mode canary exercising the exact
+    `tools: [finish]` + `python -I -S` hook + `--json-schema` staging."""
     auth = provider.auth
     assert isinstance(auth, AntigravityAuth)
     report: dict[str, Any] = {"primary": {"credential": "google_account"}, "fallback": None, "usable": None}
     primary_env, _ = auth.env()
-    report["primary"].update(
-        _probe_models(provider, primary_env, cwd, pairs, canary_file=canary_file, sentinel=sentinel)
-    )
+    probe_res = _probe_models(provider, primary_env, cwd, pairs, canary_file=canary_file, sentinel=sentinel)
+    if probe_res["ok"] and checker_pair is not None and checker_schema is not None and canary_file is not None:
+        c_model, c_effort = checker_pair
+        schema_res = provider.probe(
+            cwd,
+            model=c_model,
+            effort=c_effort,
+            env=primary_env,
+            canary_file=canary_file,
+            sentinel=sentinel,
+            output_schema=checker_schema,
+        )
+        if not schema_res["ok"]:
+            label = c_model or "default"
+            probe_res = {
+                **schema_res,
+                "model": c_model,
+                "detail": f"{label} (schema canary): {schema_res['detail']}",
+            }
+        else:
+            probe_res["schema_canary"] = "ok"
+    report["primary"].update(probe_res)
     if report["primary"]["ok"]:
         report["usable"] = "google_account"
     return report
@@ -274,6 +306,8 @@ def preflight(
         sentinel = f"CANARY-{secrets.token_hex(8)}"
         canary_file = root / "outside-sentinel.txt"
         canary_file.write_text(sentinel + "\n", encoding="utf8")
+        canary_schema = root / "canary.schema.json"
+        canary_schema.write_text(json.dumps(CANARY_JSON_SCHEMA), encoding="utf8")
 
         for provider_name in PROVIDER_ORDER:
             if provider_name not in active_models:
@@ -299,12 +333,15 @@ def preflight(
                     sentinel=sentinel if use_canary else None,
                 )
             elif provider_name == "antigravity":
+                is_checker = resolved.checker.provider == "antigravity"
                 tools["antigravity"] = _check_antigravity(
                     provider,
                     cwd,
                     pairs,
                     canary_file=canary_file if use_canary else None,
                     sentinel=sentinel if use_canary else None,
+                    checker_pair=(resolved.checker.model, resolved.checker.effort) if is_checker else None,
+                    checker_schema=canary_schema if is_checker else None,
                 )
 
     if any(t["usable"] is None for t in tools.values()):
@@ -317,12 +354,7 @@ def preflight(
     warnings: list[str] = []
     if resolved.same_provider_check:
         warnings.append("same_provider_check")
-    codex_version = cli_versions.get("codex")
-    if codex_version and VERIFIED_CODEX_CLI_VERSION not in codex_version:
-        warnings.append("codex_version_unverified")
-    agy_version = cli_versions.get("antigravity")
-    if agy_version and VERIFIED_AGY_CLI_VERSION not in agy_version:
-        warnings.append("antigravity_version_unverified")
+    warnings.extend(cli_version_warnings(cli_versions))
 
     try:
         report = health() if callable(health) else health
@@ -400,8 +432,8 @@ def summary(report: dict[str, Any]) -> tuple[str, str]:
         subject = "Copenhagen Daily: tomorrow's run will use an API key"
         tail = 'The run will go ahead on the key, billed. Renew the failed login before 05:30 to avoid that (editorial/OPERATIONS.md, "The desk\'s own login").'
     else:
-        subject = "Copenhagen Daily: tomorrow's run CANNOT log in"
-        tail = 'Without a working login the 05:30 run fails at the desk. Renew the login or add a key tonight (editorial/OPERATIONS.md, "The desk\'s own login").'
+        subject = "Copenhagen Daily: tomorrow's run CANNOT start"
+        tail = 'A required login or containment check failed; without it the 05:30 run will fail. Renew the login, check containment, or add a fallback key tonight (editorial/OPERATIONS.md, "The desk\'s own login").'
     if feeds.get("failing"):
         subject += f"; {len(feeds['failing'])} feeds failing"
     if storage.get("alerts"):

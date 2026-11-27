@@ -2,14 +2,15 @@
 
 from __future__ import annotations
 
+import re
 from collections.abc import Callable
 from typing import Any
 
 from ..config import DeskModels, profile_for
-from .antigravity import AntigravityAuth, AntigravityProvider
+from .antigravity import VERIFIED_AGY_CLI_VERSION, AntigravityAuth, AntigravityProvider
 from .base import Profile, Provider, ProviderPool
 from .claude import ClaudeAuth, ClaudeProvider
-from .codex import CodexAuth, CodexProvider
+from .codex import VERIFIED_CODEX_CLI_VERSION, CodexAuth, CodexProvider
 
 PROVIDER_CAPABILITIES: dict[str, frozenset[Profile]] = {
     "claude": ClaudeProvider.capabilities,
@@ -18,6 +19,28 @@ PROVIDER_CAPABILITIES: dict[str, frozenset[Profile]] = {
 }
 
 PROVIDER_ORDER: tuple[str, ...] = ("claude", "codex", "antigravity")
+
+VERIFIED_CLI_VERSIONS: dict[str, str] = {
+    "codex": VERIFIED_CODEX_CLI_VERSION,
+    "antigravity": VERIFIED_AGY_CLI_VERSION,
+}
+
+
+def version_matches(actual: str | None, expected: str) -> bool:
+    """Exact version-token boundary match (rejects `None` and `1.5.180` against `1.5.18`)."""
+    if not actual:
+        return False
+    return bool(re.search(rf"(?<![\d.]){re.escape(expected)}(?![\d.])", actual))
+
+
+def cli_version_warnings(cli_versions: dict[str, str | None]) -> list[str]:
+    """Return warning codes for active providers whose CLI version is missing or differs from the
+    release whose `text_only` containment controls were audited."""
+    warnings: list[str] = []
+    for provider_name, expected in VERIFIED_CLI_VERSIONS.items():
+        if provider_name in cli_versions and not version_matches(cli_versions[provider_name], expected):
+            warnings.append(f"{provider_name}_version_unverified")
+    return warnings
 
 
 def build_provider_pool(

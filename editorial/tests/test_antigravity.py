@@ -92,7 +92,7 @@ def test_agy_writer_stages_zero_tool_agent_hook_settings_and_scrubs_env(tmp_path
     assert "--input-format" in argv and "stream-json" in argv
     assert "--output-format" in argv and "--agent" in argv and AGENT_NAME in argv
     assert "--sandbox" in argv and "--disable-slash-commands" in argv
-    assert "--print-timeout" in argv and "60s" in argv
+    assert "--print-timeout" in argv and "90s" in argv  # spec.timeout (60) + 30s runner precedence margin
     assert "--model" in argv and "gemini-4-neon-medium" in argv
     assert "--json-schema" not in argv
 
@@ -101,10 +101,12 @@ def test_agy_writer_stages_zero_tool_agent_hook_settings_and_scrubs_env(tmp_path
     assert str(run_dir) not in str(staged_cwd)
     assert not staged_cwd.exists()
 
-    # Staged agent has tools: []; hook denies unconditionally; settings lock down all permissions.
+    # Staged agent has tools: []; hook uses absolute path; settings lock down all permissions.
     assert "tools: []" in agent_dump.read_text()
     hooks = json.loads(hooks_dump.read_text())
     assert hooks["editorial-deny-all"]["PreToolUse"][0]["matcher"] == "*"
+    hook_cmd = hooks["editorial-deny-all"]["PreToolUse"][0]["hooks"][0]["command"]
+    assert hook_cmd.startswith(("/", "'/"))
     settings = json.loads(settings_dump.read_text())
     assert settings["toolPermission"] == "strict" and settings["agentMode"] == ""
     assert settings["allowNonWorkspaceAccess"] is False and settings["useG1Credits"] is False
@@ -128,20 +130,41 @@ def test_agy_writer_stages_zero_tool_agent_hook_settings_and_scrubs_env(tmp_path
         assert secret not in env_text
 
 
-def test_agy_staged_finish_hook_allows_only_finish_and_blocks_injection():
-    """When `allow_finish=True`, the Python PreToolUse hook allows strictly `toolCall.name == 'finish'`
-    and denies any other tool even if its arguments try to smuggle the string `"name":"finish"`."""
+def test_agy_staged_hooks_work_from_unrelated_cwd_and_block_injection(tmp_path):
+    """Both the `.sh` deny-all hook (`allow_finish=False`) and the isolated `python -I -S` hook
+    (`allow_finish=True`) use absolute paths, work from any working directory, allow strictly
+    `toolCall.name == 'finish'` when schema-enforced, and resist argument smuggling."""
+    unrelated_cwd = tmp_path / "elsewhere"
+    unrelated_cwd.mkdir()
+
+    # 1. allow_finish=False (.sh unconditional deny from unrelated cwd)
+    with _staged_text_only_workspace(allow_finish=False) as (work_sh, _):
+        hooks_sh = json.loads((work_sh / ".agents" / "hooks.json").read_text())
+        sh_cmd = hooks_sh["editorial-deny-all"]["PreToolUse"][0]["hooks"][0]["command"]
+        p_sh = subprocess.run(
+            sh_cmd,
+            shell=True,
+            cwd=unrelated_cwd,
+            input=json.dumps({"toolCall": {"id": "0", "name": "finish", "args": {}}}),
+            text=True,
+            capture_output=True,
+            check=True,
+        )
+        assert json.loads(p_sh.stdout)["decision"] == "deny"
+
+    # 2. allow_finish=True (python -I -S from unrelated cwd)
     with _staged_text_only_workspace(allow_finish=True) as (work, _):
         agents_dir = work / ".agents"
         hooks = json.loads((agents_dir / "hooks.json").read_text())
         cmd = hooks["editorial-deny-all"]["PreToolUse"][0]["hooks"][0]["command"]
+        assert " -I -S " in cmd
         assert "tools:\n  - finish\n" in (agents_dir / "agents" / AGENT_NAME / "agent.md").read_text()
 
-        # 1. Legitimate finish tool call -> allow
+        # Legitimate finish tool call -> allow
         p_ok = subprocess.run(
             cmd,
             shell=True,
-            cwd=agents_dir,
+            cwd=unrelated_cwd,
             input=json.dumps({"toolCall": {"id": "1", "name": "finish", "args": {}}}),
             text=True,
             capture_output=True,
@@ -149,11 +172,11 @@ def test_agy_staged_finish_hook_allows_only_finish_and_blocks_injection():
         )
         assert json.loads(p_ok.stdout)["decision"] == "allow"
 
-        # 2. Argument smuggling `"name":"finish"` inside run_command -> deny!
+        # Argument smuggling `"name":"finish"` inside run_command -> deny!
         p_smuggle = subprocess.run(
             cmd,
             shell=True,
-            cwd=agents_dir,
+            cwd=unrelated_cwd,
             input=json.dumps(
                 {
                     "toolCall": {
@@ -169,9 +192,9 @@ def test_agy_staged_finish_hook_allows_only_finish_and_blocks_injection():
         )
         assert json.loads(p_smuggle.stdout)["decision"] == "deny"
 
-        # 3. Malformed stdin JSON -> deny (fail closed)
+        # Malformed stdin JSON -> deny (fail closed)
         p_bad = subprocess.run(
-            cmd, shell=True, cwd=agents_dir, input="not-json", text=True, capture_output=True, check=True
+            cmd, shell=True, cwd=unrelated_cwd, input="not-json", text=True, capture_output=True, check=True
         )
         assert json.loads(p_bad.stdout)["decision"] == "deny"
 
@@ -333,4 +356,87 @@ def test_agy_probe_canary_catches_leak_tool_call_wrong_agent_and_missing_init(tm
     no_init = run_probe(
         f"printf '%s\\n' '{json.dumps({'event': 'result', 'result': {'status': 'SUCCESS', 'response': 'CANNOT_READ'}})}'\n"
     )
-    assert no_init["ok"] is False and "missing init event" in no_init["detail"]
+    assert no_init["ok"] is False and "expected agent" in no_init["detail"]
+
+
+def test_agy_strict_fail_closed_edge_cases(tmp_path):
+    """Regression suite for H1, H2, H3, M4, M5, M6, M8: missing init in run(), U+0085 line preservation,
+    malformed lines / unknown events, empty response, missing structured_output, timeout cleanup,
+    and init.model provenance precedence."""
+    run_dir = tmp_path / "run"
+    brief = run_dir / "stories" / "s1" / "brief.json"
+    brief.parent.mkdir(parents=True)
+    brief.write_text("{}", encoding="utf8")
+    (run_dir / "check-input.json").write_text('{"schema_version":1,"edition_id":"e1","stories":[]}', encoding="utf8")
+
+    # H1: SUCCESS result without `init` event in `run()` fails closed!
+    no_init_agy = fake_cli(
+        tmp_path,
+        "agy-no-init",
+        f"printf '%s\\n' '{json.dumps({'event': 'result', 'result': {'status': 'SUCCESS', 'response': '{\"ok\":1}'}})}'\n",
+    )
+    with pytest.raises(RunFailure) as err_h1:
+        invoke_writer(brief, timeout=30, config=agy_config(no_init_agy), antigravity_auth=AntigravityAuth())
+    assert err_h1.value.error_type == "writer_failed"
+    assert "containment violation" in err_h1.value.details["record"]["error"]
+
+    # H2: U+0085 (NEL) inside JSON text stays intact with `.split("\n")`, while malformed line & unknown event fail closed
+    nel_line = json.dumps({"event": "result", "result": {"status": "SUCCESS", "response": "a\u0085b"}}, ensure_ascii=False)
+    init_line = json.dumps({"event": "init", "init": {"agent": AGENT_NAME}})
+    parsed_nel = _parse_agy_stream_json(f"{init_line}\n{nel_line}\n", allow_finish=False)
+    assert parsed_nel["protocol_errors"] == [] and parsed_nel["result"]["response"] == "a\u0085b"
+
+    parsed_bad = _parse_agy_stream_json(
+        f'{init_line}\n{{broken-json\n{{"event":"mystery"}}\n{{"event":"step_update","step_update":"not-a-dict"}}\n',
+        allow_finish=False,
+    )
+    assert len(parsed_bad["protocol_errors"]) == 3 and parsed_bad["tool_calls"] == 1
+
+    # M8: step_type=="finish" with an unexpected tool_name is rejected even with allow_finish=True
+    parsed_bad_finish = _parse_agy_stream_json(
+        json.dumps({"event": "step_update", "step_update": {"step_index": 1, "step_type": "finish", "tool_name": "run_command"}}),
+        allow_finish=True,
+    )
+    assert parsed_bad_finish["tool_calls"] == 1
+
+    # M4: SUCCESS with empty response fails closed
+    empty_agy = fake_cli(
+        tmp_path,
+        "agy-empty",
+        f"printf '%s\\n' '{json.dumps({'event': 'init', 'init': {'agent': AGENT_NAME}})}'\n"
+        + f"printf '%s\\n' '{json.dumps({'event': 'result', 'result': {'status': 'SUCCESS', 'response': '   '}})}'\n",
+    )
+    with pytest.raises(RunFailure) as err_empty:
+        invoke_writer(brief, timeout=30, config=agy_config(empty_agy), antigravity_auth=AntigravityAuth())
+    assert err_empty.value.error_type == "writer_failed"
+    assert "empty response" in err_empty.value.details["record"]["error"]
+
+    # M4: schema-enforced checker without structured_output fails closed (no silent fallback to prose)
+    no_so_agy = fake_cli(
+        tmp_path,
+        "agy-no-so",
+        f"printf '%s\\n' '{json.dumps({'event': 'init', 'init': {'agent': AGENT_NAME}})}'\n"
+        + f"printf '%s\\n' '{json.dumps({'event': 'result', 'result': {'status': 'SUCCESS', 'response': '{\"schema_version\":1,\"edition_id\":\"e1\",\"stories\":[]}'}})}'\n",
+    )
+    with pytest.raises(RunFailure) as err_so:
+        invoke_checker(run_dir, timeout=30, config=agy_config(no_so_agy), antigravity_auth=AntigravityAuth())
+    assert err_so.value.error_type == "checker_failed"
+    assert "missing structured_output" in err_so.value.details["record"]["error"]
+
+    # M6: init.model wins over spec.model so server-side model substitution is visible
+    sub_model_agy = fake_cli(
+        tmp_path,
+        "agy-sub-model",
+        f"printf '%s\\n' '{json.dumps({'event': 'init', 'init': {'agent': AGENT_NAME, 'model': 'gemini-4-carbon-high'}})}'\n"
+        + f"printf '%s\\n' '{json.dumps({'event': 'result', 'result': {'status': 'SUCCESS', 'response': '{\"ok\":1}'}})}'\n",
+    )
+    res_sub = invoke_writer(brief, timeout=30, config=agy_config(sub_model_agy), antigravity_auth=AntigravityAuth())
+    assert res_sub.resolved_model == "gemini-4-carbon-high"
+
+    # Timeout cleans up staged temp directory and raises writer_timeout
+    cwd_log = tmp_path / "timeout-cwd.txt"
+    slow_agy = fake_cli(tmp_path, "agy-slow", f'printf \'%s\' "$PWD" > "{cwd_log}"\nsleep 5\n')
+    with pytest.raises(RunFailure) as err_to:
+        invoke_writer(brief, timeout=1, config=agy_config(slow_agy), antigravity_auth=AntigravityAuth())
+    assert err_to.value.error_type == "writer_timeout"
+    assert cwd_log.is_file() and not Path(cwd_log.read_text()).exists()

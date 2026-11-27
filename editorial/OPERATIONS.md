@@ -157,7 +157,8 @@ project needs billing enabled, or every call on it answers "Quota exceeded".
 
 Antigravity sessions (`antigravity` via `agy`, when configured for `writer` or `checker`) use the
 owner's signed-in Google Account cached in the macOS Keychain (`agy` login; verified unattended
-under launchd) with `useG1Credits: false` and no API-key fallback. If the login lapses, run `agy`
+under launchd) with `useG1Credits: false` and no API-key fallback, and delete their own persisted
+conversation files under `~/.gemini/antigravity-cli/` on exit. If the login lapses, run `agy`
 once interactively at the keyboard to sign in again.
 
 The 22:00 preflight job makes that check every evening for every provider active in the configured
@@ -166,14 +167,15 @@ configured model (or the CLI's own default when a role's `model` is omitted/`nul
 login, then with the API key if the primary failed and the provider has a key fallback, so a retired
 model is found the night before as well. For every provider running a `text_only` role (the checker,
 and the writer when on `codex` or `antigravity`), preflight also runs a containment canary in a temp
-directory outside the repository to verify that the CLI's tool-disabling flags still block file
-reads and emit zero tool calls. The notice says `ready` when every active provider answers on its
-first choice, `will use an API key` when one only answers on its key, and `CANNOT log in` when a
-provider has nothing that works or fails its containment check; the last exits non-zero. If writer
-and checker resolve to the same provider, preflight notes that cross-provider checking is off; if
-`codex --version` differs from the verified `0.163.0` release or `agy --version` differs from the
-verified `1.5.18` release whose containment controls were audited, preflight warns so `text_only`
-containment can be re-verified. The same notice names every feed that has
+directory outside the repository to verify that the CLI's tool-disabling controls still block file
+reads and emit zero unexpected tool calls (plus a schema-mode canary when `antigravity` holds the
+checker role). The notice says `ready` when every active provider answers on its first choice,
+`will use an API key` when one only answers on its key, and `CANNOT start` when a provider fails
+its login or containment check; the last exits non-zero. If writer and checker resolve to the same
+provider, preflight notes that cross-provider checking is off; if `codex --version` is missing or
+differs from the verified `0.163.0` release or `agy --version` is missing or differs from the
+verified `1.5.18` release whose containment controls were audited, both preflight and `status.json`
+warn so `text_only` containment can be re-verified. The same notice names every feed that has
 failed more than twenty polls running, with its last error, which is how a moved, renamed, or
 deleted feed is noticed; one feed's failure never stops the paper, it only narrows the window.
 `edit_news.sh preflight` runs it by hand (`--notify` to post the result, and `--writer`,
@@ -234,7 +236,8 @@ stops the run and leaves the last activated edition in place. The desk session r
 run only `check-clusters` and `score` through the wrapper, and has no web tools and no MCP servers;
 a Claude writing session has the Read tool and nothing else inside that story's brief directory; a
 Codex or Antigravity writing session and every checker session (Claude, Codex, or Antigravity) run
-`text_only` in an empty temp directory outside the repository with all external tools disabled,
+`text_only` in an ephemeral temp directory outside the repository (empty for Claude and Codex;
+holding only a read-only `.agents/` staging dir for Antigravity) with all external tools disabled,
 their inputs on stdin, and fail-closed verification that zero unexpected tool calls occurred; and a
 change any session makes anywhere in the repository outside its run directory stops the run before
 `publish`.

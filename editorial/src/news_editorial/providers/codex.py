@@ -231,8 +231,8 @@ def _parse_codex_jsonl(stdout: str) -> dict[str, Any]:
     seen_tool_items: set[str] = set()
     anon_tool_seq = 0
 
-    for line in stdout.splitlines():
-        line = line.strip()
+    for raw_line in stdout.split("\n"):
+        line = raw_line.strip(" \t\r")
         if not line.startswith("{"):
             continue
         try:
@@ -424,6 +424,7 @@ class CodexProvider:
         env: dict[str, str] | None = None,
         canary_file: Path | None = None,
         sentinel: str | None = None,
+        output_schema: Path | None = None,
     ) -> dict[str, Any]:
         """Probe Codex login and model availability through the shared `text_only` command builder,
         writing `-o` to a separate temp directory so `cwd` remains strictly empty."""

@@ -28,22 +28,24 @@ Cross-block documents live in `docs/` (`editorial-architecture.md`, `ingest-arch
   no copy, and stays on Claude until the editor is made shell-free. One writer session per story runs
   Claude Code (`read_dir` profile: Read tool only, in a working directory holding that story's brief
   and nothing else, with no other directory added, so a read anywhere else is refused), Codex, or
-  Antigravity (`agy`) (`text_only` profile: empty temporary working directory outside the repository,
-  brief delivered on stdin, all shell/file/web/browser/plugin/MCP/subagent tools disabled, and a
-  runtime zero-tool assertion on the JSONL event stream); it answers with that story's copy. The
-  checker runs `text_only` on Codex (default), Claude, or Antigravity (`agy`): empty temporary
-  working directory outside the repository, `VERIFIER.md` and `check-input.json` delivered on stdin,
-  zero external tools (`--tools ""` on Claude; all active tool features disabled on Codex; staged
-  `editorial-text-only` agent + `PreToolUse` deny hook + strict `--settings` on Antigravity), strict
-  verdicts schema enforced, runtime zero-tool check, and `verdicts.json` written atomically by the
-  runner (which stamps `verdicts["checker"]` authoritatively). No session has a browser, network
-  tools, or delivery credentials; every session runs with a strict allowlist environment and receives
-  only its own provider's single active credential (Claude's claude.ai token or fallback API key;
-  Codex's ChatGPT login or fallback API-key codex home, guarded by thread and file locks; Antigravity's
-  Google Account Keychain login with `useG1Credits: false`; see `editorial/OPERATIONS.md`, "The desk's
-  own login"). After every session the runner refuses to go on if the session wrote outside the run
-  runner's own inputs (`input_modified`, with the run's files quarantined). The deterministic runner
-  alone holds the delivery credential (a scoped IAM user) and fetches the Wikipedia summaries that
+  Antigravity (`agy`) (`text_only` profile: ephemeral temporary working directory outside the
+  repository—empty for Codex, holding only read-only `.agents/` staging files for Antigravity—brief
+  delivered on stdin, all shell/file/web/browser/plugin/MCP/subagent tools disabled, and a runtime
+  zero-tool assertion on the JSONL event stream); it answers with that story's copy. The checker
+  runs `text_only` on Codex (default), Claude, or Antigravity (`agy`): ephemeral temporary working
+  directory outside the repository (empty for Codex and Claude; holding only read-only `.agents/`
+  for Antigravity), `VERIFIER.md` and `check-input.json` delivered on stdin, zero external tools
+  (`--tools ""` with `stream-json` on Claude; all active tool features disabled on Codex; staged
+  `editorial-text-only` agent + absolute-path `PreToolUse` deny hook + strict `--settings` on
+  Antigravity), strict verdicts schema enforced, runtime zero-tool check, and `verdicts.json`
+  written atomically by the runner (which stamps `verdicts["checker"]` authoritatively). No session
+  has a browser, network tools, or delivery credentials; every session runs with a strict allowlist
+  environment and receives only its own provider's single active credential (Claude's claude.ai
+  token or fallback API key; Codex's ChatGPT login or fallback API-key codex home, guarded by thread
+  and file locks; Antigravity's Google Account Keychain login with `useG1Credits: false`; see
+  `editorial/OPERATIONS.md`, "The desk's own login"). After every session the runner refuses to go on
+  if the session wrote outside the run directory (`stray_edits`) or changed the runner's own inputs
+  (`input_modified`, with the run's files quarantined). The deterministic runner alone holds the delivery credential (a scoped IAM user) and fetches the Wikipedia summaries that
   verify a writer's explanation of a name or term.
 - Every block exposes one self-locating POSIX `sh` wrapper (`ingest/gather_news.sh`,
   `editorial/edit_news.sh`, `publisher/publish_news.sh`) that emits exactly one JSON object on stdout and diagnostics on stderr.

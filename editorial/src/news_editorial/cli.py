@@ -9,6 +9,7 @@ import traceback
 from typing import Any, Callable
 
 from . import __version__
+from .providers import PROVIDER_ORDER
 
 SCHEMA_VERSION = "1.0"
 
@@ -126,9 +127,9 @@ def build_parser() -> JSONArgumentParser:
     p.add_argument("--publish-root", help="block 3's publish root; defaults to config/desk.yaml")
     p.add_argument("--dry-run", action="store_true", help="build and check, then publish --dry-run; no commit, no memory")
     p.add_argument("--no-collect", action="store_true", help="skip block 1's poll before the export")
-    p.add_argument("--writer", choices=["claude", "codex", "antigravity"], help="which provider writes the copy; defaults to config/desk.yaml")
+    p.add_argument("--writer", choices=list(PROVIDER_ORDER), help="which provider writes the copy; defaults to config/desk.yaml")
     p.add_argument("--writer-model", help="model id for the writer; defaults to config/desk.yaml (or CLI default when switching provider)")
-    p.add_argument("--checker", choices=["claude", "codex", "antigravity"], help="which provider checks the copy; defaults to config/desk.yaml")
+    p.add_argument("--checker", choices=list(PROVIDER_ORDER), help="which provider checks the copy; defaults to config/desk.yaml")
     p.add_argument("--checker-model", help="model id for the checker; defaults to config/desk.yaml (or CLI default when switching provider)")
     p.add_argument("--retry", action="store_true", help="run only if today's edition has not already succeeded")
     p = sub.add_parser("deliver")
@@ -138,9 +139,9 @@ def build_parser() -> JSONArgumentParser:
     p.add_argument("--max-age-hours", type=float, help="defaults to config/desk.yaml")
     p.add_argument("--notify", action="store_true", help="send the failure notification when stale")
     p = sub.add_parser("preflight")
-    p.add_argument("--writer", choices=["claude", "codex", "antigravity"], help="which provider writes the copy; defaults to config/desk.yaml")
+    p.add_argument("--writer", choices=list(PROVIDER_ORDER), help="which provider writes the copy; defaults to config/desk.yaml")
     p.add_argument("--writer-model", help="model id for the writer; defaults to config/desk.yaml (or CLI default when switching provider)")
-    p.add_argument("--checker", choices=["claude", "codex", "antigravity"], help="which provider checks the copy; defaults to config/desk.yaml")
+    p.add_argument("--checker", choices=list(PROVIDER_ORDER), help="which provider checks the copy; defaults to config/desk.yaml")
     p.add_argument("--checker-model", help="model id for the checker; defaults to config/desk.yaml (or CLI default when switching provider)")
     p.add_argument("--notify", action="store_true", help="send the result, good or bad, through the notifier")
     p = sub.add_parser("verify-live")

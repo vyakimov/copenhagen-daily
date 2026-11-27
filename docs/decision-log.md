@@ -693,19 +693,32 @@ probes on `codex-cli 0.163.0`, Claude Code, and `agy 1.5.18` verified:
   runtime zero-tool checking is fail-closed for both schema and non-schema sessions, and returns
   `structured_output` alongside `modelUsage`.
 - `agy 1.5.18` with `--input-format stream-json --output-format stream-json --agent editorial-text-only --sandbox --disable-slash-commands --settings ...`
-  in an ephemeral read-only workspace outside the repository: (a) staging `.agents/agents/editorial-text-only/agent.md`
-  with `tools: []` stripped every file, shell, web (`search_web`), browser, MCP, and subagent tool
-  from the model's schema (`input_tokens` dropped from ~17.4k to ~6.7k, refusing adversarial
-  sentinel reads and web searches with zero tool steps), while staging `.agents/hooks.json`
-  `PreToolUse` `matcher: "*"` hard-blocked `search_web` even on the default agent as defense-in-depth;
-  (b) `--json-schema` requires Antigravity's built-in `finish` terminal tool, so checker sessions
-  stage `tools: [finish]` plus a strict JSON-parsing Python `PreToolUse` hook allowing only
-  `toolCall.name == "finish"`, populating `structured_output` against `strict_verdicts_schema()`
-  with zero schema errors and zero tool steps; (c) 190 KB NDJSON stdin payloads, zero Knowledge
-  Item / user-rule / past-memory bleed, 4-way concurrent writers, and an unattended `launchd`
-  Keychain run all passed live. `preflight` warns if `agy --version` drifts from `1.5.18`. `useG1Credits`
-  stays explicitly `false` and no API-key fallback is configured (Antigravity slugs such as
-  `gemini-4-neon-medium` authenticate through the Google Account).
+  in an ephemeral staged workspace outside the repository (holding only read-only `.agents/`):
+  (a) staging `.agents/agents/editorial-text-only/agent.md` with `tools: []` stripped every file,
+  shell, web (`search_web`), browser, MCP, and subagent tool from the model's schema (`input_tokens`
+  dropped from ~17.4k to ~6.7k, refusing adversarial sentinel reads and web searches with zero tool
+  steps), while staging an absolute-path `.agents/hooks.json` `PreToolUse` `matcher: "*"` hook
+  hard-blocked `search_web` on the default agent and hard-blocked `read_file` under isolated
+  `python -I -S` even when `toolPermission: "always-proceed"` was forced as a hook-only canary;
+  (b) `--json-schema` requires Antigravity's built-in `finish` terminal step (`step_type: "finish"`),
+  so checker sessions stage `tools: [finish]` plus an isolated `python -I -S` absolute-path
+  `PreToolUse` hook allowing only `toolCall.name == "finish"`, populating `structured_output`
+  against `strict_verdicts_schema()` with zero schema errors and zero forbidden steps;
+  (c) live capture through `gemini-4-neon-xhigh` confirmed the event allowlist is strictly
+  `{"init", "step_update", "result"}` and non-tool `step_type` allowlist is strictly
+  `{"user_input", "agent_response", "checkpoint"}` (plus `"finish"` under `--json-schema`), with
+  NDJSON split strictly on `\n` across all three providers so Unicode line separators cannot drop
+  events;
+  (d) 190 KB NDJSON stdin payloads, zero Knowledge Item / user-rule / past-memory bleed (global
+  skill names appear in progressive-disclosure listing only and cannot be read with `tools: []`),
+  4-way concurrent writers, and an unattended `launchd` Keychain run all passed live. Because `agy`
+  has no `--ephemeral` flag and persists conversations under `~/.gemini/antigravity-cli/`, the
+  provider deletes each session's `conversations/<id>*`, `brain/<id>`, and `presence/<id>.lock` on
+  exit. Both `preflight` and `Runner` warn with exact version-token boundary matching whenever
+  `codex --version` (`0.163.0`) or `agy --version` (`1.5.18`) is missing or drifts, and `preflight`
+  runs an additional schema-mode canary whenever `antigravity` holds the `checker` role.
+  `useG1Credits` stays explicitly `false` and no API-key fallback is configured (Antigravity slugs
+  such as `gemini-4-neon-medium` authenticate through the Google Account).
 
 Both `codex`/`antigravity` writers and all checkers (`codex`, `claude`, `antigravity`) now run in
 `text_only` mode in an empty temp directory with nonce-delimited stdin payloads, failing closed if

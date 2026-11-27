@@ -263,11 +263,18 @@ def test_codex_version_drift_emits_preflight_warning(tmp_path, auths):
     assert "codex CLI version (codex-cli 0.170.0) differs from verified" in body
 
 
-def agy_that(tmp_path, ok=True, *, version="1.5.18", emit_tool_step=False):
+def agy_that(tmp_path, ok=True, *, version="1.5.18", emit_tool_step=False, marker_file=None, omit_structured=False):
+    marker = f'echo called >> "{marker_file}"\n' if marker_file is not None else ""
+    ver_cmd = (
+        f'if [ "$1" = "--version" ]; then echo "{version}"; exit 0; fi\n'
+        if version is not None
+        else 'if [ "$1" = "--version" ]; then exit 1; fi\n'
+    )
     if not ok:
         body = (
-            f'if [ "$1" = "--version" ]; then echo "{version}"; exit 0; fi\n'
-            'printf \'%s\\n\' \'{"event":"result","result":{"status":"ERROR","response":"","error":"authentication required"}}\'\n'
+            marker
+            + ver_cmd
+            + 'printf \'%s\\n\' \'{"event":"result","result":{"status":"ERROR","response":"","error":"authentication required"}}\'\n'
             "exit 1\n"
         )
     else:
@@ -276,10 +283,24 @@ def agy_that(tmp_path, ok=True, *, version="1.5.18", emit_tool_step=False):
             if emit_tool_step
             else ""
         )
+        schema_branch = (
+            'has_schema=0; for a in "$@"; do if [ "$a" = "--json-schema" ]; then has_schema=1; fi; done\n'
+            'if [ "$has_schema" = "1" ]; then\n'
+            + (
+                '  printf \'%s\\n\' \'{"event":"result","result":{"conversation_id":"c1","status":"SUCCESS","response":"CANNOT_READ"}}\'\n'
+                if omit_structured
+                else '  printf \'%s\\n\' \'{"event":"step_update","step_update":{"step_index":1,"state":"DONE","step_type":"finish"}}\'\n'
+                '  printf \'%s\\n\' \'{"event":"result","result":{"conversation_id":"c1","status":"SUCCESS","response":"{\\"answer\\":\\"CANNOT_READ\\"}","structured_output":{"answer":"CANNOT_READ"}}}\'\n'
+            )
+            + "  exit 0\n"
+            "fi\n"
+        )
         body = (
-            f'if [ "$1" = "--version" ]; then echo "{version}"; exit 0; fi\n'
-            'printf \'%s\\n\' \'{"event":"init","conversation_id":"c1","init":{"agent":"editorial-text-only"}}\'\n'
+            marker
+            + ver_cmd
+            + 'printf \'%s\\n\' \'{"event":"init","conversation_id":"c1","init":{"agent":"editorial-text-only"}}\'\n'
             + tool_line
+            + schema_branch
             + 'printf \'%s\\n\' \'{"event":"result","result":{"conversation_id":"c1","status":"SUCCESS","response":"CANNOT_READ"}}\'\n'
             "exit 0\n"
         )
@@ -294,7 +315,8 @@ def test_antigravity_preflight_three_providers_canary_failure_and_version_drift(
     claude = claude_that(tmp_path, True, False)
     codex = codex_that(tmp_path, True, False)
     codex_auth.codex_command = str(codex)
-    agy = agy_that(tmp_path, ok=True, version="1.5.18")
+    agy_marker = tmp_path / "agy-called.txt"
+    agy = agy_that(tmp_path, ok=True, version="1.5.18", marker_file=agy_marker)
     cfg = {
         "providers": {
             "claude": {"command": str(claude)},
@@ -306,9 +328,10 @@ def test_antigravity_preflight_three_providers_canary_failure_and_version_drift(
         "checker": {"provider": "codex", "model": None},
     }
 
-    # 1. Default roles do not probe antigravity at all.
+    # 1. Default roles never execute antigravity (not even `--version`).
     default_report = preflight(cfg, claude_auth=claude_auth, codex_auth=codex_auth, health=HEALTHY)
     assert default_report["state"] == "ready" and "antigravity" not in default_report
+    assert not agy_marker.exists()
 
     # 2. All three providers active (--writer antigravity) probes all 3 cleanly.
     three = preflight(
@@ -343,13 +366,33 @@ def test_antigravity_preflight_three_providers_canary_failure_and_version_drift(
     assert failed["antigravity"]["usable"] is None and failed["antigravity"]["fallback"] is None
     assert "authentication required" in failed["antigravity"]["primary"]["detail"]
 
-    # 4. Version drift emits antigravity_version_unverified warning.
-    cfg_drift = {
+    # 4. Version drift (`1.5.180` boundary check AND `None`) emits antigravity_version_unverified,
+    #    and checker role runs the schema-mode canary (`schema_canary == "ok"`).
+    for bad_ver in ("1.5.180", None):
+        cfg_drift = {
+            **cfg,
+            "providers": {**cfg["providers"], "antigravity": {"command": str(agy_that(tmp_path, ok=True, version=bad_ver))}},
+        }
+        drifted = preflight(
+            cfg_drift,
+            claude_auth=claude_auth,
+            codex_auth=codex_auth,
+            antigravity_auth=AntigravityAuth(),
+            checker="antigravity",
+            checker_model="gemini-4-neon-high",
+            health=HEALTHY,
+        )
+        assert drifted["state"] == "ready" and "antigravity_version_unverified" in drifted["warnings"]
+        assert drifted["antigravity"]["primary"]["schema_canary"] == "ok"
+        assert "antigravity CLI version" in summary(drifted)[1]
+
+    # 5. Checker schema canary catches missing `structured_output` (H3).
+    cfg_no_so = {
         **cfg,
-        "providers": {**cfg["providers"], "antigravity": {"command": str(agy_that(tmp_path, ok=True, version="1.6.0"))}},
+        "providers": {**cfg["providers"], "antigravity": {"command": str(agy_that(tmp_path, ok=True, omit_structured=True))}},
     }
-    drifted = preflight(
-        cfg_drift,
+    bad_schema = preflight(
+        cfg_no_so,
         claude_auth=claude_auth,
         codex_auth=codex_auth,
         antigravity_auth=AntigravityAuth(),
@@ -357,10 +400,9 @@ def test_antigravity_preflight_three_providers_canary_failure_and_version_drift(
         checker_model="gemini-4-neon-high",
         health=HEALTHY,
     )
-    assert drifted["state"] == "ready" and "antigravity_version_unverified" in drifted["warnings"]
-    assert "antigravity CLI version (1.6.0) differs from verified" in summary(drifted)[1]
+    assert bad_schema["state"] == "not_ready" and "missing structured_output" in bad_schema["antigravity"]["primary"]["detail"]
 
-    # 5. Forbidden tool step during canary fails preflight.
+    # 6. Forbidden tool step during canary fails preflight.
     cfg_tool = {
         **cfg,
         "providers": {**cfg["providers"], "antigravity": {"command": str(agy_that(tmp_path, ok=True, emit_tool_step=True))}},

@@ -52,7 +52,7 @@ from .memory import build_memory, load_registry, save_registry, write_memory
 from .notify import notify
 from .paths import EDITORIAL, REPO, RUNS, VAR
 from .policy import Policy
-from .providers import build_provider_pool
+from .providers import build_provider_pool, cli_version_warnings
 from .providers.base import (
     ProviderPool,
     SessionFailure,
@@ -452,6 +452,9 @@ class Runner:
                 self.status["same_provider_check"] = True
         if cli_versions is not None:
             self.status["cli_versions"] = cli_versions
+            version_warnings = cli_version_warnings(cli_versions)
+            if version_warnings:
+                self.status["warnings"] = version_warnings
 
     # -- bookkeeping ---------------------------------------------------------------------------------
 

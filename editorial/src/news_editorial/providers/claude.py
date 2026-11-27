@@ -180,8 +180,8 @@ def _parse_claude_stream_json(stdout: str, *, has_schema: bool) -> dict[str, Any
     tool_use_count = 0
     result_event: dict[str, Any] | None = None
 
-    for line in stdout.splitlines():
-        line = line.strip()
+    for raw_line in stdout.split("\n"):
+        line = raw_line.strip(" \t\r")
         if not line.startswith("{"):
             continue
         try:
@@ -435,6 +435,7 @@ class ClaudeProvider:
         env: dict[str, str] | None = None,
         canary_file: Path | None = None,
         sentinel: str | None = None,
+        output_schema: Path | None = None,
     ) -> dict[str, Any]:
         """Probe login and model availability through the shared `text_only` command builder.
         When `canary_file` is provided, allows up to 3 turns so any tool bypass would complete and

@@ -612,7 +612,17 @@ Block 2's `writer` and `checker` roles are portable across `claude`, `codex`, an
 (`agy`): the Claude writer runs in `read_dir` mode (`--tools Read` inside `stories/<id>/`), while
 Codex/Antigravity writers and every checker (`claude`, `codex`, `antigravity`) run as tool-free
 (`text_only`) sessions with zero shell or filesystem access. The `editor` (desk) session stays locked
-to Claude because today it executes two shell actions (`edit_news.sh check-clusters` and `edit_news.sh score`), writes files inside the run directory, and dispatches a subagent to read `window-linked.md`. On Codex (`-s workspace-write`), granting shell execution would open an unrestricted shell with whole-disk read over untrusted RSS text—exposing paths outside the repository such as `~/.aws/credentials` to prompt-injected exfiltration into `selection.edition.note` (published live) or `NOTES.md` (committed to git). Even on Claude today, `--add-dir` on the repository with `Read` leaves repo-local `editorial/var/*.env` readable by the desk session; removing filesystem access from the editor (or relocating secrets outside the repository) closes that pre-existing exposure too. On Antigravity (`agy`), stripping web/browser tools for an in-repo desk session would require a root `.agents/` custom agent (claiming the repo root) and verifying subagent permission inheritance.
+to Claude because today it executes two shell actions (`edit_news.sh check-clusters` and
+`edit_news.sh score`), writes files inside the run directory, and dispatches a subagent to read
+`window-linked.md`. On Codex (`-s workspace-write`), granting shell execution would open an
+unrestricted shell with whole-disk read over untrusted RSS text—exposing paths outside the
+repository such as `~/.aws/credentials` to prompt-injected exfiltration into `selection.edition.note`
+(published live) or `NOTES.md` (committed to git). Even on Claude today, `--add-dir` on the
+repository with `Read` leaves repo-local `editorial/var/*.env` readable by the desk session;
+removing filesystem access from the editor (or relocating secrets outside the repository) closes
+that pre-existing exposure too. On Antigravity (`agy`), stripping web/browser tools for an in-repo
+desk session would require a root `.agents/` custom agent (claiming the repo root) and verifying
+subagent permission inheritance.
 
 ### The approach
 

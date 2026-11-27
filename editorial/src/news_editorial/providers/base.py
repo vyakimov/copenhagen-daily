@@ -359,6 +359,7 @@ class Provider(Protocol):
         env: dict[str, str] | None = None,
         canary_file: Path | None = None,
         sentinel: str | None = None,
+        output_schema: Path | None = None,
     ) -> dict[str, Any]: ...
 
 
