@@ -62,6 +62,7 @@ from .providers.base import (
     parse_json_object,
     read_secret,  # noqa: F401 -- re-exported
 )
+from .providers.antigravity import AntigravityAuth
 from .providers.claude import ClaudeAuth
 from .providers.codex import CodexAuth
 from .verdicts import (
@@ -139,12 +140,18 @@ def _resolve_role(
     *,
     claude_auth: ClaudeAuth | None = None,
     codex_auth: CodexAuth | None = None,
+    antigravity_auth: AntigravityAuth | None = None,
 ) -> tuple[RoleConfig, Any]:
     resolved = models if models is not None else parse_desk_models(config or load_desk_config())
     active_pool = (
         pool
         if pool is not None
-        else build_provider_pool(resolved, claude_auth=claude_auth, codex_auth=codex_auth)
+        else build_provider_pool(
+            resolved,
+            claude_auth=claude_auth,
+            codex_auth=codex_auth,
+            antigravity_auth=antigravity_auth,
+        )
     )
     role = resolved.role(role_name)
     return role, active_pool.get(role.provider)
@@ -193,15 +200,22 @@ def invoke_writer(
     pool: ProviderPool | None = None,
     auth: ClaudeAuth | None = None,
     codex_auth: CodexAuth | None = None,
+    antigravity_auth: AntigravityAuth | None = None,
 ) -> SessionResult:
     """One story's writing session: isolated to that story's brief alone, answering with JSON copy.
 
     On Claude, the default uses `--tools Read` inside `stories/<id>/` with no other directory added.
-    On non-Claude providers (e.g. Codex), the brief travels inline on stdin into an empty temp
-    directory outside the repository with all tools disabled (`text_only`), so the writer has zero
-    filesystem or shell access."""
+    On non-Claude providers (Codex, Antigravity), the brief travels inline on stdin into an empty
+    temp directory outside the repository with all tools disabled (`text_only`), so the writer has
+    zero filesystem or shell access."""
     role, provider = _resolve_role(
-        "writer", config, models, pool, claude_auth=auth, codex_auth=codex_auth
+        "writer",
+        config,
+        models,
+        pool,
+        claude_auth=auth,
+        codex_auth=codex_auth,
+        antigravity_auth=antigravity_auth,
     )
     run_dir = brief.parents[2]
     name = f"writer-{brief.parent.name}-{_now()[:19]}"
@@ -260,13 +274,20 @@ def invoke_checker(
     pool: ProviderPool | None = None,
     auth: ClaudeAuth | None = None,
     codex_auth: CodexAuth | None = None,
+    antigravity_auth: AntigravityAuth | None = None,
 ) -> SessionResult:
     """Verify every sentence in `check-input.json` against its evidence in a `text_only` session
     started in an empty directory outside the repository. Validates the parsed verdicts against the
     schema, strips any model-emitted `checker` block, stamps authoritative provenance from the
     session record, and writes `verdicts.json` atomically once."""
     role, provider = _resolve_role(
-        "checker", config, models, pool, claude_auth=auth, codex_auth=codex_auth
+        "checker",
+        config,
+        models,
+        pool,
+        claude_auth=auth,
+        codex_auth=codex_auth,
+        antigravity_auth=antigravity_auth,
     )
     schema_path = run_dir / "sessions" / "verdicts.strict.schema.json"
     schema_path.parent.mkdir(exist_ok=True)

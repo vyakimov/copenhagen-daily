@@ -155,18 +155,25 @@ there, `sessions/auth-fallback-codex.json` records it, and the owner is notified
 starts over on the ChatGPT login; `codex login` at the keyboard restores it. The key's OpenAI
 project needs billing enabled, or every call on it answers "Quota exceeded".
 
+Antigravity sessions (`antigravity` via `agy`, when configured for `writer` or `checker`) use the
+owner's signed-in Google Account cached in the macOS Keychain (`agy` login; verified unattended
+under launchd) with `useG1Credits: false` and no API-key fallback. If the login lapses, run `agy`
+once interactively at the keyboard to sign in again.
+
 The 22:00 preflight job makes that check every evening for every provider active in the configured
 `editor`, `writer`, and `checker` roles (inactive providers are skipped): one request with each
 configured model (or the CLI's own default when a role's `model` is omitted/`null`) on the primary
-login, then with the API key if the primary failed, so a retired model is found the night before as
-well. For every provider running a `text_only` role (the checker, and the writer when on `codex`),
-preflight also runs a containment canary in a temp directory outside the repository to verify that
-the CLI's tool-disabling flags still block file reads and emit zero tool calls. The notice says
-`ready` when every active provider answers on its first choice, `will use an API key` when one only
-answers on its key, and `CANNOT log in` when a provider has nothing that works or fails its
-containment check; the last exits non-zero. If writer and checker resolve to the same provider, preflight notes that cross-provider checking is
-off; if `codex --version` differs from the verified `0.163.0` release whose feature flags were
-audited, preflight warns so `text_only` containment flags can be re-verified. The same notice names every feed that has
+login, then with the API key if the primary failed and the provider has a key fallback, so a retired
+model is found the night before as well. For every provider running a `text_only` role (the checker,
+and the writer when on `codex` or `antigravity`), preflight also runs a containment canary in a temp
+directory outside the repository to verify that the CLI's tool-disabling flags still block file
+reads and emit zero tool calls. The notice says `ready` when every active provider answers on its
+first choice, `will use an API key` when one only answers on its key, and `CANNOT log in` when a
+provider has nothing that works or fails its containment check; the last exits non-zero. If writer
+and checker resolve to the same provider, preflight notes that cross-provider checking is off; if
+`codex --version` differs from the verified `0.163.0` release or `agy --version` differs from the
+verified `1.5.18` release whose containment controls were audited, preflight warns so `text_only`
+containment can be re-verified. The same notice names every feed that has
 failed more than twenty polls running, with its last error, which is how a moved, renamed, or
 deleted feed is noticed; one feed's failure never stops the paper, it only narrows the window.
 `edit_news.sh preflight` runs it by hand (`--notify` to post the result, and `--writer`,
@@ -210,8 +217,8 @@ With neither, a macOS notification appears and the message goes to the job's std
 The phases, in order: `reconcile` (ask block 3 whether the edition is already activated), `inputs`
 (verify the run's recorded inputs, see below), `collect`, `window`, `memory`, `editor` (the desk
 session: clusters, ranking, selection, the log), `write` (one isolated session per story—`read_dir`
-on Claude, `text_only` on Codex—a few at a time, then the spec and the contract assembled by the
-runner), `check`
+on Claude, `text_only` on Codex or Antigravity—a few at a time, then the spec and the contract
+assembled by the runner), `check`
 (the checker session and the strikes, with at most one send-back, which rewrites only the stories sent
 back, each in its own session again, and has the checker read only those again; the first round's
 verdicts stay in the run directory as `verdicts-round1.json`), `preflight`, `publish`, `receipt`,
@@ -221,13 +228,14 @@ decisions. On the final check a story that no longer stands falls to a headline,
 headline is replaced by the primary source's own title. Each phase appends to `runs/<id>/status.json`,
 so `status` says where a run is or where it stopped. The sessions are bounded by `limits` in `policy.yaml`: each by wall clock in minutes;
 `editor_turns` bounds the desk session, `writer_turns` bounds Claude writing sessions, and
-`checker_turns` bounds Claude checker sessions (Codex takes no turn bound); `writer_concurrency`
-says how many stories are written at once. A limit hit stops the run and leaves the last activated
-edition in place. The desk session runs on Claude, may run only `check-clusters` and `score` through
-the wrapper, and has no web tools and no MCP servers; a Claude writing session has the Read tool and
-nothing else inside that story's brief directory; a Codex writing session and every checker session
-(Claude or Codex) run `text_only` in an empty temp directory outside the repository with all tools
-disabled, their inputs on stdin, and fail-closed verification that zero tool calls occurred; and a
+`checker_turns` bounds Claude checker sessions (Codex and Antigravity take no turn bound and are
+wall-clock bounded); `writer_concurrency` says how many stories are written at once. A limit hit
+stops the run and leaves the last activated edition in place. The desk session runs on Claude, may
+run only `check-clusters` and `score` through the wrapper, and has no web tools and no MCP servers;
+a Claude writing session has the Read tool and nothing else inside that story's brief directory; a
+Codex or Antigravity writing session and every checker session (Claude, Codex, or Antigravity) run
+`text_only` in an empty temp directory outside the repository with all external tools disabled,
+their inputs on stdin, and fail-closed verification that zero unexpected tool calls occurred; and a
 change any session makes anywhere in the repository outside its run directory stops the run before
 `publish`.
 

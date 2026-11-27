@@ -19,6 +19,7 @@ from .providers import (
     build_provider_pool,
     text_only_providers,
 )
+from .providers.antigravity import VERIFIED_AGY_CLI_VERSION, AntigravityAuth
 from .providers.base import Provider
 from .providers.claude import ClaudeAuth
 from .providers.codex import VERIFIED_CODEX_CLI_VERSION, CodexAuth
@@ -28,6 +29,7 @@ FEED_FAILURE_ALARM = 20  # consecutive failed polls before a feed is named in th
 CREDENTIAL_LABELS: dict[str, str] = {
     "token": "token",
     "chatgpt": "ChatGPT login",
+    "google_account": "Google account",
     "api_key": "API key",
 }
 
@@ -152,6 +154,26 @@ def _check_codex(
     return report
 
 
+def _check_antigravity(
+    provider: Provider,
+    cwd: Path,
+    pairs: list[tuple[str | None, str | None]],
+    *,
+    canary_file: Path | None = None,
+    sentinel: str | None = None,
+) -> dict[str, Any]:
+    auth = provider.auth
+    assert isinstance(auth, AntigravityAuth)
+    report: dict[str, Any] = {"primary": {"credential": "google_account"}, "fallback": None, "usable": None}
+    primary_env, _ = auth.env()
+    report["primary"].update(
+        _probe_models(provider, primary_env, cwd, pairs, canary_file=canary_file, sentinel=sentinel)
+    )
+    if report["primary"]["ok"]:
+        report["usable"] = "google_account"
+    return report
+
+
 def ingest_health() -> dict[str, Any]:
     """Block 1's health, through its wrapper; its per-feed rows carry `consecutive_failures`."""
     proc = blocks.run_in_group([str(INGEST_WRAPPER), "health"], timeout=600)
@@ -216,6 +238,7 @@ def preflight(
     *,
     claude_auth: ClaudeAuth | None = None,
     codex_auth: CodexAuth | None = None,
+    antigravity_auth: AntigravityAuth | None = None,
     writer: str | None = None,
     writer_model: str | None = None,
     checker: str | None = None,
@@ -233,7 +256,12 @@ def preflight(
         checker_provider=checker,
         checker_model=checker_model,
     )
-    pool = build_provider_pool(resolved, claude_auth=claude_auth, codex_auth=codex_auth)
+    pool = build_provider_pool(
+        resolved,
+        claude_auth=claude_auth,
+        codex_auth=codex_auth,
+        antigravity_auth=antigravity_auth,
+    )
     active_models = active_models_by_provider(resolved)
     canary_providers = text_only_providers(resolved)
 
@@ -270,6 +298,14 @@ def preflight(
                     canary_file=canary_file if use_canary else None,
                     sentinel=sentinel if use_canary else None,
                 )
+            elif provider_name == "antigravity":
+                tools["antigravity"] = _check_antigravity(
+                    provider,
+                    cwd,
+                    pairs,
+                    canary_file=canary_file if use_canary else None,
+                    sentinel=sentinel if use_canary else None,
+                )
 
     if any(t["usable"] is None for t in tools.values()):
         state = "not_ready"
@@ -284,6 +320,9 @@ def preflight(
     codex_version = cli_versions.get("codex")
     if codex_version and VERIFIED_CODEX_CLI_VERSION not in codex_version:
         warnings.append("codex_version_unverified")
+    agy_version = cli_versions.get("antigravity")
+    if agy_version and VERIFIED_AGY_CLI_VERSION not in agy_version:
+        warnings.append("antigravity_version_unverified")
 
     try:
         report = health() if callable(health) else health
@@ -332,6 +371,11 @@ def summary(report: dict[str, Any]) -> tuple[str, str]:
         actual_ver = (report.get("cli_versions") or {}).get("codex", "unknown")
         lines.append(
             f"warning: codex CLI version ({actual_ver}) differs from verified {VERIFIED_CODEX_CLI_VERSION}; verify text_only containment flags"
+        )
+    if "antigravity_version_unverified" in (report.get("warnings") or []):
+        actual_ver = (report.get("cli_versions") or {}).get("antigravity", "unknown")
+        lines.append(
+            f"warning: antigravity CLI version ({actual_ver}) differs from verified {VERIFIED_AGY_CLI_VERSION}; verify text_only containment flags"
         )
     feeds = report.get("feeds") or {}
     if feeds.get("error"):

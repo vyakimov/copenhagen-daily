@@ -11,8 +11,8 @@ the rules are deterministic tools behind `edit_news.sh`. The design is
 ./edit_news.sh list-actions
 ./edit_news.sh run --dry-run                 # today's edition: inputs, collect, window, memory, editor, check, preflight, publish --dry-run
 ./edit_news.sh run                           # reconcile, inputs, collect, window, memory, editor, check, preflight, publish, receipt, threads, deliver, archive
-./edit_news.sh run [--cutoff <RFC 3339 UTC>] [--edition <id>] [--publish-root <dir>] [--no-collect] [--writer claude|codex] [--writer-model <id>] [--checker claude|codex] [--checker-model <id>] [--retry]
-./edit_news.sh preflight [--writer claude|codex] [--writer-model <id>] [--checker claude|codex] [--checker-model <id>] [--notify]
+./edit_news.sh run [--cutoff <RFC 3339 UTC>] [--edition <id>] [--publish-root <dir>] [--no-collect] [--writer claude|codex|antigravity] [--writer-model <id>] [--checker claude|codex|antigravity] [--checker-model <id>] [--retry]
+./edit_news.sh preflight [--writer claude|codex|antigravity] [--writer-model <id>] [--checker claude|codex|antigravity] [--checker-model <id>] [--notify]
 ./edit_news.sh status
 ./edit_news.sh window --run runs/<id> --cutoff 2026-09-24T03:30:00Z [--previous-cutoff <ts>] [--bundle <dir>] [--feeds <file>]
 ./edit_news.sh memory --run runs/<id> --publish-root ../publisher/var/evaluation/site [--registry <file>]

@@ -660,7 +660,7 @@ schema validation, atomic writes) kept once in the runner. Because `writer` and 
 the `text_only` profile, a direct HTTP backend can still plug in later with stdlib `urllib` and no
 runner changes.
 
-**`editor` stays on Claude; `writer` and `checker` are portable across `claude` and `codex`.**
+**`editor` stays on Claude; `writer` and `checker` are portable across `claude`, `codex`, and `antigravity`.**
 Code review caught that running the desk (`editor`) on Codex `-s workspace-write` would replace
 Claude's two-command Bash allowlist with an unrestricted shell carrying whole-disk read over
 untrusted RSS text—putting paths outside the repository such as `~/.aws/credentials` within reach
@@ -669,11 +669,10 @@ of prompt-injected exfiltration into `selection.edition.note` (published live) o
 repo-local `editorial/var/*.env` files remain a pre-existing exposure until secrets move outside
 the repository or the desk becomes shell- and file-free.) Provider capabilities enforce Claude-only
 `editor` at startup (`invalid_config`). Making the editor shell- and file-free is recorded on the
-[roadmap](roadmap.md#shell-free-editor-for-non-claude-desk-providers); adding Antigravity (`agy`) as
-a `text_only` provider is deferred until Phase 1 bakes.
+[roadmap](roadmap.md#shell-free-editor-for-non-claude-desk-providers).
 
 **Tool-free `text_only` isolation with runtime verification, Measured 27 November 2026.** Live
-probes on `codex-cli 0.163.0` and Claude Code verified:
+probes on `codex-cli 0.163.0`, Claude Code, and `agy 1.5.18` verified:
 - `codex exec` fails closed (exit 1) on unknown `--disable` feature flags, and `-c mcp_servers={}`
   replaces `config.toml` MCP servers cleanly (tested with a bogus `[mcp_servers.canary_mcp]` entry).
 - The live preflight containment canary caught a real bypass in `codex-cli 0.163.0`: disabling only
@@ -693,16 +692,31 @@ probes on `codex-cli 0.163.0` and Claude Code verified:
   (or `["StructuredOutput"]` with `--json-schema`), surfaces every `assistant` `tool_use` block so
   runtime zero-tool checking is fail-closed for both schema and non-schema sessions, and returns
   `structured_output` alongside `modelUsage`.
+- `agy 1.5.18` with `--input-format stream-json --output-format stream-json --agent editorial-text-only --sandbox --disable-slash-commands --settings ...`
+  in an ephemeral read-only workspace outside the repository: (a) staging `.agents/agents/editorial-text-only/agent.md`
+  with `tools: []` stripped every file, shell, web (`search_web`), browser, MCP, and subagent tool
+  from the model's schema (`input_tokens` dropped from ~17.4k to ~6.7k, refusing adversarial
+  sentinel reads and web searches with zero tool steps), while staging `.agents/hooks.json`
+  `PreToolUse` `matcher: "*"` hard-blocked `search_web` even on the default agent as defense-in-depth;
+  (b) `--json-schema` requires Antigravity's built-in `finish` terminal tool, so checker sessions
+  stage `tools: [finish]` plus a strict JSON-parsing Python `PreToolUse` hook allowing only
+  `toolCall.name == "finish"`, populating `structured_output` against `strict_verdicts_schema()`
+  with zero schema errors and zero tool steps; (c) 190 KB NDJSON stdin payloads, zero Knowledge
+  Item / user-rule / past-memory bleed, 4-way concurrent writers, and an unattended `launchd`
+  Keychain run all passed live. `preflight` warns if `agy --version` drifts from `1.5.18`. `useG1Credits`
+  stays explicitly `false` and no API-key fallback is configured (Antigravity slugs such as
+  `gemini-4-neon-medium` authenticate through the Google Account).
 
-Both `codex` writers and all checkers (`codex` and `claude`) now run in `text_only` mode in an
-empty temp directory with nonce-delimited stdin payloads, failing closed if any unexpected tool is
-exposed or called, and `preflight` builds its sentinel-file containment canary from each provider's
-shared `text_only` command builder (`--max-turns 3` on Claude, requiring `subtype == "success"`).
-The runner strips any model-emitted `checker` block, validates the verdicts schema, stamps
-`verdicts["checker"]` authoritatively from the session record, and writes `verdicts.json` atomically
-once; session environments use a strict allowlist; and concurrent writer auth fallback is keyed on
-the credential each attempt carried, guarded by thread and file locks, and atomically replaces
-Codex's `auth.json`.
+Both `codex`/`antigravity` writers and all checkers (`codex`, `claude`, `antigravity`) now run in
+`text_only` mode in an empty temp directory with nonce-delimited stdin payloads, failing closed if
+any unexpected tool is exposed or called, and `preflight` builds its sentinel-file containment
+canary from each provider's shared `text_only` command builder (`--max-turns 3` on Claude,
+requiring `subtype == "success"`; requiring `init.agent == "editorial-text-only"` and
+`status == "SUCCESS"` on Antigravity). The runner strips any model-emitted `checker` block,
+validates the verdicts schema, stamps `verdicts["checker"]` authoritatively from the session record,
+and writes `verdicts.json` atomically once; session environments use a strict allowlist; and
+concurrent writer auth fallback is keyed on the credential each attempt carried, guarded by thread
+and file locks, and atomically replaces Codex's `auth.json`.
 
 ---
 

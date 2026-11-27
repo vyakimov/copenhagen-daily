@@ -16,7 +16,7 @@ DESK_LOCAL_CONFIG = VAR / "desk.local.yaml"
 # Role blocks replace whole on overlay so overriding `writer: {provider: codex}` in desk.local.yaml
 # never inherits a stale Claude model or effort from config/desk.yaml.
 ROLE_KEYS = frozenset({"editor", "writer", "checker"})
-DEFAULT_COMMANDS: dict[str, str] = {"claude": "claude", "codex": "codex"}
+DEFAULT_COMMANDS: dict[str, str] = {"claude": "claude", "codex": "codex", "antigravity": "agy"}
 EFFORT_RE = re.compile(r"^[a-z0-9_-]+$")
 LEGACY_CONFIG_KEYS: dict[str, str] = {
     "editor_model": "editor.model",

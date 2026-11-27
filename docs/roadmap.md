@@ -608,20 +608,11 @@ modular model providers rollout.
 
 ### The gap
 
-Block 2's `writer` and `checker` roles are portable across `claude` and `codex`: the Claude writer
-runs in `read_dir` mode (`--tools Read` inside `stories/<id>/`), while the Codex writer and every
-checker (`claude` and `codex`) run as tool-free (`text_only`) sessions with zero shell or
-filesystem access. The `editor` (desk) session stays locked to Claude because today it executes two
-shell actions (`edit_news.sh check-clusters` and `edit_news.sh score`), writes files inside the run
-directory, and dispatches a subagent to read `window-linked.md`. On Codex (`-s workspace-write`),
-granting shell execution would open an unrestricted shell with whole-disk read over untrusted RSS
-text—exposing paths outside the repository such as `~/.aws/credentials` to prompt-injected
-exfiltration into `selection.edition.note` (published live) or `NOTES.md` (committed to git). Even
-on Claude today, `--add-dir` on the repository with `Read` leaves repo-local `editorial/var/*.env`
-readable by the desk session; removing filesystem access from the editor (or relocating secrets
-outside the repository) closes that pre-existing exposure too. On Antigravity (`agy`), stripping
-web/browser tools for an in-repo desk session would require a root `.agents/` custom agent (claiming
-the repo root) and verifying subagent permission inheritance.
+Block 2's `writer` and `checker` roles are portable across `claude`, `codex`, and `antigravity`
+(`agy`): the Claude writer runs in `read_dir` mode (`--tools Read` inside `stories/<id>/`), while
+Codex/Antigravity writers and every checker (`claude`, `codex`, `antigravity`) run as tool-free
+(`text_only`) sessions with zero shell or filesystem access. The `editor` (desk) session stays locked
+to Claude because today it executes two shell actions (`edit_news.sh check-clusters` and `edit_news.sh score`), writes files inside the run directory, and dispatches a subagent to read `window-linked.md`. On Codex (`-s workspace-write`), granting shell execution would open an unrestricted shell with whole-disk read over untrusted RSS text—exposing paths outside the repository such as `~/.aws/credentials` to prompt-injected exfiltration into `selection.edition.note` (published live) or `NOTES.md` (committed to git). Even on Claude today, `--add-dir` on the repository with `Read` leaves repo-local `editorial/var/*.env` readable by the desk session; removing filesystem access from the editor (or relocating secrets outside the repository) closes that pre-existing exposure too. On Antigravity (`agy`), stripping web/browser tools for an in-repo desk session would require a root `.agents/` custom agent (claiming the repo root) and verifying subagent permission inheritance.
 
 ### The approach
 
@@ -649,16 +640,6 @@ Once the editor needs no shell, no file tools, and no subagent tool, it uses the
 `text_only` provider profile and runtime zero-tool enforcement as `writer` and `checker`—closing
 both the Codex shell gap and the Claude repo-local `editorial/var/` read exposure—and making
 `editor` safely portable across `claude`, `codex`, Antigravity (`agy`), or a direct HTTP backend.
-
-### Also deferred alongside it: Antigravity (`agy`) provider rollout
-
-Adding `editorial/src/news_editorial/providers/antigravity.py` (`capabilities = {"text_only"}`) for
-Antigravity-served Gemini models (`gemini-4-neon-*`, `gemini-4-carbon-*`, etc.) on `writer` and
-`checker` is deferred until Phase 1 (`claude` + `codex`) has baked. Its pre-implementation gate is
-verifying live via `agy`: (a) custom-agent `tools: []` or staged `PreToolUse` hook removes
-`search_web` and `browser_*` from `stream-json` `init.tools`, (b) no cross-conversation memory or
-Knowledge Items leak between story writers, (c) 4-way concurrent writers hit no local lock
-contention, and (d) unattended `launchd` Keychain auth works cleanly if scheduled at 05:30.
 
 ### What it costs
 

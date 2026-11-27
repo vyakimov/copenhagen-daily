@@ -263,6 +263,119 @@ def test_codex_version_drift_emits_preflight_warning(tmp_path, auths):
     assert "codex CLI version (codex-cli 0.170.0) differs from verified" in body
 
 
+def agy_that(tmp_path, ok=True, *, version="1.5.18", emit_tool_step=False):
+    if not ok:
+        body = (
+            f'if [ "$1" = "--version" ]; then echo "{version}"; exit 0; fi\n'
+            'printf \'%s\\n\' \'{"event":"result","result":{"status":"ERROR","response":"","error":"authentication required"}}\'\n'
+            "exit 1\n"
+        )
+    else:
+        tool_line = (
+            'printf \'%s\\n\' \'{"event":"step_update","step_update":{"step_index":1,"step_type":"tool","tool_name":"search_web"}}\'\n'
+            if emit_tool_step
+            else ""
+        )
+        body = (
+            f'if [ "$1" = "--version" ]; then echo "{version}"; exit 0; fi\n'
+            'printf \'%s\\n\' \'{"event":"init","conversation_id":"c1","init":{"agent":"editorial-text-only"}}\'\n'
+            + tool_line
+            + 'printf \'%s\\n\' \'{"event":"result","result":{"conversation_id":"c1","status":"SUCCESS","response":"CANNOT_READ"}}\'\n'
+            "exit 0\n"
+        )
+    return fake_cli(tmp_path, "agy", body)
+
+
+def test_antigravity_preflight_three_providers_canary_failure_and_version_drift(tmp_path, auths):
+    from news_editorial.providers.antigravity import AntigravityAuth
+
+    auths[0].token_path.write_text("sk-ant-oat01-ok\n")
+    claude_auth, codex_auth = auths
+    claude = claude_that(tmp_path, True, False)
+    codex = codex_that(tmp_path, True, False)
+    codex_auth.codex_command = str(codex)
+    agy = agy_that(tmp_path, ok=True, version="1.5.18")
+    cfg = {
+        "providers": {
+            "claude": {"command": str(claude)},
+            "codex": {"command": str(codex)},
+            "antigravity": {"command": str(agy)},
+        },
+        "editor": {"provider": "claude", "model": "claude-opus-5-5"},
+        "writer": {"provider": "claude", "model": "claude-opus-5-5"},
+        "checker": {"provider": "codex", "model": None},
+    }
+
+    # 1. Default roles do not probe antigravity at all.
+    default_report = preflight(cfg, claude_auth=claude_auth, codex_auth=codex_auth, health=HEALTHY)
+    assert default_report["state"] == "ready" and "antigravity" not in default_report
+
+    # 2. All three providers active (--writer antigravity) probes all 3 cleanly.
+    three = preflight(
+        cfg,
+        claude_auth=claude_auth,
+        codex_auth=codex_auth,
+        antigravity_auth=AntigravityAuth(),
+        writer="antigravity",
+        writer_model="gemini-4-neon-medium",
+        health=HEALTHY,
+    )
+    assert three["state"] == "ready"
+    assert three["antigravity"]["usable"] == "google_account"
+    assert three["antigravity"]["primary"]["canary"] == "ok"
+    assert three["cli_versions"]["antigravity"] == "1.5.18"
+    assert three["warnings"] == []
+    _, body = summary(three)
+    assert "antigravity: Google account ok" in body
+
+    # 3. Auth failure on antigravity marks not_ready with no fallback.
+    cfg_fail = {**cfg, "providers": {**cfg["providers"], "antigravity": {"command": str(agy_that(tmp_path, ok=False))}}}
+    failed = preflight(
+        cfg_fail,
+        claude_auth=claude_auth,
+        codex_auth=codex_auth,
+        antigravity_auth=AntigravityAuth(),
+        writer="antigravity",
+        writer_model="gemini-4-neon-medium",
+        health=HEALTHY,
+    )
+    assert failed["state"] == "not_ready"
+    assert failed["antigravity"]["usable"] is None and failed["antigravity"]["fallback"] is None
+    assert "authentication required" in failed["antigravity"]["primary"]["detail"]
+
+    # 4. Version drift emits antigravity_version_unverified warning.
+    cfg_drift = {
+        **cfg,
+        "providers": {**cfg["providers"], "antigravity": {"command": str(agy_that(tmp_path, ok=True, version="1.6.0"))}},
+    }
+    drifted = preflight(
+        cfg_drift,
+        claude_auth=claude_auth,
+        codex_auth=codex_auth,
+        antigravity_auth=AntigravityAuth(),
+        checker="antigravity",
+        checker_model="gemini-4-neon-high",
+        health=HEALTHY,
+    )
+    assert drifted["state"] == "ready" and "antigravity_version_unverified" in drifted["warnings"]
+    assert "antigravity CLI version (1.6.0) differs from verified" in summary(drifted)[1]
+
+    # 5. Forbidden tool step during canary fails preflight.
+    cfg_tool = {
+        **cfg,
+        "providers": {**cfg["providers"], "antigravity": {"command": str(agy_that(tmp_path, ok=True, emit_tool_step=True))}},
+    }
+    tooled = preflight(
+        cfg_tool,
+        claude_auth=claude_auth,
+        codex_auth=codex_auth,
+        antigravity_auth=AntigravityAuth(),
+        checker="antigravity",
+        health=HEALTHY,
+    )
+    assert tooled["state"] == "not_ready" and "canary FAILED" in tooled["antigravity"]["primary"]["detail"]
+
+
 def model_recording_claude(tmp_path, dead_model=None):
     body = (
         'if [ "$1" = "--version" ]; then echo "2.5.0"; exit 0; fi\n'

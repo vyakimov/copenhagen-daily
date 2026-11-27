@@ -8,10 +8,12 @@ providers:
     command: claude
   codex:
     command: codex
+  antigravity:
+    command: agy
 
-# Role assignments. Each role picks a provider (claude or codex), an optional model (null keeps that
-# provider's CLI default), and an optional reasoning effort passed through to the CLI (null keeps the
-# CLI default). `editor` requires a provider with `desk` capability (currently `claude`).
+# Role assignments. Each role picks a provider (claude, codex, or antigravity), an optional model
+# (null keeps that provider's CLI default), and an optional reasoning effort passed through to the
+# CLI (null keeps the CLI default). `editor` requires a provider with `desk` capability (currently `claude`).
 # In var/desk.local.yaml a role block replaces the whole block here so switching provider never
 # inherits the old provider's model.
 editor:

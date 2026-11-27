@@ -96,7 +96,17 @@ def test_profile_for_is_single_source_of_truth():
     assert profile_for("editor", "claude") == "desk"
     assert profile_for("writer", "claude") == "read_dir"
     assert profile_for("writer", "codex") == "text_only"
+    assert profile_for("writer", "antigravity") == "text_only"
     assert profile_for("checker", "claude") == "text_only"
     assert profile_for("checker", "codex") == "text_only"
+    assert profile_for("checker", "antigravity") == "text_only"
     with pytest.raises(ConfigError):
         profile_for("editor", "codex")
+    with pytest.raises(ConfigError):
+        profile_for("editor", "antigravity")
+
+
+def test_committed_desk_yaml_includes_agy_provider_with_unchanged_defaults():
+    models = parse_desk_models(load_desk_config(local=load_desk_config.__defaults__[0].with_name("nonexistent.yaml")))
+    assert models.command_for("antigravity") == "agy"
+    assert models.editor.provider == "claude" and models.writer.provider == "claude" and models.checker.provider == "codex"

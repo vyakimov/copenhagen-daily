@@ -52,3 +52,10 @@ def test_run_and_preflight_parse_writer_and_checker_overrides():
     assert run_args.checker == "claude" and run_args.checker_model == "claude-opus-5-5"
     pf_args = parser.parse_args(["preflight", "--writer", "codex", "--checker", "claude", "--checker-model", "claude-opus-5-5"])
     assert pf_args.writer == "codex" and pf_args.checker == "claude" and pf_args.checker_model == "claude-opus-5-5"
+    agy_run = parser.parse_args(
+        ["run", "--dry-run", "--writer", "antigravity", "--writer-model", "gemini-4-neon-medium", "--checker", "antigravity", "--checker-model", "gemini-4-neon-high"]
+    )
+    assert agy_run.writer == "antigravity" and agy_run.writer_model == "gemini-4-neon-medium"
+    assert agy_run.checker == "antigravity" and agy_run.checker_model == "gemini-4-neon-high"
+    agy_pf = parser.parse_args(["preflight", "--writer", "antigravity", "--checker", "antigravity"])
+    assert agy_pf.writer == "antigravity" and agy_pf.checker == "antigravity"
