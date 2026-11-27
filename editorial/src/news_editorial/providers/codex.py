@@ -260,7 +260,7 @@ def _parse_codex_jsonl(stdout: str) -> dict[str, Any]:
 
 class CodexProvider:
     name = "codex"
-    capabilities: frozenset[Profile] = frozenset({"text_only", "read_dir"})
+    capabilities: frozenset[Profile] = frozenset({"text_only"})
 
     def __init__(self, command: str = "codex", auth: CodexAuth | None = None):
         self.command = command
@@ -289,6 +289,8 @@ class CodexProvider:
         return self._version_cached
 
     def _build_command(self, spec: SessionSpec, out_path: Path) -> list[str]:
+        if spec.profile != "text_only":
+            raise ValueError(f"unsupported profile for codex: {spec.profile}")
         cmd = [
             self.command,
             "exec",
@@ -297,15 +299,9 @@ class CodexProvider:
             "read-only",
             "--ephemeral",
         ]
-        if spec.profile == "text_only":
-            for feature in TEXT_ONLY_DISABLED_FEATURES:
-                cmd += ["--disable", feature]
-            cmd += ["-c", 'web_search="disabled"', "-c", "mcp_servers={}", "--json"]
-        elif spec.profile == "read_dir":
-            cmd += ["-c", 'web_search="disabled"']
-        else:
-            raise ValueError(f"unsupported profile for codex: {spec.profile}")
-
+        for feature in TEXT_ONLY_DISABLED_FEATURES:
+            cmd += ["--disable", feature]
+        cmd += ["-c", 'web_search="disabled"', "-c", "mcp_servers={}", "--json"]
         if spec.output_schema is not None:
             cmd += ["--output-schema", str(spec.output_schema)]
         cmd += ["-o", str(out_path), "-C", str(spec.cwd)]
@@ -313,16 +309,14 @@ class CodexProvider:
             cmd += ["-m", spec.model]
         if spec.effort:
             cmd += ["-c", f'model_reasoning_effort="{spec.effort}"']
-        cmd.append("-" if spec.profile == "text_only" else spec.prompt)
+        cmd.append("-")
         return cmd
 
     def run(self, spec: SessionSpec) -> SessionResult:
-        stdin_payload: str | None = None
-        if spec.profile == "text_only":
-            if spec.stdin_text is not None:
-                stdin_payload = f"{spec.prompt}\n\n{spec.stdin_text}" if spec.prompt else spec.stdin_text
-            else:
-                stdin_payload = spec.prompt
+        if spec.stdin_text is not None:
+            stdin_payload = f"{spec.prompt}\n\n{spec.stdin_text}" if spec.prompt else spec.stdin_text
+        else:
+            stdin_payload = spec.prompt
 
         def execute(attempt_name: str, env: dict[str, str]) -> SessionResult:
             with tempfile.TemporaryDirectory(prefix="codex-out-") as out_dir:
@@ -338,19 +332,7 @@ class CodexProvider:
                     env=env,
                     stdin_text=stdin_payload,
                 )
-                parsed = (
-                    _parse_codex_jsonl(proc.stdout)
-                    if spec.profile == "text_only"
-                    else {
-                        "session_id": None,
-                        "num_turns": None,
-                        "usage": None,
-                        "error": None,
-                        "turn_failed": False,
-                        "last_message": None,
-                        "tool_calls": 0,
-                    }
-                )
+                parsed = _parse_codex_jsonl(proc.stdout)
                 text = (
                     out_path.read_text(encoding="utf8")
                     if out_path.is_file()
@@ -373,7 +355,7 @@ class CodexProvider:
                     is_error=bool(parsed["turn_failed"]),
                     error=parsed["error"],
                     text=text,
-                    tool_calls_observed=parsed["tool_calls"] if spec.profile == "text_only" else 0,
+                    tool_calls_observed=parsed["tool_calls"],
                     stderr_tail=proc.stderr[-1500:] if proc.returncode != 0 and proc.stderr else None,
                     stdout_tail=proc.stdout[-1500:] if proc.returncode != 0 and proc.stdout else None,
                 )

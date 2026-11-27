@@ -254,10 +254,10 @@ def invoke_checker(
     pool: ProviderPool | None = None,
     auth: ClaudeAuth | None = None,
     codex_auth: CodexAuth | None = None,
-    codex_text_only: bool = False,
 ) -> SessionResult:
-    """Verify every sentence in `check-input.json` against its evidence, writing `verdicts.json`
-    atomically from the runner so no checker session ever needs write permission."""
+    """Verify every sentence in `check-input.json` against its evidence in a `text_only` session
+    started in an empty directory outside the repository, writing `verdicts.json` atomically from
+    the runner so no checker can read `spec.json`/`NOTES.md` or modify files."""
     role, provider = _resolve_role(
         "checker", config, models, pool, claude_auth=auth, codex_auth=codex_auth
     )
@@ -266,48 +266,29 @@ def invoke_checker(
     schema_path.write_text(json.dumps(strict_verdicts_schema(), indent=1) + "\n", encoding="utf8")
     name = f"checker-{_now()[:19]}"
 
-    if provider.name == "codex" and not codex_text_only:
-        prompt = (
-            f"Read {EDITORIAL / 'VERIFIER.md'} and follow it exactly. Read {run_dir / 'check-input.json'}. "
-            "Your final message is the verdicts JSON and nothing else."
-        )
+    verifier_text = (EDITORIAL / "VERIFIER.md").read_text(encoding="utf8")
+    check_input_text = (run_dir / "check-input.json").read_text(encoding="utf8")
+    prompt = (
+        "Follow the verifier brief below exactly against the `check-input.json` payload that follows it. "
+        "Your final message is the verdicts JSON object and nothing else."
+    )
+    payload = f"{verifier_text}\n\n---\n\n# check-input.json\n\n```json\n{check_input_text}\n```"
+    with tempfile.TemporaryDirectory(prefix="checker-") as empty_dir:
         spec = SessionSpec(
             name=name,
             limit="checker",
-            profile="read_dir",
+            profile="text_only",
             prompt=prompt,
-            cwd=run_dir,
+            stdin_text=payload,
+            cwd=Path(empty_dir),
             run_dir=run_dir,
             timeout=timeout,
             model=role.model,
             effort=role.effort,
+            max_turns=max_turns,
             output_schema=schema_path,
         )
         result = provider.run(spec)
-    else:
-        verifier_text = (EDITORIAL / "VERIFIER.md").read_text(encoding="utf8")
-        check_input_text = (run_dir / "check-input.json").read_text(encoding="utf8")
-        prompt = (
-            "Follow the verifier brief below exactly against the `check-input.json` payload that follows it. "
-            "Your final message is the verdicts JSON object and nothing else."
-        )
-        payload = f"{verifier_text}\n\n---\n\n# check-input.json\n\n```json\n{check_input_text}\n```"
-        with tempfile.TemporaryDirectory(prefix="checker-") as empty_dir:
-            spec = SessionSpec(
-                name=name,
-                limit="checker",
-                profile="text_only",
-                prompt=prompt,
-                stdin_text=payload,
-                cwd=Path(empty_dir),
-                run_dir=run_dir,
-                timeout=timeout,
-                model=role.model,
-                effort=role.effort,
-                max_turns=max_turns,
-                output_schema=schema_path,
-            )
-            result = provider.run(spec)
 
     if isinstance(result.structured_output, dict):
         verdicts_doc: dict[str, Any] = result.structured_output

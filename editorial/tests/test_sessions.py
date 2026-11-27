@@ -250,25 +250,37 @@ def test_codex_text_only_fails_closed_when_jsonl_emits_a_tool_call(tmp_path, cod
     assert info.value.error_type == "writer_failed" and "forbidden tool call" in str(info.value)
 
 
-def test_codex_checker_writes_through_the_output_schema(tmp_path, codex_auth):
+def test_codex_checker_runs_text_only_in_empty_dir_through_the_output_schema(tmp_path, codex_auth):
     run_dir = tmp_path / "run"
     run_dir.mkdir()
     (run_dir / "check-input.json").write_text('{"schema_version":1,"edition_id":"x","stories":[]}')
     verdicts_json = json.dumps({"schema_version": 1, "edition_id": "x", "stories": []})
     argv_dump = tmp_path / "codex-argv.txt"
+    stdin_dump = tmp_path / "codex-stdin.txt"
+    cwd_dump = tmp_path / "codex-cwd.txt"
     codex = fake_cli(
         tmp_path,
         "codex",
         f'printf \'%s\' "$*" > "{argv_dump}"\n'
+        f'printf \'%s\' "$PWD" > "{cwd_dump}"\n'
+        f'cat > "{stdin_dump}"\n'
         'prev=""; out=""; for a in "$@"; do if [ "$prev" = "-o" ]; then out="$a"; fi; prev="$a"; done\n'
-        + f"printf '%s' '{verdicts_json}' > \"$out\"\n",
+        + f"printf '%s' '{verdicts_json}' > \"$out\"\n"
+        + 'printf \'%s\\n\' \'{"type":"thread.started","thread_id":"th_chk"}\'\n'
+        + 'printf \'%s\\n\' \'{"type":"turn.completed","usage":{"input_tokens":50,"output_tokens":10}}\'\n',
     )
-    invoke_checker(run_dir, timeout=30, config=desk_config(codex=codex, checker={"provider": "codex"}), codex_auth=codex_auth)
+    result = invoke_checker(run_dir, timeout=30, config=desk_config(codex=codex, checker={"provider": "codex"}), codex_auth=codex_auth)
     argv = argv_dump.read_text()
     assert argv.startswith("exec --skip-git-repo-check -s read-only --ephemeral")
-    assert 'web_search="disabled"' in argv and "--output-schema" in argv
+    assert "--disable shell_tool" in argv and "--disable unified_exec" in argv
+    assert 'web_search="disabled"' in argv and "mcp_servers={}" in argv and "--json" in argv
+    assert "--output-schema" in argv and argv.rstrip().endswith("-")
+    assert cwd_dump.read_text() != str(run_dir) and str(run_dir) not in cwd_dump.read_text()
+    stdin_text = stdin_dump.read_text()
+    assert "The checker's brief" in stdin_text and '"edition_id":"x"' in stdin_text
     assert (run_dir / "sessions" / "verdicts.strict.schema.json").exists()
     assert json.loads((run_dir / "verdicts.json").read_text()) == json.loads(verdicts_json)
+    assert result.session_id == "th_chk" and result.usage["input_tokens"] == 50
 
 
 # -- Timeouts and errors ----------------------------------------------------------------------------
@@ -493,6 +505,7 @@ def fake_codex(tmp_path, *, chatgpt_fails=True, jsonl_error=False, login_log=Non
         'if [ "$1" = "login" ]; then '
         + (f'echo login >> "{login_log}"; ' if login_log else "")
         + 'cat > "$CODEX_HOME/auth.json"; echo "Successfully logged in"; exit 0; fi\n'
+        + 'cat >/dev/null\n'
         + (f'printf \'%s\' "${{CODEX_HOME-unset}}" > "{home_log}"\n' if home_log else "")
         + 'prev=""; out=""; for a in "$@"; do if [ "$prev" = "-o" ]; then out="$a"; fi; prev="$a"; done\n'
         + 'if [ -f "${CODEX_HOME-/nonexistent}/auth.json" ]; then '
@@ -515,6 +528,7 @@ def test_the_codex_checker_sees_neither_claude_credential(tmp_path, claude_auth,
     codex = fake_cli(
         tmp_path,
         "codex",
+        'cat >/dev/null\n'
         f'printf \'%s|%s\' "${{CLAUDE_CODE_OAUTH_TOKEN-unset}}" "${{ANTHROPIC_API_KEY-unset}}" > "{cred_out}"\n'
         'prev=""; out=""; for a in "$@"; do if [ "$prev" = "-o" ]; then out="$a"; fi; prev="$a"; done\n'
         + f"printf '%s' '{verdicts_json}' > \"$out\"\n",
