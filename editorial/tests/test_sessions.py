@@ -223,7 +223,7 @@ def test_codex_writer_runs_text_only_with_stdin_brief_and_parses_jsonl(tmp_path,
     )
     argv = argv_dump.read_text()
     assert "--disable shell_tool" in argv and "--disable unified_exec" in argv
-    assert "--disable browser_use" in argv and "--disable multi_agent" in argv
+    assert "--disable browser_use" in argv and "agents.enabled=false" in argv
     assert 'web_search="disabled"' in argv and "mcp_servers={}" in argv
     assert "--json" in argv and "-m gpt-6-astra" in argv and 'model_reasoning_effort="medium"' in argv
     assert argv.rstrip().endswith("-")

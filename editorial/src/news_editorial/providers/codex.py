@@ -32,7 +32,7 @@ from .base import (
 
 CODEX_KEY_PATH = VAR / "codex-api-key.env"
 CODEX_KEY_HOME = VAR / "codex-api-home"
-VERIFIED_CODEX_CLI_VERSION = "0.163.0"
+VERIFIED_CODEX_CLI_VERSION = "0.172.0"
 _CODEX_REJECTION_RE = re.compile(
     r"401 Unauthorized|Missing bearer|403 Forbidden|Quota exceeded|usage limit|rate limit|\b429\b|not logged in",
     re.IGNORECASE,
@@ -56,7 +56,6 @@ TEXT_ONLY_DISABLED_FEATURES = (
     "apps",
     "plugins",
     "remote_plugin",
-    "multi_agent",
     "view_image",
     "image_generation",
     "sleep_tool",
@@ -66,7 +65,6 @@ TEXT_ONLY_DISABLED_FEATURES = (
     "skill_search",
     "tool_call_mcp_elicitation",
     "tool_suggest",
-    "worktrees",
 )
 # Expected informational diagnostics emitted when `code_mode_host` is deliberately disabled;
 # ignored when extracting real session failure messages.
@@ -352,7 +350,7 @@ class CodexProvider:
         ]
         for feature in TEXT_ONLY_DISABLED_FEATURES:
             cmd += ["--disable", feature]
-        cmd += ["-c", 'web_search="disabled"', "-c", "mcp_servers={}", "--json"]
+        cmd += ["-c", "agents.enabled=false", "-c", 'web_search="disabled"', "-c", "mcp_servers={}", "--json"]
         if spec.output_schema is not None:
             cmd += ["--output-schema", str(spec.output_schema)]
         cmd += ["-o", str(out_path), "-C", str(spec.cwd)]

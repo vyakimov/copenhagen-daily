@@ -175,7 +175,7 @@ checker role). The notice says `ready` when every active provider answers on its
 `will use an API key` when one only answers on its key, and `CANNOT start` when a provider fails
 its login or containment check; the last exits non-zero. If writer and checker resolve to the same
 provider, preflight notes that cross-provider checking is off; if `codex --version` is missing or
-differs from the verified `0.163.0` release or `agy --version` is missing or differs from the
+differs from the verified `0.172.0` release or `agy --version` is missing or differs from the
 verified `1.5.18` release whose containment controls were audited, both preflight and `status.json`
 warn so `text_only` containment can be re-verified. The same notice names every feed that has
 failed more than twenty polls running, with its last error, which is how a moved, renamed, or

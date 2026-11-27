@@ -64,7 +64,7 @@ def claude_that(
     )
 
 
-def codex_that(tmp_path, chatgpt_ok, key_ok, *, emit_tool_call=False, version="codex-cli 0.163.0"):
+def codex_that(tmp_path, chatgpt_ok, key_ok, *, emit_tool_call=False, version="codex-cli 0.172.0"):
     def verdict(ok):
         if not ok:
             return (
@@ -152,7 +152,7 @@ def test_every_login_working_is_ready_and_says_so(tmp_path, auths):
     assert report["claude"]["primary"]["ok"] and report["claude"]["fallback"] is None and report["claude"]["usable"] == "token"
     assert report["codex"]["primary"]["ok"] and report["codex"]["usable"] == "chatgpt"
     assert report["codex"]["primary"]["canary"] == "ok"
-    assert report["cli_versions"] == {"claude": "2.5.0 (Claude Code)", "codex": "codex-cli 0.163.0"}
+    assert report["cli_versions"] == {"claude": "2.5.0 (Claude Code)", "codex": "codex-cli 0.172.0"}
     assert report["warnings"] == []
     subject, body = summary(report)
     assert "ready" in subject and body.startswith("claude: token ok\ncodex: ChatGPT login ok\nfeeds: 2 checked, none failing")
@@ -473,7 +473,7 @@ def test_codex_probes_every_distinct_codex_model(tmp_path, auths):
     codex = fake_cli(
         tmp_path,
         "codex",
-        'if [ "$1" = "--version" ]; then echo "codex-cli 0.163.0"; exit 0; fi\n'
+        'if [ "$1" = "--version" ]; then echo "codex-cli 0.172.0"; exit 0; fi\n'
         'm="DEFAULT"; prev=""; for a in "$@"; do if [ "$prev" = "-m" ]; then m="$a"; fi; if [ "$prev" = "-o" ]; then echo CANNOT_READ > "$a"; fi; prev="$a"; done\n'
         f'echo "$m" >> "{codex_models}"\n'
         'printf \'%s\\n\' \'{"type":"turn.completed","usage":{"input_tokens":5,"output_tokens":1}}\'; exit 0\n',
