@@ -672,10 +672,13 @@ Antigravity (`agy`) as a `text_only` provider is deferred until Phase 1 bakes.
 **Tool-free `text_only` isolation with runtime verification, Measured 27 November 2026.** Live
 probes on `codex-cli 0.163.0` and Claude Code verified:
 - `codex exec` fails closed (exit 1) on unknown `--disable` feature flags.
-- `codex exec` with `shell_tool`, `unified_exec`, `browser_use`, `browser_use_external`, `apps`,
-  `plugins`, and `multi_agent` disabled, `-c web_search="disabled"`, `-c mcp_servers={}`, `--json`,
-  and stdin (`-`) in an empty temporary directory outside the repository refused to read an outside
-  sentinel file and emitted zero tool items.
+- The live preflight containment canary caught a real bypass in `codex-cli 0.163.0`: disabling only
+  `shell_tool`, `unified_exec`, `browser_use*`, `apps`, `plugins`, and `multi_agent` with
+  `-c mcp_servers={}` still left `features.code_mode_host` enabled, which exposed Codex's built-in
+  `node_repl` JS runtime and let Codex read an outside sentinel file via `node:fs/promises`.
+  Disabling `code_mode_host` (along with the full set of active stable tool/automation features and
+  `--ignore-rules`) made `codex_core::tools::router` fail closed on both `functions.exec` and
+  `collaboration.spawn_agent` (under `--ephemeral`), blocking sentinel reads with zero tool items.
 - Under `--json`, Codex auth failures arrive as `{"type": "turn.failed", "error": {"message": ...}}`
   JSONL events rather than `ERROR`-prefixed stderr lines; `CodexAuth.rejected` now inspects parsed
   JSONL errors as well as stderr/stdout.

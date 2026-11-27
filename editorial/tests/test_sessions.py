@@ -625,3 +625,30 @@ def test_a_codex_failure_for_another_reason_is_not_rerun(tmp_path, codex_auth):
     with pytest.raises(RunFailure):
         invoke_checker(run_dir, timeout=30, config=desk_config(codex=codex, checker={"provider": "codex"}), codex_auth=codex_auth)
     assert codex_auth.notes == [] and not codex_auth.on_key
+
+
+def test_codex_disables_code_mode_host_and_ignores_expected_notice(tmp_path, codex_auth):
+    """Disabling `code_mode_host` prevents Codex's built-in `node_repl` bypass and emits an
+    expected startup notice item that must not pollute `result.error` on clean runs."""
+    argv_log = tmp_path / "codex-argv.txt"
+    codex = fake_cli(
+        tmp_path,
+        "codex",
+        f'printf \'%s\\n\' "$@" > "{argv_log}"\n'
+        'out=""; while [ $# -gt 0 ]; do if [ "$1" = "-o" ]; then out="$2"; shift 2; else shift; fi; done\n'
+        'printf \'%s\' \'{"schema_version":1,"edition_id":"x","stories":[]}\' > "$out"\n'
+        'printf \'%s\\n\' \'{"type":"thread.started","thread_id":"t-cm"}\'\n'
+        'printf \'%s\\n\' \'{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Code Mode is unavailable because code-mode host is disabled. Code mode will fail closed; enable `features.code_mode_host` and install `codex-code-mode-host`."}}\'\n'
+        'printf \'%s\\n\' \'{"type":"turn.completed","usage":{"input_tokens":10,"output_tokens":5}}\'\n',
+    )
+    run_dir = tmp_path / "run"
+    run_dir.mkdir()
+    (run_dir / "check-input.json").write_text('{"schema_version":1,"edition_id":"x","stories":[]}')
+    result = invoke_checker(
+        run_dir, timeout=30, config=desk_config(codex=codex, checker={"provider": "codex"}), codex_auth=codex_auth
+    )
+    argv = argv_log.read_text().splitlines()
+    assert "--ignore-rules" in argv
+    assert "code_mode_host" in argv
+    assert result.error is None
+    assert result.tool_calls_observed == 0

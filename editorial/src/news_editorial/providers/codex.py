@@ -1,4 +1,4 @@
-"""OpenAI Codex CLI provider (`codex exec`): text_only, read_dir, and preflight probes."""
+"""OpenAI Codex CLI provider (`codex exec`): text_only sessions and preflight probes."""
 
 from __future__ import annotations
 
@@ -41,18 +41,50 @@ CODEX_REJECTIONS = (
     "not logged in",
     "Not logged in",
 )
-# Features disabled on every `text_only` session. Codex fails closed (exit 1) on unknown feature names.
+# Stable tool and automation features disabled on every `text_only` session. Codex fails closed
+# (exit 1) on unknown feature names, and `code_mode_host` must be disabled alongside shell/exec
+# because it otherwise exposes a built-in `node_repl` JS runtime outside `mcp_servers`.
 TEXT_ONLY_DISABLED_FEATURES = (
     "shell_tool",
     "unified_exec",
+    "unified_exec_tty",
+    "code_mode_host",
+    "code_mode_interrupt",
     "browser_use",
     "browser_use_external",
+    "browser_annotation_api",
+    "browser_use_full_cdp_access",
+    "in_app_browser",
+    "in_app_local_automation",
+    "computer_use",
     "apps",
     "plugins",
+    "remote_plugin",
     "multi_agent",
+    "view_image",
+    "image_generation",
+    "sleep_tool",
+    "goals",
+    "hooks",
+    "skill_mcp_dependency_install",
+    "skill_search",
+    "tool_call_mcp_elicitation",
+    "tool_suggest",
+    "worktrees",
+)
+# Expected informational diagnostics emitted when `code_mode_host` is deliberately disabled;
+# ignored when extracting real session failure messages.
+EXPECTED_DISABLED_NOTICES = (
+    "code mode is unavailable because code-mode host is disabled",
+    "code-mode host is disabled",
 )
 ALLOWED_TEXT_ONLY_ITEMS = frozenset({"agent_message", "reasoning", "error"})
 PROBE_TIMEOUT = 120
+
+
+def _is_expected_disabled_notice(text: str) -> bool:
+    lower = text.lower()
+    return any(notice in lower for notice in EXPECTED_DISABLED_NOTICES)
 
 
 class CodexAuth(ProviderAuth):
@@ -238,7 +270,7 @@ def _parse_codex_jsonl(stdout: str) -> dict[str, Any]:
                         last_message = text
                 elif kind == "item.completed" and item_type == "error":
                     msg = item.get("message")
-                    if isinstance(msg, str) and msg:
+                    if isinstance(msg, str) and msg and not _is_expected_disabled_notice(msg):
                         last_error = msg
 
     usage: dict[str, int] | None = None
@@ -298,6 +330,7 @@ class CodexProvider:
             "-s",
             "read-only",
             "--ephemeral",
+            "--ignore-rules",
         ]
         for feature in TEXT_ONLY_DISABLED_FEATURES:
             cmd += ["--disable", feature]
@@ -385,6 +418,7 @@ class CodexProvider:
             "-s",
             "read-only",
             "--ephemeral",
+            "--ignore-rules",
         ]
         for feature in TEXT_ONLY_DISABLED_FEATURES:
             argv += ["--disable", feature]
@@ -419,7 +453,11 @@ class CodexProvider:
             return {"ok": True, "detail": text[:80]}
         detail = parsed["error"]
         if not detail:
-            errors = [ln for ln in proc.stderr.splitlines() if "ERROR" in ln]
+            errors = [
+                ln
+                for ln in proc.stderr.splitlines()
+                if "ERROR" in ln and not _is_expected_disabled_notice(ln)
+            ]
             detail = (
                 errors[-1]
                 if errors
