@@ -5,7 +5,7 @@ from __future__ import annotations
 from collections.abc import Callable
 from typing import Any
 
-from ..config import DeskModels
+from ..config import DeskModels, profile_for
 from .base import Profile, Provider, ProviderPool
 from .claude import ClaudeAuth, ClaudeProvider
 from .codex import CodexAuth, CodexProvider
@@ -56,8 +56,8 @@ def active_models_by_provider(models: DeskModels) -> dict[str, list[tuple[str | 
 
 def text_only_providers(models: DeskModels) -> set[str]:
     """Providers running at least one `text_only` role (candidates for the containment canary)."""
-    # Writer uses `text_only` on non-Claude providers; checker uses `text_only` on every provider.
-    providers = {models.checker.provider}
-    if models.writer.provider != "claude":
-        providers.add(models.writer.provider)
-    return providers
+    return {
+        models.role(role_name).provider
+        for role_name in ("editor", "writer", "checker")
+        if profile_for(role_name, models.role(role_name).provider, PROVIDER_CAPABILITIES) == "text_only"
+    }

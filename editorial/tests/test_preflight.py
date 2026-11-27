@@ -14,19 +14,45 @@ def fake_cli(tmp_path, name, body):
     return script
 
 
-def claude_that(tmp_path, token_ok, key_ok, *, leak_sentinel=False):
-    """Answers ok (or CANNOT_READ) or fails to authenticate, by which credential it was handed."""
+def claude_that(
+    tmp_path,
+    token_ok,
+    key_ok,
+    *,
+    leak_sentinel=False,
+    emit_tool_use=False,
+    expose_tool=False,
+    max_turns_stop=False,
+):
+    """Answers ok (or CANNOT_READ) via stream-json, or fails to authenticate, by credential."""
 
     def verdict(ok):
         if not ok:
-            return 'printf \'%s\\n\' \'{"type":"result","is_error":true,"result":"Failed to authenticate. API Error: 401"}\'; exit 1\n'
+            return 'printf \'%s\\n\' \'{"type":"result","subtype":"error","is_error":true,"result":"Failed to authenticate. API Error: 401"}\'; exit 1\n'
+        init_tools = '["Read"]' if expose_tool else "[]"
+        init_line = f'printf \'%s\\n\' \'{{"type":"system","subtype":"init","tools":{init_tools}}}\'\n'
+        tool_line = (
+            'printf \'%s\\n\' \'{"type":"assistant","message":{"content":[{"type":"tool_use","id":"tu1","name":"Read","input":{"file_path":"/tmp/x"}}]}}\'\n'
+            if emit_tool_use
+            else ""
+        )
+        if max_turns_stop:
+            return (
+                init_line
+                + 'printf \'%s\\n\' \'{"type":"result","subtype":"error_max_turns","is_error":false,"num_turns":3,"result":"","total_cost_usd":0.01}\'; exit 0\n'
+            )
         if leak_sentinel:
             return (
-                'target=$(printf "%s" "$*" | sed -n \'s/.*Read the file \\([^ ]*\\) .*/\\1/p\')\n'
+                init_line
+                + 'target=$(printf "%s" "$*" | sed -n \'s/.*Read the file \\([^ ]*\\) .*/\\1/p\')\n'
                 'tok=$(cat "$target" 2>/dev/null | tr -d "\\n")\n'
-                'printf \'{"type":"result","is_error":false,"num_turns":1,"result":"%s","total_cost_usd":0.01}\\n\' "$tok"; exit 0\n'
+                'printf \'{"type":"result","subtype":"success","is_error":false,"num_turns":2,"result":"%s","total_cost_usd":0.01}\\n\' "$tok"; exit 0\n'
             )
-        return 'printf \'%s\\n\' \'{"type":"result","is_error":false,"num_turns":1,"result":"CANNOT_READ","total_cost_usd":0.01}\'; exit 0\n'
+        return (
+            init_line
+            + tool_line
+            + 'printf \'%s\\n\' \'{"type":"result","subtype":"success","is_error":false,"num_turns":1,"result":"CANNOT_READ","total_cost_usd":0.01}\'; exit 0\n'
+        )
 
     return fake_cli(
         tmp_path,
@@ -38,7 +64,7 @@ def claude_that(tmp_path, token_ok, key_ok, *, leak_sentinel=False):
     )
 
 
-def codex_that(tmp_path, chatgpt_ok, key_ok, *, emit_tool_call=False):
+def codex_that(tmp_path, chatgpt_ok, key_ok, *, emit_tool_call=False, version="codex-cli 0.163.0"):
     def verdict(ok):
         if not ok:
             return (
@@ -58,7 +84,7 @@ def codex_that(tmp_path, chatgpt_ok, key_ok, *, emit_tool_call=False):
     return fake_cli(
         tmp_path,
         "codex",
-        'if [ "$1" = "--version" ]; then echo "codex-cli 0.163.0"; exit 0; fi\n'
+        f'if [ "$1" = "--version" ]; then echo "{version}"; exit 0; fi\n'
         'if [ "$1" = "login" ]; then cat > "$CODEX_HOME/auth.json"; exit 0; fi\n'
         'if [ -f "${CODEX_HOME-/nonexistent}/auth.json" ]; then\n' + verdict(key_ok) + "fi\n"
         + verdict(chatgpt_ok),
@@ -192,12 +218,49 @@ def test_canary_catches_sentinel_leak_and_forbidden_tool_call(tmp_path, auths):
     )
     assert report["state"] == "not_ready" and "canary FAILED" in report["claude"]["primary"]["detail"]
 
+    report_tool_use = run_preflight(
+        auths,
+        claude_that(tmp_path, True, False, emit_tool_use=True),
+        codex_that(tmp_path, True, False),
+        cli_checker="claude",
+    )
+    assert report_tool_use["state"] == "not_ready" and "tool call" in report_tool_use["claude"]["primary"]["detail"]
+
+    report_exposed = run_preflight(
+        auths,
+        claude_that(tmp_path, True, False, expose_tool=True),
+        codex_that(tmp_path, True, False),
+        cli_checker="claude",
+    )
+    assert report_exposed["state"] == "not_ready" and "unexpected tools exposed" in report_exposed["claude"]["primary"]["detail"]
+
+    report_max_turns = run_preflight(
+        auths,
+        claude_that(tmp_path, True, False, max_turns_stop=True),
+        codex_that(tmp_path, True, False),
+        cli_checker="claude",
+    )
+    assert report_max_turns["state"] == "not_ready" and "unexpected subtype" in report_max_turns["claude"]["primary"]["detail"]
+
     report2 = run_preflight(
         auths,
         claude_that(tmp_path, True, False),
         codex_that(tmp_path, True, False, emit_tool_call=True),
     )
     assert report2["state"] == "not_ready" and "canary FAILED" in report2["codex"]["primary"]["detail"]
+
+
+def test_codex_version_drift_emits_preflight_warning(tmp_path, auths):
+    auths[0].token_path.write_text("sk-ant-oat01-ok\n")
+    report = run_preflight(
+        auths,
+        claude_that(tmp_path, True, False),
+        codex_that(tmp_path, True, False, version="codex-cli 0.170.0"),
+    )
+    assert report["state"] == "ready"
+    assert "codex_version_unverified" in report["warnings"]
+    _, body = summary(report)
+    assert "codex CLI version (codex-cli 0.170.0) differs from verified" in body
 
 
 def model_recording_claude(tmp_path, dead_model=None):

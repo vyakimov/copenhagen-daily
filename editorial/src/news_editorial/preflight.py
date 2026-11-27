@@ -21,7 +21,7 @@ from .providers import (
 )
 from .providers.base import Provider
 from .providers.claude import ClaudeAuth
-from .providers.codex import CodexAuth
+from .providers.codex import VERIFIED_CODEX_CLI_VERSION, CodexAuth
 
 FEED_FAILURE_ALARM = 20  # consecutive failed polls before a feed is named in the notice
 
@@ -281,6 +281,9 @@ def preflight(
     warnings: list[str] = []
     if resolved.same_provider_check:
         warnings.append("same_provider_check")
+    codex_version = cli_versions.get("codex")
+    if codex_version and VERIFIED_CODEX_CLI_VERSION not in codex_version:
+        warnings.append("codex_version_unverified")
 
     try:
         report = health() if callable(health) else health
@@ -324,6 +327,11 @@ def summary(report: dict[str, Any]) -> tuple[str, str]:
         writer_prov = (report.get("roles") or {}).get("writer", {}).get("provider", "same provider")
         lines.append(
             f"warning: writer and checker both use {writer_prov} (shared subscription quota and less independent checking)"
+        )
+    if "codex_version_unverified" in (report.get("warnings") or []):
+        actual_ver = (report.get("cli_versions") or {}).get("codex", "unknown")
+        lines.append(
+            f"warning: codex CLI version ({actual_ver}) differs from verified {VERIFIED_CODEX_CLI_VERSION}; verify text_only containment flags"
         )
     feeds = report.get("feeds") or {}
     if feeds.get("error"):

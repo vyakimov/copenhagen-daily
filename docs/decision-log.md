@@ -663,15 +663,19 @@ runner changes.
 **`editor` stays on Claude; `writer` and `checker` are portable across `claude` and `codex`.**
 Code review caught that running the desk (`editor`) on Codex `-s workspace-write` would replace
 Claude's two-command Bash allowlist with an unrestricted shell carrying whole-disk read over
-untrusted RSS text—putting `~/.aws/credentials` and `editorial/var/*.env` within reach of
-exfiltration into `selection.edition.note` (published live) or `NOTES.md` (committed). Provider
-capabilities enforce this at startup (`invalid_config`). Making the editor shell-free first is
-recorded on the [roadmap](roadmap.md#shell-free-editor-for-non-claude-desk-providers); adding
-Antigravity (`agy`) as a `text_only` provider is deferred until Phase 1 bakes.
+untrusted RSS text—putting paths outside the repository such as `~/.aws/credentials` within reach
+of prompt-injected exfiltration into `selection.edition.note` (published live) or `NOTES.md`
+(committed). (Note that Claude's desk already has `--add-dir` on the repository with `Read`, so
+repo-local `editorial/var/*.env` files remain a pre-existing exposure until secrets move outside
+the repository or the desk becomes shell- and file-free.) Provider capabilities enforce Claude-only
+`editor` at startup (`invalid_config`). Making the editor shell- and file-free is recorded on the
+[roadmap](roadmap.md#shell-free-editor-for-non-claude-desk-providers); adding Antigravity (`agy`) as
+a `text_only` provider is deferred until Phase 1 bakes.
 
 **Tool-free `text_only` isolation with runtime verification, Measured 27 November 2026.** Live
 probes on `codex-cli 0.163.0` and Claude Code verified:
-- `codex exec` fails closed (exit 1) on unknown `--disable` feature flags.
+- `codex exec` fails closed (exit 1) on unknown `--disable` feature flags, and `-c mcp_servers={}`
+  replaces `config.toml` MCP servers cleanly (tested with a bogus `[mcp_servers.canary_mcp]` entry).
 - The live preflight containment canary caught a real bypass in `codex-cli 0.163.0`: disabling only
   `shell_tool`, `unified_exec`, `browser_use*`, `apps`, `plugins`, and `multi_agent` with
   `-c mcp_servers={}` still left `features.code_mode_host` enabled, which exposed Codex's built-in
@@ -679,19 +683,26 @@ probes on `codex-cli 0.163.0` and Claude Code verified:
   Disabling `code_mode_host` (along with the full set of active stable tool/automation features and
   `--ignore-rules`) made `codex_core::tools::router` fail closed on both `functions.exec` and
   `collaboration.spawn_agent` (under `--ephemeral`), blocking sentinel reads with zero tool items.
+  Because this feature denylist is tied to `codex-cli 0.163.0`, `preflight` warns whenever
+  `codex --version` drifts from the verified version.
 - Under `--json`, Codex auth failures arrive as `{"type": "turn.failed", "error": {"message": ...}}`
-  JSONL events rather than `ERROR`-prefixed stderr lines; `CodexAuth.rejected` now inspects parsed
-  JSONL errors as well as stderr/stdout.
-- `claude -p --tools "" --strict-mcp-config --no-session-persistence --setting-sources "" --json-schema ...`
-  authenticates via OAuth, strips user-level hooks/plugins, blocks tool execution, and still returns
+  JSONL events rather than `ERROR`-prefixed stderr lines; `CodexAuth.rejected` inspects only parsed
+  JSONL errors and `ERROR` stderr lines (never raw stdout) with word-boundary `\b429\b` matching.
+- `claude -p --output-format stream-json --verbose --tools "" --strict-mcp-config --no-session-persistence --setting-sources ""`
+  authenticates via OAuth, strips user-level hooks/plugins, exposes `tools: []` in `system/init`
+  (or `["StructuredOutput"]` with `--json-schema`), surfaces every `assistant` `tool_use` block so
+  runtime zero-tool checking is fail-closed for both schema and non-schema sessions, and returns
   `structured_output` alongside `modelUsage`.
 
 Both `codex` writers and all checkers (`codex` and `claude`) now run in `text_only` mode in an
-empty temp directory with stdin payloads, failing closed if any tool-call event appears, and
-`preflight` runs a sentinel-file containment canary using the exact production flags. The runner
-stamps `verdicts["checker"]` authoritatively from the session record rather than asking the model
-to emit it; session environments use a strict allowlist; and concurrent writer auth fallback is
-keyed on the credential each attempt carried and guarded by thread and file locks.
+empty temp directory with nonce-delimited stdin payloads, failing closed if any unexpected tool is
+exposed or called, and `preflight` builds its sentinel-file containment canary from each provider's
+shared `text_only` command builder (`--max-turns 3` on Claude, requiring `subtype == "success"`).
+The runner strips any model-emitted `checker` block, validates the verdicts schema, stamps
+`verdicts["checker"]` authoritatively from the session record, and writes `verdicts.json` atomically
+once; session environments use a strict allowlist; and concurrent writer auth fallback is keyed on
+the credential each attempt carried, guarded by thread and file locks, and atomically replaces
+Codex's `auth.json`.
 
 ---
 

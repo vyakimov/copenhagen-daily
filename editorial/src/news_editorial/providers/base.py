@@ -33,6 +33,7 @@ ALLOWED_ENV_VARS = frozenset(
         "HOME",
         "USER",
         "LOGNAME",
+        "SHELL",
         "TMPDIR",
         "LANG",
         "TERM",
@@ -204,7 +205,6 @@ class ProviderAuth:
     """Thread-safe subscription-first credential manager with optional one-way API-key fallback per run."""
 
     fallback_record_name: str = "auth-fallback"
-    primary_credential_name: str = "primary"
     fallback_reason: str = "login_rejected"
 
     def __init__(
@@ -216,6 +216,8 @@ class ProviderAuth:
         self.notifier = notifier
         self.edition_id = edition_id
         self.on_key = False
+        self._fallback_prepare_failed = False
+        self._fallback_prepare_error: str | None = None
         self._lock = threading.Lock()
 
     def key(self) -> str | None:
@@ -229,7 +231,7 @@ class ProviderAuth:
         raise NotImplementedError
 
     def rejection_detail(self, result: SessionResult) -> str:
-        return (result.error or result.text or result.stderr_tail or "")[:200]
+        return (result.error or result.stderr_tail or "")[:200]
 
     def _prepare_fallback(self, key: str) -> None:
         """Optional hook run inside the lock before setting `on_key = True` (e.g. `codex login`)."""
@@ -246,14 +248,22 @@ class ProviderAuth:
             sys.stderr.write(f"notification failed: {exc}\nNOTIFY {subject}\n{body}\n")
 
     def fall_back(self, reason: str, run_dir: Path | None, session: str, detail: str = "") -> bool:
-        """Move the run to the API key once (thread-safe). False without a key."""
+        """Move the run to the API key once (thread-safe). False without a key or if preparation fails."""
         with self._lock:
+            if self._fallback_prepare_failed:
+                return False
             key = self.key()
             if not key:
                 return False
             if self.on_key:
                 return True
-            self._prepare_fallback(key)
+            try:
+                self._prepare_fallback(key)
+            except Exception as exc:  # noqa: BLE001 -- let the original session failure stand once prep fails.
+                self._fallback_prepare_failed = True
+                self._fallback_prepare_error = f"{type(exc).__name__}: {exc}"
+                sys.stderr.write(f"auth fallback preparation failed: {self._fallback_prepare_error}\n")
+                return False
             self.on_key = True
             if run_dir is not None:
                 write_session_record(
@@ -329,34 +339,6 @@ def run_subprocess_once(
     if proc.stderr:
         sys.stderr.write(proc.stderr[-4000:])
     return proc, elapsed
-
-
-def run_raw_command(
-    command: list[str],
-    cwd: Path,
-    timeout: float,
-    name: str,
-    run_dir: Path,
-    limit: str,
-    env: dict[str, str] | None = None,
-) -> dict[str, Any]:
-    """Minimal raw process-group runner kept for timeout/process-group tests."""
-    proc, elapsed = run_subprocess_once(
-        command,
-        cwd=cwd,
-        timeout=timeout,
-        name=name,
-        run_dir=run_dir,
-        limit=limit,
-        env=clean_session_env() if env is None else env,
-    )
-    record: dict[str, Any] = {"command": command[:2], "exit_code": proc.returncode, "elapsed_s": elapsed}
-    if proc.returncode != 0 and proc.stderr:
-        record["stderr_tail"] = proc.stderr[-1500:]
-    write_session_record(run_dir, name, record)
-    if proc.returncode != 0:
-        raise SessionFailure(f"{limit}_failed", f"{name} exited {proc.returncode}", {"record": record})
-    return record
 
 
 class Provider(Protocol):

@@ -32,7 +32,7 @@ flowchart LR
 
 ## The evidence the desk has
 
-Block 1 supplies titles, RSS descriptions where the feed carries them, publisher identities, canonical URLs, timestamps, categories, and feed appearances. That is all the evidence there is: the paper is a digest of RSS evidence with direct links to the original reporting, and every story carries the limitation `digest_of_rss_description`. No component of block 2 fetches a publisher page; the editor has no web tools, and the checker runs in a read-only sandbox.
+Block 1 supplies titles, RSS descriptions where the feed carries them, publisher identities, canonical URLs, timestamps, categories, and feed appearances. That is all the evidence there is: the paper is a digest of RSS evidence with direct links to the original reporting, and every story carries the limitation `digest_of_rss_description`. No component of block 2 fetches a publisher page; the editor has no web tools, and the checker runs in a tool-free `text_only` session outside the repository.
 
 Article identity is block 1's `(source, source_id)` with a `content_hash`, and every source in an edition carries both plus the bundle's `input_id`, so an edition can always be traced to exactly what it read. The bundle's manifest digest is recorded in the edition's `inputs[]`. Coverage comes from block 1's `health` action at export time, written to `feeds.json` in the run directory: each feed with `checked`, `failed`, or `not_checked`. `build` derives the edition's coverage status from it, `complete` only when every feed checked, and the editor's coverage note says what was read and what failed.
 

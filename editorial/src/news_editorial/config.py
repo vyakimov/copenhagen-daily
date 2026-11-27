@@ -2,11 +2,12 @@
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 from typing import Any
 
 import yaml
-from pydantic import BaseModel, ConfigDict, ValidationError
+from pydantic import BaseModel, ConfigDict, ValidationError, field_validator
 
 from .paths import EDITORIAL, VAR
 
@@ -16,10 +17,13 @@ DESK_LOCAL_CONFIG = VAR / "desk.local.yaml"
 # never inherits a stale Claude model or effort from config/desk.yaml.
 ROLE_KEYS = frozenset({"editor", "writer", "checker"})
 DEFAULT_COMMANDS: dict[str, str] = {"claude": "claude", "codex": "codex"}
-ROLE_REQUIRED_PROFILES: dict[str, frozenset[str]] = {
-    "editor": frozenset({"desk"}),
-    "writer": frozenset({"text_only", "read_dir"}),
-    "checker": frozenset({"text_only", "read_dir"}),
+EFFORT_RE = re.compile(r"^[a-z0-9_-]+$")
+LEGACY_CONFIG_KEYS: dict[str, str] = {
+    "editor_model": "editor.model",
+    "writer_model": "writer.model",
+    "checker_model": "checker.model",
+    "editor_command": "providers.claude.command",
+    "codex_command": "providers.codex.command",
 }
 
 
@@ -41,8 +45,15 @@ class RoleConfig(BaseModel):
     model_config = ConfigDict(extra="forbid")
     provider: str
     model: str | None = None
-    # Passed through as-is for the target CLI to validate; providers have different effort vocabularies.
+    # Validated to safe token characters before pass-through to CLI/TOML flags.
     effort: str | None = None
+
+    @field_validator("effort")
+    @classmethod
+    def _validate_effort(cls, value: str | None) -> str | None:
+        if value is not None and not EFFORT_RE.fullmatch(value):
+            raise ValueError(f"effort {value!r} must match ^[a-z0-9_-]+$")
+        return value
 
 
 class DeskModels(BaseModel):
@@ -132,29 +143,50 @@ def load_desk_config(path: Path = DESK_CONFIG, local: Path = DESK_LOCAL_CONFIG) 
     return config
 
 
-def _validate_capabilities(
-    models: DeskModels,
-    supported_providers: dict[str, frozenset[str]] | None,
-) -> None:
+def profile_for(
+    role_name: str,
+    provider: str,
+    supported_providers: dict[str, frozenset[str]] | None = None,
+) -> str:
+    """Single source of truth mapping `(role, provider)` to its execution profile (`desk`,
+    `read_dir`, or `text_only`), failing fast if the provider is unknown or lacks the required
+    capability."""
     if supported_providers is None:
         from .providers import PROVIDER_CAPABILITIES
 
         supported_providers = PROVIDER_CAPABILITIES
+    if provider not in supported_providers:
+        raise ConfigError(
+            f"{role_name}.provider {provider!r} is not supported; choose from {', '.join(sorted(supported_providers))}",
+            {"role": role_name, "provider": provider, "supported": sorted(supported_providers)},
+        )
+    caps = supported_providers[provider]
+    if role_name == "editor":
+        preferred: tuple[str, ...] = ("desk",)
+    elif role_name == "writer":
+        preferred = ("read_dir", "text_only")
+    elif role_name == "checker":
+        preferred = ("text_only",)
+    else:
+        raise ConfigError(f"unknown role: {role_name}")
+
+    for profile in preferred:
+        if profile in caps:
+            return profile
+    needed = frozenset(preferred)
+    allowed = sorted(p for p, c in supported_providers.items() if c & needed)
+    raise ConfigError(
+        f"{role_name} cannot run on provider {provider!r} (allowed for {role_name}: {', '.join(allowed)})",
+        {"role": role_name, "provider": provider, "allowed": allowed},
+    )
+
+
+def _validate_capabilities(
+    models: DeskModels,
+    supported_providers: dict[str, frozenset[str]] | None,
+) -> None:
     for role_name in ("editor", "writer", "checker"):
-        role = models.role(role_name)
-        if role.provider not in supported_providers:
-            raise ConfigError(
-                f"{role_name}.provider {role.provider!r} is not supported; choose from {', '.join(sorted(supported_providers))}",
-                {"role": role_name, "provider": role.provider, "supported": sorted(supported_providers)},
-            )
-        caps = supported_providers[role.provider]
-        needed = ROLE_REQUIRED_PROFILES[role_name]
-        if not (caps & needed):
-            allowed = sorted(p for p, c in supported_providers.items() if c & needed)
-            raise ConfigError(
-                f"{role_name} cannot run on provider {role.provider!r} (allowed for {role_name}: {', '.join(allowed)})",
-                {"role": role_name, "provider": role.provider, "allowed": allowed},
-            )
+        profile_for(role_name, models.role(role_name).provider, supported_providers)
 
 
 def parse_desk_models(
@@ -163,6 +195,14 @@ def parse_desk_models(
     supported_providers: dict[str, frozenset[str]] | None = None,
 ) -> DeskModels:
     """Validate and resolve provider binaries and role assignments from a loaded desk config dict."""
+    legacy_found = {k: LEGACY_CONFIG_KEYS[k] for k in LEGACY_CONFIG_KEYS if k in config}
+    if legacy_found:
+        hints = ", ".join(f"{old} -> {new}" for old, new in sorted(legacy_found.items()))
+        raise ConfigError(
+            f"legacy desk config key(s) are no longer supported ({hints}); update config/desk.yaml or var/desk.local.yaml",
+            {"legacy_keys": legacy_found},
+        )
+
     raw_providers = config.get("providers")
     if raw_providers is None:
         raw_providers = {}
@@ -184,8 +224,15 @@ def parse_desk_models(
     }
     payload: dict[str, Any] = {"providers": providers}
     for role_name, default_role in defaults.items():
-        raw_role = config.get(role_name)
-        payload[role_name] = default_role if raw_role is None else raw_role
+        if role_name in config:
+            if config[role_name] is None:
+                raise ConfigError(
+                    f"{role_name} cannot be null; omit it to inherit the default or provide a mapping with `provider`",
+                    {"role": role_name},
+                )
+            payload[role_name] = config[role_name]
+        else:
+            payload[role_name] = default_role
 
     try:
         models = DeskModels.model_validate(payload)

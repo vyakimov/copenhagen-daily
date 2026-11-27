@@ -612,14 +612,22 @@ def test_an_invalid_edition_on_disk_is_set_aside_and_the_editor_runs_again(polic
 
 
 def test_a_timed_out_session_takes_its_children_with_it(tmp_path):
-    from news_editorial.run import _headless
+    from news_editorial.providers.base import clean_session_env, run_subprocess_once
 
     marker = tmp_path / "marker"
     script = tmp_path / "parent.sh"
     script.write_text(f'#!/bin/sh\n(sleep 1; touch "{marker}") &\nsleep 5\n')
     script.chmod(0o755)
     with pytest.raises(RunFailure) as failure:
-        _headless([str(script)], tmp_path, 0.3, "editor-edition", tmp_path, "editor_minutes")
+        run_subprocess_once(
+            [str(script)],
+            cwd=tmp_path,
+            timeout=0.3,
+            name="editor-edition",
+            run_dir=tmp_path,
+            limit="editor_minutes",
+            env=clean_session_env(),
+        )
     assert failure.value.error_type == "editor_minutes_timeout"
     time.sleep(1.5)
     assert not marker.exists(), "the session's child kept running after the timeout"
@@ -1014,7 +1022,7 @@ def test_schema_invalid_cached_verdicts_are_not_reused(policy, tmp_path):
 
 def test_a_descendant_that_ignores_term_is_still_killed_after_the_parent_exits(tmp_path, monkeypatch):
     from news_editorial import blocks
-    from news_editorial.run import _headless
+    from news_editorial.providers.base import clean_session_env, run_subprocess_once
 
     monkeypatch.setattr(blocks, "GRACE_SECONDS", 0.3)
     marker = tmp_path / "marker"
@@ -1022,7 +1030,15 @@ def test_a_descendant_that_ignores_term_is_still_killed_after_the_parent_exits(t
     script.write_text(f'#!/bin/sh\n(trap "" TERM; sleep 1.5; touch "{marker}") &\nexec sleep 5\n')
     script.chmod(0o755)
     with pytest.raises(RunFailure):
-        _headless([str(script)], tmp_path, 0.3, "editor-edition", tmp_path, "editor_minutes")
+        run_subprocess_once(
+            [str(script)],
+            cwd=tmp_path,
+            timeout=0.3,
+            name="editor-edition",
+            run_dir=tmp_path,
+            limit="editor_minutes",
+            env=clean_session_env(),
+        )
     time.sleep(2)
     assert not marker.exists(), "a TERM-ignoring child outlived the timeout"
 

@@ -73,3 +73,30 @@ def test_committed_desk_yaml_parses_with_production_defaults():
     assert models.writer.provider == "claude" and models.writer.model == "claude-opus-5-5"
     assert models.checker.provider == "codex" and models.checker.model is None
     assert models.same_provider_check is False
+
+
+def test_legacy_config_keys_null_role_and_unsafe_effort_fail_fast():
+    for old_key in ("editor_model", "writer_model", "checker_model", "editor_command", "codex_command"):
+        with pytest.raises(ConfigError) as err:
+            parse_desk_models({old_key: "something"})
+        assert err.value.error_type == "invalid_config" and old_key in str(err.value)
+
+    with pytest.raises(ConfigError) as err:
+        parse_desk_models({"writer": None})
+    assert err.value.error_type == "invalid_config" and "writer" in str(err.value)
+
+    with pytest.raises(ConfigError) as err:
+        parse_desk_models({"checker": {"provider": "codex", "effort": 'high"\n[evil]'}})
+    assert err.value.error_type == "invalid_config"
+
+
+def test_profile_for_is_single_source_of_truth():
+    from news_editorial.config import profile_for
+
+    assert profile_for("editor", "claude") == "desk"
+    assert profile_for("writer", "claude") == "read_dir"
+    assert profile_for("writer", "codex") == "text_only"
+    assert profile_for("checker", "claude") == "text_only"
+    assert profile_for("checker", "codex") == "text_only"
+    with pytest.raises(ConfigError):
+        profile_for("editor", "codex")

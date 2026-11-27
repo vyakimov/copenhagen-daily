@@ -19,6 +19,7 @@ import fcntl
 import hashlib
 import json
 import re
+import secrets
 import subprocess
 import sys
 import tempfile
@@ -26,8 +27,9 @@ import threading
 import time
 import traceback
 import zoneinfo
+from collections.abc import Callable
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 
 from . import blocks
 from .blocks import BlockError
@@ -41,6 +43,7 @@ from .config import (  # noqa: F401 -- load_desk_config re-exported for callers/
     RoleConfig,
     load_desk_config,
     parse_desk_models,
+    profile_for,
 )
 from .contract import validate_edition
 from .deliver import deliver
@@ -58,10 +61,9 @@ from .providers.base import (
     now_utc,
     parse_json_object,
     read_secret,  # noqa: F401 -- re-exported
-    run_raw_command,
 )
-from .providers.claude import ClaudeAuth, ClaudeProvider, claude_oauth_token  # noqa: F401
-from .providers.codex import CodexAuth, CodexProvider  # noqa: F401
+from .providers.claude import ClaudeAuth
+from .providers.codex import CodexAuth
 from .verdicts import (
     apply_verdicts,
     check_input,
@@ -203,7 +205,8 @@ def invoke_writer(
     )
     run_dir = brief.parents[2]
     name = f"writer-{brief.parent.name}-{_now()[:19]}"
-    if provider.name == "claude":
+    writer_profile = profile_for("writer", provider.name)
+    if writer_profile == "read_dir":
         prompt = (
             f"Read {brief.name} in your working directory and follow its `skill` text exactly. "
             "Your final message is the story JSON and nothing else."
@@ -223,17 +226,20 @@ def invoke_writer(
         return provider.run(spec)
 
     brief_text = brief.read_text(encoding="utf8")
+    nonce = secrets.token_hex(8)
     prompt = (
-        "Follow the `skill` text inside the JSON brief below exactly. "
+        f"Follow the `skill` text inside the JSON brief enclosed between <<<STORY-BRIEF-{nonce}>>> "
+        f"and <<<END-STORY-BRIEF-{nonce}>>> exactly. "
         "Your final message must be the story copy as one JSON object and nothing else."
     )
+    payload = f"<<<STORY-BRIEF-{nonce}>>>\n{brief_text}\n<<<END-STORY-BRIEF-{nonce}>>>"
     with tempfile.TemporaryDirectory(prefix="writer-") as empty_dir:
         spec = SessionSpec(
             name=name,
             limit="writer",
             profile="text_only",
             prompt=prompt,
-            stdin_text=brief_text,
+            stdin_text=payload,
             cwd=Path(empty_dir),
             run_dir=run_dir,
             timeout=timeout,
@@ -256,8 +262,9 @@ def invoke_checker(
     codex_auth: CodexAuth | None = None,
 ) -> SessionResult:
     """Verify every sentence in `check-input.json` against its evidence in a `text_only` session
-    started in an empty directory outside the repository, writing `verdicts.json` atomically from
-    the runner so no checker can read `spec.json`/`NOTES.md` or modify files."""
+    started in an empty directory outside the repository. Validates the parsed verdicts against the
+    schema, strips any model-emitted `checker` block, stamps authoritative provenance from the
+    session record, and writes `verdicts.json` atomically once."""
     role, provider = _resolve_role(
         "checker", config, models, pool, claude_auth=auth, codex_auth=codex_auth
     )
@@ -268,11 +275,17 @@ def invoke_checker(
 
     verifier_text = (EDITORIAL / "VERIFIER.md").read_text(encoding="utf8")
     check_input_text = (run_dir / "check-input.json").read_text(encoding="utf8")
+    nonce = secrets.token_hex(8)
     prompt = (
-        "Follow the verifier brief below exactly against the `check-input.json` payload that follows it. "
+        "Follow the verifier brief below exactly against the `check-input.json` payload enclosed "
+        f"between <<<CHECK-INPUT-{nonce}>>> and <<<END-CHECK-INPUT-{nonce}>>>. "
         "Your final message is the verdicts JSON object and nothing else."
     )
-    payload = f"{verifier_text}\n\n---\n\n# check-input.json\n\n```json\n{check_input_text}\n```"
+    payload = (
+        f"{verifier_text}\n\n---\n\n# check-input.json\n\n"
+        f"<<<CHECK-INPUT-{nonce}>>>\n{check_input_text}\n<<<END-CHECK-INPUT-{nonce}>>>"
+    )
+    started_at = _now()
     with tempfile.TemporaryDirectory(prefix="checker-") as empty_dir:
         spec = SessionSpec(
             name=name,
@@ -291,7 +304,7 @@ def invoke_checker(
         result = provider.run(spec)
 
     if isinstance(result.structured_output, dict):
-        verdicts_doc: dict[str, Any] = result.structured_output
+        verdicts_doc: dict[str, Any] = dict(result.structured_output)
     else:
         try:
             verdicts_doc = parse_json_object(str(result.text or ""))
@@ -301,19 +314,22 @@ def invoke_checker(
                 "the checker's answer is not a JSON object",
                 {"record": result.to_record()},
             ) from exc
+    verdicts_doc = without_nulls(verdicts_doc)
+    verdicts_doc.pop("checker", None)
+    errors = validate_verdicts(verdicts_doc)
+    if errors:
+        raise RunFailure(
+            "verdicts_invalid",
+            "the checker's verdicts do not match the schema",
+            {"errors": errors[:20], "record": result.to_record()},
+        )
+    checker_meta: dict[str, Any] = {"tool": result.provider, "started_at": started_at}
+    resolved_model = result.resolved_model or result.model
+    if resolved_model:
+        checker_meta["model"] = resolved_model
+    verdicts_doc["checker"] = checker_meta
     _write_json_atomic(run_dir / "verdicts.json", verdicts_doc)
     return result
-
-
-def _headless(
-    command: list[str],
-    cwd: Path,
-    timeout: float,
-    name: str,
-    run_dir: Path,
-    limit: str,
-) -> dict[str, Any]:
-    return run_raw_command(command, cwd=cwd, timeout=timeout, name=name, run_dir=run_dir, limit=limit)
 
 
 def _git(*args: str) -> None:
@@ -342,9 +358,9 @@ class Runner:
         *,
         ingest: Callable[..., dict[str, Any]] = blocks.ingest,
         publisher: Callable[..., dict[str, Any]] = blocks.publisher,
-        editor: Callable[[str, Path, int], dict[str, Any]] = invoke_editor,
-        writer: Callable[[Path, int], dict[str, Any]] = invoke_writer,
-        checker: Callable[[Path, int], dict[str, Any]] = invoke_checker,
+        editor: Callable[[str, Path, int], SessionResult | dict[str, Any]] = invoke_editor,
+        writer: Callable[[Path, int], SessionResult | dict[str, Any]] = invoke_writer,
+        checker: Callable[[Path, int], SessionResult | dict[str, Any]] = invoke_checker,
         lookup: Callable[[str], dict[str, Any]] = wikipedia_summary,
         git: Callable[..., None] = _git,
         stray_changes: Callable[[], list[str]] = _stray_changes,
@@ -863,8 +879,12 @@ class Runner:
             summary["usage"] = usage_totals
         if self.models is not None:
             summary["provider"] = self.models.writer.provider
-            if self.models.writer.model:
-                summary["model"] = self.models.writer.model
+            resolved_model = next(
+                (r.get("resolved_model") or r.get("model") for r in flat if r.get("resolved_model") or r.get("model")),
+                self.models.writer.model,
+            )
+            if resolved_model:
+                summary["model"] = resolved_model
         elif flat and flat[0].get("provider"):
             summary["provider"] = flat[0]["provider"]
             if flat[0].get("resolved_model") or flat[0].get("model"):
@@ -935,7 +955,7 @@ class Runner:
         selection = self._selection()
         window = self._read("window.json")
         todo = [row for row in selection["stories"] if not self._story_on_disk_is_usable(row, window)]
-        summary = self._write_stories(todo, "write", {}) if todo else {"stories": 0, "sessions": 0, "cost_usd": 0}
+        summary = self._write_stories(todo, "write", {}) if todo else {"stories": 0, "sessions": 0, "cost_usd": None}
         self._build_with_repair("write", {}, set())
         self._phase("write", **summary, resumed_stories=len(selection["stories"]) - len(todo))
 
@@ -1052,14 +1072,20 @@ class Runner:
             check_record = _to_record(raw)
         verdicts = without_nulls(self._read("verdicts.json"))
         if check_record and check_record.get("provider"):
+            existing_started = (
+                verdicts.get("checker", {}).get("started_at")
+                if isinstance(verdicts.get("checker"), dict)
+                and verdicts.get("checker", {}).get("tool") == check_record["provider"]
+                else None
+            )
             checker_meta: dict[str, Any] = {"tool": check_record["provider"]}
             resolved_model = check_record.get("resolved_model") or check_record.get("model")
             if resolved_model:
                 checker_meta["model"] = resolved_model
-            if check_started_at:
-                checker_meta["started_at"] = check_started_at
+            if existing_started or check_started_at:
+                checker_meta["started_at"] = existing_started or check_started_at
             verdicts["checker"] = checker_meta
-        self._write("verdicts.json", verdicts)
+            self._write("verdicts.json", verdicts)
         if verdicts.get("edition_id") != edition["edition"]["id"]:
             raise RunFailure("verdicts_invalid", "the verdicts name a different edition")
         try:

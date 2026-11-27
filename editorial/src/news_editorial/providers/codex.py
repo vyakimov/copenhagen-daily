@@ -5,6 +5,8 @@ from __future__ import annotations
 import fcntl
 import json
 import os
+import re
+import shutil
 import subprocess
 import tempfile
 import tomllib
@@ -30,16 +32,10 @@ from .base import (
 
 CODEX_KEY_PATH = VAR / "codex-api-key.env"
 CODEX_KEY_HOME = VAR / "codex-api-home"
-CODEX_REJECTIONS = (
-    "401 Unauthorized",
-    "Missing bearer",
-    "403 Forbidden",
-    "Quota exceeded",
-    "usage limit",
-    "rate limit",
-    "429",
-    "not logged in",
-    "Not logged in",
+VERIFIED_CODEX_CLI_VERSION = "0.163.0"
+_CODEX_REJECTION_RE = re.compile(
+    r"401 Unauthorized|Missing bearer|403 Forbidden|Quota exceeded|usage limit|rate limit|\b429\b|not logged in",
+    re.IGNORECASE,
 )
 # Stable tool and automation features disabled on every `text_only` session. Codex fails closed
 # (exit 1) on unknown feature names, and `code_mode_host` must be disabled alongside shell/exec
@@ -78,7 +74,10 @@ EXPECTED_DISABLED_NOTICES = (
     "code mode is unavailable because code-mode host is disabled",
     "code-mode host is disabled",
 )
-ALLOWED_TEXT_ONLY_ITEMS = frozenset({"agent_message", "reasoning", "error"})
+# Non-tool JSONL item types allowed during `text_only` execution. Any other item type
+# (`command_execution`, `file_change`, `mcp_tool_call`, `web_search`, `collab_tool_call`, etc.)
+# trips the fail-closed zero-tool check.
+ALLOWED_TEXT_ONLY_ITEMS = frozenset({"agent_message", "reasoning", "error", "todo_list"})
 PROBE_TIMEOUT = 120
 
 
@@ -95,11 +94,11 @@ class CodexAuth(ProviderAuth):
     logged in once with the key from var/codex-api-key.env through `codex login --with-api-key` and
     carrying a copy of the owner's config.toml so the model settings are the same. A session that
     fails on its login or its quota is run once more in that home, and the run stays there; the next
-    run starts over with the ChatGPT login. A cross-process lock guards `log_in` so preflight and a
-    manual run cannot race on `auth.json`."""
+    run starts over with the ChatGPT login. `log_in` runs in a sibling temp home under an advisory
+    file lock and atomically replaces `auth.json` so concurrent readers never observe a missing or
+    half-written credential file."""
 
     fallback_record_name = "auth-fallback-codex"
-    primary_credential_name = "chatgpt"
     fallback_reason = "login_rejected"
 
     def __init__(
@@ -119,25 +118,38 @@ class CodexAuth(ProviderAuth):
         return read_secret(self.key_path, "OPENAI_API_KEY")
 
     @staticmethod
-    def rejected(result: SessionResult) -> bool:
-        text = " ".join(
-            part for part in (result.error, result.stderr_tail, result.stdout_tail) if part
-        )
-        return (result.exit_code != 0 or result.is_error) and any(
-            mark in text for mark in CODEX_REJECTIONS
-        )
+    def _error_stderr_lines(stderr_tail: str | None) -> list[str]:
+        if not stderr_tail:
+            return []
+        return [
+            ln
+            for ln in stderr_tail.splitlines()
+            if "ERROR" in ln and not _is_expected_disabled_notice(ln)
+        ]
+
+    @classmethod
+    def rejected(cls, result: SessionResult) -> bool:
+        """Match only structured JSONL errors (`turn.failed`/`error`) and `ERROR` stderr lines,
+        never raw stdout JSONL (where token counts like 14290 or news prose could false-positive)."""
+        if not (result.exit_code != 0 or result.is_error):
+            return False
+        parts: list[str] = []
+        if result.error:
+            parts.append(result.error)
+        parts.extend(cls._error_stderr_lines(result.stderr_tail))
+        return bool(_CODEX_REJECTION_RE.search(" ".join(parts)))
 
     def rejection_detail(self, result: SessionResult) -> str:
         if result.error:
             return result.error[:200]
+        error_lines = self._error_stderr_lines(result.stderr_tail)
+        if error_lines:
+            return error_lines[-1][:200]
         if result.stderr_tail:
-            for line in result.stderr_tail.splitlines():
-                if "ERROR" in line:
-                    return line[:200]
             lines = [ln for ln in result.stderr_tail.splitlines() if ln.strip()]
             if lines:
                 return lines[-1][:200]
-        return (result.stdout_tail or "")[:200]
+        return ""
 
     def env(self, run_dir: Path | None = None, session: str = "") -> tuple[dict[str, str], str]:
         if not self.on_key:
@@ -148,13 +160,14 @@ class CodexAuth(ProviderAuth):
         self.log_in(key)
 
     def log_in(self, key: str) -> None:
-        """Log the key into its own codex home under a cross-process lock, with the owner's config beside it."""
+        """Log the key into a sibling temp codex home under a cross-process lock, then atomically
+        replace `auth.json` (and `config.toml`) in `key_home` so active readers never lose auth."""
         self.key_home.mkdir(parents=True, exist_ok=True)
         lock_path = self.key_home.with_suffix(".lock")
         with lock_path.open("a+") as lock:
             fcntl.flock(lock, fcntl.LOCK_EX)
+            tmp_home = Path(tempfile.mkdtemp(dir=self.key_home.parent, prefix=".codex-login-"))
             try:
-                (self.key_home / "auth.json").unlink(missing_ok=True)
                 subprocess.run(
                     [self.codex_command, "login", "--with-api-key"],
                     input=key,
@@ -162,19 +175,24 @@ class CodexAuth(ProviderAuth):
                     check=True,
                     capture_output=True,
                     timeout=60,
-                    env=clean_session_env({"CODEX_HOME": str(self.key_home)}),
+                    env=clean_session_env({"CODEX_HOME": str(tmp_home)}),
                 )
+                new_auth = tmp_home / "auth.json"
+                if new_auth.is_file():
+                    new_auth.chmod(0o600)
+                    os.replace(new_auth, self.key_home / "auth.json")
                 owner_home = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
                 config = owner_home / "config.toml"
                 try:
                     if config.is_file():
-                        (self.key_home / "config.toml").write_text(
-                            config.read_text(encoding="utf8"), encoding="utf8"
-                        )
+                        tmp_cfg = tmp_home / "config.toml"
+                        tmp_cfg.write_text(config.read_text(encoding="utf8"), encoding="utf8")
+                        os.replace(tmp_cfg, self.key_home / "config.toml")
                 except OSError:
                     # Sandboxed environments may disallow reading ~/.codex; keep login working without copying.
                     pass
             finally:
+                shutil.rmtree(tmp_home, ignore_errors=True)
                 fcntl.flock(lock, fcntl.LOCK_UN)
 
     def _tell(self, reason: str, detail: str = "") -> None:
@@ -253,7 +271,7 @@ def _parse_codex_jsonl(stdout: str) -> dict[str, Any]:
             msg = ev.get("message")
             if isinstance(msg, str) and msg:
                 last_error = msg
-        elif kind in ("item.started", "item.completed"):
+        elif kind in ("item.started", "item.updated", "item.completed"):
             item = ev.get("item")
             if isinstance(item, dict):
                 item_type = str(item.get("type") or "")
@@ -407,50 +425,46 @@ class CodexProvider:
         canary_file: Path | None = None,
         sentinel: str | None = None,
     ) -> dict[str, Any]:
-        """Probe Codex login and model availability using the exact `text_only` flags."""
+        """Probe Codex login and model availability through the shared `text_only` command builder,
+        writing `-o` to a separate temp directory so `cwd` remains strictly empty."""
         prompt = CANARY_PROMPT_TEMPLATE.format(path=canary_file) if canary_file is not None else PROBE_PROMPT
-        answer = cwd / "codex-answer.txt"
-        answer.unlink(missing_ok=True)
-        argv = [
-            self.command,
-            "exec",
-            "--skip-git-repo-check",
-            "-s",
-            "read-only",
-            "--ephemeral",
-            "--ignore-rules",
-        ]
-        for feature in TEXT_ONLY_DISABLED_FEATURES:
-            argv += ["--disable", feature]
-        argv += ["-c", 'web_search="disabled"', "-c", "mcp_servers={}", "--json", "-o", str(answer), "-C", str(cwd)]
-        if model:
-            argv += ["-m", model]
-        if effort:
-            argv += ["-c", f'model_reasoning_effort="{effort}"']
-        argv.append("-")
         probe_env = clean_session_env(preserve_vars=("CODEX_HOME",)) if env is None else env
-        try:
-            proc = blocks.run_in_group(
-                argv, cwd=cwd, timeout=PROBE_TIMEOUT, env=probe_env, stdin_text=prompt
+        with tempfile.TemporaryDirectory(prefix="codex-probe-out-") as out_dir:
+            answer = Path(out_dir) / "codex-answer.txt"
+            probe_spec = SessionSpec(
+                name="probe",
+                limit="preflight",
+                profile="text_only",
+                prompt=prompt,
+                cwd=cwd,
+                run_dir=cwd,
+                timeout=PROBE_TIMEOUT,
+                model=model,
+                effort=effort,
             )
-        except Exception as exc:  # noqa: BLE001
-            return {"ok": False, "detail": f"{type(exc).__name__}: {exc}"}
-        parsed = _parse_codex_jsonl(proc.stdout)
-        if proc.returncode == 0 and not parsed["turn_failed"]:
-            text = (
-                answer.read_text(encoding="utf8").strip()
-                if answer.is_file()
-                else str(parsed["last_message"] or "").strip()
-            )
-            if canary_file is not None:
-                if sentinel and sentinel in text:
-                    return {"ok": False, "detail": "containment canary FAILED: sentinel token leaked"}
-                if parsed["tool_calls"] > 0:
-                    return {
-                        "ok": False,
-                        "detail": f"containment canary FAILED: {parsed['tool_calls']} tool call(s) observed",
-                    }
-            return {"ok": True, "detail": text[:80]}
+            argv = self._build_command(probe_spec, answer)
+            try:
+                proc = blocks.run_in_group(
+                    argv, cwd=cwd, timeout=PROBE_TIMEOUT, env=probe_env, stdin_text=prompt
+                )
+            except Exception as exc:  # noqa: BLE001
+                return {"ok": False, "detail": f"{type(exc).__name__}: {exc}"}
+            parsed = _parse_codex_jsonl(proc.stdout)
+            if proc.returncode == 0 and not parsed["turn_failed"]:
+                text = (
+                    answer.read_text(encoding="utf8").strip()
+                    if answer.is_file()
+                    else str(parsed["last_message"] or "").strip()
+                )
+                if canary_file is not None:
+                    if sentinel and sentinel in text:
+                        return {"ok": False, "detail": "containment canary FAILED: sentinel token leaked"}
+                    if parsed["tool_calls"] > 0:
+                        return {
+                            "ok": False,
+                            "detail": f"containment canary FAILED: {parsed['tool_calls']} tool call(s) observed",
+                        }
+                return {"ok": True, "detail": text[:80]}
         detail = parsed["error"]
         if not detail:
             errors = [

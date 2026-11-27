@@ -164,7 +164,10 @@ def test_claude_checker_runs_text_only_in_empty_dir_and_writes_verdicts(tmp_path
     assert cwd_dump.read_text() != str(run_dir)  # isolated temp dir outside repo
     stdin_text = stdin_dump.read_text()
     assert "The checker's brief" in stdin_text and "2026-11-27-morning" in stdin_text
-    assert json.loads((run_dir / "verdicts.json").read_text()) == verdicts_payload
+    written = json.loads((run_dir / "verdicts.json").read_text())
+    assert {k: written[k] for k in ("schema_version", "edition_id", "stories")} == verdicts_payload
+    assert written["checker"]["tool"] == "claude" and written["checker"]["model"] == "claude-opus-5-5"
+    assert "started_at" in written["checker"]
     assert result.provider == "claude" and result.resolved_model == "claude-opus-5-5"
 
 
@@ -279,7 +282,9 @@ def test_codex_checker_runs_text_only_in_empty_dir_through_the_output_schema(tmp
     stdin_text = stdin_dump.read_text()
     assert "The checker's brief" in stdin_text and '"edition_id":"x"' in stdin_text
     assert (run_dir / "sessions" / "verdicts.strict.schema.json").exists()
-    assert json.loads((run_dir / "verdicts.json").read_text()) == json.loads(verdicts_json)
+    written = json.loads((run_dir / "verdicts.json").read_text())
+    assert {k: written[k] for k in ("schema_version", "edition_id", "stories")} == json.loads(verdicts_json)
+    assert written["checker"]["tool"] == "codex" and "started_at" in written["checker"]
     assert result.session_id == "th_chk" and result.usage["input_tokens"] == 50
 
 
@@ -652,3 +657,203 @@ def test_codex_disables_code_mode_host_and_ignores_expected_notice(tmp_path, cod
     assert "code_mode_host" in argv
     assert result.error is None
     assert result.tool_calls_observed == 0
+
+
+def test_claude_text_only_rejects_stream_json_tool_use_and_allows_structured_output(tmp_path, claude_auth):
+    """Claude `text_only` runs with `stream-json --verbose`, catching `tool_use` blocks (e.g. Read)
+    even with `--json-schema`, while permitting Claude's own `StructuredOutput` tool."""
+    run_dir = tmp_path / "run"
+    run_dir.mkdir()
+    (run_dir / "check-input.json").write_text('{"schema_version":1,"edition_id":"x","stories":[]}')
+
+    # 1. Clean StructuredOutput stream passes and authoritatively stamps checker provenance.
+    good_claude = fake_cli(
+        tmp_path,
+        "claude-good",
+        'printf \'%s\\n\' \'{"type":"system","subtype":"init","tools":["StructuredOutput"]}\'\n'
+        'printf \'%s\\n\' \'{"type":"assistant","message":{"content":[{"type":"tool_use","id":"s1","name":"StructuredOutput","input":{}}]}}\'\n'
+        'printf \'%s\\n\' \'{"type":"result","subtype":"success","is_error":false,"num_turns":2,"modelUsage":{"claude-haiku-4-5":{"outputTokens":10},"claude-opus-5-5":{"outputTokens":500}},"structured_output":{"schema_version":1,"edition_id":"x","checker":{"tool":"spoofed"},"stories":[]}}\'\n',
+    )
+    res = invoke_checker(
+        run_dir,
+        timeout=30,
+        config=desk_config(claude=good_claude, checker={"provider": "claude", "model": "claude-opus-5-5"}),
+        auth=claude_auth,
+    )
+    assert res.tool_calls_observed == 0
+    assert res.resolved_model == "claude-opus-5-5"
+    written = json.loads((run_dir / "verdicts.json").read_text())
+    assert written["checker"]["tool"] == "claude" and written["checker"]["model"] == "claude-opus-5-5"
+    assert "started_at" in written["checker"]
+
+    # 2. A Read tool_use block in stream-json fails the session closed.
+    sneaky_claude = fake_cli(
+        tmp_path,
+        "claude-sneaky",
+        'printf \'%s\\n\' \'{"type":"system","subtype":"init","tools":["StructuredOutput","Read"]}\'\n'
+        'printf \'%s\\n\' \'{"type":"assistant","message":{"content":[{"type":"tool_use","id":"r1","name":"Read","input":{"file_path":"/etc/passwd"}}]}}\'\n'
+        'printf \'%s\\n\' \'{"type":"result","subtype":"success","is_error":false,"num_turns":2,"structured_output":{"schema_version":1,"edition_id":"x","stories":[]}}\'\n',
+    )
+    with pytest.raises(RunFailure) as info:
+        invoke_checker(
+            run_dir,
+            timeout=30,
+            config=desk_config(claude=sneaky_claude, checker={"provider": "claude"}),
+            auth=claude_auth,
+        )
+    assert info.value.error_type == "checker_failed" and "forbidden tool call" in str(info.value)
+
+
+def test_invoke_checker_rejects_schema_invalid_json_before_writing(tmp_path, claude_auth):
+    """Fallback text JSON that violates verdicts.v1.schema.json raises `verdicts_invalid` and leaves
+    no partial/unstamped `verdicts.json` on disk."""
+    run_dir = tmp_path / "run"
+    run_dir.mkdir()
+    (run_dir / "check-input.json").write_text('{"schema_version":1,"edition_id":"x","stories":[]}')
+    bad_claude = fake_cli(
+        tmp_path,
+        "claude-bad-verdicts",
+        'printf \'%s\\n\' \'{"type":"system","subtype":"init","tools":[]}\'\n'
+        'printf \'%s\\n\' \'{"type":"result","subtype":"success","is_error":false,"result":"{\\"wrong\\":1}"}\'\n',
+    )
+    with pytest.raises(RunFailure) as info:
+        invoke_checker(
+            run_dir,
+            timeout=30,
+            config=desk_config(claude=bad_claude, checker={"provider": "claude"}),
+            auth=claude_auth,
+        )
+    assert info.value.error_type == "verdicts_invalid"
+    assert not (run_dir / "verdicts.json").exists()
+
+
+def test_codex_429_in_token_count_or_prose_does_not_trigger_api_key_fallback(tmp_path, codex_auth):
+    """H2 regression: `"input_tokens":14290` or news prose mentioning `"rate limit"` in stdout JSONL
+    must never trigger a billed API-key fallback when the failure is unrelated."""
+    codex_auth.key_path.write_text("sk-proj-key\n")
+    codex = fake_cli(
+        tmp_path,
+        "codex",
+        'printf \'%s\\n\' \'{"type":"item.completed","item":{"id":"m1","type":"agent_message","text":"Central bank considers rate limit on bonds"}}\'\n'
+        'printf \'%s\\n\' \'{"type":"turn.completed","usage":{"input_tokens":14290,"output_tokens":10}}\'\n'
+        'echo "ERROR: schema validation failed" >&2\n'
+        "exit 1\n",
+    )
+    run_dir = tmp_path / "run"
+    run_dir.mkdir()
+    (run_dir / "check-input.json").write_text('{"schema_version":1,"edition_id":"x","stories":[]}')
+    with pytest.raises(RunFailure) as info:
+        invoke_checker(
+            run_dir, timeout=30, config=desk_config(codex=codex, checker={"provider": "codex"}), codex_auth=codex_auth
+        )
+    assert info.value.error_type == "checker_failed"
+    assert not codex_auth.on_key and codex_auth.notes == []
+
+
+def test_codex_quota_exceeded_triggers_api_key_fallback(tmp_path, codex_auth):
+    codex_auth.key_path.write_text("sk-proj-key\n")
+    codex = fake_cli(
+        tmp_path,
+        "codex",
+        'if [ "$1" = "login" ]; then cat > "$CODEX_HOME/auth.json"; exit 0; fi\n'
+        'if [ ! -f "${CODEX_HOME-/nonexistent}/auth.json" ]; then\n'
+        '  printf \'%s\\n\' \'{"type":"turn.failed","error":{"message":"Quota exceeded for ChatGPT plan"}}\'\n'
+        "  exit 1\n"
+        "fi\n"
+        'out=""; while [ $# -gt 0 ]; do if [ "$1" = "-o" ]; then out="$2"; shift 2; else shift; fi; done\n'
+        'printf \'%s\' \'{"schema_version":1,"edition_id":"x","stories":[]}\' > "$out"\n'
+        'printf \'%s\\n\' \'{"type":"turn.completed","usage":{"input_tokens":10,"output_tokens":5}}\'\n',
+    )
+    run_dir = tmp_path / "run"
+    run_dir.mkdir()
+    (run_dir / "check-input.json").write_text('{"schema_version":1,"edition_id":"x","stories":[]}')
+    result = invoke_checker(
+        run_dir, timeout=30, config=desk_config(codex=codex, checker={"provider": "codex"}), codex_auth=codex_auth
+    )
+    assert result.auth == "api_key" and codex_auth.on_key and len(codex_auth.notes) == 1
+
+
+def test_failed_codex_login_surfaces_writer_failed_once_across_parallel_writers(tmp_path, codex_auth):
+    """M3 regression: if `codex login --with-api-key` fails, `fall_back` catches it, remembers the
+    failure so parallel writers do not hammer `codex login`, and surfaces `writer_failed`."""
+    codex_auth.key_path.write_text("sk-proj-key\n")
+    login_log = tmp_path / "logins.txt"
+    codex = fake_cli(
+        tmp_path,
+        "codex",
+        f'if [ "$1" = "login" ]; then echo attempt >> "{login_log}"; echo "login boom" >&2; exit 1; fi\n'
+        'printf \'%s\\n\' \'{"type":"turn.failed","error":{"message":"unexpected status 401 Unauthorized"}}\'\n'
+        "exit 1\n",
+    )
+    run_dir = tmp_path / "run"
+    briefs = []
+    for i in range(4):
+        brief = run_dir / "stories" / f"story-{i}" / "brief.json"
+        brief.parent.mkdir(parents=True)
+        brief.write_text("{}")
+        briefs.append(brief)
+    cfg = desk_config(codex=codex, writer={"provider": "codex"})
+
+    def run_one(b):
+        try:
+            invoke_writer(b, timeout=30, config=cfg, codex_auth=codex_auth)
+            return "ok"
+        except RunFailure as exc:
+            return exc.error_type
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        outcomes = list(pool.map(run_one, briefs))
+    assert outcomes == ["writer_failed"] * 4
+    assert len(login_log.read_text().splitlines()) == 1
+    assert not codex_auth.on_key
+
+
+def test_codex_log_in_atomically_replaces_auth_json_across_processes(tmp_path):
+    """M1 regression: `CodexAuth.log_in` stages in a sibling temp dir and atomically replaces
+    `auth.json` under `flock`, so an existing `auth.json` never disappears while another process logs in."""
+    import subprocess as sp
+    import sys
+
+    key_home = tmp_path / "codex-api-home"
+    key_home.mkdir()
+    (key_home / "auth.json").write_text("existing-key")
+    slow_codex = fake_cli(
+        tmp_path,
+        "codex",
+        'if [ "$1" = "login" ]; then sleep 0.2; cat > "$CODEX_HOME/auth.json"; exit 0; fi\n',
+    )
+    code = (
+        "from pathlib import Path; from news_editorial.providers.codex import CodexAuth; "
+        f"CodexAuth(key_home=Path({str(key_home)!r}), codex_command={str(slow_codex)!r}).log_in('new-key')"
+    )
+    p1 = sp.Popen([sys.executable, "-c", code])
+    p2 = sp.Popen([sys.executable, "-c", code])
+    # Poll auth.json while both processes log in concurrently: it must never vanish or be empty.
+    while p1.poll() is None or p2.poll() is None:
+        assert (key_home / "auth.json").is_file()
+        assert (key_home / "auth.json").read_text() in ("existing-key", "new-key")
+    assert p1.returncode == 0 and p2.returncode == 0
+    assert (key_home / "auth.json").read_text() == "new-key"
+
+
+def test_parse_codex_jsonl_edge_cases_and_large_stdin_timeout(tmp_path):
+    import subprocess as sp
+
+    from news_editorial import blocks
+    from news_editorial.providers.codex import _parse_codex_jsonl
+
+    stream = (
+        '{"type":"item.completed","item":{"id":"p1","type":"todo_list"}}\n'
+        '{"type":"item.updated","item":{"id":"u1","type":"command_execution"}}\n'
+        '{"type":"item.started","item":{"type":"mcp_tool_call"}}\n'
+        '{"type":"item.completed","item":{"id":"u1","type":"command_execution"}}'
+    )
+    parsed = _parse_codex_jsonl(stream)
+    # todo_list is allowed; u1 deduplicates across updated+completed; anonymous mcp_tool_call counts once -> 2.
+    assert parsed["tool_calls"] == 2
+
+    # >64 KB stdin to a child that never reads stdin must still time out cleanly and kill the child.
+    sleeper = fake_cli(tmp_path, "sleeper", "sleep 5\n")
+    big_payload = "x" * (128 * 1024)
+    with pytest.raises(sp.TimeoutExpired):
+        blocks.run_in_group([str(sleeper)], cwd=tmp_path, timeout=0.3, stdin_text=big_payload)

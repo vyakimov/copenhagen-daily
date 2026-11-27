@@ -109,7 +109,7 @@ the bucket, the distribution id, the CLI profile, or a local model override, liv
 `var/desk.local.yaml`, which git ignores and which is laid over the committed file when the desk
 starts: `delivery`, `notify`, and each `providers.<name>` block merge one level deep, while an
 `editor`, `writer`, or `checker` block replaces the committed role wholesale so switching provider
-never carries over the old provider's model. Without `delivery` it is skipped.
+never carries over the old provider's model. Without a `delivery.bucket`, delivery is skipped.
 
 ## The desk's own login
 
@@ -164,8 +164,9 @@ preflight also runs a containment canary in a temp directory outside the reposit
 the CLI's tool-disabling flags still block file reads and emit zero tool calls. The notice says
 `ready` when every active provider answers on its first choice, `will use an API key` when one only
 answers on its key, and `CANNOT log in` when a provider has nothing that works or fails its
-containment check; the last exits non-zero. If writer and checker resolve to the same provider,
-preflight notes that cross-provider checking is off. The same notice names every feed that has
+containment check; the last exits non-zero. If writer and checker resolve to the same provider, preflight notes that cross-provider checking is
+off; if `codex --version` differs from the verified `0.163.0` release whose feature flags were
+audited, preflight warns so `text_only` containment flags can be re-verified. The same notice names every feed that has
 failed more than twenty polls running, with its last error, which is how a moved, renamed, or
 deleted feed is noticed; one feed's failure never stops the paper, it only narrows the window.
 `edit_news.sh preflight` runs it by hand (`--notify` to post the result, and `--writer`,
@@ -208,8 +209,9 @@ With neither, a macOS notification appears and the message goes to the job's std
 
 The phases, in order: `reconcile` (ask block 3 whether the edition is already activated), `inputs`
 (verify the run's recorded inputs, see below), `collect`, `window`, `memory`, `editor` (the desk
-session: clusters, ranking, selection, the log), `write` (one read-only session per story, a few at a
-time, then the spec and the contract assembled by the runner), `check`
+session: clusters, ranking, selection, the log), `write` (one isolated session per story—`read_dir`
+on Claude, `text_only` on Codex—a few at a time, then the spec and the contract assembled by the
+runner), `check`
 (the checker session and the strikes, with at most one send-back, which rewrites only the stories sent
 back, each in its own session again, and has the checker read only those again; the first round's
 verdicts stay in the run directory as `verdicts-round1.json`), `preflight`, `publish`, `receipt`,
