@@ -11,8 +11,8 @@ providers:
     default_effort: medium
   codex:
     command: codex
-    default_model: gpt-6.2-astra
-    default_effort: low
+    default_model: gpt-6.2-sol
+    default_effort: medium
   antigravity:
     command: agy
     default_model: gemini-4-neon-medium
@@ -33,8 +33,8 @@ writer:
   effort: medium
 checker:
   provider: codex
-  model: gpt-6.2-astra
-  effort: low
+  model: gpt-6.2-sol
+  effort: medium
 
 collect_before_export: true                    # poll block 1 once before exporting the window
 commit_runs: true                              # git-commit the run directory after an activated publish

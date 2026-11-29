@@ -71,7 +71,7 @@ def test_committed_desk_yaml_parses_with_production_defaults():
     models = parse_desk_models(load_desk_config(local=load_desk_config.__defaults__[0].with_name("nonexistent.yaml")))
     assert models.editor.provider == "claude" and models.editor.model == "claude-opus-5-5" and models.editor.effort == "medium"
     assert models.writer.provider == "claude" and models.writer.model == "claude-opus-5-5" and models.writer.effort == "medium"
-    assert models.checker.provider == "codex" and models.checker.model == "gpt-6.2-astra" and models.checker.effort == "low"
+    assert models.checker.provider == "codex" and models.checker.model == "gpt-6.2-sol" and models.checker.effort == "medium"
     assert models.defaults_for("antigravity") == ("gemini-4-neon-medium", None)
     assert models.same_provider_check is False
 
@@ -82,7 +82,7 @@ def test_provider_defaults_apply_on_cli_switch_and_local_overlay(tmp_path):
 
     # CLI switches without explicit --*-model pick up each target provider's configured default.
     codex_writer = models.with_overrides(writer_provider="codex")
-    assert codex_writer.writer.provider == "codex" and codex_writer.writer.model == "gpt-6.2-astra" and codex_writer.writer.effort == "low"
+    assert codex_writer.writer.provider == "codex" and codex_writer.writer.model == "gpt-6.2-sol" and codex_writer.writer.effort == "medium"
 
     claude_checker = models.with_overrides(checker_provider="claude")
     assert claude_checker.checker.provider == "claude" and claude_checker.checker.model == "claude-opus-5-5" and claude_checker.checker.effort == "medium"
@@ -98,7 +98,7 @@ def test_provider_defaults_apply_on_cli_switch_and_local_overlay(tmp_path):
     local.write_text("writer:\n  provider: antigravity\nchecker:\n  provider: codex\n  model: null\n")
     overlaid = parse_desk_models(load_desk_config(local=local))
     assert overlaid.writer.model == "gemini-4-neon-medium" and overlaid.writer.effort is None
-    assert overlaid.checker.model is None and overlaid.checker.effort == "low"
+    assert overlaid.checker.model is None and overlaid.checker.effort == "medium"
 
     # Omitted role blocks also inherit from their default provider's defaults.
     omitted = parse_desk_models(
