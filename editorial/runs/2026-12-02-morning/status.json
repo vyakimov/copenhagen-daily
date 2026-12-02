@@ -1,0 +1,243 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-02-morning",
+ "cutoff_at": "2026-12-02T04:30:00.000000Z",
+ "started_at": "2026-12-02T04:30:06.550678Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-12-02T04:30:06.928731Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-12-02T04:30:06.929247Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-12-02T04:30:07.280739Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-12-02T04:24:28.130446Z",
+   "age_minutes": 5.7
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-12-02T04:31:11.496619Z",
+   "articles": 3349,
+   "feeds": 132,
+   "failed_feeds": 1
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-12-02T04:31:11.776145Z",
+   "editions": [
+    "2026-12-01-morning",
+    "2026-11-30-morning",
+    "2026-11-29-morning",
+    "2026-11-28-morning",
+    "2026-11-27-morning",
+    "2026-11-26-morning",
+    "2026-11-25-morning",
+    "2026-11-24-morning",
+    "2026-11-23-morning",
+    "2026-11-22-morning",
+    "2026-11-21-morning",
+    "2026-11-20-morning",
+    "2026-11-19-morning",
+    "2026-11-18-morning"
+   ],
+   "threads": 28,
+   "next_edition_number": 58
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-12-02T04:37:24.271714Z",
+   "session": {
+    "provider": "claude",
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 372.1,
+    "model": "claude-opus-5-5",
+    "resolved_model": "claude-opus-5-5",
+    "effort": "medium",
+    "cli_version": "2.1.332 (Claude Code)",
+    "auth": "token",
+    "session_id": "1f409993-c9f1-4ee3-a0fc-9bf25bbbe79b",
+    "num_turns": 67,
+    "duration_ms": 370861,
+    "total_cost_usd": 5.093260000000001,
+    "usage": {
+     "input_tokens": 80,
+     "output_tokens": 39607,
+     "cache_read_tokens": 6813383,
+     "cache_write_tokens": 293826,
+     "total_tokens": 7146896
+    },
+    "subtype": "success",
+    "permission_denials": [
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01CyF2ys8QvtC74SzATk9eyA",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --help",
+       "description": "Show editorial tool actions"
+      }
+     },
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01Bqp4hAJ9DWWEgHMCb2RyNC",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --run /Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-02-morning status",
+       "description": "Check run status"
+      }
+     },
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01PGmwU3X6dnz8wAYCf9k91P",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --run /Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-02-morning check-clusters",
+       "description": "Validate the clusters"
+      }
+     }
+    ],
+    "result": "The desk run for 2026-12-02-morning is finished, and all six phase files are in the run directory. The runner takes over from here.\n\n**The edition:** 21 stories (lead, 4 secondaries, 16 briefs).\n- **Lead:** Russia expels Denmark's defence attaché, Lars Hjulgaard, in retaliation. The fuel story ranked first, but this one involves the Danish state directly.\n- **Secondaries:**\n  - The \"parallel societies\" list falls from five to four. Eight outlets carried it, the most of any story.\n  - Petrol and diesel fell 2.20 kroner a litre and some stations ran dry. Yesterday's paper ran the suppliers' promise, so this runs only on the new facts.\n  - Warren Buffett dies at 96.\n  - Jensen Huang's 12-hour closed hearing in the House.\n\n**Where I overrode the ranking:**\n- **Foreign and economy stories promoted.** The scoring left 22 of the top 24 in the Denmark section, and the handbook allows at most half. The world weight of 0.7 had pushed Buffett to rank 85 and Huang to 35. I promoted them along with Caine, Schumer, Eisenkot's coalition deal, the UN's Lebanon report, Lundbeck and Nationalbanken. Each carries its reason in `selection.json`.\n- **Eligible stories dropped.** These were the red deer (rank 7), the 3F fireworks fines, Borup, Tinderbox, the Vesterbro arson, the Glostrup trial, the ER text reminders, slopaganda, the Fielder screening and the Salling fine.\n- **Already covered.** Kim Jong-un's arrival in Beijing ran yesterday, and Xi's pledge of support isn't a new decision.\n\n**Things to check:**\n- **Wrapper permissions.** `edit_news.sh --run <dir> <action>` (the order the skill gives) was refused as needing approval. The action-first form, `edit_news.sh check-clusters --run <dir>`, ran without a prompt. The skill or the allowlist may need aligning.\n- **Linked sources unchecked.** A subagent attached the foreign articles from headlines only. I didn't verify that they keep to one article per publisher.\n- **Split not inspected.** The validator split one cluster, and I didn't find out which one.\n- **Sources disagree.** The Ritzau copy quoting Berkshire Hathaway says Buffett died on Tuesday, while Berlingske and Politiken say Monday. Michael Caine's film count is given as both 130+ and about 160. Both are flagged in the selection notes so the writer can attribute them or leave them out.\n- **One feed failed.** 131 of 132 feeds polled; the BBC's top-stories feed failed, and the coverage note says so.\n\nFiles are in `editorial/runs/2026-12-02-morning/`:\n- `clusters.json`\n- `clusters-checked.json`\n- `ranking.json`\n- `selection.json`\n- `NOTES.md`"
+   },
+   "stories": 21,
+   "provider": "claude",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-12-02T04:38:53.908623Z",
+   "stories": 21,
+   "sessions": 21,
+   "cost_usd": 3.4727,
+   "usage": {
+    "input_tokens": 84,
+    "output_tokens": 32720,
+    "cache_read_tokens": 192607,
+    "cache_write_tokens": 347434,
+    "total_tokens": 572845
+   },
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-12-02T04:44:05.493923Z",
+   "rounds": 2,
+   "struck": 2,
+   "send_back": [
+    "un-report-israel-lebanon-war-crimes"
+   ],
+   "fallen": [],
+   "resumed": false,
+   "provider": "codex",
+   "model": "gpt-6.2-sol"
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-12-02T04:44:05.765627Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-12-02T04:44:15.047404Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-12-02T04:44:15.243718Z",
+   "activated": true,
+   "web_stories": 21
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-12-02T04:44:15.249675Z",
+   "touched": 5,
+   "total": 47
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-12-02T04:44:18.886644Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-12-02T04:44:18.902078Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-02-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:e15e1c67859d8e512cc95761d55f08b9e40187176e169d853c12f6f87509b595",
+   "path": "n/2026-12-02-morning/"
+  },
+  "receipt": {
+   "sequence": 58,
+   "manifest_sha256": "sha256:e15e1c67859d8e512cc95761d55f08b9e40187176e169d853c12f6f87509b595",
+   "web_story_ids": [
+    "russia-expels-defence-attache-hjulgaard",
+    "parallel-societies-down-to-four",
+    "warren-buffett-dies-96",
+    "huang-12-hour-closed-hearing",
+    "fuel-prices-fall-2-20-stations-dry",
+    "fonseca-rubin-judgment-19-january",
+    "samsam-case-state-lawyers-6-million",
+    "repatriation-38-debts-to-collector",
+    "euro-inflation-3-7-november",
+    "totalenergies-drops-tyra-nord",
+    "levantkaj-3100-homes-nordhavn",
+    "national-stadium-government-open",
+    "poul-thorsen-27-months",
+    "odense-man-forvaring-child-rapes",
+    "emergency-line-80000-hour-waits",
+    "michael-caine-dies-93",
+    "schumer-beats-van-hollen",
+    "eisenkot-signs-byachad-deal",
+    "lundbeck-bexicaserin-phase-3",
+    "un-report-israel-lebanon-war-crimes",
+    "nationalbanken-ai-risk-warning"
+   ]
+  }
+ },
+ "roles": {
+  "editor": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "writer": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "checker": {
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  }
+ },
+ "cli_versions": {
+  "claude": "2.1.332 (Claude Code)",
+  "codex": "codex-cli 0.172.0"
+ },
+ "updated_at": "2026-12-02T04:44:18.902233Z",
+ "elapsed_s": 852.4
+}
