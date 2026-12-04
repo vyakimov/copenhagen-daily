@@ -1,0 +1,236 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-04-morning",
+ "cutoff_at": "2026-12-04T04:30:00.000000Z",
+ "started_at": "2026-12-04T04:30:05.597673Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-12-04T04:30:05.979743Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-12-04T04:30:05.980150Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-12-04T04:30:06.382541Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-12-04T04:18:30.647555Z",
+   "age_minutes": 11.6
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-12-04T04:31:12.719978Z",
+   "articles": 4130,
+   "feeds": 132,
+   "failed_feeds": 0
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-12-04T04:31:13.041418Z",
+   "editions": [
+    "2026-12-03-morning",
+    "2026-12-02-morning",
+    "2026-12-01-morning",
+    "2026-11-30-morning",
+    "2026-11-29-morning",
+    "2026-11-28-morning",
+    "2026-11-27-morning",
+    "2026-11-26-morning",
+    "2026-11-25-morning",
+    "2026-11-24-morning",
+    "2026-11-23-morning",
+    "2026-11-22-morning",
+    "2026-11-21-morning",
+    "2026-11-20-morning"
+   ],
+   "threads": 26,
+   "next_edition_number": 60
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-12-04T04:37:25.003889Z",
+   "session": {
+    "provider": "claude",
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 371.6,
+    "model": "claude-opus-5-5",
+    "resolved_model": "claude-opus-5-5",
+    "effort": "medium",
+    "cli_version": "2.1.334 (Claude Code)",
+    "auth": "token",
+    "session_id": "191b1769-652c-4cfb-8b95-ac45422c10c8",
+    "num_turns": 61,
+    "duration_ms": 370448,
+    "total_cost_usd": 6.002841800000002,
+    "usage": {
+     "input_tokens": 90,
+     "output_tokens": 36607,
+     "cache_read_tokens": 8722567,
+     "cache_write_tokens": 337709,
+     "total_tokens": 9096973
+    },
+    "subtype": "success",
+    "permission_denials": [
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01FVE2hkRdRGJWyErPUPHDn2",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --help",
+       "description": "Show editorial tool usage"
+      }
+     }
+    ],
+    "result": "The desk run for the 2026-12-04-morning edition is finished. `clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json` and `NOTES.md` are in the run directory, and the runner can take it from here.\n\n**The page (24 stories, the budget limit):**\n- **Lead:** Denmark and France sign a declaration on French nuclear deterrence in Paris. Seven Danish outlets carried it, more than any other story. The ranking had it second, 0.01 behind the media hack; I swapped them because this is a decision by the Danish state on its own security.\n- **Secondaries:** hackers took subscriber data from nine JP/Politikens Hus media; Jensen Huang's public Senate hearing; police searches in the Velkommen bankruptcy; record applications for Christmas aid.\n- **Briefs (19):** two laws passed (sunbed age limit, bereavement leave), the human-rights institute on Rwanda, Denmark's push for a visa stop for Russians, the defence minister on the Estonia fraud, MRSA, the C25 record, Air France-KLM's new name, Danfoss goods in Russia, the Suno lawsuit, and world items (Kyiv, Rubio, Eisenkot, González).\n\n**Where I departed from the ranking:** 21 of its top 24 were Denmark-section stories, and the handbook caps a section at half the page. I dropped ten eligible domestic items, such as the polar-bear triplets, the fog warning and a road death. Lower-ranked world, technology and markets briefs replaced them. Every departure has a reason in `selection.json`.\n\n**Two things to know:**\n- **I ran the cluster check twice.** On the first pass the foreign-outlet subagent attached 21 articles to the Huang story, and the validator dropped that story as too large. A second subagent narrowed it to six dated reports of the hearing, and the re-check passed with nothing removed or split. The log records this.\n- **Thursday's record electricity price is left out as already covered.** The scorer tied it to yesterday's power-price story through a single Via Ritzau press release ([1446]). Most of today's articles on it are new, so you may disagree. Friday's slightly lower price didn't seem enough to count as a new development.\n\nOne instruction for the writers: the youth-jobs brief rests on two different statistics (Jobindsats' 40.2 per cent and SMVdanmark's 17-year high), and the copy should keep them separate."
+   },
+   "stories": 24,
+   "provider": "claude",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-12-04T04:39:15.631262Z",
+   "stories": 24,
+   "sessions": 24,
+   "cost_usd": 4.0691,
+   "usage": {
+    "input_tokens": 96,
+    "output_tokens": 42192,
+    "cache_read_tokens": 224292,
+    "cache_write_tokens": 397496,
+    "total_tokens": 664076
+   },
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-12-04T04:45:54.800587Z",
+   "rounds": 2,
+   "struck": 1,
+   "send_back": [
+    "velkommen-police-searches-copenhagen",
+    "rights-institute-rwanda-supervision",
+    "tiktok-child-advert-police-report",
+    "mrsa-share-highest-since-2014",
+    "bereavement-leave-12-weeks-adopted"
+   ],
+   "fallen": [
+    "mrsa-share-highest-since-2014"
+   ],
+   "resumed": false,
+   "provider": "codex",
+   "model": "gpt-6.2-sol"
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-12-04T04:45:55.068794Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-12-04T04:46:04.923406Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-12-04T04:46:05.125072Z",
+   "activated": true,
+   "web_stories": 24
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-12-04T04:46:05.131474Z",
+   "touched": 7,
+   "total": 48
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-12-04T04:46:08.905004Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-12-04T04:46:08.915812Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-04-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:e60f06c051a18221b7231a513bc6c7784c0c2a57588fa1335969a2f4d90e16e3",
+   "path": "n/2026-12-04-morning/"
+  },
+  "receipt": {
+   "sequence": 60,
+   "manifest_sha256": "sha256:e60f06c051a18221b7231a513bc6c7784c0c2a57588fa1335969a2f4d90e16e3",
+   "web_story_ids": [
+    "denmark-france-nuclear-deterrence-paris",
+    "jp-politikens-hus-subscriber-data-hacked",
+    "huang-senate-hearing-chips-smuggled",
+    "velkommen-police-searches-copenhagen",
+    "christmas-aid-applications-record",
+    "sunbed-age-limit-18-adopted",
+    "rights-institute-rwanda-supervision",
+    "teen-leisure-jobs-highest-since-2009",
+    "tech-firms-back-post-quantum-encryption",
+    "denmark-presses-russian-visa-stop",
+    "rubio-says-russia-not-serious",
+    "kyiv-shopping-centre-strike-four-dead",
+    "prs-joins-koda-suno-lawsuit",
+    "tiktok-child-advert-police-report",
+    "henhouse-collapse-18000-culled",
+    "mrsa-share-highest-since-2014",
+    "bereavement-leave-12-weeks-adopted",
+    "c25-closes-at-record",
+    "air-france-klm-renames-aravel",
+    "danfoss-sanctioned-goods-russia",
+    "vinterberg-kennedy-series-march",
+    "eisenkot-to-form-government-soon",
+    "gonzalez-urrutia-returns-venezuela",
+    "bruus-rejects-donation-checks-estonia"
+   ]
+  }
+ },
+ "roles": {
+  "editor": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "writer": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "checker": {
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  }
+ },
+ "cli_versions": {
+  "claude": "2.1.334 (Claude Code)",
+  "codex": "codex-cli 0.172.0"
+ },
+ "updated_at": "2026-12-04T04:46:08.915988Z",
+ "elapsed_s": 963.4
+}
