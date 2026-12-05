@@ -1,0 +1,240 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-05-morning",
+ "cutoff_at": "2026-12-05T04:30:00.000000Z",
+ "started_at": "2026-12-05T04:30:04.808221Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-12-05T04:30:05.119268Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-12-05T04:30:05.119634Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-12-05T04:30:05.403629Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-12-05T04:21:13.045474Z",
+   "age_minutes": 8.9
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-12-05T04:31:11.431326Z",
+   "articles": 3960,
+   "feeds": 132,
+   "failed_feeds": 0
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-12-05T04:31:11.703948Z",
+   "editions": [
+    "2026-12-04-morning",
+    "2026-12-03-morning",
+    "2026-12-02-morning",
+    "2026-12-01-morning",
+    "2026-11-30-morning",
+    "2026-11-29-morning",
+    "2026-11-28-morning",
+    "2026-11-27-morning",
+    "2026-11-26-morning",
+    "2026-11-25-morning",
+    "2026-11-24-morning",
+    "2026-11-23-morning",
+    "2026-11-22-morning",
+    "2026-11-21-morning"
+   ],
+   "threads": 25,
+   "next_edition_number": 61
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-12-05T04:36:37.356138Z",
+   "session": {
+    "provider": "claude",
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 325.3,
+    "model": "claude-opus-5-5",
+    "resolved_model": "claude-opus-5-5",
+    "effort": "medium",
+    "cli_version": "2.1.337 (Claude Code)",
+    "auth": "token",
+    "session_id": "b641a464-da14-4fa7-bb0b-776fc62d00fe",
+    "num_turns": 62,
+    "duration_ms": 324248,
+    "total_cost_usd": 5.149493999999998,
+    "usage": {
+     "input_tokens": 72,
+     "output_tokens": 34535,
+     "cache_read_tokens": 6459924,
+     "cache_write_tokens": 309547,
+     "total_tokens": 6804078
+    },
+    "subtype": "success",
+    "permission_denials": [
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01Lz1ktZGmq39dCUbSsbzme7",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --help"
+      }
+     },
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01SJV7wpbV4Uxvv4fjRpkjcs",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --run /Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-05-morning help"
+      }
+     },
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_0111M1RRZ2m5EmXfqRqRy5Qc",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --run /Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-05-morning check-clusters"
+      }
+     }
+    ],
+    "result": "I've written all the desk files for the 2026-12-05 morning edition and stopped there for the runner. One run was a mistake: I ran `check-clusters` once before merging in the foreign outlets, then ran it again afterwards. The second run is the one that counts, and the log says so.\n\n**Lead:** TV 2's chief executive Anne Engdal Stig Christensen resigns. The scorer ranked it fourth, behind three data-leak stories that scored high because their running story had been in recent editions, not because more outlets covered them. I moved it up because seven Danish outlets carried it, more than any other story, and it is the day's main decision.\n\n**Secondaries (4):**\n- Three regions' texts leaked, covering 129,000 citizens' phone numbers.\n- The state auditors (Rigsrevisionen) will examine Denmark's aid through the Ukraine Fund.\n- Sweden's new government, with Ebba Busch as foreign minister.\n- Police have paused fines for holding a phone while driving until the Supreme Court rules on 17 December.\n\n**Briefs (16):** The other two leak stories (GLS and the restaurant-booking scam) are briefs, so one breach doesn't fill the page three times. I added four world stories from outside the budget (Bolton, Sarov, Putin skipping the G20, the US jobs report) because five to seven Danish outlets carried each. They also keep Denmark under half the page; the scorer had flagged it holding 21 of the top 24.\n\n**Left out:** the weekend fog forecast, Gaza floods (headlines only and over a day old), several local crime stories for space, and the Odense allotments case, which hasn't opened yet. Each has its reason in `selection.json`.\n\n**One validator split I disagree with:** article 985 belongs in the Alternativet grant cluster. It doesn't matter for the paper because that cluster didn't run, and it's noted in the log. The validator reported two splits; I only identified this one and didn't check what the second was.\n\nThe coverage note says all 132 feeds at 17 publishers polled.\n\nFiles are in `editorial/runs/2026-12-05-morning`:\n- clusters.json\n- clusters-checked.json\n- ranking.json\n- selection.json\n- NOTES.md"
+   },
+   "stories": 21,
+   "provider": "claude",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-12-05T04:38:05.588825Z",
+   "stories": 21,
+   "sessions": 21,
+   "cost_usd": 3.4951,
+   "usage": {
+    "input_tokens": 84,
+    "output_tokens": 33548,
+    "cache_read_tokens": 198646,
+    "cache_write_tokens": 348005,
+    "total_tokens": 580283
+   },
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-12-05T04:43:23.337557Z",
+   "rounds": 2,
+   "struck": 2,
+   "send_back": [
+    "mitid-supplier-control-criticised"
+   ],
+   "fallen": [],
+   "resumed": false,
+   "provider": "codex",
+   "model": "gpt-6.2-sol"
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-12-05T04:43:23.581979Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-12-05T04:43:32.668061Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-12-05T04:43:32.849644Z",
+   "activated": true,
+   "web_stories": 21
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-12-05T04:43:32.855572Z",
+   "touched": 5,
+   "total": 48
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-12-05T04:43:36.493376Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-12-05T04:43:36.508166Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-05-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:99bef4588bc483ec94ddec6b34fe6015222bd1be71305d7e92b49e3559456765",
+   "path": "n/2026-12-05-morning/"
+  },
+  "receipt": {
+   "sequence": 61,
+   "manifest_sha256": "sha256:99bef4588bc483ec94ddec6b34fe6015222bd1be71305d7e92b49e3559456765",
+   "web_story_ids": [
+    "tv2-ceo-engdal-stig-resigns",
+    "regions-onlinecity-leak-129000",
+    "ukraine-fund-audit-rigsrevisionen",
+    "sweden-kristersson-cabinet-busch",
+    "handheld-phone-fines-paused-supreme-court",
+    "gls-customer-numbers-leaked",
+    "superbexperience-restaurant-scam-texts",
+    "car-tax-expert-report-2027",
+    "mitid-supplier-control-criticised",
+    "c25-record-second-day",
+    "ku-110-admin-posts-cut",
+    "ecstasy-pmma-warning-sweden",
+    "arne-pension-applications-60-percent",
+    "concert-visits-8-5-million-2025",
+    "jysk-gnome-asbestos-recall",
+    "kolding-hospital-roof-death-review",
+    "gold-scam-six-million-arrest",
+    "bolton-six-months-prison",
+    "sarov-nuclear-centre-five-dead",
+    "putin-skips-miami-g20",
+    "us-payrolls-fall-6000-november"
+   ]
+  }
+ },
+ "roles": {
+  "editor": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "writer": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "checker": {
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  }
+ },
+ "cli_versions": {
+  "claude": "2.1.337 (Claude Code)",
+  "codex": "codex-cli 0.172.0"
+ },
+ "updated_at": "2026-12-05T04:43:36.508313Z",
+ "elapsed_s": 811.7
+}
