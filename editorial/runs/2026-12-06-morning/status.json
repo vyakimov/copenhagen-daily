@@ -1,0 +1,237 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-06-morning",
+ "cutoff_at": "2026-12-06T04:30:00.000000Z",
+ "started_at": "2026-12-06T04:30:05.776991Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-12-06T04:30:06.099818Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-12-06T04:30:06.100195Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-12-06T04:30:06.450327Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-12-06T04:18:01.212859Z",
+   "age_minutes": 12.1
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-12-06T04:31:12.798945Z",
+   "articles": 3309,
+   "feeds": 132,
+   "failed_feeds": 0
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-12-06T04:31:13.075485Z",
+   "editions": [
+    "2026-12-05-morning",
+    "2026-12-04-morning",
+    "2026-12-03-morning",
+    "2026-12-02-morning",
+    "2026-12-01-morning",
+    "2026-11-30-morning",
+    "2026-11-29-morning",
+    "2026-11-28-morning",
+    "2026-11-27-morning",
+    "2026-11-26-morning",
+    "2026-11-25-morning",
+    "2026-11-24-morning",
+    "2026-11-23-morning",
+    "2026-11-22-morning"
+   ],
+   "threads": 25,
+   "next_edition_number": 62
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-12-06T04:36:55.119804Z",
+   "session": {
+    "provider": "claude",
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 341.7,
+    "model": "claude-opus-5-5",
+    "resolved_model": "claude-opus-5-5",
+    "effort": "medium",
+    "cli_version": "2.1.337 (Claude Code)",
+    "auth": "token",
+    "session_id": "4dd1a178-e996-4f8a-a2a2-697f9c28a55a",
+    "num_turns": 42,
+    "duration_ms": 340755,
+    "total_cost_usd": 4.411015600000001,
+    "usage": {
+     "input_tokens": 72,
+     "output_tokens": 34196,
+     "cache_read_tokens": 5430501,
+     "cache_write_tokens": 239992,
+     "total_tokens": 5704761
+    },
+    "subtype": "success",
+    "permission_denials": [
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01YADyvDgi9866suRnsj7yvB",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --help"
+      }
+     },
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01FusuwGBgHi64qTCFySEa65",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --run /Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-06-morning memory-summary"
+      }
+     },
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01SsWJcWceFRxGmyzqd9Swcn",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --run /Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-06-morning check-clusters"
+      }
+     }
+    ],
+    "result": "The desk work for 2026-12-06-morning is finished. All the phase files are in the run directory (`clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json`, `NOTES.md`), and the runner takes over from here. I wrote `selection.json` by hand and didn't run a validator on it, so the runner's next step will be its first check.\n\nThe edition is marked as a quiet day: 20 stories, with 1 lead, 4 secondaries and 15 briefs.\n\n- **Lead: King Frederik opens KAI, Copenhagen's new swimming hall.** This goes against the ranking. Waltz scored highest (0.83) only because Berlingske filed its portrait of him under a \"denmark\" tag. Scored like the other world stories, he drops to 0.58. KAI was the most widely carried Danish story, in five Danish outlets.\n- **Secondaries:**\n  - Mike Waltz named White House press secretary, carried by seven Danish outlets, the most of any story.\n  - The execution of the Fort Hood gunman.\n  - Enhedslisten closing the gap that would have made cash-benefit recipients pay upfront for free dental care.\n  - The head of MI6 warning about Russian disinformation.\n- **Briefs:** These include Kristen Poulsgaard's death, which ranked fourth but is a brief, and two wins for Danish women's teams (handball and football).\n- **Left out:** Several eligible minor Danish items, such as the supermarket Christmas offers, the Solrød house fire and the Little Belt Bridge queue. Danish stories held 22 of the top 24 places, so they were cut to keep the page varied.\n- **Validator:** It split one cluster, separating DSB's losses from the train-delay figures. I agree with the split, and neither story runs.\n\nI spent two subagent runs on the foreign outlets. The first matched them to the stories. The second picked one article per publisher, because the first agent couldn't be resumed for the follow-up question."
+   },
+   "stories": 20,
+   "provider": "claude",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-12-06T04:38:32.194865Z",
+   "stories": 20,
+   "sessions": 23,
+   "cost_usd": 3.8173,
+   "usage": {
+    "input_tokens": 92,
+    "output_tokens": 37744,
+    "cache_read_tokens": 218498,
+    "cache_write_tokens": 377289,
+    "total_tokens": 633623
+   },
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-12-06T04:42:47.790366Z",
+   "rounds": 1,
+   "struck": 3,
+   "send_back": [],
+   "fallen": [],
+   "resumed": false,
+   "provider": "codex",
+   "model": "gpt-6.2-sol"
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-12-06T04:42:48.033293Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-12-06T04:42:57.183180Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-12-06T04:42:57.367117Z",
+   "activated": true,
+   "web_stories": 20
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-12-06T04:42:57.373066Z",
+   "touched": 5,
+   "total": 48
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-12-06T04:43:01.070522Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-12-06T04:43:01.082812Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-06-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:d849a5e86072255490948af1cbbf9d6704b61fd2da064d84fa0eeb55991d4c7e",
+   "path": "n/2026-12-06-morning/"
+  },
+  "receipt": {
+   "sequence": 62,
+   "manifest_sha256": "sha256:d849a5e86072255490948af1cbbf9d6704b61fd2da064d84fa0eeb55991d4c7e",
+   "web_story_ids": [
+    "kai-swimming-hall-opened-by-king",
+    "waltz-named-press-secretary",
+    "fort-hood-gunman-hasan-executed",
+    "dental-care-upfront-gap-closed",
+    "mi6-chief-metreweli-doha-warning",
+    "kristen-poulsgaard-dies-91",
+    "skanderborg-horsens-trains-police",
+    "christiansfeld-killing-serbian-extradited",
+    "german-held-child-captivity-esbjerg",
+    "electricity-price-halves-saturday",
+    "care-home-operator-to-confess-fraud",
+    "mitid-weakness-young-hacker-network",
+    "thand-ringqvist-trust-novus-falls",
+    "hormuz-us-pilot-rescued-oman",
+    "lavrov-rejects-700000-dead-figure",
+    "pakistan-mine-attack-foreigners-killed",
+    "china-motorway-tunnel-fire-26-dead",
+    "nvidia-delays-sec-filing-control-weakness",
+    "handball-women-rout-turkey-group-win",
+    "football-women-beat-zambia-9-0"
+   ]
+  }
+ },
+ "roles": {
+  "editor": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "writer": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "checker": {
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  }
+ },
+ "cli_versions": {
+  "claude": "2.1.337 (Claude Code)",
+  "codex": "codex-cli 0.172.0"
+ },
+ "updated_at": "2026-12-06T04:43:01.082959Z",
+ "elapsed_s": 775.3
+}

@@ -1,0 +1,2401 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-12-06-morning",
+    "number": 62,
+    "name": "Sunday edition",
+    "date": "2026-12-06",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-12-06T04:30:00.000000Z",
+    "generated_at": "2026-12-06T04:38:32.047869Z"
+  },
+  "presentation": {
+    "emphasis": "quiet_day",
+    "ear_right": "Inside: Waltz to the White House podium, the Fort Hood execution, the dental-care gap closed"
+  },
+  "coverage": {
+    "status": "complete",
+    "checked_from": "2026-12-03T04:30:00.000000Z",
+    "checked_until": "2026-12-06T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.775014Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.952120Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.635742Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.673673Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.602765Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.851867Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.706962Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.882444Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.740603Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.916420Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.238686Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.679942Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.187220Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.493830Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.585995Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.368673Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.334099Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.029951Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.089131Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.276367Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.305031Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.191435Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.333286Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.217276Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.024820Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.019683Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.078515Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.197093Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.120756Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.847569Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.155166Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.251748Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.284330Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.660815Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.375695Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.409849Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.453652Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.496220Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.551462Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.586724Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.401088Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.719172Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.359976Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.754371Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.482361Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.520606Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.876331Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.943236Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.036260Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.905403Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.173546Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.291513Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.249777Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.993453Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.209647Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.074780Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.636723Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.603370Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.445346Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.792426Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.680326Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.758405Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.758729Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.758893Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.758472Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.758651Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.758554Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.758153Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.758322Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.758812Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.699261Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.647112Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.540683Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.513003Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.802673Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.647308Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.703247Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.651314Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.749348Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.536717Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:07.504536Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:08.042747Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:07.742116Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:07.417478Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:06.843380Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:08.273002Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:07.900407Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:07.627795Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:07.213990Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.597962Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.585690Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.560659Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.977540Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.977466Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.153186Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.341796Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:01.592353Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.018694Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:01.536262Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:01.948942Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:01.212859Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:02.422197Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:01.830188Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:01.726967Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:01.317083Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.030459Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.060701Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.115465Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.714302Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.873629Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.679646Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.824290Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.780181Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:04.154368Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.909969Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.743298Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:03.984638Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.361897Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:05.982892Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:08.549777Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:08.471718Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:08.580999Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:08.512600Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:08.567056Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:08.446786Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:08.821746Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:09.093327Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:08.951384Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:09.265793Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:09.154771Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:09.193720Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-06T04:18:08.626730Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on Thursday 3 December and 05:30 on Sunday 6 December, Copenhagen time: 3,309 articles. All 132 feeds at 17 publishers polled."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-12-06-0430",
+      "sha256": "sha256:7b9859551219d9dcbe769809726a066ea80e521868a4ff373c0f46c4ce296c8a"
+    }
+  ],
+  "stories": [
+    {
+      "id": "kai-swimming-hall-opened-by-king",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "King opens Copenhagen's new 989-million-kroner swimming hall",
+        "body": {
+          "extended": [
+            {
+              "text": "King Frederik opened KAI, Copenhagen's new public swimming hall, on Saturday, cutting a lane rope with the lord mayor, Sisse Marie Welling of SF, a left-wing party. The 5,800-square-metre building stands on Papirøen, an island in Copenhagen's harbour.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "It cost 989 million kroner to build, of which Nordea-fonden, a Danish foundation, paid 546 million. Tickets will cost the same as at the city's other swimming halls.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Ten pools are spread over several levels, with teaching, play and exercise pools at the bottom and smaller and outdoor pools higher up, alongside a wellness area and space for culture.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "'We are badly short of swimming facilities in Copenhagen,' said Welling.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Karsten Ifversen, Politiken's architecture editor, calls the work of its Japanese architect the harbour's most beautiful cultural building and expects it to be full every day for years. Holger Dahl, writing in Berlingske, finds the stairs like a municipal library's and the windows fogged, but judges it worth the money.",
+              "sources": [
+                "politiken",
+                "berlingske"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "King Frederik opened KAI, Copenhagen's new public swimming hall, on Saturday, cutting a lane rope with the lord mayor, Sisse Marie Welling of SF, a left-wing party. The 5,800-square-metre building stands on Papirøen, an island in Copenhagen's harbour.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "It cost 989 million kroner, of which Nordea-fonden, a Danish foundation, paid 546 million. It holds ten pools and a wellness area, and tickets will cost the same as at the city's other swimming halls.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Karsten Ifversen, Politiken's architecture editor, calls it the harbour's most beautiful cultural building; Holger Dahl, writing in Berlingske, judges it worth the money.",
+              "sources": [
+                "politiken",
+                "berlingske"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "King Frederik opened KAI, Copenhagen's new 989-million-kroner public swimming hall on Papirøen, an island in the harbour, on Saturday. Nordea-fonden, a Danish foundation, paid 546 million kroner, and tickets will cost the same as at the city's other pools.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau"
+              ]
+            }
+          ]
+        },
+        "headline_short": "King opens Copenhagen swimming hall",
+        "deck": "A foundation paid more than half the cost; tickets will cost the same as at the city's other pools."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "We are badly short of swimming facilities in Copenhagen.",
+          "attribution": "Sisse Marie Welling, lord mayor of Copenhagen",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "facts",
+          "title": "KAI in numbers",
+          "items": [
+            "5,800 square metres",
+            "Ten pools",
+            "989 million kroner to build",
+            "546 million kroner from Nordea-fonden"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "539c1c8e-9477-4be4-a4f8-7eaf6d690220",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Kong Frederik indvier Københavns nye svømmeattraktion",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/kong-frederik-indvier-koebenhavns-nye-svoemmeattraktion",
+          "published_at": "2026-12-05T11:14:12.000000Z",
+          "content_hash": "sha256:ce1f22dcc3bb5e322f09b3bc9d9fa5965c760c1cc9adf8397bb48313193c35ad",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:14585df9-b0e8-52dd-a844-f5010e273c23",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Københavns nye svømmehal har kostet næsten en milliard kroner – og den er alle pengene værd, mener en begejstret Holger Dahl",
+          "url": "https://www.berlingske.dk/arkitektur/koebenhavns-nye-svoemmehal-har-kostet-naesten-en-milliard-kroner--og-den-er-alle-pengene-vaerd-mener-en-begejstret-holger-dahl",
+          "published_at": "2026-12-05T11:10:52.000000Z",
+          "content_hash": "sha256:5fab70b781bdf7a8ec196bd6637c1a2445460dd556c96494abcc4dcb6cfc3eb4",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:0fe49a25-0890-409a-a993-6fdce55ea10b",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "I dag åbner kommunal svømmehal: Sænk dig ned i en radikal anden badeoplevelse",
+          "url": "https://www.dr.dk/nyheder/kultur/efter-ti-aar-og-naesten-en-milliard-kroner-aabner-koebenhavns-nye-svoemmehal",
+          "published_at": "2026-12-05T05:00:00.000000Z",
+          "content_hash": "sha256:803c39a49cdd60a4e661dfc7b966ebf6d5b6002572eefbe0edeaa31dac6ec804",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11031169",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Der vil være fuldt hus hver dag de næste år. Så fantastisk er det",
+          "url": "https://politiken.dk/kultur/arkitektur/art11031169/Der-vil-v%C3%A6re-fuldt-hus-hver-dag-de-n%C3%A6ste-%C3%A5r.-S%C3%A5-fantastisk-er-det",
+          "published_at": "2026-12-05T08:59:50.000000Z",
+          "content_hash": "sha256:4cd1625052fcc2f8d266e99af09bdc5aa9c2b5febc373bf98772f63b26152c2f",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15322797/?publisherId=13559741&lang=da",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Nu åbner Københavns nye vandkulturhus KAI",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15322797/nu-abner-kobenhavns-nye-vandkulturhus-kai?lang=da",
+          "published_at": "2026-12-05T05:00:00.000000Z",
+          "content_hash": "sha256:192547adf5ff892bb869e20cb11d48a6d86c34c97467b64fb0345476de92b56f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "waltz-named-press-secretary",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump makes Mike Waltz, his UN ambassador, White House press secretary",
+        "body": {
+          "standard": [
+            {
+              "text": "Mike Waltz, America's ambassador to the UN, will become White House press secretary on 1 January, Donald Trump wrote on Truth Social, his own social network. Trump said Waltz 'has been outstanding at every level'; a successor at the UN will be named later.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Waltz was Trump's national security adviser until he added the editor-in-chief of The Atlantic, an American magazine, to a group chat with the vice-president and the defence secretary. Trump then moved him to the UN.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The White House has had no permanent press secretary since mid-October. Katie Zacharia, named to the job in October, left within days after admitting she had not passed the bar exam despite claiming to be a lawyer.",
+              "sources": [
+                "dr",
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Mike Waltz, America's ambassador to the UN, will become White House press secretary on 1 January, Donald Trump wrote on Truth Social. Waltz was Trump's national security adviser until he added a journalist to a group chat.",
+              "sources": [
+                "kristeligt_dagblad",
+                "bbc"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Waltz to be Trump's press secretary",
+        "deck": "Waltz, who left the national security adviser's job after adding a journalist to a group chat, starts on 1 January."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "dfcbeb78-a49d-45a9-b84c-d71060d143a6",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "USA's FN-ambassadør bliver pressesekretær i Det Hvide Hus",
+          "url": "https://www.kristeligt-dagblad.dk/udland/usas-fn-ambassadoer-bliver-pressesekretaer-i-det-hvide-hus",
+          "published_at": "2026-12-05T04:31:28.000000Z",
+          "content_hash": "sha256:b155ec9d139ab1e5ef7e14a3755175622c4069c5052e89f128c87729613f21fe",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:222df1d7-697c-5b1b-a853-06f6c392a197",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Han lukkede journalist ind i tophemmelig gruppe om militært angreb. Nu skal han styre pressen i Det Hvide Hus",
+          "url": "https://www.berlingske.dk/indland/han-lukkede-journalist-ind-i-tophemmelig-gruppe-om-militaert-angreb-nu-skal-han-styre-pressen-i-det-hvide-hus",
+          "published_at": "2026-12-05T19:37:52.000000Z",
+          "content_hash": "sha256:4e7954ac734461e4287c993777f9a44be83bb648d5c0bf0c2b3c00af3d1b41fb",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:baacc78a-e13c-4334-9713-bac8853eb860",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "USA's FN-ambassadør bliver ny pressesekretær i Det Hvide Hus",
+          "url": "https://www.dr.dk/nyheder/seneste/usa-s-fn-ambassadoer-bliver-ny-pressesekretaer-i-det-hvide-hus",
+          "published_at": "2026-12-05T04:33:29.000000Z",
+          "content_hash": "sha256:5a5d16e4fccc227fb59516bf1e66b55e213db41e2affd58d5d9a870b30e32afc",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/udland/2026-12-05-trump-faar-ny-pressesekretaer",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Trump får ny pressesekretær",
+          "url": "https://nyheder.tv2.dk/udland/2026-12-05-trump-faar-ny-pressesekretaer",
+          "published_at": "2026-12-05T04:37:51.000000Z",
+          "content_hash": "sha256:88a9fe5eff793ee8d7a659fb3b3e80ac4fd0d9a55b52a8b619bfb2b52d82ff40",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6894k714nelo",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-05T05:25:10.000000Z",
+          "content_hash": "sha256:7dba5ba988944638d67a52f1ac0f3d2b26a408b92f394946d4b8a65cdf57ffbd",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Trump picks Mike Waltz as next White House press secretary",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+          "published_at": "2026-12-05T06:57:50.000000Z",
+          "content_hash": "sha256:d9568f59f2d09513e46d8d7b49188916594729520650a09ec1c44ea09b88b963",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
+          "published_at": "2026-12-05T14:20:29.000000Z",
+          "content_hash": "sha256:16cd1d96c3f4b1ad87e2c231f687edcc448383048095448907afd5aee9ae8c4b",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/12/04/trump-announces-mike-waltz-new-press-secretary/",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Trump announces Mike Waltz as next White House press secretary",
+          "url": "https://www.washingtonpost.com/politics/2026/12/04/trump-announces-mike-waltz-new-press-secretary/",
+          "published_at": "2026-12-05T05:28:39.000000Z",
+          "content_hash": "sha256:efd4d468055373e29a2a1953b21f89c52d051631a0b582d7e9e4c675fdeb7069",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004117500",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "President Trump announced Friday night that U.N. Ambassador Mike Waltz will become the new White House press secretary",
+          "url": "https://www.wsj.com/politics/u-n-envoy-mike-waltz-named-new-white-house-press-secretary-d1fd1a6c",
+          "published_at": "2026-12-05T05:30:00.000000Z",
+          "content_hash": "sha256:e585702f069ec60b625259bfcba1dd9529a37682e7ba8c85854b13b889fcde10",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "fort-hood-gunman-hasan-executed",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "US Army executes former major who killed 13 at a Texas base",
+        "body": {
+          "standard": [
+            {
+              "text": "The US Army executed Nidal Hasan, a former army psychiatrist, by firing squad on Saturday at Fort Hood, the Texas military base where he killed 13 people and wounded 32 in 2009. It was the American military's first execution since 1961.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "jp"
+              ]
+            },
+            {
+              "text": "Pete Hegseth, the defence secretary, had planned to broadcast it live; Donald Trump stopped that after public criticism, and called the execution a just act.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "About 55 people watched, survivors and victims' relatives among them. 'It is not a day to go out and dance for joy,' said Alonzo Lunsford Jr., whom Hasan shot seven times, quoted by AP.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The US Army executed Nidal Hasan, a former army psychiatrist, by firing squad on Saturday at Fort Hood, the Texas military base where he killed 13 people in 2009. It was the American military's first execution since 1961.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "jp"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Fort Hood gunman executed"
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "464ec721-a614-4910-86ee-d1ccd330c361",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Tidligere major henrettet ved skydning på militærbase i Texas",
+          "url": "https://www.kristeligt-dagblad.dk/udland/tidligere-major-henrettet-ved-skydning-paa-militaerbase-i-texas",
+          "published_at": "2026-12-05T19:28:51.000000Z",
+          "content_hash": "sha256:4b69c6054542071e2a24f6c91ee3729797397ff2000523e8f5804e3340dfd9de",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b917ba1f-1026-52fa-916d-3b0b7c2f72a5",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Trump kalder henrettelse af eks-major for en retfærdig handling",
+          "url": "https://www.berlingske.dk/internationalt/trump-kalder-henrettelse-af-eks-major-for-en-retfaerdig-handling",
+          "published_at": "2026-12-05T21:42:50.000000Z",
+          "content_hash": "sha256:04abf0df57f4482df432a6bbbd89abfb872dc1e53efa0d75bb0af1d32d3d8083",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b24f5f57-f910-4f50-8696-dcef1bd353f9",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Fort Hood-pårørende følte sorg og lettelse under henrettelse",
+          "url": "https://www.kristeligt-dagblad.dk/udland/fort-hood-paaroerende-foelte-sorg-og-lettelse-under-henrettelse",
+          "published_at": "2026-12-06T01:44:54.000000Z",
+          "content_hash": "sha256:17ccc8c65cec76203ea1bec27c91e7c17aea90f803489726b46b25dcec803c07",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:68613ee8-5e51-4bbe-b808-6ef99ae37296",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Manden bag Fort Hood-massakren er blevet henrettet med skud",
+          "url": "https://www.dr.dk/nyheder/udland/manden-bag-fort-hood-massakren-er-blevet-henrettet-med-skud",
+          "published_at": "2026-12-05T19:30:40.000000Z",
+          "content_hash": "sha256:621d03ce84579cb69cae1cbda3c32820aae1fa37e72a981cd31fa391566c26cb",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19899789",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Tidligere major henrettet ved skydning på militærbase i Texas",
+          "url": "https://jyllands-posten.dk/international/ECE19899789/tidligere-major-henrettet-ved-skydning-paa-militaerbase-i-texas/",
+          "published_at": "2026-12-05T19:48:16.000000Z",
+          "content_hash": "sha256:3c4955da31520202ff527d14e9b9c760506addbcb2da4ebeaf98de1dc1369715",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cv8e0507432jo",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "US military executes Fort Hood attacker by firing squad",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-05T21:48:29.000000Z",
+          "content_hash": "sha256:8cdbe981b844e241056910021612513fcb00c932c440bc47fca861ca86c3a24a",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "fe164c14-9148-4130-9ea6-9719554296f6",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "US military executes Fort Hood murderer by firing squad",
+          "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6",
+          "published_at": "2026-12-05T21:07:45.000000Z",
+          "content_hash": "sha256:2af5ec9849b67fbf021dc010edd58fb7261385904ff91ec8828cd70cf32149d5",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "US executes Fort Hood shooter by military firing squad",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+          "published_at": "2026-12-05T21:03:56.000000Z",
+          "content_hash": "sha256:de5c46248ed0ac9ae4db40ea83ad0b4d2f5ec4166a24a0e3cebead514302b89d",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+          "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+          "published_at": "2026-12-06T00:31:13.000000Z",
+          "content_hash": "sha256:f14d34e9c97c4a0524b28a3f95ef76f6f90b0c6689617a7a80cfb619bd4a2769",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Army executes Fort Hood shooter Nidal Hasan by firing squad",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/",
+          "published_at": "2026-12-05T23:56:21.000000Z",
+          "content_hash": "sha256:d9e09876f77421048a74cf886c4cde4766eaf897172a4bf91d7d9138e94aa0da",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004117969",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Fort Hood Shooter Executed by Military Firing Squad",
+          "url": "https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a",
+          "published_at": "2026-12-05T21:05:00.000000Z",
+          "content_hash": "sha256:7d1d2156bc89f9c421dcc2562bf9acc1d2b66024c989bb35b7db3acf2dd729d0",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "dental-care-upfront-gap-closed",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Welfare",
+      "copy": {
+        "headline": "Municipalities will pay dentists directly so poor patients need not pay upfront for free dental care",
+        "body": {
+          "standard": [
+            {
+              "text": "The government and the municipalities have agreed that refunds will go straight from the municipality to the dentist. That means patients on the new free dental care scheme will not have to pay upfront.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "politiken",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Enhedslisten, a far-left party, had pushed for the fix. 'No citizens will have to pay upfront themselves for free dental care,' Pelle Dragsted, its political spokesman, told Ritzau.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "From 1 January the scheme covers 250,000 people, including social assistance recipients. About 270,000 disability pensioners join on 1 July. The government has set aside 600 million kroner for 2027 and 900 million a year from 2028.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Tandlægeforeningen, the dentists' association, says the matter is urgent because clinics must be ready for patients within weeks.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The government and the municipalities have agreed that refunds will go straight from the municipality to the dentist. The 250,000 people covered by free dental care from 1 January will therefore not have to pay upfront.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "politiken",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Free dental care gap closed",
+        "deck": "Social assistance recipients risked paying their dental bills first; 250,000 people qualify for the scheme from 1 January."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4ac756d0-3ac3-47e2-8038-34896224d7c8",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Udsatte borgere undgår alligevel at betale for gratis tandpleje",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/udsatte-borgere-undgaar-alligevel-betale-gratis-tandpleje",
+          "published_at": "2026-12-05T16:24:48.000000Z",
+          "content_hash": "sha256:879b14aea86bb19b3d19f840e039bb15584ab0b3129d00fbde4165dd8bacf72e",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:3305fd9a-8b5d-4d1c-b835-912da57e5931",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Nul huller i tandlægeordning - ingen skal selv lægge ud, forsikrer Enhedslisten",
+          "url": "https://www.dr.dk/nyheder/politik/nul-huller-i-tandlaegeordning-ingen-skal-selv-laegge-ud-forsikrer-enhedslisten",
+          "published_at": "2026-12-05T16:15:20.000000Z",
+          "content_hash": "sha256:b8bbd2452ff68ae1c2e389347504fc91db8cecd1e1f2c54a21dac3c8f43a5b87",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11087483",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Hullet bliver fikset: Kontanthjælpsmodtagere skal alligevel ikke selv lægge ud hos tandlægen",
+          "url": "https://politiken.dk/danmark/politik/art11087483/Kontanthj%C3%A6lpsmodtagere-skal-alligevel-ikke-selv-l%C3%A6gge-ud-hos-tandl%C3%A6gen",
+          "published_at": "2026-12-05T15:24:32.000000Z",
+          "content_hash": "sha256:f4d5e650d2b5b5c566ca3980c909990d9252eec70ea6d71991d4ed71c9d951b4",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:76aa4349-fdf9-5438-8331-2c369620269a",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Udsatte borgere undgår alligevel at betale for gratis tandpleje",
+          "url": "https://www.berlingske.dk/politik/udsatte-borgere-undgaar-alligevel-at-betale-for-gratis-tandpleje",
+          "published_at": "2026-12-05T17:32:44.000000Z",
+          "content_hash": "sha256:283aa00dbac83bb3cb9d1b010d6918c833a53a7f52aa4bfeaa205f38babec6d9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "mi6-chief-metreweli-doha-warning",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "MI6 chief says Russia's war is failing and driving sabotage in Europe",
+        "body": {
+          "standard": [
+            {
+              "text": "Russia is suffering about 50,000 dead or wounded a month in Ukraine and has taken only 0.3 per cent of its territory this year, Blaise Metreweli, head of MI6, Britain's foreign intelligence service, said in Doha on Saturday. 'It is not working,' she said.",
+              "sources": [
+                "kristeligt_dagblad",
+                "bbc"
+              ]
+            },
+            {
+              "text": "Metreweli said that frustration at the front lies behind more Russian sabotage in Europe, and that Russia is sharply raising its misinformation budget. She called 'totally false' a story this week that Emmanuel Macron, France's president, had urged Andy Burnham, Britain's prime minister, to prolong the war.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "wapo"
+              ]
+            },
+            {
+              "text": "But she does not see the West on an 'inevitable course towards a major conflict' with Russia.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "She called 'totally false' a story that Emmanuel Macron, France's president, had urged Britain's prime minister to prolong the war.",
+              "sources": [
+                "kristeligt_dagblad",
+                "wapo"
+              ]
+            }
+          ]
+        },
+        "headline_short": "MI6 chief says Russia's war is failing",
+        "deck": "Blaise Metreweli says Moscow is sharply raising its misinformation budget and calls a story that Macron wanted a longer war 'totally false'."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "cefe831e-54c5-46c7-94b0-690d847ca711",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "MI6-chef advarer om svære tider og kalder Macron-historie totalt falsk",
+          "url": "https://www.kristeligt-dagblad.dk/udland/mi6-chef-advarer-om-svaere-tider-og-kalder-macron-historie-totalt-falsk",
+          "published_at": "2026-12-05T09:31:46.000000Z",
+          "content_hash": "sha256:8355b99d5d38b80edd45fe5500a541580b791fd438d48f229d68623201a47fb6",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:3168a667-1d5c-56a6-a06e-71820d3868eb",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "MI6-chef advarer om svære tider og kalder Macron-historie totalt falsk",
+          "url": "https://www.berlingske.dk/internationalt/mi6-chef-advarer-om-svaere-tider-og-kalder-macron-historie-totalt-falsk",
+          "published_at": "2026-12-05T09:57:44.000000Z",
+          "content_hash": "sha256:54291dd1b867486c7a2a032c85569d560b1ff5249f337ee60bfc4c7b2c86de06",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c63rgz4d957qo",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-05T12:57:42.000000Z",
+          "content_hash": "sha256:6eff7ab78589e47060d47e9f748f60ca0fb33dec688d0b757c1368e808242730",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "36fc68fb-4170-4901-a3bd-0bdb3a97143a",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+          "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a",
+          "published_at": "2026-12-05T09:50:43.000000Z",
+          "content_hash": "sha256:fa8a16aedf9e7a698f62c48d77609a5138df8094e080c45e415b20d2dfd602b1",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+          "published_at": "2026-12-05T13:49:14.000000Z",
+          "content_hash": "sha256:9f8a7fd59f7f19be4689e9ffb973c7a3d82ca8694301489b32b7001f62a1888e",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+          "published_at": "2026-12-05T23:31:49.000000Z",
+          "content_hash": "sha256:9a91dd0ee0fa8f82c4efb099bd0666fca6a91aef665174731be6e56a31978c30",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "MI6 chief warns of ‘cognitive warfare’ and increased threats by Russia",
+          "url": "https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/",
+          "published_at": "2026-12-05T20:15:00.000000Z",
+          "content_hash": "sha256:c7d72c6afe0ec5227907b14adb2c9288d9fee1db800d677b15e834e4b3bcced1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "kristen-poulsgaard-dies-91",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Obituary",
+      "copy": {
+        "headline": "Former Progress Party MP Kristen Poulsgaard dies at 91",
+        "body": {},
+        "lede": {
+          "text": "Kristen Poulsgaard, who sat in the Folketing, Denmark's parliament, for Fremskridtspartiet, the Progress Party, from 1973 to 1990, died on Friday aged 91.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "de7b30f6-8d14-4e53-a834-9fceb2f40168",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Tidligere folketingsmedlem Kristen Poulsgaard er død - 91 år",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/tidligere-folketingsmedlem-kristen-poulsgaard-er-doed-91-aar",
+          "published_at": "2026-12-05T09:12:00.000000Z",
+          "content_hash": "sha256:213aac4a9db71a33c7e5f427ddf6ade7c662d5ca5ffdb6f2ebaa2bbbf16bef8b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:4849976a-3e30-4a7d-9c13-bf0c900e7795",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "'Han var et råb fra folkehavet': Pia Kjærsgaard og Bertel Haarder mindes afdød kollega",
+          "url": "https://www.dr.dk/nyheder/politik/han-var-et-raab-fra-folkehavet-pia-kjaersgaard-og-bertel-haarder-mindes-afdoed-kollega",
+          "published_at": "2026-12-05T12:30:00.000000Z",
+          "content_hash": "sha256:937bcadf9ae4da09ee377d52ec06b92812f67b79e283a53b68310dc57156bab3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "skanderborg-horsens-trains-police",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Trains resume in Jutland after police work halts line",
+        "body": {},
+        "lede": {
+          "text": "Trains are running again between Skanderborg and Horsens, in Jutland, after police work on the line stopped traffic on Saturday evening, DSB, the state rail operator, said.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "89261049-49da-4251-b7d2-8f58596deb2d",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Togtrafikken genoptages i Jylland efter politiarbejde",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/togtrafikken-holder-stille-flere-steder-i-jylland",
+          "published_at": "2026-12-05T20:54:09.000000Z",
+          "content_hash": "sha256:bd8054fc6403e65d60ce627af8d0a8f8c429fa2c30148f911832ef60c8027b42",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11087681",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Politiarbejde stopper togtrafikken flere steder i Jylland",
+          "url": "https://politiken.dk/danmark/art11087681/Politiarbejde-stopper-togtrafikken-flere-steder-i-Jylland",
+          "published_at": "2026-12-05T20:59:49.000000Z",
+          "content_hash": "sha256:7c851c063d758917ae8dbf2ae5593db7f7fa9c7fbb826f2ad81a3295f7edd21b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "christiansfeld-killing-serbian-extradited",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Serbian man extradited over killing of businessman in Jutland",
+        "body": {},
+        "lede": {
+          "text": "Bosnia and Herzegovina has extradited a 31-year-old Serbian man charged with killing Niels Christian Dahl Hansen, a 68-year-old businessman found dead at his rural property near Christiansfeld, a town in Jutland, on 2 March.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "98cb14df-e328-4cbc-97dc-1153136ba31f",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Serbisk mand mistænkes for drab nær Christiansfeld",
+          "url": "https://www.kristeligt-dagblad.dk/serbisk-mand-mistaenkes-drab-naer-christiansfeld",
+          "published_at": "2026-12-05T07:24:58.000000Z",
+          "content_hash": "sha256:6da56a3d77071b0f5093d6c76f95ac4ccab39aa3ede1985cb61dd92106bbb5e4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:ace96de4-8a61-5c00-a646-f40ab9782ef7",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Serbisk mand er udleveret for rovmord på erhvervsmand",
+          "url": "https://www.berlingske.dk/indland/serbisk-mand-er-udleveret-for-rovmord-paa-erhvervsmand",
+          "published_at": "2026-12-05T12:02:44.000000Z",
+          "content_hash": "sha256:167e6d2071763f012e99871fbaea9c7655f1577733b43c220032d155c65848ed",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "german-held-child-captivity-esbjerg",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "German man held over weeks-long captivity and abuse of a child",
+        "body": {},
+        "lede": {
+          "text": "A judge in Esbjerg, a city in West Jutland, on Saturday kept a German man in custody for three days over the suspected weeks-long captivity and sexual abuse of a child under 15.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "672ddc2b-d1bd-42b9-92c3-f395216c3755",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Tysker mistænkes for langvarig kidnapning af barn",
+          "url": "https://www.kristeligt-dagblad.dk/tysker-mistaenkes-langvarig-kidnapning-af-barn",
+          "published_at": "2026-12-05T14:10:38.000000Z",
+          "content_hash": "sha256:834c477db4719df49bc622e46e0bdc02f0cb6f8123756b07f61dc8cfa0b5ad7a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:535f4d35-2f08-53a3-8994-f4f6948f8a35",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Tysker mistænkes for langvarig kidnapning af barn",
+          "url": "https://www.berlingske.dk/indland/tysker-mistaenkes-for-langvarig-kidnapning-af-barn",
+          "published_at": "2026-12-05T14:11:42.000000Z",
+          "content_hash": "sha256:8c4fa9e66de7bdeaf4b3f90b6c8360bf531004388043cab1ecc96c5d0ba50cf4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "electricity-price-halves-saturday",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Prices",
+      "copy": {
+        "headline": "Electricity price nearly halves after two days of highs",
+        "body": {},
+        "lede": {
+          "text": "The average electricity price fell to about 2 kroner per kilowatt-hour on Saturday, from about 3.90 over the two previous days, says Norlys, an energy company, which expects Sunday to be similar.",
+          "sources": [
+            "kristeligt_dagblad",
+            "via_ritzau",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b301c9ba-1a13-4f67-bded-38ee1322ae08",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Strømpriserne falder efter to dage med høje priser",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/stroempriserne-falder-efter-dage-med-hoeje-priser",
+          "published_at": "2026-12-05T08:17:44.000000Z",
+          "content_hash": "sha256:b2b0cb9cef0403d5aee6f9ab116f3178f79b0182eaad495cdce746c1271a9627",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15331245/?publisherId=13559467&lang=da",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Efter et par dage med voldsomme elpriser er strømmen i dag knap 50 procent billigere",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15331245/efter-et-par-dage-med-voldsomme-elpriser-er-strommen-i-dag-knap-50-procent-billigere?lang=da",
+          "published_at": "2026-12-05T05:00:00.000000Z",
+          "content_hash": "sha256:80f9de56762c5b4a00096d8bbd1e823979fed360302ec79b4dfcd7302b4e2ac6",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:df161661-6de9-41cc-a872-07c57987172e",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Elprisen falder efter flere dages højdespringere",
+          "url": "https://www.dr.dk/nyheder/seneste/elprisen-falder-efter-flere-dages-hoejdespringere",
+          "published_at": "2026-12-05T05:34:37.000000Z",
+          "content_hash": "sha256:d22d4413b8e42b819ad130e06034af80da46b4ebde128807fea142c218314531",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "care-home-operator-to-confess-fraud",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Man expected to admit million-kroner crimes in running social care homes",
+        "body": {},
+        "lede": {
+          "text": "A 37-year-old man held in custody since June is expected to plead guilty on 17 December to financial crimes in running residential care homes, Denmark's biggest welfare-crime case yet.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "11dc9033-78e9-4af7-b6e4-803ee29e55c5",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Mand vil tilstå kriminalitet for millioner ved drift af bosteder",
+          "url": "https://www.kristeligt-dagblad.dk/mand-vil-tilstaa-kriminalitet-millioner-ved-drift-af-bosteder",
+          "published_at": "2026-12-05T10:08:36.000000Z",
+          "content_hash": "sha256:a45822ac474e2bd835eb924e7ed0fc91f0c29fa9bd759e9e6bbddf52914e67e4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:7f95661a-5099-55cb-a650-817593bfa4a4",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Mand vil tilstå kriminalitet for millioner ved drift af bosteder",
+          "url": "https://www.berlingske.dk/indland/mand-vil-tilstaa-kriminalitet-for-millioner-ved-drift-af-bosteder",
+          "published_at": "2026-12-05T11:55:47.000000Z",
+          "content_hash": "sha256:424c9decd45a971fc384377883db2aca35f36f236db1ba4285f7e28c3b35ec01",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "mitid-weakness-young-hacker-network",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Young hacker network used a weakness in Denmark's digital ID to break into bank accounts",
+        "body": {},
+        "lede": {
+          "text": "A network of young hackers, led by a 20-year-old, broke into Danes' online banking and stole up to several million kroner by exploiting a known weakness in MitID, Denmark's digital identity system.",
+          "sources": [
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11072136",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Bagmand er blot 20 år: Netværk af hackere er lykkedes med noget, ingen andre i Danmark har gjort før",
+          "url": "https://politiken.dk/danmark/art11072136/Netv%C3%A6rk-af-hackere-er-lykkedes-med-noget-ingen-andre-i-Danmark-har-gjort-f%C3%B8r",
+          "published_at": "2026-12-05T06:59:19.000000Z",
+          "content_hash": "sha256:9ed8b5b04f13996973b707d3323233a510e73a4441e76bf31a9d7709e2732b3e",
+          "primary": true
+        },
+        {
+          "source": "politiken",
+          "source_id": "11083415",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "»Det er en ny æra af svindel«: En svaghed i MitID kan få alvorlige konsekvenser",
+          "url": "https://politiken.dk/danmark/art11083415/En-svaghed-i-MitID-kan-f%C3%A5-alvorlige-konsekvenser",
+          "published_at": "2026-12-05T13:18:43.000000Z",
+          "content_hash": "sha256:591eb39840c7fb75a960ee4a4a9538365e1745a05fe28aa833dcf40126a81235",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "thand-ringqvist-trust-novus-falls",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Trust in Sweden's Centre Party leader falls after she joins a centre-right government",
+        "body": {},
+        "lede": {
+          "text": "The share of people with high trust in Elisabeth Thand Ringqvist, the Centre Party's leader, fell from 18 to 10 per cent after she joined Sweden's government, according to Novus, an analysis firm.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3049e4d6-71b9-4608-b311-283c1031eb14",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Deltagelse i borgerlig regering rammer tillid til svensk midterleder",
+          "url": "https://www.kristeligt-dagblad.dk/udland/deltagelse-i-borgerlig-regering-rammer-tilliden-til-svensk-midterleder",
+          "published_at": "2026-12-05T08:48:32.000000Z",
+          "content_hash": "sha256:768b2ff292d69d80a9364be1039248611fa6de46c00dade14e4f82ac01d8e65f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:8813896d-710c-56d6-8869-4eda01a73001",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Deltagelse i borgerlig regering rammer tillid til svensk midterleder",
+          "url": "https://www.berlingske.dk/internationalt/deltagelse-i-borgerlig-regering-rammer-tillid-til-svensk-midterleder",
+          "published_at": "2026-12-05T09:02:45.000000Z",
+          "content_hash": "sha256:e4ea3fe0c812a56c4c5a0dae4e0c08459d2c904ac5bf9372f9eedf92fa6a9e6f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "hormuz-us-pilot-rescued-oman",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "US pilot rescued after F-16 goes down near the Strait of Hormuz",
+        "body": {},
+        "lede": {
+          "text": "A drone boat rescued a US F-16 pilot on Friday after an emergency ejection near the coast of Oman, close to the Strait of Hormuz; the cause of the crash is unknown.",
+          "sources": [
+            "berlingske",
+            "guardian",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:91125ab9-2df6-5162-9c3d-b92936eb19b9",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+          "url": "https://www.berlingske.dk/internationalt/pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet",
+          "published_at": "2026-12-05T10:42:48.000000Z",
+          "content_hash": "sha256:b593e31b31b8f89abf31995e5f9b4934231cb3c7a15bafc95fc8f961255a9bb7",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d00b00b1-0f2f-4cdf-b41b-84b29c3f56c6",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Amerikansk pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+          "url": "https://www.dr.dk/nyheder/seneste/amerikansk-pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet",
+          "published_at": "2026-12-05T04:28:48.000000Z",
+          "content_hash": "sha256:c686899f9329f2ea23fff09e15d12905d59cdaaa004b9c63f562245e805dea68",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "ck868y92xjy6o",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-05T19:04:15.000000Z",
+          "content_hash": "sha256:6a3a252f15ad35c152300f59e568d188093734cccc22365488433a97076f7b5c",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "c03044cf-133c-4e95-a887-a314462cd148",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "US pilot rescued after F-16 fighter jet downed near Iran",
+          "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148",
+          "published_at": "2026-12-05T11:40:06.000000Z",
+          "content_hash": "sha256:e67bc264f7ffd1689196d7bb4094553a4080c7984023b1de7452fda834a4f7ca",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+          "published_at": "2026-12-05T07:24:13.000000Z",
+          "content_hash": "sha256:22ef749179f8c74a0686f6ecb4b2dc8a1bcd83cdb4692807eb29ea558770953a",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+          "published_at": "2026-12-05T10:48:16.000000Z",
+          "content_hash": "sha256:bc5cbf6a9cd945a5f31b12d101e80a03f8b3f0d13d2b116bd350d31213e1ed7c",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "U.S. military jet goes down near Iran; pilot is safely rescued",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
+          "published_at": "2026-12-05T10:53:31.000000Z",
+          "content_hash": "sha256:831a771544473a860297ef3551f060c2539679a6677bba3ac7ae3a080e6d9e62",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004117020",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+          "url": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05",
+          "published_at": "2026-12-05T00:03:00.000000Z",
+          "content_hash": "sha256:462837162acc61fedf5158715e5a885eba315194fe1e710b3aaca18a59c61f47",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lavrov-rejects-700000-dead-figure",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Russia rejects reported figure of 700,000 soldiers dead in Ukraine",
+        "body": {},
+        "lede": {
+          "text": "Sergei Lavrov, Russia's foreign minister, told a security conference in Qatar on Saturday that Russia does not recognise a reported figure of at least 700,000 Russian soldiers killed in Ukraine.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "0bc8c8f1-8182-4d39-8268-e68834c64b86",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Rusland afviser melding om 700.000 døde russiske soldater i Ukraine",
+          "url": "https://www.kristeligt-dagblad.dk/udland/rusland-afviser-melding-om-700000-doede-russiske-soldater-i-ukraine",
+          "published_at": "2026-12-05T15:31:26.000000Z",
+          "content_hash": "sha256:75c2f36f3abb2994ed5b7b3c29d72cfd1ef7b0cdd49b10d6b93ced961b6e7ef0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:6f9f7940-5c06-4926-8cd4-9c74c8980a72",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Rusland afviser melding om 700.000 døde russiske soldater i Ukraine",
+          "url": "https://www.dr.dk/nyheder/udland/rusland-afviser-melding-om-700-000-doede-russiske-soldater-i-ukraine",
+          "published_at": "2026-12-05T16:26:19.000000Z",
+          "content_hash": "sha256:233866f5749d7dfdc07b57033f44deec5c3409ab3aea0896716ca2ec43ad6577",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "pakistan-mine-attack-foreigners-killed",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Militants kill three foreigners and five Pakistanis in attack on Pakistan mine",
+        "body": {},
+        "lede": {
+          "text": "Militants attacked the Reko Diq copper-gold project in Balochistan, a province in south-west Pakistan, took about 30 hostages and killed eight people, among them an Australian and two South Africans.",
+          "sources": [
+            "berlingske",
+            "guardian",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a3e3d75a-6c1d-5d9a-9a75-b3c6a69a804b",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Tre udlændinge og fem pakistanere er dræbt i angreb på mine i Pakistan",
+          "url": "https://www.berlingske.dk/internationalt/tre-udlaendinge-og-fem-pakistanere-er-draebt-i-angreb-paa-mine-i-pakistan",
+          "published_at": "2026-12-05T17:52:45.000000Z",
+          "content_hash": "sha256:19ba84eb9a0cc95d28633019c515f90437d5181ab497757df0decde91b0f34c4",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c0a3532d-4b0e-4f4d-ae24-70b86bb6449e",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Tre udlændinge og fem pakistanere dræbt i gidseltagning i pakistansk mine",
+          "url": "https://www.dr.dk/nyheder/udland/tre-udlaendinge-og-fem-pakistanere-draebt-i-gidseltagning-i-pakistansk-mine",
+          "published_at": "2026-12-05T18:18:56.000000Z",
+          "content_hash": "sha256:e8bce5576b4aa6bc49a3247760aff30a2866c716eb16037bbcffd4df52a5e836",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cm782xw1dw56o",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-06T03:21:21.000000Z",
+          "content_hash": "sha256:06fa4c85ecfd19fe0579d9ff6d6ce48fc26ec90c1ac3181831f2eef9714f5323",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "2d32b66d-ec05-412c-a666-484a6e927b98",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "At least 5 killed in separatist attack on Pakistan copper mine",
+          "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98",
+          "published_at": "2026-12-05T12:42:45.000000Z",
+          "content_hash": "sha256:db0328de3aa7fb6132ee1ed39bdb8d4fcb7ee14135390c471e42a72fa069836e",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+          "published_at": "2026-12-05T21:27:32.000000Z",
+          "content_hash": "sha256:2da413c99d8846f5b0ccf09f3f00495a1bcc3993381cebf43e351d59327f3a41",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+          "published_at": "2026-12-05T22:08:11.000000Z",
+          "content_hash": "sha256:72e81cebde75b4a83b324c87cac5da2dd8e1d3ab629f93f0470bab929108400c",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004117594",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners",
+          "url": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c",
+          "published_at": "2026-12-05T18:56:00.000000Z",
+          "content_hash": "sha256:e685fc6c700ca6d1dde314392f04f655e3f7fb5b23ec44400325caa9f9f29ca5",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "china-motorway-tunnel-fire-26-dead",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Lorry fire in Chinese motorway tunnel kills 26",
+        "body": {},
+        "lede": {
+          "text": "Twenty-six people died when a lorry caught fire late on Friday in a motorway tunnel in Fujian, a province in south-eastern China, trapping vehicles and people inside, according to Chinese state media.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "bbc",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1d96fb25-94c0-41df-ae75-90f86755f7a8",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "26 mennesker mister livet i brand i motorvejstunnel i Kina",
+          "url": "https://www.kristeligt-dagblad.dk/udland/22-mennesker-mister-livet-i-brand-i-motorvejstunnel-i-kina",
+          "published_at": "2026-12-05T02:50:34.000000Z",
+          "content_hash": "sha256:84e8e59ac7b16f75db7cb44ce978973adeb9d53c306f2583f7ccecf797a9b7c9",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:064daccd-1176-4a55-866f-5a34c866367f",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Brand i kinesisk motorvejstunnel har kostet 26 mennesker livet",
+          "url": "https://www.dr.dk/nyheder/seneste/brand-i-kinesisk-motorvejstunnel-har-kostet-26-mennesker-livet",
+          "published_at": "2026-12-05T08:03:30.000000Z",
+          "content_hash": "sha256:ab21436aa745b4a54d7d5a7cab22f7204e6d4029ff75d88717f0d41eaf7421a7",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmg46g5657e6o",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Highway tunnel fire in China kills 26, state media reports",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-05T06:05:38.000000Z",
+          "content_hash": "sha256:127c5d6fcd30b5ed451bd56d4bbc134a123ed2019f50a6910cc500588eeb3133",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+          "published_at": "2026-12-05T13:01:34.000000Z",
+          "content_hash": "sha256:5e7ef423795f622b85503b523d2bf76f08857d3b4e1cee0aab9e64880db9a41e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nvidia-delays-sec-filing-control-weakness",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Nvidia delays quarterly report after finding weaknesses in internal controls",
+        "body": {},
+        "lede": {
+          "text": "Nvidia said on Friday it would miss the deadline for its quarterly report to US regulators, citing 'material weaknesses' in internal controls and a board investigation into Jensen Huang, its chief executive.",
+          "sources": [
+            "borsen",
+            "ft",
+            "guardian",
+            "wsj"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/nvidia-bekraefter-forsinket-indberetning-ser-vaesentlige-svagheder-i-intern-kontrol",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Nvidia bekræfter forsinket indberetning - ser \"væsentlige svagheder\" i intern kontrol",
+          "url": "https://borsen.dk/nyheder/udland/nvidia-bekraefter-forsinket-indberetning-ser-vaesentlige-svagheder-i-intern-kontrol",
+          "published_at": "2026-12-05T06:46:53.000000Z",
+          "content_hash": "sha256:960ab3da8c861e4bd0d46bba9e0f20698f0194a227c61ed3da4528f6f4cc9e01",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f6b80b4f-bd37-59d4-87c7-9cfb7d9dcdd7",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Nvidia udskyder rapport i forbindelse med undersøgelse af spionsag",
+          "url": "https://www.berlingske.dk/business/nvidia-udskyder-rapport-i-forbindelse-med-undersoegelse-af-spionsag",
+          "published_at": "2026-12-04T23:22:48.000000Z",
+          "content_hash": "sha256:3557f67fe5710ef3e8a75001922699e4d56385fd226a24fe9e389392ad52fa90",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "5b6c122b-1b13-4d06-8f4e-b43705b68803",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+          "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803",
+          "published_at": "2026-12-04T23:08:10.000000Z",
+          "content_hash": "sha256:118df1915d915fa866bf725f0a236de758d0895abf72fe26b91ec9c08c77c697",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+          "published_at": "2026-12-04T22:58:14.000000Z",
+          "content_hash": "sha256:49b9cf025837d5a25cdb683a809e71a1583163dfd940337c7e444f5104a09cfc",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+          "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+          "published_at": "2026-12-04T23:56:41.000000Z",
+          "content_hash": "sha256:121f39c8528433beb2fed02b1140b95b87ee09ee951550a8715ba91c38e01eed",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/technology/2026/12/04/nvidia-reveals-internal-management-failures-it-probes-ceo-chip-shipments/",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Nvidia reveals management failures as it investigates CEO, shipments in Taiwan",
+          "url": "https://www.washingtonpost.com/technology/2026/12/04/nvidia-reveals-internal-management-failures-it-probes-ceo-chip-shipments/",
+          "published_at": "2026-12-05T00:53:34.000000Z",
+          "content_hash": "sha256:ad7d32cbb487082a07d002bfe12825b6f29060a824861925f16e735245ac92e8",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004116769",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+          "published_at": "2026-12-05T01:19:00.000000Z",
+          "content_hash": "sha256:519d8f3e32417f22e054b7efe3d7dbfdbfb675687af82768fc13baa316f20ec3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "handball-women-rout-turkey-group-win",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Sport",
+      "copy": {
+        "headline": "Denmark beat Turkey by 24 goals to win their handball European Championship group",
+        "body": {},
+        "lede": {
+          "text": "Denmark's handball team beat Turkey, the European Championship's host, by 24 goals on Saturday to finish top of their group and reach the main round.",
+          "sources": [
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:cf7d7b3b-f5bf-5b5a-909e-974c25ae0ba3",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Dansk håndboldlandshold buldrer videre som gruppevinder",
+          "url": "https://www.berlingske.dk/sport/dansk-haandboldlandshold-buldrer-videre-som-gruppevinder",
+          "published_at": "2026-12-05T19:29:47.000000Z",
+          "content_hash": "sha256:c8a45b05e65738d585681df777e2214109af1401394fd2868023fffc48123307",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:23ddb6fc-3dc4-4a08-b50c-3e6070cfb200",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Storsejr sender suveræne Danmark i mellemrunden",
+          "url": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=12985870",
+          "published_at": "2026-12-05T19:27:41.000000Z",
+          "content_hash": "sha256:d2c38c5bf9dec107ce32853875216075622433bb6a0280abca3f1fece09324d6",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "football-women-beat-zambia-9-0",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Sport",
+      "copy": {
+        "headline": "Denmark's women beat Zambia 9-0 and stay unbeaten in 12 matches",
+        "body": {},
+        "lede": {
+          "text": "Denmark's women's football team beat Zambia 9-0 in a friendly in Esbjerg, a city in West Jutland, on Saturday, unbeaten in 12 matches for the first time in 45 years.",
+          "sources": [
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4b883ff6-7d2a-58e9-bfc9-4a933a62de73",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Danmarks fodboldkvinder banker Zambia 9-0 i Esbjerg",
+          "url": "https://www.berlingske.dk/sport/danmarks-fodboldkvinder-banker-zambia-9-0-i-esbjerg",
+          "published_at": "2026-12-05T14:59:42.000000Z",
+          "content_hash": "sha256:a7558a13c4d05280cdb3baf13306e532e5a0857163041b550ec6370e08eb5fe7",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:565dec00-8f64-4f3d-a1b1-bcb6d6067156",
+          "input_id": "export-2026-12-06-0430",
+          "original_title": "Det danske kvindelandshold kører Zambia over i testkamp",
+          "url": "https://www.dr.dk/sporten/fodbold/kvindelandsholdet/den-danske-startellever-er-landet-her-er-harder-afloeser",
+          "published_at": "2026-12-05T15:18:00.000000Z",
+          "content_hash": "sha256:1612ad9a1c94d66d13377f1dba5387ad75db7040cc81d64863e055d1d00f78c1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "waltz-named-press-secretary",
+      "fort-hood-gunman-hasan-executed",
+      "dental-care-upfront-gap-closed",
+      "mi6-chief-metreweli-doha-warning",
+      "kristen-poulsgaard-dies-91",
+      "skanderborg-horsens-trains-police",
+      "christiansfeld-killing-serbian-extradited",
+      "german-held-child-captivity-esbjerg",
+      "electricity-price-halves-saturday",
+      "care-home-operator-to-confess-fraud",
+      "mitid-weakness-young-hacker-network",
+      "thand-ringqvist-trust-novus-falls",
+      "hormuz-us-pilot-rescued-oman",
+      "lavrov-rejects-700000-dead-figure",
+      "pakistan-mine-attack-foreigners-killed",
+      "china-motorway-tunnel-fire-26-dead",
+      "nvidia-delays-sec-filing-control-weakness",
+      "handball-women-rout-turkey-group-win",
+      "football-women-beat-zambia-9-0"
+    ]
+  }
+}
