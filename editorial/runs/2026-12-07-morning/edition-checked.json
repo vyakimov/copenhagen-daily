@@ -1,0 +1,2570 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-12-07-morning",
+    "number": 63,
+    "name": "Monday edition",
+    "date": "2026-12-07",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-12-07T04:30:00.000000Z",
+    "generated_at": "2026-12-07T04:37:53.942943Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: one in four Danes allergic, 6.7 billion unspent on defence, Støjberg wants out of the rights convention"
+  },
+  "coverage": {
+    "status": "complete",
+    "checked_from": "2026-12-04T04:30:00.000000Z",
+    "checked_until": "2026-12-07T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.462805Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.645669Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.313434Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.354901Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.276529Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.540482Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.389943Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.573496Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.423213Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.608207Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.056791Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.568815Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.003559Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.298094Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.398477Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.223780Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.149233Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.827181Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.949294Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.934777Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.962567Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.888825Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.991328Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.914938Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.668335Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.651523Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.722408Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.848413Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.765450Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.488892Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.802134Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.898407Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.931141Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.285457Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.016463Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.048476Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.087976Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.130662Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.183267Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.215525Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.060975Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.378695Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.017055Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.417885Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.147457Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.226089Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.540701Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.616208Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.708686Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.576251Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.835576Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.953567Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.911723Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.665791Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.871994Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.794036Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.299075Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.266109Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.109142Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.505110Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:09.339036Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.599136Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.599447Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.599592Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.599217Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.599370Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.599298Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.598986Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.599059Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.599517Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.375487Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.289652Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.197004Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.119567Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.478589Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.333443Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.430972Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.371403Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.434977Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.152427Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:12.333230Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:12.877929Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:12.643313Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:12.236141Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:11.686077Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.169418Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:12.739553Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:12.522716Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:12.113954Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.271610Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.258580Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.230576Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.714817Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.677929Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:06.751159Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:06.941128Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:06.192689Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:06.620223Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:06.136217Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:06.544970Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:05.836243Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:07.024349Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:06.434033Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:06.323018Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:05.945207Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.672422Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.704612Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.759708Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.350664Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.518196Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.307101Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.468310Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.423252Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.798381Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.595643Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.388296Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:08.629369Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.021895Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:10.777109Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.373210Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.299140Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.394941Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.335582Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.389198Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.277704Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.605889Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.882495Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.794829Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:14.103561Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.944671Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.985609Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-07T04:15:13.466402Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 4 December 05:30 and 7 December 05:30 Copenhagen time: 2,661 articles from 132 feeds at 17 publishers. All feeds polled successfully."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-12-07-0430",
+      "sha256": "sha256:bcd73c872f6170de71cf335e4e182851d46bd9486251447d32c25e831ee9a2d1"
+    }
+  ],
+  "stories": [
+    {
+      "id": "eisenkot-tells-herzog-government-ready",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "World",
+      "copy": {
+        "headline": "Israel's opposition leader says he has a government ready to replace Netanyahu",
+        "body": {
+          "extended": [
+            {
+              "text": "Gadi Eisenkot, the opposition leader, told Isaac Herzog, Israel's president, on Sunday that he will put a new government to a vote in the Knesset, Israel's parliament. The vote is expected within days and needs only a simple majority. It will decide whether Benjamin Netanyahu, the long-serving prime minister, must leave office.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "information",
+                "ft",
+                "nytimes"
+              ]
+            },
+            {
+              "text": "The alliance of centre, right-wing and left-wing parties is expected to hold 47 of the Knesset's 120 seats, probably with the support of one or more Arab parties. Talks with an ultra-Orthodox Jewish party will go on until the vote. 'We have no other choice than to form a government first, an emergency government, and then continue negotiations to expand it,' Eisenkot said, according to the Times of Israel.",
+              "sources": [
+                "kristeligt_dagblad",
+                "wsj",
+                "bbc"
+              ]
+            },
+            {
+              "text": "Eisenkot, a 66-year-old former army chief who leads the Yashar party, made the announcement hours before his mandate to form a government ran out. The election was held on 27 October.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Likud, Netanyahu's party, said in a statement: 'Eisenkot is deliberately choosing a minority government dominated by his partners who support terror – enemies of the state.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Gadi Eisenkot, the opposition leader, told Isaac Herzog, Israel's president, on Sunday that he will put a new government to a vote in the Knesset, Israel's parliament. The vote is expected within days and needs only a simple majority. It will decide whether Benjamin Netanyahu, the long-serving prime minister, must leave office.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "information",
+                "ft"
+              ]
+            },
+            {
+              "text": "The alliance is expected to hold 47 of the Knesset's 120 seats, probably with the support of one or more Arab parties, and talks with an ultra-Orthodox Jewish party will go on until the vote. Eisenkot, a former army chief, made the announcement hours before his mandate ran out.",
+              "sources": [
+                "kristeligt_dagblad",
+                "wsj",
+                "dr"
+              ]
+            },
+            {
+              "text": "Likud, Netanyahu's party, accused Eisenkot of choosing 'a minority government dominated by his partners who support terror'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Gadi Eisenkot, Israel's opposition leader, told the president on Sunday that he will put a minority government to a vote in the Knesset, Israel's parliament, within days. The vote will decide whether Benjamin Netanyahu, the long-serving prime minister, must leave office.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "wsj"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Netanyahu's rival says he can form a government",
+        "deck": "Gadi Eisenkot, a former army chief, will put a minority government to a vote in Israel's parliament within days; Likud calls his partners 'enemies of the state'."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "We must prevent further elections and prevent division among our people.",
+          "attribution": "Isaac Herzog, Israel's president",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "The road to the vote",
+          "rows": [
+            {
+              "date": "27 October",
+              "text": "Israel holds a parliamentary election"
+            },
+            {
+              "date": "Sunday",
+              "text": "Hours before his mandate runs out, Eisenkot tells Herzog he has a government"
+            },
+            {
+              "date": "Coming days",
+              "text": "The Knesset votes on the new government"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "dced3fe9-541b-4242-88d8-afd5bb13f00b",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Oppositionsleder har regering klar i Israel - skal nu godkendes",
+          "url": "https://www.kristeligt-dagblad.dk/udland/oppositionsleder-melder-sig-klar-til-danne-regering-i-israel",
+          "published_at": "2026-12-06T19:28:00.000000Z",
+          "content_hash": "sha256:d385b16cc9dc6cb41ca307488b117b87dd8d71fce07aa8b7a739f01460922296",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d77f112b-d455-46f9-b0da-18a82722467a",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Overblik: Få timer før deadline var Eisenkot klar med 'kriseregering'",
+          "url": "https://www.dr.dk/nyheder/udland/overblik-faa-timer-foer-deadline-var-eisenkot-klar-med-kriseregering",
+          "published_at": "2026-12-07T03:35:58.000000Z",
+          "content_hash": "sha256:ce0b45c1bd8919d8d7e92b245a3e7db9fe0fd036e9afb2ec2447409d0bc423a0",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:178517d0-a54a-5d58-b139-d285654434b1",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Oppositionsleder har regering klar i Israel - skal nu godkendes",
+          "url": "https://www.berlingske.dk/internationalt/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes",
+          "published_at": "2026-12-06T21:07:48.000000Z",
+          "content_hash": "sha256:c3bfdba70fff03577f3e960d92ce78a56c690b97cf2ca5881ad60f490e261257",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "844646 at https://www.information.dk",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Oppositionsleder melder sig klar til at danne regering i Israel",
+          "url": "https://www.information.dk/2026/12/oppositionsleder-melder-klar-danne-regering-israel",
+          "published_at": "2026-12-06T19:33:36.000000Z",
+          "content_hash": "sha256:3fdb88f341f86a798b5690f1f88b6569797fa2ac665168d62e9d8cad4f83d473",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4c829659-e0ee-5aaf-980e-2cae46cd5c8a",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Eisenkot er klar til at erstatte Netanyahu. »Det er højt spil,« siger korrespondent",
+          "url": "https://www.berlingske.dk/internationalt/eisenkot-er-klar-til-at-erstatte-netanyahu-det-er-hoejt-spil-siger-korrespondent",
+          "published_at": "2026-12-06T19:30:25.000000Z",
+          "content_hash": "sha256:6a64eb5928cd9ebff1bfbcbb79ea47275884179b95bdc9d3ab3687def225b14c",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6z9d0gqe2pno",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Eisenkot says he's ready to form Israeli government",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-07T01:32:32.000000Z",
+          "content_hash": "sha256:39a9535781649f50775a163d629380231c874fd66b3193a7f37bf9e3c80408a9",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Israel’s Eisenkot says he can form government",
+          "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+          "published_at": "2026-12-06T21:30:14.000000Z",
+          "content_hash": "sha256:9a7a77083e47a7355c9b5658a75286fe3785a6b5230e162f9f690658e948d33c",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+          "published_at": "2026-12-06T19:22:11.000000Z",
+          "content_hash": "sha256:55a99c492b5fffc30aabe42c35523667568c96bd445bdfb4d15ed9e92e71d44e",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+          "published_at": "2026-12-06T23:34:57.000000Z",
+          "content_hash": "sha256:2257e3f058a8ea71f8a92603eca8e980b13bfb40250eaa8c9ec7d8f444b75bae",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Gadi Eisenkot Says He Is Ready to Form Government in Israel",
+          "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
+          "published_at": "2026-12-06T23:06:50.000000Z",
+          "content_hash": "sha256:18ef2b132440bc2b99952a90f7d517e46bdd0ab212c31960e3c93ac31ed3f610",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Israel’s Eisenkot says he has votes to oust Netanyahu and form government",
+          "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
+          "published_at": "2026-12-06T23:32:14.000000Z",
+          "content_hash": "sha256:6e1db29215ddd48c4eb12e5c6703f807218d849e6bc300d0718e5da014c79236",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004118737",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Israeli Opposition Agrees to Form Government That Will Oust Netanyahu",
+          "url": "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834",
+          "published_at": "2026-12-06T20:42:00.000000Z",
+          "content_hash": "sha256:4ad7ac9ebd171ea17a6f59b6f9738ce397a72e388af7cf4b9d863a81e3cbaaff",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+          "published_at": "2026-12-06T23:04:10.000000Z",
+          "content_hash": "sha256:4e9d853d90fbc3952491f04d67ba30ac0f000f8e30dd336b097977335c5f8543",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "allergy-one-in-four-danes-report",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Health",
+      "copy": {
+        "headline": "One in four Danes has an allergy, a new report finds",
+        "body": {
+          "standard": [
+            {
+              "text": "One in four people in Denmark has an allergy, which makes it the country's most common chronic disease, according to a report for Astma-Allergi Danmark, a patients' association. The report estimates that 1,056,000 people over 16 have hay fever, about one in five.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Allan Linneberg, a professor behind the report, says airway allergies have multiplied in Denmark over the past 30 to 40 years. 'Something has happened in the environment that has made allergies explode,' he told Jyllands-Posten. He does not know exactly what is driving the rise.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "dr"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "One in four people in Denmark has an allergy, which makes it the country's most common chronic disease, according to a report for Astma-Allergi Danmark, a patients' association. Airway allergies have multiplied over the past 30 to 40 years, and the researchers do not know exactly why.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Allergy is Denmark's commonest chronic disease",
+        "deck": "Airway allergies have multiplied over 30 to 40 years, and the researchers behind the report cannot say exactly why."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5f98d529-1e63-4841-b975-33c208db763b",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Hver fjerde i Danmark har allergi - og antallet stiger",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/hver-fjerde-i-danmark-har-allergi-og-antallet-stiger",
+          "published_at": "2026-12-06T08:06:08.000000Z",
+          "content_hash": "sha256:9299b59521e36c3bc23a7d6f8d9912d7440c74edc380c1555a17bc77235fe8f8",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:3968755d-e5cd-498b-bc41-887b17d84e02",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "En million danskere lider af allergi. Og vi ved ikke hvorfor",
+          "url": "https://www.dr.dk/nyheder/indland/en-million-danskere-lider-af-allergi-og-vi-ved-ikke-hvorfor",
+          "published_at": "2026-12-06T20:10:00.000000Z",
+          "content_hash": "sha256:3974798b61e580478597a40ca7346dcdfe4bb8a271087bc1c90df5ac8e78b365",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19884029",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Professor bag ny rapport: »Der er sket et eller andet i miljøet, som har fået allergier til at eksplodere«",
+          "url": "https://jyllands-posten.dk/indland/ECE19884029/nyt-dansk-studie-allergi-og-eksem-rammer-mere-end-en-million-danskere-forsker-har-flere-bud-paa-aarsagerne/",
+          "published_at": "2026-12-06T05:30:00.000000Z",
+          "content_hash": "sha256:678f7959d355b691b3529a905d236306a1dad892cd1d2fd4c8dbcad9abf9e434",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "defence-6-7-billion-unspent-ukraine",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Armed forces' unspent 6.7 billion kroner could go to Ukraine",
+        "body": {
+          "standard": [
+            {
+              "text": "Denmark's armed forces spent 6.7 billion kroner less than expected in 2026, Jeppe Bruus, the defence minister, has told parliament. On Thursday a majority of its finance committee agreed to pool the money for quick gains in fighting power; whatever is not spent by the new year goes to Ukraine as military aid.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen"
+              ]
+            },
+            {
+              "text": "Spending on a North Atlantic sea cable, maritime patrol aircraft and special-forces equipment slipped.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Dansk Folkeparti, a nationalist party, and Danmarksdemokraterne, a right-wing populist party, want it moved to 2027. Dennis Flydtkjær, Danmarksdemokraterne's finance spokesman, told Ekstra Bladet it was 'bad' to learn in December that 6.7 billion kroner must be spent in a hurry.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Denmark's armed forces spent 6.7 billion kroner less than expected in 2026. Parliament's finance committee has agreed to pool the money for quick gains in fighting power; whatever is not spent by the new year goes to Ukraine as military aid.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Unspent defence money may go to Ukraine",
+        "deck": "Money not spent on quick gains in fighting power by the new year goes to military aid; two parties want it moved to 2027."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1867e7cb-f219-4d4e-9ca9-125c0d7b7182",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Ubrugte milliarder sat af til Forsvaret i 2026 kan ende i Ukraine",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/ubrugte-milliarder-sat-af-til-forsvaret-i-2026-kan-ende-i-ukraine",
+          "published_at": "2026-12-06T17:13:30.000000Z",
+          "content_hash": "sha256:34ed3a9d7c333cdd16e1130f75af3ce22c284f42a2d17538d75a31e693b1c161",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c16be213-958b-5060-9f3a-a13144aec959",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Ubrugte milliarder sat af til Forsvaret i 2026 kan ende i Ukraine",
+          "url": "https://www.berlingske.dk/politik/ubrugte-milliarder-sat-af-til-forsvaret-i-2026-kan-ende-i-ukraine",
+          "published_at": "2026-12-06T18:13:46.000000Z",
+          "content_hash": "sha256:4f061b8731ce3318941c40be979563556df0e025fa94fd05415ff344468e0553",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/ubrugte-milliarder-sat-af-til-forsvaret-i-2026-kan-ende-i-ukraine",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Ubrugte milliarder sat af til Forsvaret i 2026 kan ende i Ukraine",
+          "url": "https://borsen.dk/nyheder/politik/ubrugte-milliarder-sat-af-til-forsvaret-i-2026-kan-ende-i-ukraine",
+          "published_at": "2026-12-06T18:23:33.000000Z",
+          "content_hash": "sha256:5cc55e9c4043ac4443cf9bd38a323d2efc4b875e8be574b7f73cdf1e98e2ba41",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "stojberg-wants-denmark-out-of-echr",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Danish right-wing leader wants Denmark out of the European human-rights convention",
+        "body": {
+          "standard": [
+            {
+              "text": "Inger Støjberg, leader of Danmarksdemokraterne, a right-wing populist party, wants Denmark to leave the European Convention on Human Rights entirely. She would also quit the Council of Europe, a European organisation that upholds human rights, if that were needed to drop the convention.",
+              "sources": [
+                "berlingske",
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "'They talk an incredible amount about tightening, but nothing happens,' she told Berlingske of the government.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Morten E. G. Brautsch of the Moderates, a liberal party founded by Lars Løkke Rasmussen, a former prime minister, called the plan 'startling and irresponsible'. Dansk Folkeparti, a nationalist party, says Denmark need not leave the whole convention to set its own immigration policy.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Inger Støjberg, leader of Danmarksdemokraterne, a right-wing populist party, wants Denmark to leave the European Convention on Human Rights entirely, and would quit the Council of Europe, a European organisation that upholds human rights, if needed. 'They talk an incredible amount about tightening, but nothing happens,' she told Berlingske of the government.",
+              "sources": [
+                "berlingske",
+                "kristeligt_dagblad"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Støjberg wants Denmark out of rights convention",
+        "deck": "Inger Støjberg, leader of Danmarksdemokraterne, would quit the Council of Europe too if needed; the Moderates call the plan irresponsible."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:7dbac150-36a3-51e4-898d-b9e7c5854400",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Inger Støjberg smider bombe: Danmark skal melde sig helt ud af europæisk konvention",
+          "url": "https://www.berlingske.dk/politik/inger-stoejberg-smider-bombe-danmark-skal-melde-sig-helt-ud-af-europaeisk-konvention",
+          "published_at": "2026-12-06T19:00:05.000000Z",
+          "content_hash": "sha256:c70bc37d1a5b9432fc1a83c1dbfa1de8fa697b651ac8f429555222518ecdddea",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "daa8a600-ed0c-4d21-ad3c-df0c2bc418df",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Støjberg: Danmark skal helt ud af Menneskerettighedskonventionen",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/stoejberg-danmark-skal-helt-ud-af-menneskerettighedskonventionen",
+          "published_at": "2026-12-06T19:21:00.000000Z",
+          "content_hash": "sha256:6f2f55d10557861318b0042dec3fe4cbfb0dd807ff398712a9987631a4c4ceda",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:95f87cb0-1740-52df-a74d-41df329b7a9f",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Politisk redaktør: Støjberg overhaler Messerschmidt højre om i udlændingepolitikken",
+          "url": "https://www.berlingske.dk/politik/politisk-redaktoer-stoejberg-overhaler-messerschmidt-hoejre-om-i-udlaendingepolitikken",
+          "published_at": "2026-12-06T18:59:25.000000Z",
+          "content_hash": "sha256:926ef001f81b21a57caf9e414e581142bada8d50007b3382026088501173acc0",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nationalbank-writes-off-3-2-billion-notes",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Denmark's central bank writes off 3.2 billion kroner of banknotes never exchanged",
+        "body": {
+          "standard": [
+            {
+              "text": "Nationalbanken, Denmark's central bank, has written off 3.2 billion kroner of banknotes that were never exchanged. The latest 1000-krone note and notes issued before 2009 are now worthless.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "dr"
+              ]
+            },
+            {
+              "text": "When the end of the 1000-krone note was announced in 2023, 24.5 billion kroner in notes stood to become worthless.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Some of the notes date from after the second world war and may have been destroyed or lost, Niels Kaas, the bank's chief cashier, told Børsen; others may be abroad. Old notes can now be exchanged only in special cases, such as those found in an estate, and each needs an assessment.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Nationalbanken, Denmark's central bank, has written off 3.2 billion kroner of banknotes that were never exchanged, including the latest 1000-krone note and notes issued before 2009. They can now be exchanged only in special cases.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Central bank writes off 3.2 billion kroner",
+        "deck": "The latest 1000-krone note and notes issued before 2009 are now worthless; only special cases can still be exchanged."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2828edc7-3e4b-4c66-99c4-c49477f69645",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Sedler for knap 3,2 milliarder kroner er blevet værdiløse",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/sedler-knap-32-milliarder-kroner-er-blevet-vaerdiloese",
+          "published_at": "2026-12-06T12:24:12.000000Z",
+          "content_hash": "sha256:5b734ed6e11a6344994c2ed658a7b120806788ac6169e2018dfa88e48eafec9d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/finans/kontanter-for-32-mia-kr-er-gaet-endeligt-op-i-rog",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Kontanter for 3,2 mia. kr. er gået endeligt op i røg",
+          "url": "https://borsen.dk/nyheder/finans/kontanter-for-32-mia-kr-er-gaet-endeligt-op-i-rog",
+          "published_at": "2026-12-05T10:51:20.000000Z",
+          "content_hash": "sha256:b637acb377f0332be5048bb0b31bd8ae9bd7bd2905e8ffe6f3a11f1ed72fd0c0",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:fbab8e8f-ad11-4737-81b2-3570c577d3de",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "3,2 milliarder i kontanter vurderes som værdiløse",
+          "url": "https://www.dr.dk/nyheder/seneste/3-2-milliarder-i-kontanter-vurderes-som-vaerdiloese",
+          "published_at": "2026-12-06T11:40:32.000000Z",
+          "content_hash": "sha256:192307b22dfd8b95bb0962d64e6e3e47d84eab158f88fe1769dad646f6890bdf",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "us-exchanges-trade-23-hours",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Markets",
+      "copy": {
+        "headline": "Wall Street begins trading shares 23 hours a day",
+        "body": {
+          "standard": [
+            {
+              "text": "Five American stock exchanges, among them Nasdaq and NYSE Arca, the New York Stock Exchange's all-electronic sister exchange, began trading shares 23 hours a day, five days a week, on Monday. Until now trading ran for 16 hours a day. It now runs from 21:00 on Sunday to 20:00 on Friday, New York time, so the week opens in Asia's morning. The exchanges still close for an hour a day, partly to maintain their trading systems.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "ft",
+                "wsj",
+                "tv2"
+              ]
+            },
+            {
+              "text": "Kevin Tyrell, head of product at the New York Stock Exchange, marked the change at the opening in Hong Kong. 'We have seen great global interest in the American capital markets,' he said.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Børsen reports scepticism on Wall Street. The Wall Street Journal writes that many traders plan to wait until morning.",
+              "sources": [
+                "borsen",
+                "wsj"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Five American stock exchanges, among them Nasdaq and NYSE Arca, began trading shares 23 hours a day, five days a week, on Monday, up from 16 hours. The trading week now opens in Asia's morning.",
+              "sources": [
+                "kristeligt_dagblad",
+                "ft"
+              ]
+            }
+          ]
+        },
+        "headline_short": "US stocks trade almost round the clock",
+        "deck": "The trading week now opens in Asia's morning; the exchanges still close for one hour a day."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c61830ff-cc5d-464b-b130-94d7ec7e18e1",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Amerikanske børser åbner for handel 23 timer i døgnet",
+          "url": "https://www.kristeligt-dagblad.dk/amerikanske-boerser-aabner-handel-23-timer-i-doegnet",
+          "published_at": "2026-12-07T03:40:51.000000Z",
+          "content_hash": "sha256:e272e9f997ec7f3c9d494b48c77fb597adbbcd5f117ae631a6b129633811c639",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/investor/amerikanske-borser-abner-for-nattehandel-moder-skepsis-pa-wall-street",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Amerikanske børser åbner for nattehandel – møder skepsis på Wall Street",
+          "url": "https://borsen.dk/nyheder/investor/amerikanske-borser-abner-for-nattehandel-moder-skepsis-pa-wall-street",
+          "published_at": "2026-12-06T16:23:03.000000Z",
+          "content_hash": "sha256:fc6b2f76d408d1fe249211ad687177f2499a9c43466be136dddd7168390ec1b4",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/business/2026-12-06-wall-street-staar-foran-historisk-aendring",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Wall Street står foran historisk ændring",
+          "url": "https://nyheder.tv2.dk/business/2026-12-06-wall-street-staar-foran-historisk-aendring",
+          "published_at": "2026-12-06T16:12:54.000000Z",
+          "content_hash": "sha256:ed1ea814029828b0acbb5eca6e34370adc1e90bb79489e727933bc6db1ff7fdf",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:1076b2ab-d0af-4a32-a8aa-d261c0e33ab4",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "23 timer i døgnet kan snart gå med at handle aktier: 'Både godt og skidt'",
+          "url": "https://www.dr.dk/nyheder/penge/23-timer-i-doegnet-kan-snart-gaa-med-handle-aktier-baade-godt-og-skidt",
+          "published_at": "2026-12-05T16:25:00.000000Z",
+          "content_hash": "sha256:ed57e8966ff4ecdaf9633d3e9443f8c806eedd4505db09b2fe3818fda89c3d9c",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cm7025epy6n3o",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-07T03:47:59.000000Z",
+          "content_hash": "sha256:edec270adf48d5f762983ebebe03f4c53af4e73746a65b3ab6220615dd88171c",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "091cb611-555f-4ff0-b295-cfec7b645651",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Wall Street begins 23-hour trading",
+          "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651",
+          "published_at": "2026-12-07T04:10:42.000000Z",
+          "content_hash": "sha256:2c7999fc697100e71c413879530aea82c07680157cdc8f67f4b0602ace4eac47",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004119579",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
+          "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-wall-street-launches-23-hour-trading-07bf433c",
+          "published_at": "2026-12-07T03:53:00.000000Z",
+          "content_hash": "sha256:96ccd859e5b1ce92b36074ef6dcc3bbe2028d03cd0f28887a720eb78d26dbd83",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+          "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+          "published_at": "2026-12-06T14:39:33.000000Z",
+          "content_hash": "sha256:96165a19d2f62be0bca61d8df49b5083c080fb24b3a62baaaff3687547ac145b",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
+          "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
+          "published_at": "2026-12-06T10:00:56.000000Z",
+          "content_hash": "sha256:430fe5747dd13426cd9ec98932465c31fcd4d99ad028511eb1ed88bc46863c45",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "bc842478-fa8b-45c4-b277-7ae26898cf2f",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Wall Street prepares to pull an all-nighter on stock trading",
+          "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f",
+          "published_at": "2026-12-06T05:00:15.000000Z",
+          "content_hash": "sha256:b6dd2695b41c46969c114df43658de0574dac5866c3eda099c3a5a286068bdc6",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004117991",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.",
+          "url": "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7",
+          "published_at": "2026-12-06T10:30:00.000000Z",
+          "content_hash": "sha256:0a425c5ec5080f5b7ea5ad653891f0d7be4820c3497cdf3662151943bf94ebdc",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c94gnlype6g8o",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Wall Street to launch all-night share trading",
+          "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-04T13:26:00.000000Z",
+          "content_hash": "sha256:dd43f1122e46eb6b66c93cfe8121863253df412cc2ff1fe53eb8d382aa436161",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004115446",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
+          "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1",
+          "published_at": "2026-12-04T17:02:00.000000Z",
+          "content_hash": "sha256:49a255fd09196f87b606f7954c9021fc90b98b72ce947df693b46570cff057cc",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "insurers-add-digital-fraud-cover",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Insurers add cover against online fraud as the risk grows",
+        "body": {},
+        "lede": {
+          "text": "The insurers Alm. Brand and Codan are adding cover against phishing and identity theft for more than 260,000 private customers, while Tryg, another insurer, sells similar cover for 99 kroner a month.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1e23f207-23c2-4acb-ae74-c26b6e5f63f6",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Mere digital svindel får selskaber til at tilbyde særlig forsikring",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/mere-digital-svindel-faar-selskaber-til-tilbyde-saerlig-forsikring",
+          "published_at": "2026-12-06T05:45:02.000000Z",
+          "content_hash": "sha256:4d9e3247f6390aa55fa9c77ecd30a5531481bcbe6b7b78ff109c204ad2624368",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:603b7e53-97bb-4f56-8e8d-b62c91c4f23f",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Digital svindel får selskaber til at tilbyde ny forsikring",
+          "url": "https://www.dr.dk/nyheder/seneste/digital-svindel-faar-selskaber-til-tilbyde-ny-forsikring",
+          "published_at": "2026-12-06T06:35:56.000000Z",
+          "content_hash": "sha256:3852c139988f2af69f8526138f2a6698bf3ef7f363a603b170f292bfda9f86af",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "theta-danish-social-platform-launches",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Technology",
+      "copy": {
+        "headline": "Danish social platform launches as an alternative to Facebook",
+        "body": {},
+        "lede": {
+          "text": "Theta, a Danish social platform built as an alternative to Facebook, went live on Sunday with backing from foundations and more than 40 civil-society groups; it aims for 50,000 active users within two years.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "94cdfcd1-de9c-4477-a8b3-6063fc4b0a85",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Nyt dansk socialt medie er gået i luften søndag",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/nyt-dansk-socialt-medie-er-gaaet-i-luften-soendag",
+          "published_at": "2026-12-06T20:49:17.000000Z",
+          "content_hash": "sha256:39596283d5cce74dde57e8338f0f6b0282c0a881e616ed2431a46f7c84f5961f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11077790",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Fonde, civilsamfund og medier står bag nyt millionprojekt, der skal løsrive danskerne fra Facebook",
+          "url": "https://politiken.dk/danmark/art11077790/Fonde-civilsamfund-og-medier-st%C3%A5r-bag-nyt-millionprojekt-der-skal-l%C3%B8srive-danskerne-fra-Facebook",
+          "published_at": "2026-12-06T19:58:12.000000Z",
+          "content_hash": "sha256:0b19982f87adcadb5596a9085d1c6798bce29381361af4c36188f8bb01f41b5e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "f16-hormuz-hit-by-us-aircraft",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "US says one of its own aircraft probably downed an F-16 near Hormuz",
+        "body": {},
+        "lede": {
+          "text": "Centcom, the US military command for the Middle East, says an F-16 that crashed near the Strait of Hormuz on Friday was probably hit in error by another US aircraft; the pilot was rescued.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "bbc",
+            "ft",
+            "guardian",
+            "wsj"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1f80f331-3e1c-465e-b838-44e4f9abf49f",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "USA bekræfter: Angreb formentlig eget fly tæt på Hormuzstrædet",
+          "url": "https://www.kristeligt-dagblad.dk/udland/usa-bekraefter-angreb-formentlig-eget-fly-taet-paa-hormuzstraedet",
+          "published_at": "2026-12-06T21:01:45.000000Z",
+          "content_hash": "sha256:1f3c615bb395ae8961be0d94247508331d1f3e05ba441d479f6e8fb03aaf8633",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:1382210c-383b-4438-8dbb-63ca91aa472e",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
+          "url": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
+          "published_at": "2026-12-06T21:10:02.000000Z",
+          "content_hash": "sha256:037f0d9f0d3f965a98ff3bc8625a110e8c97a412d9249a6e8b61a9225f2f5f31",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cje39dnq1lplo",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-07T00:45:21.000000Z",
+          "content_hash": "sha256:6e776615154113158d8ac9c5156eb5ac3cb30398a847fcaa0f541859c087e472",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "f5070568-0569-49c6-b226-f4d19dd751e6",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Crashed US F-16 was mistakenly shot down by American aircraft",
+          "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6",
+          "published_at": "2026-12-06T21:28:58.000000Z",
+          "content_hash": "sha256:43e9da952b4e4bee19794f8f7200f21bd19d80ff4a21c61421800492598de699",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+          "published_at": "2026-12-06T23:12:36.000000Z",
+          "content_hash": "sha256:75a6e61411af74ddf15d59c44f4353c72a8f7238e6d68e8a434931f088814237",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004118050",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "The U.S. has concluded that friendly fire took down the F-16 that crashed near the Strait of Hormuz on Friday, military officials said on Sunday",
+          "url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94",
+          "published_at": "2026-12-06T22:25:00.000000Z",
+          "content_hash": "sha256:ddf538cd06a97bf2e9264c8c6e07dcfffb80bb3a4c8d83372e51e97011e917e7",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "schumer-will-not-run-2028",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Chuck Schumer, the Senate Democrats' leader, will not run again in 2028",
+        "body": {},
+        "lede": {
+          "text": "Chuck Schumer, 76, the Democrats' leader in the Senate, will not seek re-election in 2028, after his party's senators chose him on Tuesday to lead them again from 3 January.",
+          "sources": [
+            "kristeligt_dagblad",
+            "nytimes",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "3848d8ae-7191-4a5f-b389-c57fab60acf6",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Chuck Schumer går på pension som Demokraternes senatsleder i 2028",
+          "url": "https://www.kristeligt-dagblad.dk/udland/chuck-schumer-gaar-paa-pension-som-demokraternes-senatsleder-i-2028",
+          "published_at": "2026-12-06T11:11:56.000000Z",
+          "content_hash": "sha256:0512a97d5475774d8eeaf3a1fe91a2e2cff55b7ab04716ed848bd46b16f3352d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "bbc",
+          "source_id": "c804w3w6el56o",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-06T18:02:44.000000Z",
+          "content_hash": "sha256:537ec389d18f86ba7e7fd001bdd372ca6ce40fa28e18686eaff86bcdaec58c17",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "4ec5a740-74aa-4836-88b4-941e39672ed7",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Senate Democratic leader Schumer to step down in 2028",
+          "url": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7",
+          "published_at": "2026-12-06T17:10:06.000000Z",
+          "content_hash": "sha256:7dbe6044d7bf6e2d0403b18171dc1d7f72c62a371d9aa68b4efd397091b443d7",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+          "published_at": "2026-12-06T15:34:04.000000Z",
+          "content_hash": "sha256:347df4caec8af76a741b546cc85067dc421f00f4bf7926b4dca01b1ecb971590",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
+          "published_at": "2026-12-06T22:42:13.000000Z",
+          "content_hash": "sha256:971020bc22ebc08ffd080a7bb54bbf3048d582f703d3c26f109c65a74f2bfcf1",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
+          "published_at": "2026-12-06T19:58:06.000000Z",
+          "content_hash": "sha256:20914fdcce86663aa9de8ecc9d399189ecfb3c6ffa3fc67225100e299f490e5d",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+          "published_at": "2026-12-06T19:03:10.000000Z",
+          "content_hash": "sha256:877021678cf6467b434caaaf4abecb5bb08470ad9e991f6306274f16f82604c0",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/12/06/schumer-says-he-will-not-seek-re-election-2028/",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Chuck Schumer won’t seek reelection in 2028: ‘This is where we pass the baton’",
+          "url": "https://www.washingtonpost.com/politics/2026/12/06/schumer-says-he-will-not-seek-re-election-2028/",
+          "published_at": "2026-12-06T21:49:41.000000Z",
+          "content_hash": "sha256:0ca20fe216c4d4a03abfb2e009fbc2e85647c024c847476212c5aabeffe69c87",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004118429",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Sen. Chuck Schumer won’t seek re-election in 2028 after more than four decades representing New York in Congress and the past 10 years as the top Senate Democrat",
+          "url": "https://www.wsj.com/politics/policy/schumer-wont-seek-re-election-in-2028-after-securing-majority-leader-role-c3b6ba2b",
+          "published_at": "2026-12-06T21:56:00.000000Z",
+          "content_hash": "sha256:535ac9a4485fd393cfb8ddf0ed04de83b1b864a105f4b7ad6f64484e8a9e23ed",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004118042",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Senate Democratic Leader Chuck Schumer Won’t Run in 2028",
+          "url": "https://www.wsj.com/tech/personal-tech/senate-democratic-leader-chuck-schumer-wont-run-in-2028-05376cf9",
+          "published_at": "2026-12-06T16:53:00.000000Z",
+          "content_hash": "sha256:50faae229540185f9a2fa3c6e72f08d1b3e4d72b9a7c0fd072434322b6c173b8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "cia-director-putin-diplomacy-spring",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "CIA chief says Putin is unlikely to seek peace in Ukraine before spring",
+        "body": {},
+        "lede": {
+          "text": "Vladimir Putin is unlikely to consider a diplomatic end to the war in Ukraine until at least spring, John Ratcliffe, the CIA's director, said, though Ukrainian strikes on Moscow might force him to negotiate.",
+          "sources": [
+            "berlingske",
+            "guardian",
+            "wsj"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11087818",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "CIA-direktør på særpræget mission: Fortæl Putin, hvor galt det faktisk står til i Ukraine",
+          "url": "https://politiken.dk/internationalt/art11087818/CIA-direkt%C3%B8r-p%C3%A5-s%C3%A6rpr%C3%A6get-mission-Fort%C3%A6l-Putin-hvor-galt-det-faktisk-st%C3%A5r-til-i-Ukraine",
+          "published_at": "2026-12-06T15:53:00.000000Z",
+          "content_hash": "sha256:d52a8c49ca049c126b280512a755ad4ebda92d3e9791f8bcf38cc39d82d6e76a",
+          "primary": true
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/udland/2026-12-06-cia-direktoer-afsloerer-detaljer-om-moskva-moede-meget-interessant-siger-tantholdt",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "CIA-direktør afslører detaljer om Moskva-møde",
+          "url": "https://nyheder.tv2.dk/udland/2026-12-06-cia-direktoer-afsloerer-detaljer-om-moskva-moede-meget-interessant-siger-tantholdt",
+          "published_at": "2026-12-06T08:41:41.000000Z",
+          "content_hash": "sha256:a1662ade04668930d5f5928eee62ca5b04c1b3d23a3166428ee6545dba8c51eb",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19900483",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Efter snart fem års krig kan Putin stå over for en afgørende erkendelse, vurderer CIA-direktør",
+          "url": "https://jyllands-posten.dk/international/ECE19900483/ciadirektoer-udpeger-denne-vinter-som-afgoerende-for-putin-men-hvorfor/",
+          "published_at": "2026-12-06T16:27:06.000000Z",
+          "content_hash": "sha256:348954eb0f35f4c0624f75bf1fac8ff2e82ee0033e6e9e8da111de6f8de290cc",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:eef38d1f-8685-5830-8c4d-36aa86aa198b",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "CIA-direktør: Putin vil næppe overveje diplomati før foråret",
+          "url": "https://www.berlingske.dk/internationalt/cia-direktoer-putin-vil-naeppe-overveje-diplomati-foer-foraaret",
+          "published_at": "2026-12-06T04:27:44.000000Z",
+          "content_hash": "sha256:1729190d26ab803bb01f3c3f9e0c9a0a2081b253541a5d4efc7541c217c58bd9",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:reel:f85c2fb2-f568-4d0e-ae97-b5558568cc1f",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "CIA-direktør: Russere ved frontlinjen holder i 30 minutter",
+          "url": "https://www.dr.dk/nyheder/udland/reels/cia-direktoer-russere-ved-frontlinjen-holder-i-30-minutter",
+          "published_at": "2026-12-06T17:29:22.000000Z",
+          "content_hash": "sha256:88e7e0f83e0a244b0203fb880e7c066bc773c69fd1b1a509f9ac2d81574ce862",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+          "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+          "published_at": "2026-12-06T05:15:15.000000Z",
+          "content_hash": "sha256:51adb96fff7a710cd88fd52ad23ef0675a4e9b4bfbf363e8d0c22357a39bd2e8",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004118778",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes",
+          "url": "https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1",
+          "published_at": "2026-12-06T20:13:00.000000Z",
+          "content_hash": "sha256:a2d0905cf74cc92c9651e56ed5063a2f6f7d947d281bdb193fa18c4e69097452",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "drone-hits-riyadh-faisaliah-tower",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Houthi drone hits skyscraper in Saudi capital",
+        "body": {},
+        "lede": {
+          "text": "A drone launched by Yemen's Houthis struck Al Faisaliah Tower, a 267-metre skyscraper in central Riyadh, on Sunday, a day after the group threatened it; no injuries were reported.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "ft",
+            "guardian",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7e5df68b-53ba-48e9-8e7e-18e2cece3910",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Saudisk koalition bekræfter angreb på skyskraber efter trusler",
+          "url": "https://www.kristeligt-dagblad.dk/udland/vidne-melder-om-droneangreb-paa-saudisk-skyskraber-efter-trusler",
+          "published_at": "2026-12-06T15:26:24.000000Z",
+          "content_hash": "sha256:185e4fde882517ea9bf17df4fc3e587d88a99677536d3a4c55604f975134ff9b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c1473f65-8d0b-416c-9c67-0f2295793f14",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Saudisk koalition bekræfter droneangreb på skyskraber i Riyadh",
+          "url": "https://www.dr.dk/nyheder/udland/saudisk-koalition-bekraefter-droneangreb-paa-skyskraber-i-riyadh",
+          "published_at": "2026-12-06T17:11:09.000000Z",
+          "content_hash": "sha256:90dd0fdf26edc57eaf1db6bed1a6734b3645e2908e9675de9afb1d43eb737489",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "9fdd9880-79af-4188-8a1c-52a2c353ea73",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district",
+          "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73",
+          "published_at": "2026-12-06T17:57:45.000000Z",
+          "content_hash": "sha256:7025479c6a7c7fdb6d25c56b02021ac070f56c4f8b4ea686378636144c1f8ab1",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+          "published_at": "2026-12-07T01:05:11.000000Z",
+          "content_hash": "sha256:ba34dead986f91acb123839a10c277621867b203e8c8da9c1af2e6751806f1ba",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+          "published_at": "2026-12-06T23:01:32.000000Z",
+          "content_hash": "sha256:bde7869e259467970a942a88004af852a7e2ae4538279e893af08b02a0a4c3de",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "intruder-at-ebba-busch-home",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Man arrested after reported break-in at Swedish foreign minister's home",
+        "body": {},
+        "lede": {
+          "text": "Police arrested a man after an intrusion outside Uppsala on Saturday evening at what Swedish media say was the home of Ebba Busch, Sweden's new foreign minister; the security police are investigating.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "27bd92b7-e739-4ad8-a65a-19af357cc761",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Medier: Mand trængte ind i svensk udenrigsministers bolig",
+          "url": "https://www.kristeligt-dagblad.dk/udland/medier-mand-traengte-ind-i-svensk-udenrigsministers-bolig",
+          "published_at": "2026-12-06T16:36:00.000000Z",
+          "content_hash": "sha256:f69d035bd656399935725452ac22a4f91cfcf6ab6efac8161e94529360fe35b4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:7838afa0-c325-5b6c-884b-e3faa18a4ae3",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "En mand er brudt ind i Sveriges nye udenrigsministers hjem",
+          "url": "https://www.berlingske.dk/indland/en-mand-er-brudt-ind-i-sveriges-nye-udenrigsministers-hjem",
+          "published_at": "2026-12-06T16:33:28.000000Z",
+          "content_hash": "sha256:09a02bada7b34288dba9a7fc13dba7555171e283db361816a87211935a409ed6",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "hamas-qassam-chief-sabih-killed",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Israel kills the head of Hamas's military wing in Gaza",
+        "body": {},
+        "lede": {
+          "text": "Israel killed Nafez Sabih, head of Hamas's military wing, in an overnight strike on a flat in Gaza on Sunday; he is the fifth of the wing's leaders killed since October 2023.",
+          "sources": [
+            "kristeligt_dagblad",
+            "bbc",
+            "wapo"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8a82a6aa-7eab-43ba-b942-6b640ae0ef27",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Hamas' militærchef meldes dræbt i israelsk angreb i Gaza",
+          "url": "https://www.kristeligt-dagblad.dk/udland/hamas-militaerchef-meldes-draebt-i-israelsk-angreb-i-gaza",
+          "published_at": "2026-12-06T08:00:42.000000Z",
+          "content_hash": "sha256:ef74752dd99d5860c473847e2c5f9f94597b452edbc5fc225c726076e40dd79f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:bb0dc9ff-1ab0-49d9-a0a3-9329c711a6f1",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Israel har udført målrettet angreb mod Hamas-leder",
+          "url": "https://www.dr.dk/nyheder/seneste/israel-har-udfoert-maalrettet-angreb-mod-hamas-leder",
+          "published_at": "2026-12-06T08:19:12.000000Z",
+          "content_hash": "sha256:7ad028ddc71f225b0f08ea323a41ef3d89bc833b5d846544616f23e6361135a1",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cmkgk17zkgqeo",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Hamas military chief killed in overnight Gaza strike",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-06T12:17:02.000000Z",
+          "content_hash": "sha256:b64d247fa74dd497a073393269562d76c725225494d16ebb102eb1f5fdc8a0a5",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c9143m34epz2o",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-06T12:09:25.000000Z",
+          "content_hash": "sha256:aa687505125fa563768b6914e25d6b3805ee7f9dcb92c9810b14e3a2b396f249",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Israel says it killed senior Hamas leader in Gaza strike",
+          "url": "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/",
+          "published_at": "2026-12-06T17:59:24.000000Z",
+          "content_hash": "sha256:fa04a8772091aeffe090642b9c07e467343cc3dc8193d853e070e1a337233687",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "aars-crash-driver-fled-charged",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Driver who fled head-on crash in Jutland is charged with failing to help injured man",
+        "body": {},
+        "lede": {
+          "text": "A 23-year-old driver who fled a head-on crash near Aars, a town in North Jutland, on Saturday has been charged with failing to help the other driver, a 30-year-old man in critical condition.",
+          "sources": [
+            "kristeligt_dagblad",
+            "tv2",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6ad0b1af-bf88-4a20-9550-24ef94e0325e",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Yngre bilist sigtes for at stikke af fra hjælpeløs mand efter ulykke",
+          "url": "https://www.kristeligt-dagblad.dk/yngre-bilist-sigtes-stikke-af-fra-hjaelpeloes-mand-efter-ulykke",
+          "published_at": "2026-12-06T08:38:42.000000Z",
+          "content_hash": "sha256:6142cd79cb276ef973e01a4e82325b94dd897bfc02c57ebdf15ed0058bfa0297",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/krimi/2026-12-06-bilist-efterladt-hjaelpeloes-efter-frontalt-sammenstoed",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Bilist efterladt hjælpeløs efter frontalt sammenstød",
+          "url": "https://nyheder.tv2.dk/krimi/2026-12-06-bilist-efterladt-hjaelpeloes-efter-frontalt-sammenstoed",
+          "published_at": "2026-12-06T09:25:11.000000Z",
+          "content_hash": "sha256:c5f781474901facd9eeafefacc5a95a5bceca87ba7b78b0c6433f8c785d39299",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:532774e8-a686-42c7-8f2f-cb30f2e11f36",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Bilist sigtes for at stikke af fra hjælpeløs mand",
+          "url": "https://www.dr.dk/nyheder/seneste/bilist-sigtes-stikke-af-fra-hjaelpeloes-mand",
+          "published_at": "2026-12-06T09:13:27.000000Z",
+          "content_hash": "sha256:953c74382d19cebc25d95c0ec3de7ab48a2b6bb67b7bee3ea2fb49de83b64939",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "vestas-blade-breaks-kust-west",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Blade breaks on Vestas turbine at Dutch offshore wind farm",
+        "body": {},
+        "lede": {
+          "text": "A blade on a Vestas turbine at Kust West, a Dutch offshore wind farm, broke and shed parts while the turbine was running, the wind turbine maker said in a statement on Sunday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "58fcb55e-535b-458e-b614-3ffeb7ab6942",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Vindmøllevinge knækkede på Vestas-mølle og dele løsrev sig",
+          "url": "https://www.kristeligt-dagblad.dk/vindmoellevinge-knaekkede-paa-vestas-moelle-og-dele-loesrev-sig",
+          "published_at": "2026-12-06T21:09:27.000000Z",
+          "content_hash": "sha256:493ffd048d1c73b1638a9e03f98b1c752677238c1f79d917dbebf74f3ddc50d3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:6dc6a419-d852-5189-9a36-b1b40d911dd1",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Vindmøllevinge knækkede på Vestas-mølle og dele løsrev sig",
+          "url": "https://www.berlingske.dk/business/vindmoellevinge-knaekkede-paa-vestas-moelle-og-dele-loesrev-sig",
+          "published_at": "2026-12-06T21:23:43.000000Z",
+          "content_hash": "sha256:66d34ab302ea4141b6885adc97da586bae8e991fabdb3c497c928a0217329d3f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "euro-2028-draw-switzerland-scotland",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Sport",
+      "copy": {
+        "headline": "Denmark will face Switzerland and Scotland in Euro 2028 qualifying",
+        "body": {},
+        "lede": {
+          "text": "Denmark will play Switzerland, Scotland, Latvia and Malta in qualifying for Euro 2028 after Sunday's draw in Belfast, and Brian Riemer, the national team's head coach, declines to call his side favourites.",
+          "sources": [
+            "dr",
+            "politiken",
+            "berlingske",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d5f72ab3-c92a-491a-a094-d9518fd7e571",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Brian Riemer frasiger sig favoritværdighed i 'dynamitgruppe'",
+          "url": "https://www.dr.dk/sporten/fodbold/landsholdet/hvordan-bliver-danmarks-vej-til-em",
+          "published_at": "2026-12-06T18:48:00.000000Z",
+          "content_hash": "sha256:9e77d309198ae82f2ca783a8b247f3ee3d837c8175a7948ee035249a722a3d6c",
+          "primary": true
+        },
+        {
+          "source": "politiken",
+          "source_id": "11087957",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "»Lidt af en dynamitgruppe«: Danmarks modstandere i EM-kvalifikationen er fundet",
+          "url": "https://politiken.dk/sport/fodbold/art11087957/Danmarks-modstandere-i-EM-kvalifikationen-er-fundet",
+          "published_at": "2026-12-06T18:14:37.000000Z",
+          "content_hash": "sha256:319ac3502b47ca790e6d07e65c66fd62c6f37cbb1a52c02028a6d3c4307d19cc",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:11949540-e5ed-53bb-b8b8-04efababb284",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Danmark møder Schweiz og Skotland i EM-kvalifikationen",
+          "url": "https://www.berlingske.dk/sport/danmark-moeder-schweiz-og-skotland-i-em-kvalifikationen",
+          "published_at": "2026-12-06T17:54:48.000000Z",
+          "content_hash": "sha256:cc09e214eb02f2bb46b61ce0346234ea7998d9b6e30f81099bae8160c4aa272f",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cjn503wx9qnyo",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-06T18:56:29.000000Z",
+          "content_hash": "sha256:55a90a130f7faa823738fc0855ff60d249ec07be2f34be5e64b039673b5e9c6a",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/football/2026/dec/06/england-sweden-israel-norway-euro-2028-qualifiers-graham-potter",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Tuchel optimistic over Kane’s fitness and England’s Euro 2028 qualifying draw",
+          "url": "https://www.theguardian.com/football/2026/dec/06/england-sweden-israel-norway-euro-2028-qualifiers-graham-potter",
+          "published_at": "2026-12-06T18:57:30.000000Z",
+          "content_hash": "sha256:c6fced6896315f00e9436414ee5c6a7cfcaf48b5b45dca7e2c2bfdb56711e00c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "hundred-schools-named-monday",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Education",
+      "copy": {
+        "headline": "Government names 100 schools for extra help on Monday",
+        "body": {},
+        "lede": {
+          "text": "The government presents the 100 public schools that will get extra money and help to raise pupils' Danish and maths at 08:15 on Monday; some head teachers fear the list's consequences, Politiken writes.",
+          "sources": [
+            "via_ritzau",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11087466",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Offentliggørelsen af »forfærdelig« liste lander mandag. Skoleledere frygter dens følger",
+          "url": "https://politiken.dk/danmark/art11087466/Offentligg%C3%B8relsen-af-%C2%BBforf%C3%A6rdelig%C2%AB-liste-lander-mandag.-Skoleledere-frygter-dens-f%C3%B8lger",
+          "published_at": "2026-12-06T14:31:22.000000Z",
+          "content_hash": "sha256:d294d3a6d590dc0d26b339d15c8750bff218cf10c57bae9cd4728e8c2f9f861d",
+          "primary": true
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15331685/?publisherId=13559324&lang=da",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Regeringen præsenterer massiv indsats for hundrede skoler",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15331685/regeringen-praesenterer-massiv-indsats-for-hundrede-skoler?lang=da",
+          "published_at": "2026-12-06T11:00:00.000000Z",
+          "content_hash": "sha256:385ab5bfcf52550690748aa9de59b0b67010db641ba010d615bc0f7ec1f86d91",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "sipri-arms-sales-record-2025",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Arms makers' sales hit a record as war in Ukraine lifts European demand",
+        "body": {},
+        "lede": {
+          "text": "The world's 100 largest arms makers had record sales of 766 billion dollars in 2025, up 7.7 per cent, the Stockholm International Peace Research Institute says; European firms grew fastest, by 13 per cent.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "69923316-7203-46ba-927b-1b6ad4c5de05",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Rapport: Krig i Ukraine driver europæisk våbensalg til rekord",
+          "url": "https://www.kristeligt-dagblad.dk/udland/rapport-krig-i-ukraine-driver-europaeisk-vaabensalg-til-rekord",
+          "published_at": "2026-12-07T01:19:15.000000Z",
+          "content_hash": "sha256:db388b0ee910068cb0bd2d3207fac9cd76d792c52b0346252ba38f248e1227f4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a7163e11-f3b3-504c-aa25-44645ec551ab",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Rapport: Krig i Ukraine driver europæisk våbensalg til rekord",
+          "url": "https://www.berlingske.dk/internationalt/rapport-krig-i-ukraine-driver-europaeisk-vaabensalg-til-rekord",
+          "published_at": "2026-12-07T02:05:50.000000Z",
+          "content_hash": "sha256:871038b11e8a80c8550f4364a3f46b009d7cc021ea7e6b951d1e28fa2d8d4fe9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "machado-motorcade-stoned-guanare",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Government supporters stone Venezuelan opposition leader's motorcade",
+        "body": {},
+        "lede": {
+          "text": "Government supporters threw stones and bottles at the motorcade of María Corina Machado, Venezuela's opposition leader and a Nobel Peace Prize winner, on her way to mass in Guanare, a city in western Venezuela.",
+          "sources": [
+            "dr",
+            "berlingske",
+            "ft"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7a898839-aa22-4f5a-807a-74d883c362db",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Bilkortege med Nobels Fredspris-vinder angrebet med sten",
+          "url": "https://www.dr.dk/nyheder/udland/bilkortege-med-nobels-fredspris-vinder-angrebet-med-sten",
+          "published_at": "2026-12-06T06:30:39.000000Z",
+          "content_hash": "sha256:95081f05df395e88b056c53b5fe79f262bf97e0e709f7c09928b433fabc23cae",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:ceb83397-481b-5761-a4f1-ccdd6a6caa33",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Bilkortege med vinder af Nobels fredspris angrebet med sten i Venezuela",
+          "url": "https://www.berlingske.dk/internationalt/bilkortege-med-vinder-af-nobels-fredspris-angrebet-med-sten-i-venezuela",
+          "published_at": "2026-12-06T02:31:45.000000Z",
+          "content_hash": "sha256:6a79deb5bae302bfd3d8c440b8a7f1c213a8e9f841fc3231fd0e9db8b938baba",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "3dd918ca-96f1-411c-82fb-02266c68574c",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Venezuelan opposition leader Machado targeted by violent protesters",
+          "url": "https://www.ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c",
+          "published_at": "2026-12-06T00:49:53.000000Z",
+          "content_hash": "sha256:726a13186ac8690eb1fa15233b629d95bc4f54465c9a0fd611c7b2833e843a17",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "haaning-sells-take-the-money-notes",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Artist behind 'Take the Money and Run' sells the notes for 10,000 kroner each",
+        "body": {},
+        "lede": {
+          "text": "Jens Haaning, a Danish conceptual artist, is selling the 530 thousand-kroner notes from his 2021 work 'Take the Money and Run' for 10,000 kroner each, framed, in Vordingborg, a town in southern Zealand.",
+          "sources": [
+            "berlingske",
+            "tv2"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:1fb1f13e-820d-5a0e-a8af-4964223ed8e7",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Han tog pengene og løb. Nu sælger Jens Haaning dem videre for 10.000 kroner stykket",
+          "url": "https://www.berlingske.dk/indland/han-tog-pengene-og-loeb-nu-saelger-jens-haaning-dem-videre-for-10000-kroner-stykket",
+          "published_at": "2026-12-06T17:15:46.000000Z",
+          "content_hash": "sha256:24638c3cfb374ecac997b83f5d07d2573cde9fca8842498364a3a077b466c832",
+          "primary": true
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/samfund/2026-12-06-dansker-gik-verden-rundt-nu-bliver-530000-forsvundne-kroner-udstillet-og-solgt-som-kunst",
+          "input_id": "export-2026-12-07-0430",
+          "original_title": "Dansker gik verden rundt – nu bliver 530.000 forsvundne kroner udstillet og solgt som kunst",
+          "url": "https://nyheder.tv2.dk/samfund/2026-12-06-dansker-gik-verden-rundt-nu-bliver-530000-forsvundne-kroner-udstillet-og-solgt-som-kunst",
+          "published_at": "2026-12-06T10:20:58.000000Z",
+          "content_hash": "sha256:110efe56e2277f865bfb1db9e505cd0864e39f639c1c780b21896c394ee88f8b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "allergy-one-in-four-danes-report",
+      "defence-6-7-billion-unspent-ukraine",
+      "stojberg-wants-denmark-out-of-echr",
+      "nationalbank-writes-off-3-2-billion-notes",
+      "us-exchanges-trade-23-hours",
+      "insurers-add-digital-fraud-cover",
+      "theta-danish-social-platform-launches",
+      "f16-hormuz-hit-by-us-aircraft",
+      "schumer-will-not-run-2028",
+      "cia-director-putin-diplomacy-spring",
+      "drone-hits-riyadh-faisaliah-tower",
+      "intruder-at-ebba-busch-home",
+      "hamas-qassam-chief-sabih-killed",
+      "aars-crash-driver-fled-charged",
+      "vestas-blade-breaks-kust-west",
+      "euro-2028-draw-switzerland-scotland",
+      "hundred-schools-named-monday",
+      "sipri-arms-sales-record-2025",
+      "machado-motorcade-stoned-guanare",
+      "haaning-sells-take-the-money-notes"
+    ]
+  }
+}

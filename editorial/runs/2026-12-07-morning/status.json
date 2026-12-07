@@ -1,0 +1,224 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-07-morning",
+ "cutoff_at": "2026-12-07T04:30:00.000000Z",
+ "started_at": "2026-12-07T04:30:04.696402Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-12-07T04:30:04.996487Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-12-07T04:30:04.996882Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-12-07T04:30:05.359918Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-12-07T04:15:05.836243Z",
+   "age_minutes": 15.0
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-12-07T04:31:10.434638Z",
+   "articles": 2661,
+   "feeds": 132,
+   "failed_feeds": 0
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-12-07T04:31:10.686200Z",
+   "editions": [
+    "2026-12-06-morning",
+    "2026-12-05-morning",
+    "2026-12-04-morning",
+    "2026-12-03-morning",
+    "2026-12-02-morning",
+    "2026-12-01-morning",
+    "2026-11-30-morning",
+    "2026-11-29-morning",
+    "2026-11-28-morning",
+    "2026-11-27-morning",
+    "2026-11-26-morning",
+    "2026-11-25-morning",
+    "2026-11-24-morning",
+    "2026-11-23-morning"
+   ],
+   "threads": 25,
+   "next_edition_number": 63
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-12-07T04:36:04.952183Z",
+   "session": {
+    "provider": "claude",
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 294.0,
+    "model": "claude-opus-5-5",
+    "resolved_model": "claude-opus-5-5",
+    "effort": "medium",
+    "cli_version": "2.1.337 (Claude Code)",
+    "auth": "token",
+    "session_id": "906b8eb8-3324-44e2-b893-60b960e1e00f",
+    "num_turns": 32,
+    "duration_ms": 293049,
+    "total_cost_usd": 3.6997134,
+    "usage": {
+     "input_tokens": 56,
+     "output_tokens": 31222,
+     "cache_read_tokens": 3485351,
+     "cache_write_tokens": 232303,
+     "total_tokens": 3748932
+    },
+    "subtype": "success",
+    "permission_denials": [
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01W8kqEgfbkWg5nukcvifo6G",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --help"
+      }
+     }
+    ],
+    "result": "The desk work for the 2026-12-07 morning edition is finished. The selection and the editorial log (`NOTES.md`) are in the run directory, and the runner takes it from here to write, check and publish.\n\n- **Clusters:** I grouped the window into 48 events. A subagent attached the foreign outlets that covered them, and the cluster check removed and split nothing. Everything was polled: 132 feeds at 17 publishers, 2,661 articles.\n- **Lead:** Eisenkot telling Israel's president he can form a government, which sets up a Knesset vote that would remove Netanyahu. This departs from the ranking, which put it 42nd. I led with it because six Danish outlets carried it (more than any other event), it was updated at 03:35, and it is a real decision point. The log says the vote has not happened yet.\n- **Secondaries (5):**\n  - One in four Danes has an allergy, now the most common chronic disease.\n  - The armed forces left 6.7 billion kroner unspent, and the money may go to Ukraine.\n  - Inger Støjberg wants Denmark out of the European rights convention entirely. Only two outlets carried it, so I raised it from a brief; it is a new party position.\n  - The central bank (Nationalbanken) wrote off 3.2 billion kroner in banknotes that were never exchanged.\n  - US stock exchanges start trading 23 hours a day.\n- **Briefs (15):** eight of them are foreign stories I added by hand: Schumer, the CIA director, Riyadh, Hamas, Machado, SIPRI, Vestas and the F-16. The F-16 ran yesterday as a rescue story; today's new fact is that another US aircraft probably shot it down. The Euro 2028 draw is the only sport story.\n- **Left out:** I dropped four stories that were within the budget because they were thin or routine: a Viborg drug remand, an Aarhus pirate-taxi robbery, Støjberg's \"mess\" remark about the blue bloc, and Copenhagen's new pedestrian street, which had headlines only. I also dropped nine one-outlet features.\n\nThe recurring problem, flagged in the log again: the 0.7 world weight ranks one-outlet Danish features above foreign events that every Danish newsroom covered. That is why the lead and eight briefs had to be promoted by hand.\n\nThe foreign articles in the story sources come straight from the subagent. I didn't check that each foreign publisher appears only once per story, so the \"one article per publisher\" rule may be broken there."
+   },
+   "stories": 21,
+   "provider": "claude",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-12-07T04:37:54.070270Z",
+   "stories": 21,
+   "sessions": 23,
+   "cost_usd": 3.965,
+   "usage": {
+    "input_tokens": 92,
+    "output_tokens": 42397,
+    "cache_read_tokens": 218490,
+    "cache_write_tokens": 384127,
+    "total_tokens": 645106
+   },
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-12-07T04:42:57.009137Z",
+   "rounds": 1,
+   "struck": 1,
+   "send_back": [],
+   "fallen": [],
+   "resumed": false,
+   "provider": "codex",
+   "model": "gpt-6.2-sol"
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-12-07T04:42:57.242665Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-12-07T04:43:07.416200Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-12-07T04:43:07.600678Z",
+   "activated": true,
+   "web_stories": 21
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-12-07T04:43:07.606800Z",
+   "touched": 4,
+   "total": 48
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-12-07T04:43:11.431753Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-12-07T04:43:11.442836Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-07-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:7e32a35253227d1282855000dfe8fe95059a33f359fb310163abc932f24255e1",
+   "path": "n/2026-12-07-morning/"
+  },
+  "receipt": {
+   "sequence": 63,
+   "manifest_sha256": "sha256:7e32a35253227d1282855000dfe8fe95059a33f359fb310163abc932f24255e1",
+   "web_story_ids": [
+    "eisenkot-tells-herzog-government-ready",
+    "allergy-one-in-four-danes-report",
+    "defence-6-7-billion-unspent-ukraine",
+    "stojberg-wants-denmark-out-of-echr",
+    "nationalbank-writes-off-3-2-billion-notes",
+    "us-exchanges-trade-23-hours",
+    "insurers-add-digital-fraud-cover",
+    "theta-danish-social-platform-launches",
+    "f16-hormuz-hit-by-us-aircraft",
+    "schumer-will-not-run-2028",
+    "cia-director-putin-diplomacy-spring",
+    "drone-hits-riyadh-faisaliah-tower",
+    "intruder-at-ebba-busch-home",
+    "hamas-qassam-chief-sabih-killed",
+    "aars-crash-driver-fled-charged",
+    "vestas-blade-breaks-kust-west",
+    "euro-2028-draw-switzerland-scotland",
+    "hundred-schools-named-monday",
+    "sipri-arms-sales-record-2025",
+    "machado-motorcade-stoned-guanare",
+    "haaning-sells-take-the-money-notes"
+   ]
+  }
+ },
+ "roles": {
+  "editor": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "writer": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "checker": {
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  }
+ },
+ "cli_versions": {
+  "claude": "2.1.337 (Claude Code)",
+  "codex": "codex-cli 0.172.0"
+ },
+ "updated_at": "2026-12-07T04:43:11.442968Z",
+ "elapsed_s": 786.7
+}
