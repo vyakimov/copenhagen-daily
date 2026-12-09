@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-09-morning",
+ "cutoff_at": "2026-12-09T04:30:00.000000Z",
+ "started_at": "2026-12-09T04:30:08.725600Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-12-09T04:30:09.009801Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-12-09T04:30:09.010189Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-12-09T04:30:09.390749Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-12-09T04:18:57.596819Z",
+   "age_minutes": 11.2
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-12-09T04:31:16.470452Z",
+   "articles": 3276,
+   "feeds": 132,
+   "failed_feeds": 0
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-12-09T04:31:16.711746Z",
+   "editions": [
+    "2026-12-08-morning",
+    "2026-12-07-morning",
+    "2026-12-06-morning",
+    "2026-12-05-morning",
+    "2026-12-04-morning",
+    "2026-12-03-morning",
+    "2026-12-02-morning",
+    "2026-12-01-morning",
+    "2026-11-30-morning",
+    "2026-11-29-morning",
+    "2026-11-28-morning",
+    "2026-11-27-morning",
+    "2026-11-26-morning",
+    "2026-11-25-morning"
+   ],
+   "threads": 26,
+   "next_edition_number": 65
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-12-09T04:36:39.200000Z",
+   "session": {
+    "provider": "claude",
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 322.1,
+    "model": "claude-opus-5-5",
+    "resolved_model": "claude-opus-5-5",
+    "effort": "medium",
+    "cli_version": "2.1.340 (Claude Code)",
+    "auth": "token",
+    "session_id": "5e179017-cb9c-498f-8f7c-98e1c240645c",
+    "num_turns": 53,
+    "duration_ms": 320994,
+    "total_cost_usd": 4.4574616,
+    "usage": {
+     "input_tokens": 70,
+     "output_tokens": 34620,
+     "cache_read_tokens": 5643547,
+     "cache_write_tokens": 250972,
+     "total_tokens": 5929209
+    },
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "I've finished the desk step for 2026-12-09-morning. The run directory now has `clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json` and `NOTES.md`, and the runner can write the stories. The cluster check came back clean, but I didn't look up the AfD story's own rank or the decisions on the two clusters I expect to count as already covered. Those are guesses, and the log says so.\n\n**The paper:** 20 stories, from a window of 3,276 articles. All 132 feeds were polled and none failed.\n- **Lead:** the armed forces move from tanks to drones. It ranked first, and six Danish outlets carried it.\n- **Secondaries:**\n  - The AfD wins its first German state premiership, in Saxony-Anhalt.\n  - A political deal sets state aid of up to 26.2 billion kroner for the Nordsøen Syd wind farm.\n  - Two men get life sentences for recruiting Swedish hitmen.\n  - Police make arrests nationwide after watching drug sales in Signal groups.\n  - Parents protest at Christiansborg over daycare.\n- **Briefs:** 14.\n\n**Where I departed from the ranking:**\n- **The AfD story.** Seven Danish outlets carried it, the most of any story today, but the scorer ranked it outside the budget because world news is weighted lower. It is also the outcome of the vote yesterday's edition previewed.\n- **Section balance.** 21 of the scorer's top 24 were Denmark-section stories, against the handbook's limit of half the page. I brought in four foreign or energy briefs: Nvidia chips smuggled through Denmark, the economic advisers' finding that nuclear power is too expensive, Ocasio-Cortez's Senate run, and the Houthi strike on a Riyadh skyscraper. To make room I dropped nine lower-ranked domestic stories, each listed in the log.\n\n**Problems along the way:**\n- The check first broke up the AfD cluster for being too large, at 37 articles. I cut it to the result of the second vote and its coverage, then checked again.\n- The helper that matched foreign outlets to stories gave one article (137) to two unrelated events, so I removed it from both."
+   },
+   "stories": 20,
+   "provider": "claude",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-12-09T04:38:27.575313Z",
+   "stories": 20,
+   "sessions": 22,
+   "cost_usd": 3.8729,
+   "usage": {
+    "input_tokens": 88,
+    "output_tokens": 42364,
+    "cache_read_tokens": 206196,
+    "cache_write_tokens": 373001,
+    "total_tokens": 621649
+   },
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-12-09T04:45:06.869588Z",
+   "rounds": 2,
+   "struck": 2,
+   "send_back": [
+    "defence-drones-replace-tanks",
+    "kristersson-frederiksen-copenhagen-visit",
+    "vismaend-nuclear-not-profitable"
+   ],
+   "fallen": [],
+   "resumed": false,
+   "provider": "codex",
+   "model": "gpt-6.2-sol"
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-12-09T04:45:07.124466Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-12-09T04:45:15.735194Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-12-09T04:45:15.917878Z",
+   "activated": true,
+   "web_stories": 20
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-12-09T04:45:15.922875Z",
+   "touched": 3,
+   "total": 50
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-12-09T04:45:19.674976Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-12-09T04:45:19.691577Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-09-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:0c31f99915b448666579410ce74e28715df73bddbc28fde90a37e4585ca2e193",
+   "path": "n/2026-12-09-morning/"
+  },
+  "receipt": {
+   "sequence": 65,
+   "manifest_sha256": "sha256:0c31f99915b448666579410ce74e28715df73bddbc28fde90a37e4585ca2e193",
+   "web_story_ids": [
+    "defence-drones-replace-tanks",
+    "afd-wins-first-state-premiership",
+    "nordsoen-syd-aid-26-billion",
+    "hitman-recruiters-get-life",
+    "signal-drug-groups-nationwide-raid",
+    "boerneoproeret-christiansborg-protest",
+    "venstre-pay-data-centre-neighbours",
+    "theta-86000-users-two-days",
+    "kristersson-frederiksen-copenhagen-visit",
+    "moderaterne-pesticide-ban-ten-years",
+    "aalborg-law-exam-answers-leaked",
+    "pama-porridge-rice-beetle-recall",
+    "snow-whole-country-this-week",
+    "donor-children-case-heard",
+    "nyc-subway-guard-after-cook-killed",
+    "physical-book-sales-nine-million",
+    "nvidia-chips-smuggled-through-denmark",
+    "vismaend-nuclear-not-profitable",
+    "aoc-runs-for-senate-not-president",
+    "houthis-hit-kingdom-centre-riyadh"
+   ]
+  }
+ },
+ "roles": {
+  "editor": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "writer": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "checker": {
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  }
+ },
+ "cli_versions": {
+  "claude": "2.1.340 (Claude Code)",
+  "codex": "codex-cli 0.172.0"
+ },
+ "updated_at": "2026-12-09T04:45:19.691720Z",
+ "elapsed_s": 911.0
+}
