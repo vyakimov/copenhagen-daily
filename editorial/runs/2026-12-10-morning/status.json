@@ -1,0 +1,221 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-10-morning",
+ "cutoff_at": "2026-12-10T04:30:00.000000Z",
+ "started_at": "2026-12-10T04:30:05.688938Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-12-10T04:30:06.047239Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-12-10T04:30:06.047690Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-12-10T04:30:06.417086Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-12-10T04:16:38.464451Z",
+   "age_minutes": 13.5
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-12-10T04:31:17.155704Z",
+   "articles": 3865,
+   "feeds": 132,
+   "failed_feeds": 0
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-12-10T04:31:17.436427Z",
+   "editions": [
+    "2026-12-09-morning",
+    "2026-12-08-morning",
+    "2026-12-07-morning",
+    "2026-12-06-morning",
+    "2026-12-05-morning",
+    "2026-12-04-morning",
+    "2026-12-03-morning",
+    "2026-12-02-morning",
+    "2026-12-01-morning",
+    "2026-11-30-morning",
+    "2026-11-29-morning",
+    "2026-11-28-morning",
+    "2026-11-27-morning",
+    "2026-11-26-morning"
+   ],
+   "threads": 24,
+   "next_edition_number": 66
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-12-10T04:37:40.937291Z",
+   "session": {
+    "provider": "claude",
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 383.1,
+    "model": "claude-opus-5-5",
+    "resolved_model": "claude-opus-5-5",
+    "effort": "medium",
+    "cli_version": "2.1.341 (Claude Code)",
+    "auth": "token",
+    "session_id": "552dcbcd-2b3e-4dc6-af04-a7e342b57375",
+    "num_turns": 66,
+    "duration_ms": 381829,
+    "total_cost_usd": 5.415766200000003,
+    "usage": {
+     "input_tokens": 86,
+     "output_tokens": 40996,
+     "cache_read_tokens": 7404671,
+     "cache_write_tokens": 300564,
+     "total_tokens": 7746317
+    },
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "The desk run for 2026-12-10-morning is complete and the runner can take over. I wrote `clusters.json`, `selection.json` and `NOTES.md`, and the tools produced `clusters-checked.json` and `ranking.json`. I didn't build or check the selection with any tool beyond those steps; the runner validates it when it writes and builds the edition.\n\n**The edition:** 23 stories (one lead, five secondaries, 17 briefs), under the 24-story limit.\n- **Lead:** the deal giving 261,000 pensioners a monthly supplement, about 150,000 of them at least 1,000 kroner more. The Social Democrats (S) and Socialist People's Party (SF) dropped the wider elderly cheque they promised before the election. The ranking put it fourth, a hair behind three stories tied on breadth. I led with it because it is a decision that reaches the most people at home, and six scoring outlets reported it.\n- **Secondaries:** the deal to build electricity grid up to three years faster; the US Federal Reserve raising rates despite Trump; TV 2 admitting it pressured Rasmus Wallbridge; the critical Microsoft IIS server flaw; Christian Eriksen retiring.\n- The TV 2 story ranked first but runs as a secondary, because TV 2 presents its inquiry's full conclusions on Thursday, after the cutoff.\n- **Briefs:** nine domestic items, plus eight brought in from outside the budget: the Israeli government vote, the US stopgap funding bill, the charges against a Megaspeed-linked businessman for smuggling Nvidia chips, the FBI meetings in Moscow, the Nigeria kidnapping, the EU proposal to ban caged hens, Spotify's job cuts, and the prime minister's visit to troops in Latvia.\n\n**Things to know:**\n- **Too many Denmark stories.** 23 of the ranking's top 24 were in the Denmark section, and the handbook caps a section at half the page. That is why the eight briefs above came in from outside the budget. Each has its reason in `selection.json`.\n- **World stories score low.** Their 0.7 section weight pushes them down even with wide coverage: the Megaspeed story, carried by six scoring outlets, ranked only 38th. That seemed wrong, and I said so in the log.\n- **Fed cluster resized.** The validator dissolved my first Fed cluster as too large at 32 articles. I cut it to the dated reports and the foreign outlets covering the decision, then re-ran the check.\n- **One split I disagree with.** The validator removed Berlingske's dated article from the cluster about Ukraine's casualty ratio. That story didn't run, so it changed nothing today.\n- **Dropped despite ranking well:** the Copenhagen mayor's sweatshirt row, the Ukendt Kunstner sell-out, Jennifer Lopez's festival booking and Google's year-end search list, because none carries a decision or a consequence. Wallbridge's own interview and Martin Johannes Larsen's post were folded into the one TV 2 story.\n- **One extra shell command.** At the start I listed the run directory with `ls`, which the skill doesn't allow. It only read the directory, and every later command went through the wrapper.\n\nAll 132 feeds at 17 publishers polled, and the coverage note says so."
+   },
+   "stories": 23,
+   "provider": "claude",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-12-10T04:39:36.083812Z",
+   "stories": 23,
+   "sessions": 24,
+   "cost_usd": 4.2975,
+   "usage": {
+    "input_tokens": 96,
+    "output_tokens": 46689,
+    "cache_read_tokens": 227585,
+    "cache_write_tokens": 414722,
+    "total_tokens": 689092
+   },
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-12-10T04:45:05.912196Z",
+   "rounds": 2,
+   "struck": 0,
+   "send_back": [
+    "invisible-parking-fines-continue",
+    "tunisia-embassy-king-opens"
+   ],
+   "fallen": [],
+   "resumed": false,
+   "provider": "codex",
+   "model": "gpt-6.2-sol"
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-12-10T04:45:06.166843Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-12-10T04:45:15.476393Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-12-10T04:45:15.657918Z",
+   "activated": true,
+   "web_stories": 23
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-12-10T04:45:15.663648Z",
+   "touched": 6,
+   "total": 50
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-12-10T04:45:19.468327Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-12-10T04:45:19.503884Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-10-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:66aaebfbd67c4979de029869c736b41169dd6b8005bc0e40bf4c3ccee35331de",
+   "path": "n/2026-12-10-morning/"
+  },
+  "receipt": {
+   "sequence": 66,
+   "manifest_sha256": "sha256:66aaebfbd67c4979de029869c736b41169dd6b8005bc0e40bf4c3ccee35331de",
+   "web_story_ids": [
+    "pensioners-1000-kroner-supplement",
+    "grid-build-three-years-faster",
+    "fed-hikes-despite-trump-dec9",
+    "tv2-admits-wallbridge-pressure",
+    "microsoft-iis-patch-warning",
+    "eriksen-ends-career",
+    "aarhus-scraps-brabrand-light-rail",
+    "crisis-leaflet-sent-to-minors",
+    "invisible-parking-fines-continue",
+    "sigurd-barrett-dr-refuses-cut",
+    "tunisia-embassy-king-opens",
+    "covid-flu-rising-december",
+    "willerslev-steps-back-outside-work",
+    "sundance-pigedyr-kvinde-ukendt",
+    "nadine-citizenship-returned",
+    "frederiksen-camp-valdemar-visit",
+    "eisenkot-names-ministers-utj",
+    "us-house-passes-stopgap",
+    "megaspeed-chip-smuggling-charge",
+    "fbi-patel-moscow-meetings",
+    "nigeria-kogi-pupils-kidnapped",
+    "eu-cage-ban-proposal",
+    "spotify-cuts-400-jobs"
+   ]
+  }
+ },
+ "roles": {
+  "editor": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "writer": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "checker": {
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  }
+ },
+ "cli_versions": {
+  "claude": "2.1.341 (Claude Code)",
+  "codex": "codex-cli 0.172.0"
+ },
+ "updated_at": "2026-12-10T04:45:19.504071Z",
+ "elapsed_s": 913.8
+}
