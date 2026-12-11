@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-11-morning",
+ "cutoff_at": "2026-12-11T04:30:00.000000Z",
+ "started_at": "2026-12-11T04:30:05.475184Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-12-11T04:30:05.782433Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-12-11T04:30:05.782848Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-12-11T04:30:06.100929Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-12-11T04:24:27.084383Z",
+   "age_minutes": 5.7
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-12-11T04:31:15.633354Z",
+   "articles": 4258,
+   "feeds": 132,
+   "failed_feeds": 1
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-12-11T04:31:15.914490Z",
+   "editions": [
+    "2026-12-10-morning",
+    "2026-12-09-morning",
+    "2026-12-08-morning",
+    "2026-12-07-morning",
+    "2026-12-06-morning",
+    "2026-12-05-morning",
+    "2026-12-04-morning",
+    "2026-12-03-morning",
+    "2026-12-02-morning",
+    "2026-12-01-morning",
+    "2026-11-30-morning",
+    "2026-11-29-morning",
+    "2026-11-28-morning",
+    "2026-11-27-morning"
+   ],
+   "threads": 24,
+   "next_edition_number": 67
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-12-11T04:37:24.379273Z",
+   "session": {
+    "provider": "claude",
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 368.0,
+    "model": "claude-opus-5-5",
+    "resolved_model": "claude-opus-5-5",
+    "effort": "medium",
+    "cli_version": "2.1.341 (Claude Code)",
+    "auth": "token",
+    "session_id": "eed2a96a-1130-4294-b89a-cc755b996a32",
+    "num_turns": 60,
+    "duration_ms": 364268,
+    "total_cost_usd": 5.411561,
+    "usage": {
+     "input_tokens": 68,
+     "output_tokens": 37936,
+     "cache_read_tokens": 6398511,
+     "cache_write_tokens": 325097,
+     "total_tokens": 6761612
+    },
+    "subtype": "success",
+    "permission_denials": [],
+    "result": "The desk work for 2026-12-11-morning is finished. `clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json` and `NOTES.md` are in the run directory, and the runner can write and publish from here. The edition has 22 stories: 1 lead, 5 secondaries and 16 briefs.\n\n- **Lead:** TV 2's internal inquiry into \"Alle elsker Rasmus\". Eight Danish outlets carried it and it ranked first.\n- **Secondaries:** Rasmus Wallbridge's first interview, the minister's warning that the cyber threat is the most serious ever, Eisenkot sworn in as Israel's prime minister, the defence expert committee's finding of no overall strategy, and the epx agreement.\n- **Biggest departure from the ranking:** The ranking put 22 Denmark-section stories in its top 24, and world stories fell outside the budget only because they are weighted at 0.7. I brought in Eisenkot (ranked 39th, with a raw score of 0.97), the EU budget summit moved to January, von der Leyen not seeking a third term, Putin's press conference and November inflation. To make room, I dropped eight lower-ranked domestic items, including Peter Skaarup's new job, the AGF–Twente fan fight and the Christmas-party injury piece.\n- **Same affair, three items:** The firing of the TV 2 editor ranked third but runs as a brief, so one affair doesn't take three full stories.\n\nThings that went off the normal path:\n- **Oversized cluster:** The validator dissolved my first TV 2 inquiry cluster for size (39 articles). I trimmed it to 27 core reports and re-ran the check, which came back clean. The left-out live blogs and explainers are now singletons.\n- **Steps out of order:** I ran the scorer once before reading the checked clusters. I then re-ran the check and the scorer, so the files on disk come from the clean run.\n- **Foreign outlets:** The subagent offered three articles (59, 1136, 1732) for two different Nvidia clusters. I attached them to neither.\n- **Sport not checked:** I never confirmed how the Conference League and women's handball clusters ranked, so sport isn't on the page; the log says so.\n- **Coverage note:** It says 131 of 132 feeds polled, because Børsen's breaking-news feed failed."
+   },
+   "stories": 22,
+   "provider": "claude",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-12-11T04:39:07.032747Z",
+   "stories": 22,
+   "sessions": 23,
+   "cost_usd": 4.0331,
+   "usage": {
+    "input_tokens": 92,
+    "output_tokens": 39439,
+    "cache_read_tokens": 221591,
+    "cache_write_tokens": 399952,
+    "total_tokens": 661074
+   },
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-12-11T04:44:41.426257Z",
+   "rounds": 2,
+   "struck": 3,
+   "send_back": [
+    "amedia-buys-into-sermitsiaq"
+   ],
+   "fallen": [],
+   "resumed": false,
+   "provider": "codex",
+   "model": "gpt-6.2-sol"
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-12-11T04:44:41.681658Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-12-11T04:44:50.850530Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-12-11T04:44:51.035806Z",
+   "activated": true,
+   "web_stories": 22
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-12-11T04:44:51.041888Z",
+   "touched": 6,
+   "total": 50
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-12-11T04:44:55.017067Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-12-11T04:44:55.032866Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-11-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:c9a6d29248c3ff9e71d19cbf98d6fffe8e90ec963915a3f6ae50feaebe2c15e6",
+   "path": "n/2026-12-11-morning/"
+  },
+  "receipt": {
+   "sequence": 67,
+   "manifest_sha256": "sha256:c9a6d29248c3ff9e71d19cbf98d6fffe8e90ec963915a3f6ae50feaebe2c15e6",
+   "web_story_ids": [
+    "tv2-inquiry-admits-ethical-failures",
+    "wallbridge-says-no-fee-was-tenth",
+    "bech-nielsen-gravest-cyber-threat",
+    "eisenkot-sworn-in-netanyahu-out",
+    "defence-365-billion-no-strategy",
+    "epx-four-branches-agreed",
+    "tv2-fires-rasmus-idea-editor",
+    "copenhagen-flats-fourth-monthly-fall",
+    "eu-budget-summit-moved-to-january",
+    "von-der-leyen-rules-out-third-term",
+    "putin-no-plan-to-attack-europe",
+    "inflation-2-3-november-power",
+    "politico-ranks-frederiksen-tenth",
+    "greenland-in-dark-on-us-bases",
+    "la-wants-no-permanent-residence",
+    "police-addresses-shared-after-raid",
+    "naser-khader-becomes-priest",
+    "amedia-buys-into-sermitsiaq",
+    "bronshoj-ex-wife-killer-life",
+    "wolt-fined-1-5-million",
+    "wired-passport-data-exposed",
+    "lootboxes-raise-gambling-risk"
+   ]
+  }
+ },
+ "roles": {
+  "editor": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "writer": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "checker": {
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  }
+ },
+ "cli_versions": {
+  "claude": "2.1.341 (Claude Code)",
+  "codex": "codex-cli 0.172.0"
+ },
+ "updated_at": "2026-12-11T04:44:55.033056Z",
+ "elapsed_s": 889.6
+}

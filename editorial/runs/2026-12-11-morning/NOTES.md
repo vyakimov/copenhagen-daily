@@ -1,0 +1,11 @@
+# Editorial log: Friday 11 December 2026, morning edition
+
+**Lead: TV 2's inquiry into 'Alle elsker Rasmus'.** Eight scoring outlets carried it, it is a decision with consequences rather than more comment, and it moves a thread the paper has followed since November: the station admits its premise was "ethically irresponsible" and announces eight measures. Rasmus Wallbridge's first interview runs as a secondary, because his account of the fees (a tenth of the money for saying no) is distinct evidence that TV 2 and Drive dispute. The firing of the entertainment editor ranked third but runs as a brief, so that one affair does not take three full stories.
+
+**Secondaries.** Bech-Nielsen's cyber warning and the epx agreement are domestic decisions with wide coverage. The defence committee's finding that 365 billion kroner has no strategy behind it is the third. Eisenkot's swearing-in is my largest departure. It ranked 39th only because the world section weighs 0.7; its base score was 0.97, seven Danish outlets and six foreign titles carried it, and it ends a running thread.
+
+**Briefs.** Copenhagen flat prices, the EU budget summit moved to January, von der Leyen, Putin's press conference, November inflation, the Politico ranking, Greenland on the US bases, LA on permanent residence, the threats against police after the raid, Khader, Amedia and Sermitsiaq, the Brønshøj verdict, Wolt, the Wired passport leak and lootboxes.
+
+**Left out.** Skaarup's new job (rank 8) carries no consequence for readers. The fan fight, the Helsingør stabbing, cormorants, Pokémon laundering, the fraud arrest, airport particles and the Christmas-party injuries (ranks 18 to 24) were dropped for space and balance. The ranking had 22 Denmark-section stories in the top 24, so the world and Europe items came in over them.
+
+**What felt wrong.** The validator dissolved my first inquiry cluster at 39 members. I trimmed it to 27 core reports, and its liveblogs and explainers became singletons. I ran the scorer once before reading the checked clusters, then re-ran check and score cleanly. Sport went unexamined: the Conference League and handball clusters never appeared in the part of the ranking I read.
