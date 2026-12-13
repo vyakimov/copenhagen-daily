@@ -1,0 +1,11 @@
+# Editorial log: Sunday 13 December 2026, morning edition
+
+**Lead: the explosion at the Baric explosives plant near Belgrade.** Seven Danish outlets carried it, more than any other event in the window. The toll rose through Saturday to at least 11 dead and more than 1,600 injured, and the Serbian authorities did not rule out sabotage. The ranking put it third, behind two small steps in the TV 2 thread, which win on thread strength. A settlement and a doubtful premiere date do not outrank a disaster on this scale. Four foreign titles are attached.
+
+**Secondaries.** TV 2's settlement with Rasmus Wallbridge, and its word that other participants may be compensated, is the new consequence in the thread. Lilly's pill being cleared for diabetes went to six outlets, and it bears directly on Novo. A traffic officer admitting he breached confidentiality with a story about the king was the broadest domestic story, at six publishers. Trump's heated call with Zelensky was promoted from twentieth as the day's step in the US-Ukraine rift. The Frederikshavn mayor's call for the Krudten plant at Elling to learn from Serbia is the Danish angle on the lead.
+
+**Briefs.** The Forræder premiere date (a second thread item, so a brief), pesticide seizures, the overnight snow, the Græse Å diesel spill, the nitrogen minister, Liberal Alliance on riots, the building rules, the defence chief's interview, Copenhagen's Airbnb patrol, the shadow-fleet study, Putin on Zoom, Belgium, Puigdemont, the last House seats, the handball defeat and Antonsen at number one.
+
+**Left out.** I dropped four routine remands and sentences, the Hundested suitcase and two stories from the 11th to keep the denmark section under half the page; the ranking had it at 18 of 24. The Senate vote ran yesterday, so Trump's signature is not a development. Rome, India–Canada, Trump and Xi's dinner, Gotye and the Polish memorial were dropped for space.
+
+**What felt wrong.** I had to cut the Baric cluster from 44 members to fit the cap of 30. The live blogs, Børsen's superseded casualty updates and seven foreign titles are now loose singletons. Frederiksen's condolences sit in a cluster of their own that I rejected, so the writer will not have them unless the lead's sources happen to say so. Two feeds failed to poll.

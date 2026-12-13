@@ -1,0 +1,233 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-13-morning",
+ "cutoff_at": "2026-12-13T04:30:00.000000Z",
+ "started_at": "2026-12-13T04:30:08.797812Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-12-13T04:30:09.111334Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-12-13T04:30:09.111732Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-12-13T04:30:09.434643Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-12-13T04:22:54.889383Z",
+   "age_minutes": 7.2
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-12-13T04:31:21.883850Z",
+   "articles": 3463,
+   "feeds": 132,
+   "failed_feeds": 2
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-12-13T04:31:22.159530Z",
+   "editions": [
+    "2026-12-12-morning",
+    "2026-12-11-morning",
+    "2026-12-10-morning",
+    "2026-12-09-morning",
+    "2026-12-08-morning",
+    "2026-12-07-morning",
+    "2026-12-06-morning",
+    "2026-12-05-morning",
+    "2026-12-04-morning",
+    "2026-12-03-morning",
+    "2026-12-02-morning",
+    "2026-12-01-morning",
+    "2026-11-30-morning",
+    "2026-11-29-morning"
+   ],
+   "threads": 21,
+   "next_edition_number": 69
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-12-13T04:38:24.604897Z",
+   "session": {
+    "provider": "claude",
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 422.1,
+    "model": "claude-opus-5-5",
+    "resolved_model": "claude-opus-5-5",
+    "effort": "medium",
+    "cli_version": "2.1.346 (Claude Code)",
+    "auth": "token",
+    "session_id": "e4608ef5-c5ae-4bd1-b0dc-6785bf3c036c",
+    "num_turns": 59,
+    "duration_ms": 420898,
+    "total_cost_usd": 4.716057999999999,
+    "usage": {
+     "input_tokens": 68,
+     "output_tokens": 37239,
+     "cache_read_tokens": 5765580,
+     "cache_write_tokens": 259382,
+     "total_tokens": 6062269
+    },
+    "subtype": "success",
+    "permission_denials": [
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01Fnrn8njNJ2BCSrBYL53Ca7",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --help"
+      }
+     }
+    ],
+    "result": "I've finished the desk work for the 2026-12-13 morning edition: `clusters.json`, `clusters-checked.json`, `ranking.json`, `selection.json` and `NOTES.md` are all in the run directory. I stopped there, as the skill says; the runner writes and publishes. I didn't run anything to validate `selection.json`, because the skill has no step for it.\n\nThe edition has 22 stories: 1 lead, 5 secondaries and 16 briefs.\n\n- **Lead:** the explosion at the explosives plant in Baric near Belgrade, with at least 11 dead and more than 1,600 injured. Seven Danish outlets carried it, more than any other event. The ranking had it third, behind two small steps in the TV 2 \"Alle elsker Rasmus\" story, so I overrode it and gave the reason.\n- **Secondaries:**\n  - TV 2's settlement with Rasmus Wallbridge.\n  - Eli Lilly's weight-loss pill approved for diabetes in the US.\n  - A traffic officer admitting he broke confidentiality with a story about the king.\n  - Trump's heated call with Zelensky.\n  - The Frederikshavn mayor wanting the Krudten ammunition plant at Elling to learn from Serbia.\n- **Section balance:** the ranking had 18 of its top 24 in the Denmark section, which breaks the half-page cap. I dropped four routine crime remands, the harmless Hundested suitcase and two stories from 11 December. In their place I brought in Belgium's government resigning, Puigdemont returning home, the last US House seats and two sport results from below the cut.\n\nThings you may want to check:\n\n- **The lead cluster had to be trimmed.** The checker dissolves any cluster over 30 articles, and Baric had 44. I cut the live blogs, Børsen's out-of-date casualty updates, one repeat and seven foreign titles. Those now rank as loose single articles.\n- **Frederiksen's condolences may not reach the writer.** I had put them in their own cluster and then rejected it, so the lead's writer only gets them if the lead's own sources mention them. The log flags this.\n- **Foreign sources per outlet:** I listed three foreign articles as sources on the lead without being able to see which outlets they came from. Two could be from the same publisher, which the one-per-publisher rule doesn't allow.\n- **Two feeds failed to poll:** Børsen's breaking feed and DR's Trekanten regional feed. The coverage note says so."
+   },
+   "stories": 22,
+   "provider": "claude",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-12-13T04:39:52.493130Z",
+   "stories": 22,
+   "sessions": 22,
+   "cost_usd": 3.4511,
+   "usage": {
+    "input_tokens": 88,
+    "output_tokens": 29515,
+    "cache_read_tokens": 214893,
+    "cache_write_tokens": 352184,
+    "total_tokens": 596680
+   },
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-12-13T04:47:04.238193Z",
+   "rounds": 2,
+   "struck": 4,
+   "send_back": [
+    "baric-explosives-plant-blast-kills-11",
+    "diesel-spill-grase-aa-booms",
+    "minister-simpler-home-extension-rules",
+    "ku-study-sanctions-slow-shadow-fleet",
+    "puigdemont-home-after-nine-years"
+   ],
+   "fallen": [
+    "puigdemont-home-after-nine-years"
+   ],
+   "resumed": false,
+   "provider": "codex",
+   "model": "gpt-6.2-sol"
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-12-13T04:47:04.481995Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-12-13T04:47:13.990323Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-12-13T04:47:14.176096Z",
+   "activated": true,
+   "web_stories": 22
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-12-13T04:47:14.182079Z",
+   "touched": 6,
+   "total": 50
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-12-13T04:47:18.080629Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-12-13T04:47:18.112664Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-13-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:1ca2f450f056b7eb08c9d5f4bebef56a8a527a711cf27e7836a1a7291e2dd200",
+   "path": "n/2026-12-13-morning/"
+  },
+  "receipt": {
+   "sequence": 69,
+   "manifest_sha256": "sha256:1ca2f450f056b7eb08c9d5f4bebef56a8a527a711cf27e7836a1a7291e2dd200",
+   "web_story_ids": [
+    "baric-explosives-plant-blast-kills-11",
+    "tv2-settles-with-wallbridge",
+    "lilly-pill-cleared-for-diabetes",
+    "officer-admits-breach-over-king-anecdote",
+    "trump-zelensky-tense-call-moscow",
+    "frederikshavn-mayor-krudten-serbia-lessons",
+    "tv2-forraeder-april-premiere-doubt",
+    "illegal-pesticide-seizures-up-fivefold",
+    "snow-reaches-south-west-overnight",
+    "diesel-spill-grase-aa-booms",
+    "rabjerg-madsen-tighter-nitrogen-rules",
+    "liberal-alliance-double-penalty-riots",
+    "minister-simpler-home-extension-rules",
+    "defence-chief-wants-faster-rearmament",
+    "copenhagen-housing-patrol-airbnb",
+    "ku-study-sanctions-slow-shadow-fleet",
+    "putin-to-join-g20-by-zoom",
+    "belgian-government-of-de-wever-resigns",
+    "puigdemont-home-after-nine-years",
+    "republicans-take-last-two-house-seats",
+    "norway-beat-denmark-34-28-euro",
+    "antonsen-world-number-one-final"
+   ]
+  }
+ },
+ "roles": {
+  "editor": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "writer": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "checker": {
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  }
+ },
+ "cli_versions": {
+  "claude": "2.1.346 (Claude Code)",
+  "codex": "codex-cli 0.172.0"
+ },
+ "updated_at": "2026-12-13T04:47:18.112829Z",
+ "elapsed_s": 1029.3
+}

@@ -1,0 +1,2347 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-12-13-morning",
+    "number": 69,
+    "name": "Sunday edition",
+    "date": "2026-12-13",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-12-13T04:30:00.000000Z",
+    "generated_at": "2026-12-13T04:45:11.094644Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: TV 2 pays Wallbridge, a police officer and the king, Lilly's pill for diabetes"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-12-10T04:30:00.000000Z",
+    "checked_until": "2026-12-13T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.085073Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.239497Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.965118Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.996925Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.933379Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.115567Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.025893Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.183036Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.055360Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.211048Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.617183Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.061251Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.565803Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.838886Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.923959Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.773336Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.704922Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.409277Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.514212Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.736239Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.761577Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.658431Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.785664Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.685674Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.470158Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "failed",
+        "last_checked_at": "2026-12-13T04:22:56.464853Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.561487Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.697540Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.605440Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.354179Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.643471Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.748602Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.780186Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.170263Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.819758Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.880693Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.920688Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.959820Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.007932Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.048397Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.852719Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.170823Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.810717Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.203901Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.935402Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.974675Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.325192Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.400181Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.490871Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.361767Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.608768Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.681650Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.645687Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.450522Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "failed",
+        "last_checked_at": "2026-12-13T04:22:58.641810Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.528428Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.092743Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.057144Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.895079Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.245809Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.133647Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.104113Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.104374Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.104502Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.104187Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.104314Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.104248Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.103968Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.104049Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.104440Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.249735Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.154200Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.102126Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.070732Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.343234Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.158228Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.299020Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.245168Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.303655Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:56.098143Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.817860Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:01.312461Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:01.086310Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.733441Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.188754Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:01.599602Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:01.178237Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.976528Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:00.610119Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.929296Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.918452Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.895253Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.308003Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.269007Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:55.716880Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:55.885077Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:55.213548Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:55.586179Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:55.155711Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:55.527510Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:54.889383Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:55.978857Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:55.411443Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:55.328913Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:54.984861Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.507105Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.538551Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.589600Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.227829Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.370758Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.190761Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.328167Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.286868Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.623301Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.403919Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.255252Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:57.464044Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:58.743153Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:22:59.363682Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:01.815060Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:01.735502Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:01.866820Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:01.781928Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:01.857403Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:01.703743Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:02.029883Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:02.277971Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:02.195488Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:02.478992Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:02.332137Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:02.368437Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-13T04:23:01.907909Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 10 December and 05:30 on 13 December, Copenhagen time: 3,463 articles from 132 feeds at 17 publishers. 130 feeds polled; Børsen's breaking feed and DR's Trekanten regional feed failed."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-12-13-0430",
+      "sha256": "sha256:2bc09a169c18402badc75ecf1e0bfc5463ff3e8844b7e6b1e69f93cd4e6a62c3"
+    }
+  ],
+  "stories": [
+    {
+      "id": "baric-explosives-plant-blast-kills-11",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "World",
+      "copy": {
+        "headline": "Blasts at Serbian explosives plant kill 11 and injure more than 1,700",
+        "body": {
+          "extended": [
+            {
+              "text": "Explosions at a state-owned explosives plant in Barič, a town just outside Belgrade, killed at least 11 people early on Saturday and injured more than 1,700. A firefighter is among the dead. The government has declared three days of national mourning from Sunday.",
+              "sources": [
+                "berlingske",
+                "kristeligt_dagblad",
+                "bbc"
+              ]
+            },
+            {
+              "text": "A hall at the Prva Iskra plant, about 25 kilometres southwest of the capital, blew up first. Serbia's Seismological Survey then recorded more than 10 detonations within 15 minutes, and they could be heard in Belgrade.",
+              "sources": [
+                "kristeligt_dagblad",
+                "bbc"
+              ]
+            },
+            {
+              "text": "No cause has been found, and the authorities rule out nothing, sabotage included. At about 18:00 on Saturday Aleksandar Cupic, Serbia's acting president, said an investigation was under way and urged residents to stay away from the plant: 'Many people are returning to their properties in Barič.'",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2",
+                "jp"
+              ]
+            },
+            {
+              "text": "The plant makes TNT and hexogen, an ingredient of plastic explosive, and was part of the previous government's build-up of the armed forces. An expert quoted by DR says the blasts hit Serbia during a decisive transition after months of protest.",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2",
+                "dr"
+              ]
+            },
+            {
+              "text": "'It was like a war,' a woman told RTS, the state broadcaster.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Explosions at a state-owned explosives plant in Barič, a town just outside Belgrade, killed at least 11 people early on Saturday and injured more than 1,700. A firefighter is among the dead. The government has declared three days of national mourning from Sunday.",
+              "sources": [
+                "berlingske",
+                "kristeligt_dagblad",
+                "bbc"
+              ]
+            },
+            {
+              "text": "Serbia's Seismological Survey recorded more than 10 detonations within 15 minutes.",
+              "sources": [
+                "bbc"
+              ]
+            },
+            {
+              "text": "No cause has been found, and the authorities rule out nothing, sabotage included. Aleksandar Cupic, Serbia's acting president, said on Saturday evening that an investigation was under way and urged residents to stay away from the plant, which makes TNT and hexogen, an ingredient of plastic explosive.",
+              "sources": [
+                "kristeligt_dagblad",
+                "tv2",
+                "jp"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Explosions at a state-owned explosives plant in Barič, near Belgrade, killed at least 11 people on Saturday and injured more than 1,700. No cause has been found and the authorities do not rule out sabotage; Serbia has declared three days of national mourning.",
+              "sources": [
+                "berlingske",
+                "kristeligt_dagblad",
+                "tv2",
+                "bbc"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Explosions at Serbian plant kill 11",
+        "deck": "No cause has been found and sabotage is not ruled out; Serbia declares three days of national mourning."
+      },
+      "callouts": [
+        {
+          "kind": "timeline",
+          "title": "How it unfolded",
+          "rows": [
+            {
+              "date": "Saturday morning",
+              "text": "A hall at the plant explodes; more blasts follow"
+            },
+            {
+              "date": "About 18:00",
+              "text": "Acting president Aleksandar Cupic says an investigation is under way"
+            },
+            {
+              "date": "Sunday",
+              "text": "Three days of national mourning begin"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:0bb2787f-7e90-5d38-9956-d27c893fa5ce",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Eksplosioner slyngede indbyggere omkuld og rev huse fra hinanden",
+          "url": "https://www.berlingske.dk/internationalt/eksplosioner-slyngede-indbyggere-omkuld-og-rev-huse-fra-hinanden",
+          "published_at": "2026-12-12T21:53:50.000000Z",
+          "content_hash": "sha256:81bc9bbc74681dbd71a817859f2be3c2c64ba39ab05c4d0b2fdb9b834618f389",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d4c72d04-1e9c-4064-81d4-1f07e7c3f21e",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Eksplosioner slyngede indbyggere omkuld og rev huse fra hinanden",
+          "url": "https://www.kristeligt-dagblad.dk/udland/eksplosion-slyngede-indbyggere-omkuld-og-rev-huse-fra-hinanden",
+          "published_at": "2026-12-12T21:14:25.000000Z",
+          "content_hash": "sha256:bd8f20bd6a7edf67074e68c57fd96a5e9f989a36efbe3cd9823968fdefc45c4c",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19920466",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Over 1.600 er kommet til skade, og flere er døde i eksplosion på våbenfabrik – minister kan ikke udelukke sabotage",
+          "url": "https://jyllands-posten.dk/international/ECE19920466/over-1600-kvaestede-og-flere-doede-i-oedelaeggende-eksplosion-i-serbien/",
+          "published_at": "2026-12-12T08:00:14.000000Z",
+          "content_hash": "sha256:5ee770b5442850145be0fad4d8a8f3e403643c9410158027d6a9e8b323885fb8",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/udland/2026-12-12-myndigheder-udelukker-intet-efter-kaempe-eksplosion-heller-ikke-sabotage",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Myndigheder udelukker intet efter kæmpe eksplosion – heller ikke sabotage",
+          "url": "https://nyheder.tv2.dk/udland/2026-12-12-myndigheder-udelukker-intet-efter-kaempe-eksplosion-heller-ikke-sabotage",
+          "published_at": "2026-12-12T12:35:03.000000Z",
+          "content_hash": "sha256:9e0779e671d40cc171db50da2904e73f22c8024a60a13565d6b7f75b4e19d639",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:b14dd2ac-550f-4378-85aa-52602edbe0d3",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Kraftige eksplosioner rammer Serbien midt i et politisk magtskifte",
+          "url": "https://www.dr.dk/nyheder/udland/kraftige-eksplosioner-rammer-serbien-midt-i-et-politisk-magtskifte",
+          "published_at": "2026-12-12T15:40:20.000000Z",
+          "content_hash": "sha256:5cd45bd12bc7b7229a679f038904754ea6208a073b8518f28c8137fbf9792141",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11096555",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Over 1.600 tilskadekomne i Serbien, og hele Europa holder øje",
+          "url": "https://politiken.dk/internationalt/art11096555/Over-1.600-tilskadekomne-i-Serbien-og-hele-Europa-holder-%C3%B8je",
+          "published_at": "2026-12-12T15:31:01.000000Z",
+          "content_hash": "sha256:8f87ab6317a7f6cfb6f36dc0386ee2e294741bd20010b15a22c543a394cc2b15",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/over-1000-meldes-tilskadekomne-i-kraftig-eksplosion-i-serbien",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Over 1000 meldes tilskadekomne i kraftig eksplosion i Serbien",
+          "url": "https://borsen.dk/nyheder/udland/over-1000-meldes-tilskadekomne-i-kraftig-eksplosion-i-serbien",
+          "published_at": "2026-12-12T07:49:38.000000Z",
+          "content_hash": "sha256:32d7aff2e1c28aed130fc70c0f8371e80e88a0bf91bff7aaee538b331da13c41",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b090a4ec-eb17-5fd4-bc0f-c1d94826b920",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Eksplosioner rammer Serbien midt i »magtvakuum«, siger ekspert",
+          "url": "https://www.berlingske.dk/politik/eksplosioner-rammer-serbien-midt-imagtvakuum-siger-ekspert",
+          "published_at": "2026-12-12T18:03:23.000000Z",
+          "content_hash": "sha256:41d43d876b5653ecd865f33dafc345d63f9a7a7d16a99952fdc5a85f53f2ca78",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6vg2xje8mz2o",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-13T02:09:38.000000Z",
+          "content_hash": "sha256:26b4c33a63f247af8a4f070e4eaf54c802222caba6650b46fe47ba73350f60e7",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "crjeqjz25z27o",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-12T19:36:43.000000Z",
+          "content_hash": "sha256:6562f706ce9a05dc6b1902c3cdf23862cb3e9346012456a9ef762f776b1c6c88",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cwj3k6vd008jo",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+          "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-12T17:59:21.000000Z",
+          "content_hash": "sha256:445a113cd15a60f6c91b2a0e8587799651dba93362ccc09a733ff88ce3bb51c3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "tv2-settles-with-wallbridge",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "TV 2 settles with a comedian for more than 300,000 kroner over a withdrawn show",
+        "body": {
+          "standard": [
+            {
+              "text": "TV 2, a Danish broadcaster, has reached a settlement with Rasmus Wallbridge, a comedian, over 'Alle elsker Rasmus', a programme it has since withdrawn. Frederik Lauesen, TV 2's acting content director, said on Presselogen, the channel's media magazine, that the payment was 'somewhat larger than' 300,000 kroner.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "politiken",
+                "dr"
+              ]
+            },
+            {
+              "text": "Some of the programme's 149 participants may also be paid, case by case. Lauesen said some had been more exposed than others, among them 11 celebrities and the two main characters. He did not think all the celebrities would get money.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "On Saturday TV 2 declined to tell Ritzau who else might be compensated, or how much.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "TV 2, a Danish broadcaster, has settled with Rasmus Wallbridge, a comedian, over its withdrawn programme 'Alle elsker Rasmus'. Its acting content director said the payment was 'somewhat larger than' 300,000 kroner. Other participants may be paid, case by case.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "politiken",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "TV 2 settles with Wallbridge",
+        "deck": "Some of the programme's other participants may also be compensated, case by case."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f2850e4d-1915-4db3-8b7d-f8a0d6f403f5",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Mulig kompensation til medvirkende i TV 2-fup håndteres enkeltvis",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/mulig-kompensation-til-medvirkende-i-tv-2-fup-haandteres-enkeltvis",
+          "published_at": "2026-12-12T10:25:12.000000Z",
+          "content_hash": "sha256:3989fa25ff105ed52abe5c96953ba70d65f3980ca7fe9999f735b1edd19ef2e3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:394cddc7-0cb2-5a11-bb6f-11e516682e09",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Mulig kompensation til medvirkende i TV 2-fup håndteres enkeltvis",
+          "url": "https://www.berlingske.dk/danmark/mulig-kompensation-til-medvirkende-i-tv-2-fup-haandteres-enkeltvis",
+          "published_at": "2026-12-12T10:45:43.000000Z",
+          "content_hash": "sha256:0ba59c39b42d573a93b487caea24217922bb357c4b635854ece1ecd5b1112645",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11096551",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Andre medvirkende kan få kompensation – TV 2 siger, at de har indgået forlig med Wallbridge",
+          "url": "https://politiken.dk/kultur/medier/art11096551/Andre-medvirkende-kan-f%C3%A5-kompensation-%E2%80%93-TV-2-siger-at-de-har-indg%C3%A5et-forlig-med-Wallbridge",
+          "published_at": "2026-12-12T10:41:12.000000Z",
+          "content_hash": "sha256:19af3fb9923efc3ed6dc735e6975b7c6f95706197600198f98331693369b41ce",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:5971089e-a268-461c-a59b-8f00a9a19ff2",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Mulig kompensation til medvirkende i TV 2-fup håndteres enkeltvis",
+          "url": "https://www.dr.dk/nyheder/kultur/mulig-kompensation-til-medvirkende-i-tv-2-fup-haandteres-enkeltvis",
+          "published_at": "2026-12-12T14:13:11.000000Z",
+          "content_hash": "sha256:c16704406dd4f0a524d77a9695da02fdd1faf96d7619d9283170ae4971da34cd",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lilly-pill-cleared-for-diabetes",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Business",
+      "copy": {
+        "headline": "America clears Eli Lilly's weight-loss pill for diabetes",
+        "body": {
+          "standard": [
+            {
+              "text": "The FDA, America's food and drug agency, on Friday approved Foundayo, Eli Lilly's weight-loss pill, for type 2 diabetes. The pill, cleared for obesity in April, competes with the Wegovy pill made by Novo, Eli Lilly's Danish rival.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "berlingske",
+                "dr"
+              ]
+            },
+            {
+              "text": "Insured American patients will pay 25 dollars a month. Dave Ricks, Eli Lilly's chief executive, wrote on X that the company will be ready to offer it to diabetes patients early in 2027. Ken Custer, director of Lilly Cardiometabolic Health, told CNBC that probably about half the volume could come from type 2 diabetes, which about 40 million American adults live with.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Novo had a three-month head start: its pill launched in America early this year.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The FDA, America's food and drug agency, on Friday approved Foundayo, Eli Lilly's weight-loss pill, for type 2 diabetes. It will cost insured American patients 25 dollars a month and competes with the Wegovy pill made by Novo, Eli Lilly's Danish rival.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Lilly pill cleared for diabetes",
+        "deck": "The Novo rival says diabetes could make up about half of the pill's volume; insured Americans will pay 25 dollars a month."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8efcb5b1-0bee-4fd8-bf6d-cee0e0baedc0",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Novo-rival får godkendt vægttabspille til behandling af diabetes",
+          "url": "https://www.kristeligt-dagblad.dk/udland/novo-rival-faar-godkendt-vaegttabspille-til-behandling-af-diabetes",
+          "published_at": "2026-12-12T05:03:54.000000Z",
+          "content_hash": "sha256:45494244b75f5e529a360989c3f435390dd6f4210e1163846717da1e4a28c701",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/novo-rivals-vaegttabspille-godkendt-til-diabetesbehandling",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Novo-rivals vægttabspille godkendt til diabetesbehandling",
+          "url": "https://borsen.dk/nyheder/virksomheder/novo-rivals-vaegttabspille-godkendt-til-diabetesbehandling",
+          "published_at": "2026-12-12T06:39:59.000000Z",
+          "content_hash": "sha256:d054bf6e1ed57d830f341eb595503cb3810864885fa9869c39d1feda3a246c17",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:143caa23-9438-522a-b0b6-938aa5db3c99",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Novo-rival får godkendt vægttabspille til behandling af diabetes",
+          "url": "https://www.berlingske.dk/internationalt/novo-rival-faar-godkendt-vaegttabspille-til-behandling-af-diabetes",
+          "published_at": "2026-12-12T05:27:54.000000Z",
+          "content_hash": "sha256:892d383b29c10510b809239d267231ab80b3367e5540fa793f80730cdbf71414",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:6f39839d-9da5-4a36-8f3c-efc3133f08c3",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "USA godkender Novo-rivals vægttabspille",
+          "url": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
+          "published_at": "2026-12-12T05:35:26.000000Z",
+          "content_hash": "sha256:122115d0e39ec7094a7dbec7413284c5dcfbe0daa2b577d82f33cbeedf3d7882",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "officer-admits-breach-over-king-anecdote",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Traffic officer admits breaching his duty of confidentiality with a story about stopping the king",
+        "body": {
+          "standard": [
+            {
+              "text": "Christian Berthelsen, a traffic officer who often speaks for the national police, has admitted breaching his duty of confidentiality. In a Christmas calendar video he said he had once stopped King Frederik, then crown prince, for driving 'a little too fast' in Copenhagen.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Berthelsen told Ritzau the remark was 'really, really stupid' and made as a private person. He does not know whether it will have consequences.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Frederik Waage, a law professor at the University of Southern Denmark, says there is no doubt it was a breach, and that royals are entitled to privacy like anyone else. The offence carries a fine or up to six months in prison.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Christian Berthelsen, a traffic officer who often speaks for the national police, has admitted breaching his duty of confidentiality by saying in a Christmas calendar video that he once stopped King Frederik, then crown prince, for speeding. He told Ritzau the remark was 'really, really stupid'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Officer admits breach over king story",
+        "deck": "Christian Berthelsen calls the remark 'really, really stupid'; a law professor says there is no doubt it was a breach."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "0735b7b3-06e6-4b98-8bd9-fe74a86dca08",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Politibetjent erkender brud på tavshedspligt efter anekdote om kongen",
+          "url": "https://www.kristeligt-dagblad.dk/politibetjent-erkender-brud-paa-tavshedspligt-efter-anekdote-om-kongen",
+          "published_at": "2026-12-12T17:38:31.000000Z",
+          "content_hash": "sha256:507ee5b9370e59196b61c7dcbe9ed6dc7d867c633428cfc06dc8aeb938f8566b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:84bb7b95-cf19-5ac7-a847-f88bd59a64a3",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Politibetjent erkender brud på tavshedspligt efter anekdote om kongen",
+          "url": "https://www.berlingske.dk/indland/politibetjent-erkender-brud-paa-tavshedspligt-efter-anekdote-om-kongen",
+          "published_at": "2026-12-12T22:31:48.000000Z",
+          "content_hash": "sha256:faa75a62b98cbaa09be83b4a7ba77402581dec21beb032402494a88cea26fc10",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-zelensky-tense-call-moscow",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump urges Zelensky to go to Moscow in a heated call, officials say",
+        "body": {
+          "standard": [
+            {
+              "text": "Donald Trump raised his voice in a 50-minute call with Volodymyr Zelensky, Ukraine's president, accusing him of blocking the peace process and telling him to go to Moscow, according to Ukrainian and European officials briefed on the call and cited by the Financial Times. Trump pressed Zelensky several times to strike a deal with Vladimir Putin, Russia's president.",
+              "sources": [
+                "kristeligt_dagblad",
+                "ft",
+                "guardian",
+                "borsen",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Trump is said to want a deal before the Democrats take control of Congress in early January. The party is expected to put more pressure on Russia.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "On Saturday Trump confirmed the call but said it had 'a really good tone'. He said he had told Zelensky: 'You have to end a war where 25,000 people a month are being killed.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Donald Trump accused Volodymyr Zelensky, Ukraine's president, of blocking the peace process and told him to go to Moscow in a heated call, the Financial Times reports. On Saturday Trump said the call had 'a really good tone'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "ft",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Trump presses Zelensky to go to Moscow",
+        "deck": "Trump confirms the call but says it had 'a really good tone'."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "77d51518-03c3-44c8-bec9-d6ae44a1ba57",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Medie: Trump beder Zelenskyj om at tage til Moskva i ophedet samtale",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-laegger-pres-paa-zelenskyj-i-anspaendt-opkald-tag-til-moskva",
+          "published_at": "2026-12-12T17:35:31.000000Z",
+          "content_hash": "sha256:3de1587780ea9e1fd05b32333efd14c27e783f57c7b9641fb8e7d9a919645c3f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/medie-trump-beskylder-zelenskyj-for-at-forhindre-fredsproces-i-anspaendt-opkald",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Medie: Trump beskylder Zelenskyj for at forhindre fredsproces i anspændt opkald",
+          "url": "https://borsen.dk/nyheder/udland/medie-trump-beskylder-zelenskyj-for-at-forhindre-fredsproces-i-anspaendt-opkald",
+          "published_at": "2026-12-12T18:10:59.000000Z",
+          "content_hash": "sha256:09ff0419907c4109d97ef8f1eed5aa297709879541677011332e4b1aae281d57",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:05354f7a-8640-5235-930f-533ea9836d43",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Medie: Trump beder Zelenskyj om at tage til Moskva i ophedet samtale",
+          "url": "https://www.berlingske.dk/internationalt/medie-trump-beder-zelenskyj-om-at-tage-til-moskva-i-ophedet-samtale",
+          "published_at": "2026-12-12T21:14:57.000000Z",
+          "content_hash": "sha256:8485024cc7f5c313c84caafa691b9326ee396e3db828a2e0d789c67c87bf3379",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "2c8f0854-29f2-4970-a6c3-2870a58c8722",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+          "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722",
+          "published_at": "2026-12-12T20:40:15.000000Z",
+          "content_hash": "sha256:6444596334ddf0aa70bc4651b32cf0122cb0cc5a16e362ff1f7cbf89bce1020e",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+          "published_at": "2026-12-12T20:15:54.000000Z",
+          "content_hash": "sha256:e72301d25f38e51debfecdc08778267c8d18f2d8ca843c0a2e421a80ecadf29e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "frederikshavn-mayor-krudten-serbia-lessons",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "North Jutland mayor wants Danish ammunition plant to learn from Serbian blast",
+        "body": {
+          "standard": [
+            {
+              "text": "Jon Andersen, the Venstre mayor of Frederikshavn Municipality in North Jutland, wants the ammunition plant being rebuilt in Elling, a town in his municipality, to learn from the explosion at an explosives factory in Serbia overnight into Saturday. 'When something like that happens somewhere else, you have to look at it and learn from it,' he told Ritzau.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The blast in Baric, a suburb of Belgrade, injured more than 1,000 people and killed at least seven, according to the authorities. Its cause is not yet known.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The Danish armed forces and Nammo, a Norwegian-Finnish arms maker, are rebuilding the plant, called Krudten, to make artillery shells and small-calibre ammunition. Andersen says he understands why neighbours may feel unsafe, but the town council has no authority over the plant. The Defence Ministry had not answered Ritzau's request for comment.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Jon Andersen, the Venstre mayor of Frederikshavn Municipality in North Jutland, wants the ammunition plant being rebuilt in Elling to learn from the explosion near Belgrade overnight into Saturday, which injured more than 1,000 people and killed at least seven. The Defence Ministry has not yet commented.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Mayor wants plant to learn from Serbia",
+        "deck": "Over 1,000 people were hurt and at least seven killed near Belgrade; the Defence Ministry has not yet commented."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "33d85a02-5e07-4f07-99b1-4b6c1f75d570",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Borgmester vil have at nordjysk våbenfabrik lærer af eksplosion i Serbien",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/borgmester-vil-have-nordjysk-vaabenfabrik-laerer-af-eksplosion-i-serbien",
+          "published_at": "2026-12-12T12:40:27.000000Z",
+          "content_hash": "sha256:84c094a293b33ad6e87cdde95d2261ac0426da396388d449633df24d507becc4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:e7880ffb-9760-5e55-ac90-88a258c13dd8",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Borgmester vil have at nordjysk våbenfabrik lærer af eksplosion i Serbien",
+          "url": "https://www.berlingske.dk/politik/borgmester-vil-have-at-nordjysk-vaabenfabrik-laerer-af-eksplosion-i-serbien",
+          "published_at": "2026-12-12T12:42:43.000000Z",
+          "content_hash": "sha256:6b279226fbfaf3c308e3ed49ce3d80257829dc77b695f9f0876b3be93f12bd5d",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19920907",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Hun har overvejet at tage en drastisk beslutning: »Jeg tror, det kommer til at ske,« siger hun efter voldsom eksplosion i Serbien",
+          "url": "https://jyllands-posten.dk/indland/ECE19920907/fuck-hvornaar-er-det-os-eksplosion-paa-spraengstoffabrik-i-serbien-faar-borgere-i-lille-nordjysk-by-til-at-frygte-det-vaerste/",
+          "published_at": "2026-12-12T17:00:00.000000Z",
+          "content_hash": "sha256:6a110f95cd83ccbc4e0520f1c2d7d090654114549e4a21f0f7986d1a733aa1e6",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "tv2-forraeder-april-premiere-doubt",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "TV 2 may postpone April premiere of new Forræder season",
+        "body": {},
+        "lede": {
+          "text": "TV 2 may hold back the fourth season of Forræder, an entertainment show due in April, until its host, Martin Johannes Larsen, is ready after his role in a withdrawn TV 2 hoax programme.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a74bbd9d-62f4-4dd4-a822-13165f411549",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "TV 2 er i tvivl om aprilpremiere på ny sæson af Forræder",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/tv-2-er-i-tvivl-om-aprilpremiere-paa-ny-saeson-af-forraeder",
+          "published_at": "2026-12-12T19:19:45.000000Z",
+          "content_hash": "sha256:07cfc73deb38a9169e4e1f3c3e3d4452c3df5ad4184420d3eb8767ed94f95315",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:438dd949-11dc-5545-b348-e6916ab0e20b",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "TV 2 er i tvivl om aprilpremiere på ny sæson af Forræder",
+          "url": "https://www.berlingske.dk/danmark/tv-2-er-i-tvivl-om-aprilpremiere-paa-ny-saeson-af-forraeder",
+          "published_at": "2026-12-12T19:54:44.000000Z",
+          "content_hash": "sha256:aae03f747e38db03567af9b07f970390c6ac5cc6913dcdaf49232622c265d1ab",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11096775",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "TV 2 er i tvivl om premieredato på ny sæson af 'Forræder' efter Wallbridge-sag",
+          "url": "https://politiken.dk/kultur/medier/art11096775/TV-2-er-i-tvivl-om-premieredato-p%C3%A5-ny-s%C3%A6son-af-Forr%C3%A6der-efter-Wallbridge-sag",
+          "published_at": "2026-12-12T19:50:53.000000Z",
+          "content_hash": "sha256:cfa7241abba54e4210bdb19d2ffe26953a9adf1779f5a7c1184e31ffee05362a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "illegal-pesticide-seizures-up-fivefold",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Seizures of illegal pesticides rise fivefold in a year",
+        "body": {},
+        "lede": {
+          "text": "Danish customs seized 421 shipments of illegal pesticides this year up to 30 November, 420 per cent more than in all of 2025; more than 90 per cent were bought by private individuals.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "22de3719-cfc0-4905-8a05-e0c360686252",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Beslaglæggelser af ulovlige pesticider er femdoblet på et år",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/beslaglaeggelser-af-ulovlige-pesticider-er-femdoblet-paa-et-aar",
+          "published_at": "2026-12-12T06:32:44.000000Z",
+          "content_hash": "sha256:6ac750f4b1eda8eb5055e0c27c89c784d6eaef9c842f3c8d3e591f47dc3d2a17",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:76a85f4c-cd55-5a31-8f21-557676c2e1ee",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Beslaglæggelser af ulovlige pesticider er femdoblet på et år",
+          "url": "https://www.berlingske.dk/danmark/beslaglaeggelser-af-ulovlige-pesticider-er-femdoblet-paa-et-aar",
+          "published_at": "2026-12-12T06:46:48.000000Z",
+          "content_hash": "sha256:418892c5c28c6ee05774a21448f9fc250cc0d04c00d3c3c555f5ff00502eab39",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:e2a9428f-be81-4ce9-8915-d44270885f5c",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Drastisk stigning i køb af ulovlige ukrudtsmidler",
+          "url": "https://www.dr.dk/nyheder/indland/drastisk-stigning-i-koeb-af-ulovlige-ukrudtsmidler",
+          "published_at": "2026-12-12T05:28:00.000000Z",
+          "content_hash": "sha256:ac32c131f66e2a732771c0d963775d03f0a845fb964523779e25a12d1e1e76af",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "snow-reaches-south-west-overnight",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Forecasters expect up to 10 centimetres of snow in south-west Denmark",
+        "body": {},
+        "lede": {
+          "text": "Snow was due to reach south-west Denmark around midnight and stop during Sunday, leaving 1 to 5 centimetres and locally 5 to 10, according to DMI, the Danish weather service.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "431bc812-103a-488f-ae39-4b5b056d0cf2",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "DMI: Sneen rammer Danmark ved midnatstid",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/dmi-sne-rammer-landet-ved-midnatstid",
+          "published_at": "2026-12-12T20:56:03.000000Z",
+          "content_hash": "sha256:f27d49c97f9719ee395715f1877e138a3d631865b3ba9375711b8532aa397373",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c19365fb-d32b-5e3c-8a03-d8379fd670f3",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "DMI: Sneen rammer Danmark ved midnatstid",
+          "url": "https://www.berlingske.dk/danmark/dmi-sneen-rammer-danmark-ved-midnatstid",
+          "published_at": "2026-12-12T21:30:44.000000Z",
+          "content_hash": "sha256:0b9dd149d066f83b764dd4b03485d572eef2d0dc13d7052106176b1deec937c2",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:44814c29-3731-4d6c-b2c4-b529b9b984a8",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Forud for bidende kold nat og varslet snevejr: Kør efter forholdene",
+          "url": "https://www.dr.dk/nyheder/indland/forud-bidende-kold-nat-og-varslet-snevejr-koer-efter-forholdene",
+          "published_at": "2026-12-12T16:39:24.000000Z",
+          "content_hash": "sha256:7509e6315726f8217530d76767c0cf881e1116c8b44a53fa9b78034a0ec94540",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "diesel-spill-grase-aa-booms",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Emergency services lay 16 oil booms after diesel spill in stream",
+        "body": {},
+        "lede": {
+          "text": "Emergency services have laid 16 oil booms in Græse Å, a stream at Frederikssund, to keep more of a diesel spill of unknown source and size from reaching Roskilde Fjord, an inlet on Zealand.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "163a3abf-22b0-4c75-8fb5-2ea70ead7ec6",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "16 oliespærrer lagt ud efter dieseludslip i å",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/16-oliespaerrer-lagt-ud-efter-dieseludslip-i-aa",
+          "published_at": "2026-12-12T13:53:19.000000Z",
+          "content_hash": "sha256:39678067bf4a8fc9b5d53a6c9eed1b9133a026eea7a3728232de15070f405bd4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f49dda7c-de70-5d82-ad9d-c9745b1a60c9",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "16 oliespærrer lagt ud efter dieseludslip i å",
+          "url": "https://www.berlingske.dk/danmark/16-oliespaerrer-lagt-ud-efter-dieseludslip-i-aa",
+          "published_at": "2026-12-12T14:01:49.000000Z",
+          "content_hash": "sha256:6aff9b4be8af425a022d8a9a05c60ccb785e5f4f5aaad9dbb4ade684b1c459a3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "rabjerg-madsen-tighter-nitrogen-rules",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Nature minister signals tighter farm rules to cut nitrogen",
+        "body": {},
+        "lede": {
+          "text": "Christian Rabjerg Madsen, the minister for nature and animal welfare, tells Jyllands-Posten he cannot see the nitrogen cuts being met without tighter rules for farmers, which would mean lower quotas.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1db453dd-a9ec-44ff-9808-0cd5bb8fc524",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Naturminister varsler nye reguleringer af dansk landbrug",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/naturminister-varsler-nye-reguleringer-af-dansk-landbrug",
+          "published_at": "2026-12-12T22:07:45.000000Z",
+          "content_hash": "sha256:58639e7e84907f4163e6f0be038229440593b586b7572f3a4a1609b3e7a71678",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a25c4a3f-2ea4-5e91-9b0e-db0256ad72f8",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Naturminister varsler nye reguleringer af dansk landbrug",
+          "url": "https://www.berlingske.dk/politik/naturminister-varsler-nye-reguleringer-af-dansk-landbrug",
+          "published_at": "2026-12-12T22:31:45.000000Z",
+          "content_hash": "sha256:afbfc5d4718f64115a598414e2b02c1227c0d5fa590d78999211039bbbdc4fac",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "liberal-alliance-double-penalty-riots",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Liberal Alliance wants double sentences for crimes committed in riots",
+        "body": {},
+        "lede": {
+          "text": "Liberal Alliance, a libertarian party, wants crimes committed during riots at demonstrations to carry double sentences, and foreign rioters barred for a period from applying for citizenship.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7b9e7fa0-077b-495c-9d7c-339d82ae5311",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Liberal Alliance vil indføre dobbeltstraf ved gadeoptøjer",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/liberal-alliance-vil-indfoere-dobbeltstraf-ved-gadeoptoejer",
+          "published_at": "2026-12-12T05:00:01.000000Z",
+          "content_hash": "sha256:daa02a14abe993e3da7ebef7d5413ee4fa7b308aae05f4b34fad63319d9dc62c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:9c9c9867-c25e-576f-a44e-5512662d482d",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Liberal Alliance vil indføre dobbeltstraf ved gadeoptøjer",
+          "url": "https://www.berlingske.dk/politik/liberal-alliance-vil-indfoere-dobbeltstraf-ved-gadeoptoejer",
+          "published_at": "2026-12-12T05:01:50.000000Z",
+          "content_hash": "sha256:32f2934d60ab0b1203a85db8066424699ebf35e5456681a93db474a7c90f7160",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "minister-simpler-home-extension-rules",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Housing minister wants simpler rules for alterations and extensions",
+        "body": {},
+        "lede": {
+          "text": "Jacob Mark, the housing minister, plans fewer, simpler building rules that would make it easier to put up a garden shed or henhouse; an architect quoted by Jyllands-Posten warns against changing rules that work.",
+          "sources": [
+            "berlingske",
+            "via_ritzau",
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:76939ad0-97d4-5e6f-90bd-68cd04bf03c9",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Minister vil gøre det lettere at bygge om og bygge til",
+          "url": "https://www.berlingske.dk/politik/minister-vil-goere-det-lettere-at-bygge-om-og-bygge-til",
+          "published_at": "2026-12-11T08:57:45.000000Z",
+          "content_hash": "sha256:3014d816dd310550eeb06e46779bbe8878f0da9a22ddfdd9d90626998355fd74",
+          "primary": true
+        },
+        {
+          "source": "jp",
+          "source_id": "19919003",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "»Det er blevet blæst op«: Ministerens udmelding om hønsehus og bøvl for husejere vækker undren",
+          "url": "https://jyllands-posten.dk/indland/ECE19919003/minister-vil-hjaelpe-boligejere-med-at-undgaa-komplicerede-regler-men-hans-eksempel-er-sat-paa-spidsen/",
+          "published_at": "2026-12-12T17:00:00.000000Z",
+          "content_hash": "sha256:304a9e43a8380c2c14048b05ac952eaf6c736612f2777aacfa3eb0f201e8eb5c",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15343614/?publisherId=13566335&lang=da",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Boligminister vil gøre op med komplekse regler på byggeområdet",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15343614/boligminister-vil-gore-op-med-komplekse-regler-pa-byggeomradet?lang=da",
+          "published_at": "2026-12-11T08:30:00.000000Z",
+          "content_hash": "sha256:fd051dcbc05bf53f01cc4d205694e124dc706fe6d6b28f221f6ec0cbb715f81d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "defence-chief-wants-faster-rearmament",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Defence chief says Denmark's rearmament is too slow",
+        "body": {},
+        "lede": {
+          "text": "Michael Hyldgaard, Denmark's chief of defence, tells Berlingske that politicians must speed up the country's rearmament, and calls Denmark's nuclear agreement with France decisive.",
+          "sources": [
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:97de6da8-9ae6-527a-9bae-d48a4b55e8c7",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Hastighed trumfer alt, sagde Mette Frederiksen. Nu mener forsvarschefen, at det går for langsomt",
+          "url": "https://www.berlingske.dk/politik/hastighed-trumfer-alt-sagde-mette-frederiksen-nu-mener-forsvarschefen-at-det-gaar-for-langsomt",
+          "published_at": "2026-12-12T14:55:37.000000Z",
+          "content_hash": "sha256:0a89337f99f7f2bd1f8b093827f88194647fb564ac6d9950d24a359c3226526f",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "copenhagen-housing-patrol-airbnb",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "Copenhagen's new housing patrol will go after illegal Airbnb hosts",
+        "body": {},
+        "lede": {
+          "text": "Copenhagen Municipality's new housing patrol will pursue illegal Airbnb hosts and shadow hotels, cut down illegal key boxes, take tip-offs and check the CPR, Denmark's population register, for breaches of the residence requirement.",
+          "sources": [
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11096666",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Københavns nye boligpatrulje vil jagte ulovlige Airbnb-værter og skyggehoteller og klippe nøglebokse ned",
+          "url": "https://politiken.dk/danmark/art11096666/K%C3%B8benhavns-nye-boligpatrulje-vil-jagte-ulovlige-Airbnb-v%C3%A6rter-og-skyggehoteller-og-klippe-n%C3%B8glebokse-ned",
+          "published_at": "2026-12-12T20:08:17.000000Z",
+          "content_hash": "sha256:65a107addd2447aca3981bbb3b2a6ef9a153fba85ea8fb65be676f8e3cf9166e",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ku-study-sanctions-slow-shadow-fleet",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Sanctions sharply curb Russian oil tankers' activity, study finds",
+        "body": {},
+        "lede": {
+          "text": "Sanctioned Russian crude tankers make 53 per cent fewer port calls than unsanctioned ships, and their total sailing distance falls by 84 per cent, a University of Copenhagen study by Yevgeniy Golovchenko finds.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b0f3dc81-2a95-422f-9b9d-5ea46b1d434e",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Studie: Sanktioner har stor effekt på russiske olietankere",
+          "url": "https://www.kristeligt-dagblad.dk/udland/studie-sanktioner-bremser-russisk-skyggeflaades-aktiviteter",
+          "published_at": "2026-12-12T23:44:53.000000Z",
+          "content_hash": "sha256:b654d750647f40c2d24a8fe057e4385f18c27a9cc514107b5adf232be6789dd1",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:0f29ca64-f692-54c9-9b6b-ca59604e9c47",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Studie: Sanktioner har stor effekt på russiske olietankere",
+          "url": "https://www.berlingske.dk/internationalt/studie-sanktioner-har-stor-effekt-paa-russiske-olietankere",
+          "published_at": "2026-12-13T00:27:47.000000Z",
+          "content_hash": "sha256:681a07f4e23ea9cb4f32e29c28b3cfdf1a4935018c36a6523c9aea89080112a5",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "putin-to-join-g20-by-zoom",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump says Putin will join the G20 summit by video",
+        "body": {},
+        "lede": {
+          "text": "Vladimir Putin will join the G20 summit in Miami on Monday and Tuesday by Zoom, Donald Trump said on Saturday; Russia, which plans to send Sergei Lavrov, its foreign minister, has not confirmed.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "5f0f0efe-207f-4e0e-ae86-7742909a4101",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Trump: Putin deltager virtuelt i G20-topmøde i Florida",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-putin-deltager-virtuelt-i-g20-topmoede-i-florida",
+          "published_at": "2026-12-13T02:20:23.000000Z",
+          "content_hash": "sha256:2e1ac8a42a27c97b2db49fdf8b37a2cfcf1cf12cac843db2e9a9d4ee76f7d109",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ee379d3c-0c8b-4989-bcf1-0ed219720da0",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Trump: Putin deltager i G20-topmødet over Zoom",
+          "url": "https://www.dr.dk/nyheder/udland/trump-putin-deltager-i-g20-topmoedet-over-zoom",
+          "published_at": "2026-12-13T04:07:01.000000Z",
+          "content_hash": "sha256:b74c95783ccfe1be1c76a11e5412630095b868b6d86712e9895ccfdc15194bbe",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
+          "url": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence",
+          "published_at": "2026-12-13T03:20:49.000000Z",
+          "content_hash": "sha256:f8658cf1b30b5c28420175f59124113ff1f468870706668c8265eb9b066b0138",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "belgian-government-of-de-wever-resigns",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "Belgium's prime minister resigns after failed budget talks",
+        "body": {},
+        "lede": {
+          "text": "Bart De Wever, Belgium's prime minister, resigned on Saturday after his five-party coalition again failed to agree a budget, and King Philippe, who refused his resignation in November, accepted it.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr",
+            "bbc",
+            "ft"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "04372d9b-9f0c-4d2a-afc1-6a3c461e1840",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Belgiens regering træder af efter fejlslagne budgetforhandlinger",
+          "url": "https://www.kristeligt-dagblad.dk/udland/belgiens-regering-traeder-af-efter-fejlslagne-budgetforhandlinger",
+          "published_at": "2026-12-12T14:19:49.000000Z",
+          "content_hash": "sha256:ae4a5d20b22c37d94056aaedc89b4aaefba7df7480e19d27a6b93e2838a11018",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:240ef7ec-e861-5bc0-a351-a0955a41c2a0",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Belgiens regering træder af efter fejlslagne budgetforhandlinger",
+          "url": "https://www.berlingske.dk/internationalt/belgiens-regering-traeder-af-efter-fejlslagne-budgetforhandlinger",
+          "published_at": "2026-12-12T15:30:45.000000Z",
+          "content_hash": "sha256:f4e72790cd993bc6cc6ee86e6a5f1e6ce378829fda3f37a447e57af48ea5cb0e",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:a4ce3eea-61b4-4c9e-8b90-c3dd4615d519",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Belgiens premierminister og regering går af",
+          "url": "https://www.dr.dk/nyheder/seneste/belgiens-premierminister-og-regering-gaar-af",
+          "published_at": "2026-12-12T14:53:47.000000Z",
+          "content_hash": "sha256:4b106f76993451081f232249fc855b9c43ace9347bde7749beac3df676d1af69",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c9772g3v4ng6o",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Belgium's prime minister resigns after failed budget negotiations",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-12T19:03:04.000000Z",
+          "content_hash": "sha256:17145d44aef86eca124de39a524f32a66ab1eb7f60636ebcd14927fad208db03",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "4831a656-c292-4b6c-a62f-19fd80bd7f30",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Belgian government collapses over budget crisis",
+          "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30",
+          "published_at": "2026-12-12T18:50:16.000000Z",
+          "content_hash": "sha256:a11ee20b6b4c7dcd12cc50b2e4d380ce145d506404005c159f76e70c885b638a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "puigdemont-home-after-nine-years",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "Former Catalan separatist leader returns to Spain after nine years in exile",
+        "body": {},
+        "lede": {
+          "text": "Carles Puigdemont, the former Catalan separatist leader, arrived in Barcelona on Saturday after nine years' exile in Belgium and promises to reveal plans for a new independence bid, which Reuters dates to 17 December.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1f4726b7-cf75-4ccf-b545-26a7fad742c4",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Catalansk separatistleder vender hjem efter ni års eksil",
+          "url": "https://www.kristeligt-dagblad.dk/udland/catalansk-separatistleder-vender-hjem-efter-ni-aars-eksil",
+          "published_at": "2026-12-12T09:19:00.000000Z",
+          "content_hash": "sha256:87ca12a0b22b39dc04fb5608064eb1f800b3ee1d6868ced507be78230212e1fb",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c07cb23e-55c9-5fe1-a2e9-4fd85493dd00",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Catalansk separatistleder vender hjem efter ni års eksil",
+          "url": "https://www.berlingske.dk/internationalt/catalansk-separatistleder-vender-hjem-efter-ni-aars-eksil",
+          "published_at": "2026-12-12T09:58:48.000000Z",
+          "content_hash": "sha256:be112dd75d229b615963c3218ecae9a39ae143242b3fd6a26e8de315b3f37538",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:aa76d46b-27f7-4957-ad90-f0a9b0d1d7a9",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Efter ni års eksil: Tidligere catalansk separatistleder er vendt hjem",
+          "url": "https://www.dr.dk/nyheder/seneste/efter-ni-aars-eksil-tidligere-catalansk-separatistleder-er-vendt-hjem",
+          "published_at": "2026-12-12T13:31:41.000000Z",
+          "content_hash": "sha256:ac142f1459ebd80b7e545b1c0760d15ca33be74b33003917ea4b3fe55610e1ef",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cjr4g9q5k1eko",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-12T13:56:31.000000Z",
+          "content_hash": "sha256:5adab6f771d9e51080e4218ac4821136cd092d7b03e2976b572a348433b56924",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "republicans-take-last-two-house-seats",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Republicans win the last two undecided US House seats",
+        "body": {},
+        "lede": {
+          "text": "Republicans won both of Saturday's House run-offs in Louisiana, the Associated Press projects, leaving the party 175 of the 435 seats against the Democrats' 260.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9d95e2db-90da-46fd-b925-933faa76839f",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Medie: Republikanere tager de sidste to sæder i Repræsentanternes Hus",
+          "url": "https://www.kristeligt-dagblad.dk/udland/medie-republikanere-tager-de-sidste-saeder-i-repraesentanternes-hus",
+          "published_at": "2026-12-13T03:42:21.000000Z",
+          "content_hash": "sha256:d34302e934262b08ae53758ce18d5ee19179d76f034ce57d3dea1cb9829be82c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4308a4d9-8b5a-5720-97da-05ed3a7433c4",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Medie: Republikanere tager de sidste to sæder i Repræsentanternes Hus",
+          "url": "https://www.berlingske.dk/internationalt/medie-republikanere-tager-de-sidste-to-saeder-i-repraesentanternes-hus",
+          "published_at": "2026-12-13T04:17:46.000000Z",
+          "content_hash": "sha256:12e9711c893b7c44615a3f2fd6c4981c94d442cd35c6c038c29411f748d151fa",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c2891ec7-8de8-4339-b7bf-75387a371e7e",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
+          "url": "https://www.dr.dk/nyheder/seneste/republikanerne-snupper-de-sidste-mandater-i-repraesentanternes-hus",
+          "published_at": "2026-12-13T03:31:23.000000Z",
+          "content_hash": "sha256:18e72d25e330e854fb5b40ba5602d7219b7029e8824991a0bc4b6025186580c4",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Midterms End With Republican Victories in Louisiana House Runoffs",
+          "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+          "published_at": "2026-12-13T04:07:31.000000Z",
+          "content_hash": "sha256:74beab8333cb35d498b1093e3b1d2367c2c7b69df1b84d61a5d1b1ffdbe872e6",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "norway-beat-denmark-34-28-euro",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Sport",
+      "copy": {
+        "headline": "Norway beat Denmark 34-28 at the handball European Championship",
+        "body": {},
+        "lede": {
+          "text": "Norway beat Denmark 34-28 in the main round of the handball European Championship on Saturday, with Henny Reistad scoring 13 of Norway's goals.",
+          "sources": [
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:732b4bc0-de5a-5224-994b-6d7eeff90f84",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Reistads Norge bliver for stor en mundfuld for Danmark",
+          "url": "https://www.berlingske.dk/sport/reistads-norge-bliver-for-stor-en-mundfuld-for-danmark",
+          "published_at": "2026-12-12T20:37:46.000000Z",
+          "content_hash": "sha256:a3b10d13b2edbf383859638f6ad788f9568f1c16282845cebf26415a3d07b2eb",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:9b07c466-fe47-420a-ae24-5f12cc5d53e2",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "KARAKTERER: Dumpekarakter til begge målvogtere",
+          "url": "https://www.dr.dk/sporten/haandbold/kvindelandsholdet/karakterer-dumpekarakter-til-begge-maalvogtere",
+          "published_at": "2026-12-12T20:45:12.000000Z",
+          "content_hash": "sha256:cbd91cf501873d52fadd317b46bffb582efda9ed2db7da6c2083bee8491e5e9a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "antonsen-world-number-one-final",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Sport",
+      "copy": {
+        "headline": "Antonsen reaches the final and will become world number one",
+        "body": {},
+        "lede": {
+          "text": "Anders Antonsen, a Danish badminton player, beat Lakshya Sen of India in two sets on Saturday to reach the final, and will top the world rankings.",
+          "sources": [
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b5d1da6c-394f-5536-b74e-158e407b36bf",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Antonsen tager suveræn revanche og er klar til finale",
+          "url": "https://www.berlingske.dk/sport/antonsen-tager-suveraen-revanche-og-er-klar-til-finale",
+          "published_at": "2026-12-12T16:04:45.000000Z",
+          "content_hash": "sha256:52d289179d5822450fc3943ade356c7a7562d9d5cb871cd6726f124539006d9d",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7b816cf3-3db3-4dc7-8624-f5d508bf236b",
+          "input_id": "export-2026-12-13-0430",
+          "original_title": "Antonsen bliver nummer ét på verdensranglisten",
+          "url": "https://www.dr.dk/sporten/verdens-bedste-er-samlet-i-odense",
+          "published_at": "2026-12-12T15:50:00.000000Z",
+          "content_hash": "sha256:dda901ca04ede58eca6d803cc1b652818c088054b2c62dd4ccc643463c18ecbb",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "tv2-settles-with-wallbridge",
+      "lilly-pill-cleared-for-diabetes",
+      "officer-admits-breach-over-king-anecdote",
+      "trump-zelensky-tense-call-moscow",
+      "frederikshavn-mayor-krudten-serbia-lessons",
+      "tv2-forraeder-april-premiere-doubt",
+      "illegal-pesticide-seizures-up-fivefold",
+      "snow-reaches-south-west-overnight",
+      "diesel-spill-grase-aa-booms",
+      "rabjerg-madsen-tighter-nitrogen-rules",
+      "liberal-alliance-double-penalty-riots",
+      "minister-simpler-home-extension-rules",
+      "defence-chief-wants-faster-rearmament",
+      "copenhagen-housing-patrol-airbnb",
+      "ku-study-sanctions-slow-shadow-fleet",
+      "putin-to-join-g20-by-zoom",
+      "belgian-government-of-de-wever-resigns",
+      "puigdemont-home-after-nine-years",
+      "republicans-take-last-two-house-seats",
+      "norway-beat-denmark-34-28-euro",
+      "antonsen-world-number-one-final"
+    ]
+  }
+}
