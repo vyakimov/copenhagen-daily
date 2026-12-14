@@ -1,0 +1,2529 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-12-14-morning",
+    "number": 70,
+    "name": "Monday edition",
+    "date": "2026-12-14",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-12-14T04:30:00.000000Z",
+    "generated_at": "2026-12-14T04:42:47.408682Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: the G20 at Trump's golf club, Putin's Sarmat missile, 37,000 fake ads"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-12-11T04:30:00.000000Z",
+    "checked_until": "2026-12-14T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.493896Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.651403Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.369517Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.401560Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.335240Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.525307Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.431533Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.593187Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.462957Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.622917Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.938190Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.338133Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.882952Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.159849Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.243730Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.059977Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.026394Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.728796Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.792598Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.139972Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.166022Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.057961Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.192015Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.081683Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.888029Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "failed",
+        "last_checked_at": "2026-12-14T04:24:23.883072Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.938161Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.082519Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.976645Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.765750Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.041516Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.129588Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.161431Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.521459Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.204406Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.233228Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.309850Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.353442Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.402500Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.436622Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.257335Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.532939Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.215092Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.568436Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.337674Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "failed",
+        "last_checked_at": "2026-12-14T04:24:25.374371Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.644843Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.756818Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.843016Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.719706Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.919220Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.074929Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.039426Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.804595Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.998661Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.879115Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.450587Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.377817Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.300868Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.610891Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.493177Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.406522Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.406794Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.406923Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.406589Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.406725Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.406659Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.406310Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.406447Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.406855Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.559982Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.472913Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.367956Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.290568Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.723767Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.512476Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.611950Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.517331Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.646220Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.321789Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:28.126016Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:28.639546Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:28.364098Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:28.038667Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.492780Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:28.873555Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:28.507624Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:28.249826Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:27.844012Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.331234Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.317120Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.292111Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.677689Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.677612Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:22.920625Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.100768Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:22.424445Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:22.791887Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:22.365213Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:22.734281Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:22.080134Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:23.190008Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:22.620853Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:22.542839Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:22.183899Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.906062Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.935686Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.988031Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.615236Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.768268Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.577847Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.724966Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.679531Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:25.022156Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.803169Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.648780Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:24.865227Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.134337Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:26.682758Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.141851Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.072072Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.158679Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.108680Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.152616Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.043718Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.365130Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.623251Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.502846Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.793573Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.683466Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.723724Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-14T04:24:29.193987Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 11 December and 05:30 on 14 December, Copenhagen time: 2,684 articles. 130 of 132 feeds at 17 publishers polled; Børsen's breaking feed and DR's politics feed failed."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-12-14-0430",
+      "sha256": "sha256:07dbb6b90e87d05b3f92bdbaa7830f6d98a8c083b8b8e756d279cba89ba3dcc9"
+    }
+  ],
+  "stories": [
+    {
+      "id": "cpr-register-third-attack-250",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Third attack in four months hits Denmark's civil register",
+        "body": {
+          "extended": [
+            {
+              "text": "Intruders reached the names, addresses and CPR numbers of about 250 people before a 'massive attack' on the CPR, Denmark's civil registration system, was stopped at the weekend. It is the third such attack in four months, the Ministry of Research, Education and Digitalisation said in a statement on Sunday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "Christina Egelund, the digitalisation minister, said that 'this time the attack was quickly stopped because of new security measures that we have introduced'. A security review begun after this year's large CPR leak is nearly finished, and a plan to modernise the register is expected during 2027.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "That leak, disclosed by the ministry on 5 October, exposed data on about 8.8 million people. Technical monitoring of lookups in the register followed. At the end of November intruders reached data on about 11,000 people.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Lisbeth Bech-Nielsen, the minister for civil security and preparedness, told Ritzau that the cyber threat is the most serious ever.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Intruders reached the names, addresses and CPR numbers of about 250 people before a 'massive attack' on the CPR, Denmark's civil registration system, was stopped at the weekend. It is the third such attack in four months, the Ministry of Research, Education and Digitalisation said on Sunday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "Christina Egelund, the digitalisation minister, said that 'this time the attack was quickly stopped because of new security measures that we have introduced'. A plan to modernise the register is expected during 2027.",
+              "sources": [
+                "kristeligt_dagblad",
+                "via_ritzau"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Intruders reached the names, addresses and CPR numbers of about 250 people before a 'massive attack' on the CPR, Denmark's civil registration system, was stopped at the weekend, the third such attack in four months. The ministry responsible says new security measures stopped it quickly.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "via_ritzau"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Denmark's civil register attacked again",
+        "deck": "Intruders reached data on about 250 people; the ministry says new safeguards stopped the attack quickly."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "Our cyber security has to go into a completely different gear if we are to keep the digitalisation of society that we know.",
+          "attribution": "Lisbeth Bech-Nielsen, minister for civil security and preparedness",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "Three attacks on the CPR",
+          "rows": [
+            {
+              "date": "5 October",
+              "text": "Ministry discloses access to data on about 8.8 million people"
+            },
+            {
+              "date": "Late November",
+              "text": "Intruders reach data on about 11,000 people"
+            },
+            {
+              "date": "Weekend",
+              "text": "Third attack stopped; about 250 people affected"
+            },
+            {
+              "date": "Sunday",
+              "text": "Ministry announces the attack"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "53ac4487-e215-4878-a676-6e205499d31c",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "CPR ramt af tredje massive angreb på fire måneder",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/cpr-ramt-af-tredje-massive-angreb-paa-fire-maaneder",
+          "published_at": "2026-12-13T07:15:01.000000Z",
+          "content_hash": "sha256:7d7dd0288ac872f86e59d76c7acb51382649719dd0e3bfdc77a803c11df94eb0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:775eb3b7-4dce-59b4-8aec-7e505a693e3a",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Minister: Massivt angreb på CPR-systemet standset",
+          "url": "https://www.berlingske.dk/politik/minister-massivt-angreb-paa-cpr-systemet-standset",
+          "published_at": "2026-12-13T07:05:16.000000Z",
+          "content_hash": "sha256:f1e5cf40b284ee229c58754091f172a8d23b63963d35535242f8d0f7409941b9",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:742d2c9a-5fee-5494-9a2f-bc8993d7c86d",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "FAKTA: CPR-numre jagtet flere gange på få måneder",
+          "url": "https://www.berlingske.dk/danmark/fakta-cpr-numre-jagtet-flere-gange-paa-faa-maaneder",
+          "published_at": "2026-12-13T08:06:48.000000Z",
+          "content_hash": "sha256:c8a6d2a5365baf81ac134bac2a0ebc5328ea3c34813754d28f1b7e2d869a6657",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:bb7f105d-6a3a-4896-b4e6-61eea769562a",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Nyt angreb på CPR-registret er blevet stoppet",
+          "url": "https://www.dr.dk/nyheder/indland/nyt-angreb-paa-cpr-registret-er-blevet-stoppet",
+          "published_at": "2026-12-13T07:12:14.000000Z",
+          "content_hash": "sha256:b045a2e691c9c2bf4fce3438c774c6ee01702b64e1c7cae680f2ec5680f8c5ef",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/samfund/massivt-angreb-pa-cpr-systemet-er-blevet-standset-i-weekenden",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Massivt angreb på CPR-systemet er blevet standset i weekenden",
+          "url": "https://borsen.dk/nyheder/samfund/massivt-angreb-pa-cpr-systemet-er-blevet-standset-i-weekenden",
+          "published_at": "2026-12-13T07:27:03.000000Z",
+          "content_hash": "sha256:34abfab9acd339f4a31d32f92ca6b8945e5ce8fe8288586b0ef1bcb880177713",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11096958",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Det kan godt være, du er træt, siger professor, og kommer med advarsel efter endnu et angreb på danskernes cpr-numre",
+          "url": "https://politiken.dk/danmark/art11096958/Det-kan-godt-v%C3%A6re-du-er-tr%C3%A6t-siger-professor-og-kommer-med-advarsel-efter-endnu-et-angreb-p%C3%A5-danskernes-cpr-numre",
+          "published_at": "2026-12-13T13:11:03.000000Z",
+          "content_hash": "sha256:933ccca161ee70ccc62f8903c4002598b63d2994f0875e0775a678564034fe15",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15346465/?publisherId=2869389&lang=da",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Massivt angreb på CPR stoppet i weekenden",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15346465/massivt-angreb-pa-cpr-stoppet-i-weekenden?lang=da",
+          "published_at": "2026-12-13T07:00:00.000000Z",
+          "content_hash": "sha256:3ddcbfe9e6745ae27244c1af2b0fff0f398e387500d5d6741ae92bed0649656b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "g20-opens-at-trump-doral",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump hosts the G20 at his golf resort, with Putin joining by video",
+        "body": {
+          "standard": [
+            {
+              "text": "The G20, a forum of 19 countries, the EU and the African Union, opens a two-day summit on Monday at Donald Trump's golf resort in Doral, a Miami suburb. Vladimir Putin, Russia's president, will join by Zoom, Trump says. 'I assume they will show respect,' Trump said of the other leaders.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "Andy Burnham, Britain's prime minister, will stay in the room to 'unequivocally condemn Russia's illegal invasion of Ukraine'. Putin will not be invited to next year's summit in Manchester, which Britain hosts.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Xi Jinping, China's president, dines with Trump on Tuesday. The two are expected to extend a trade truce that expires in January.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "The G20, a forum of 19 countries, the EU and the African Union, opens a summit on Monday at Donald Trump's golf resort near Miami. Trump says Vladimir Putin, Russia's president, will join by Zoom. Andy Burnham, Britain's prime minister, will stay in the room to condemn Russia's invasion of Ukraine.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "G20 opens at Trump's golf resort",
+        "deck": "Britain's prime minister will stay in the room to condemn Russia's invasion of Ukraine; few expect breakthroughs."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e2745b56-dd42-4bdd-8822-39b2d9a2ab27",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Trump opfordrer G20-ledere til at behandle Putin respektfuldt",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-opfordrer-g20-ledere-til-behandle-putin-respektfuldt",
+          "published_at": "2026-12-14T00:18:08.000000Z",
+          "content_hash": "sha256:714c036df82b234ad9023168d058e10fa975494276f7f73cdf4e76ab84406e4a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "965cac1c-3c41-410a-bb9b-949bbe989b57",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Droneforbud og kilometervis af hegn skal sikre G20-topmøde",
+          "url": "https://www.kristeligt-dagblad.dk/udland/droneforbud-og-kilometervis-af-hegn-skal-sikre-g20-topmoede",
+          "published_at": "2026-12-13T21:01:42.000000Z",
+          "content_hash": "sha256:d0d9f2281c724ad3f5ee96b814ed52f9a7c2384834ccddec0a19168e033e5003",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/verdens-ledere-til-topmode-pa-trumps-golfresort-her-er-hvad-der-er-pa-spil",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Verdens ledere til topmøde på Trumps golfresort: Her er, hvad der er på spil",
+          "url": "https://borsen.dk/nyheder/udland/verdens-ledere-til-topmode-pa-trumps-golfresort-her-er-hvad-der-er-pa-spil",
+          "published_at": "2026-12-14T01:41:48.000000Z",
+          "content_hash": "sha256:04797889eff207c258558880c46457c2b4caccc510057db803c8be4c013b1447",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:3e44c5c7-ffa6-4df1-9f7b-ad198e500c59",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Trumpshow i golfklubben",
+          "url": "https://www.dr.dk/nyheder/udland/trumpshow-i-golfklubben",
+          "published_at": "2026-12-14T04:15:00.000000Z",
+          "content_hash": "sha256:7e902b857130dfa11ae1198edc479ccb8bd58cbbb76890f31253e48cc5957756",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "ffe8a0c2-18c3-48aa-bf0d-747102e08cb5",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
+          "url": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5",
+          "published_at": "2026-12-13T05:00:17.000000Z",
+          "content_hash": "sha256:47ea071de623eace89f283830990cf6f1f899b927c4c910eb437bc91d3490335",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "putin-sarmat-missile-in-service",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Putin says Russia has put its new intercontinental missile into service",
+        "body": {
+          "standard": [
+            {
+              "text": "Russia has put Sarmat, an intercontinental missile that can carry several nuclear warheads, into service, Vladimir Putin, Russia's president, told Tass, the state news agency, according to Reuters. He dated it only to 'just a few months ago'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen"
+              ]
+            },
+            {
+              "text": "Putin has said its range exceeds 35,000 kilometres, which could put targets in America and Europe within reach. The missile, which Western analysts call 'Satan 2', has proved faulty in several tests; one in September 2024 left a deep crater in its launch silo. Western security analysts have told Reuters that Putin overstates what his new nuclear weapons can do.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "A Danish researcher quoted by Politiken worries less about the missile itself than about a broader nuclear threat.",
+              "sources": [
+                "politiken"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Russia has put Sarmat, an intercontinental missile that can carry several nuclear warheads, into service, Vladimir Putin, Russia's president, told Tass, the state news agency, according to Reuters.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen"
+              ]
+            },
+            {
+              "text": "Putin has said its range exceeds 35,000 kilometres. Western security analysts have told Reuters that he overstates what his new nuclear weapons can do.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Putin says new missile is in service",
+        "deck": "The missile, Sarmat, can carry several nuclear warheads and has proved faulty in tests; Western analysts say Putin overstates his weapons."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1b73f629-7779-4e2a-a41b-3358c3aaf19a",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Putin: Rusland sætter langtrækkende missil i drift",
+          "url": "https://www.kristeligt-dagblad.dk/udland/putin-rusland-saetter-langtraekkende-missil-i-drift",
+          "published_at": "2026-12-13T08:40:39.000000Z",
+          "content_hash": "sha256:2db496ca681a1c3cf1fc57b5a4282f982eff8f1fadb8d3030e0fd0af01be5397",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b77fce80-5e7b-5f65-be2a-d486d0ffd078",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Putin: Rusland sætter langtrækkende missil i drift",
+          "url": "https://www.berlingske.dk/internationalt/putin-rusland-saetter-langtraekkende-missil-i-drift",
+          "published_at": "2026-12-13T09:12:45.000000Z",
+          "content_hash": "sha256:e3a83ba30fd7355423af5eac9e99c90b28f85502344a1ff670453e5caf994e94",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:0df31990-e1e6-4bf3-ab3d-4f7625a50e42",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Dansk ekspert reagerer på Putins nye Satan 2-missil: 'Og hvad så?'",
+          "url": "https://www.dr.dk/nyheder/udland/dansk-ekspert-reagerer-paa-putins-nye-satan-2-missil-og-hvad-saa",
+          "published_at": "2026-12-13T16:09:10.000000Z",
+          "content_hash": "sha256:6d643739261c59261ae45f322336620714ad4c3329a58f7b42ca6524158803ff",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11097170",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Rusland bruger kæmpemissilet Satan 2 til at signalere styrke, men forsker peger på en bredere atomtrussel",
+          "url": "https://politiken.dk/internationalt/art11097170/Rusland-bruger-k%C3%A6mpemissilet-Satan-2-til-at-signalere-styrke-men-forsker-peger-p%C3%A5-en-bredere-atomtrussel",
+          "published_at": "2026-12-13T18:45:15.000000Z",
+          "content_hash": "sha256:bce9e99419ef59a84e2da93c8f9d8f15b6ad12cd0020907771b21fec3d22acb6",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/putin-rusland-saetter-langtraekkende-missil-i-drift",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Putin: Rusland sætter langtrækkende missil i drift",
+          "url": "https://borsen.dk/nyheder/udland/putin-rusland-saetter-langtraekkende-missil-i-drift",
+          "published_at": "2026-12-13T09:12:40.000000Z",
+          "content_hash": "sha256:7eea876c205793affd08cb23459aac877485ecd0b8f78c53e23deb34742fe5e7",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "meta-fake-ads-famous-danes",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Pictures of famous Danes are misused in thousands of fake ads on Facebook and Instagram",
+        "body": {
+          "standard": [
+            {
+              "text": "Meta's platforms carried more than 37,000 fake ads in Denmark between May 2025 and June, according to a survey by DR, Denmark's public broadcaster. The ads were shown more than 11 million times.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Some used the names and pictures of Jesper Buch, an investor, Joachim Ingvartsen, a TV presenter, and Bente Klarlund, a professor. They sell pills for joint pain or weight loss, which Dansk Selskab for Almen Medicin, the Danish GPs' professional society, calls ineffective.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Meta told DR that every ad is reviewed, automatically or by hand, before it runs. It did not say how the fakes got through. Sune Gabelgård, a fraud-prevention specialist, told DR that Meta does not meet EU rules on curbing fraud; Meta says it does.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Meta's platforms carried more than 37,000 fake ads in Denmark between May 2025 and June, some using the names and pictures of well-known Danes, according to a survey by DR, Denmark's public broadcaster. Meta says every ad is reviewed before it runs.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Fake ads misuse famous Danes",
+        "deck": "The ads were shown more than 11 million times; Meta says every advert is checked before it runs."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "da8b5bbb-7ad6-4aba-902e-5111145a4d5a",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Billeder af kendte danskere misbruges i tusindvis af falske annoncer",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/billeder-af-kendte-danskere-misbruges-i-tusindvis-af-falske-annoncer",
+          "published_at": "2026-12-13T08:44:29.000000Z",
+          "content_hash": "sha256:cdc62dcd8731be7cfe10ccebc780e8798437aa44f15c0b044dcda2b27439ddd8",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:ccccbc09-ab79-58dc-8428-0f1dc75588a5",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Billeder af kendte danskere misbruges i tusindvis af falske annoncer",
+          "url": "https://www.berlingske.dk/danmark/billeder-af-kendte-danskere-misbruges-i-tusindvis-af-falske-annoncer",
+          "published_at": "2026-12-13T09:03:44.000000Z",
+          "content_hash": "sha256:35f7fd240b91bfad4aaaf6d56653cb6ddb405f38d31b751e88d0ffc53a1e2ed5",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "netanyahu-protest-only-just-begun",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Netanyahu tells protesters against Israel's new government 'we have only just begun'",
+        "body": {
+          "standard": [
+            {
+              "text": "Thousands of people protested against Israel's new government in Tel Aviv on Saturday at the call of Benjamin Netanyahu, the former prime minister. Five police officers were hurt and 30 people detained; overnight, protesters blocked a motorway. 'We have only just begun,' Netanyahu wrote afterwards.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "jp",
+                "ft",
+                "wapo",
+                "guardian"
+              ]
+            },
+            {
+              "text": "The Guardian reports that the crowd chanted 'death to Arabs' and attacked journalists. Thousands also rallied in support of the new government.",
+              "sources": [
+                "guardian",
+                "nytimes"
+              ]
+            },
+            {
+              "text": "Gadi Eisenkot became prime minister on Thursday after a vote in the Knesset, Israel's parliament. Two Arab-led parties, Ra'am and the Joint List, had said they would back him. Netanyahu accuses Eisenkot and his allies of breaking campaign promises not to work with them.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Thousands of people protested against Israel's new government in Tel Aviv on Saturday at the call of Benjamin Netanyahu, the former prime minister. Five police officers were hurt and 30 people detained. 'We have only just begun,' Netanyahu wrote afterwards. Gadi Eisenkot replaced him as prime minister on Thursday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "ft",
+                "wapo",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Netanyahu vows to fight on",
+        "deck": "Five police officers were hurt and 30 people detained at Saturday's rally in Tel Aviv."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2c4562a0-b7ce-4594-b269-feea618d386e",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Netanyahu efter voldelig demonstration: vi er kun lige begyndt",
+          "url": "https://www.kristeligt-dagblad.dk/udland/netanyahu-efter-voldelig-demonstration-vi-er-kun-lige-begyndt",
+          "published_at": "2026-12-13T12:41:00.000000Z",
+          "content_hash": "sha256:7813829cf45394e4546623fbc33d74cc2e594dc5b8b70d9e53e06605153e0853",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:3e829e07-3899-59dd-813c-0f3766423b76",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Netanyahu efter voldelig demonstration: vi er kun lige begyndt",
+          "url": "https://www.berlingske.dk/internationalt/netanyahu-efter-voldelig-demonstration-vi-er-kun-lige-begyndt",
+          "published_at": "2026-12-13T13:11:43.000000Z",
+          "content_hash": "sha256:c945ade13f06e10b0fd4d922198a3d2bf4e857ef1eecda467c5b8e90b5b65679",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19921639",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Netanyahu efter voldelig demonstration: Vi er kun lige begyndt",
+          "url": "https://jyllands-posten.dk/international/ECE19921639/netanyahu-efter-voldelig-demonstration-vi-er-kun-lige-begyndt/",
+          "published_at": "2026-12-13T13:11:00.000000Z",
+          "content_hash": "sha256:a3d552a58e404f157889d217235c444e37d7a0e6d1c01e83d7b60c062942696f",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11097130",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Ekspert ser ligheder mellem Netanyahus udmeldinger og angrebet på Kongressen i USA",
+          "url": "https://politiken.dk/internationalt/art11097130/Ekspert-ser-ligheder-mellem-Netanyahus-udmeldinger-og-angrebet-p%C3%A5-Kongressen-i-USA",
+          "published_at": "2026-12-13T17:01:22.000000Z",
+          "content_hash": "sha256:198bb9dd2d24d581e49239a4fbd7493aea28a66c3b965739bb9ef7b23493a448",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Netanyahu says bid to return to power has ‘only just begun’",
+          "url": "https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff",
+          "published_at": "2026-12-13T14:59:10.000000Z",
+          "content_hash": "sha256:bb51d1c2eb1287494ad9e03f3e259acd9446ac4814c6709042ffdb9e242f8af2",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
+          "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+          "published_at": "2026-12-13T15:54:54.000000Z",
+          "content_hash": "sha256:dcaa26372fe6e21bde1baeb74a6e4b010c6f6be307ed98df1ce1cc1170de4e98",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004137577",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Violent Protest in Israel Signals Coming Challenge for New Government",
+          "url": "https://www.wsj.com/world/middle-east/violent-protest-in-israel-signals-coming-challenge-for-new-government-7a184a68",
+          "published_at": "2026-12-13T14:14:00.000000Z",
+          "content_hash": "sha256:78371c4ac85047a3eb287af6a96c8ca89cc9b8b3bf4cb38260efa95c06fb28a9",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+          "published_at": "2026-12-13T10:01:04.000000Z",
+          "content_hash": "sha256:5e408f7e61a7098673be8d54b672c784d5be832059c9361944a2ce664b5faeef",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader",
+          "url": "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
+          "published_at": "2026-12-13T20:00:00.000000Z",
+          "content_hash": "sha256:ff1ca35b03025e1d0d0c161d93664178b20111f0aa6e0f1b2fd7dd9f9d7dd5dc",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "china-earthquake-gansu-39-dead",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Earthquake in north-west China kills at least 39",
+        "body": {
+          "standard": [
+            {
+              "text": "At least 39 people died when a magnitude-5.8 earthquake struck north-west China at 05:13 local time on Monday, which was 22:13 on Sunday in Copenhagen. Local authorities, quoted by Xinhua, China's state news agency, count 37 dead in Gansu province and two in the Ningxia region.",
+              "sources": [
+                "kristeligt_dagblad",
+                "bbc",
+                "dr",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "At least 88 people were injured in Gansu, and 41 are trapped in collapsed buildings. More than 1,000 rescuers and health workers have been sent, but landslides and collapsed structures have blocked several minor roads to the affected villages.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "At least 39 people died when a magnitude-5.8 earthquake struck north-west China early on Monday local time, 37 of them in Gansu province. A further 41 are trapped in collapsed buildings.",
+              "sources": [
+                "kristeligt_dagblad",
+                "bbc"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Quake kills 39 in China",
+        "deck": "41 people are trapped in collapsed buildings in Gansu province, and landslides have blocked roads to the villages."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "09e7669f-4b87-4fc6-987c-2db873fff517",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "39 meldes dræbt i jordskælv i det nordvestlige Kina",
+          "url": "https://www.kristeligt-dagblad.dk/udland/14-meldes-draebt-i-jordskaelv-i-nordvestlig-kinesisk-provins",
+          "published_at": "2026-12-14T02:23:46.000000Z",
+          "content_hash": "sha256:39fe2c8ab8cc324d19aaf116583281f7ba9619879dc48f91ba3f27a8707fd61b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:f7d5f8d5-196c-4835-8059-31fc3a0ed63b",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "39 meldes dræbt i jordskælv i det nordvestlige Kina - og mange fanget i ruinerne",
+          "url": "https://www.dr.dk/nyheder/udland/39-meldes-draebt-i-jordskaelv-i-det-nordvestlige-kina-og-mange-fanget-i-ruinerne",
+          "published_at": "2026-12-14T03:30:30.000000Z",
+          "content_hash": "sha256:1ebbf0a8ea6aecd836be750748526f2ceb41ea8cf578856e7009440096fa1fe8",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:1d7fc01d-9585-5abc-a583-756f0941d250",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "39 meldes dræbt i jordskælv i det nordvestlige Kina",
+          "url": "https://www.berlingske.dk/internationalt/39-meldes-draebt-i-jordskaelv-i-det-nordvestlige-kina",
+          "published_at": "2026-12-14T03:19:46.000000Z",
+          "content_hash": "sha256:9048e68c15766c991ce2559ba315b782a5956ed0e43ff1313b542c28741f6602",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6p9d30727jro",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "39 dead in earthquake in north-west China - state media",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-14T02:39:43.000000Z",
+          "content_hash": "sha256:18068717b1901af917b98469acd9f0e02b8838e10ee0cbf0f1aa553a6eca1726",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "freezing-rain-jutland-monday",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Freezing rain may make roads slippery in Jutland and western Funen",
+        "body": {},
+        "lede": {
+          "text": "DMI, Denmark's weather service, warned on Sunday that light freezing rain could make roads and pavements slippery in Jutland and western Funen from 01:00 to 10:00 on Monday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f41506a3-76ad-4a65-b404-b754a00cee1c",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Isslag kan mandag give glatte veje i Jylland og på Vestfyn",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/isslag-kan-mandag-give-glatte-veje-i-jylland-og-paa-vestfyn",
+          "published_at": "2026-12-13T13:17:38.000000Z",
+          "content_hash": "sha256:9df8c099b72f463c777b1fa5c753b496665e7c5da7df32fe0e30eaf64208b487",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:adbdb132-9c53-5401-a2db-e859688704bd",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Isslag kan mandag give glatte veje i Jylland og på Vestfyn",
+          "url": "https://www.berlingske.dk/danmark/isslag-kan-mandag-give-glatte-veje-i-jylland-og-paa-vestfyn",
+          "published_at": "2026-12-13T13:18:47.000000Z",
+          "content_hash": "sha256:331fab982eeffcb7903b130794077c85bad5c3ebb565b091c7e1aca2b222f18d",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15346762/?publisherId=13560190&lang=da",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Alm. Brand advarer: Sne og is kan give farlig morgentrafik mandag",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15346762/alm-brand-advarer-sne-og-is-kan-give-farlig-morgentrafik-mandag?lang=da",
+          "published_at": "2026-12-13T15:30:00.000000Z",
+          "content_hash": "sha256:7e2dec815c0eb0a798bdfdd617f3a7e0ff1595477bccb91142d210a2e5e978e5",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "floating-lucia-kayaks-20th-year",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Copenhagen",
+      "copy": {
+        "headline": "Copenhagen's floating Lucia procession of kayaks turns 20",
+        "body": {},
+        "lede": {
+          "text": "Kayakers paddled through Copenhagen's canals on Sunday in a floating procession for Santa Lucia, a Christian martyr celebrated on 13 December, marking its 20th anniversary; it began in 2006 with 12 kayaks.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d674a260-b7fd-49a3-a472-942b83ee81c5",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Flydende luciaoptog fejrer 20-års jubilæum i Københavns kanaler",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/flydende-luciaoptog-fejrer-20-aars-jubilaeum-i-koebenhavns-kanaler",
+          "published_at": "2026-12-13T16:39:22.000000Z",
+          "content_hash": "sha256:bf89b552d5d45fab35f85141b17942cbf41e32cd731f7e15f04109e2ce64f12f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:261ba646-8a49-4752-b37a-9b10ae6097b7",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Flydende luciaoptog fejrer 20-års jubilæum i Københavns kanaler",
+          "url": "https://www.dr.dk/nyheder/indland/flydende-luciaoptog-fejrer-20-aars-jubilaeum-i-koebenhavns-kanaler",
+          "published_at": "2026-12-13T17:00:47.000000Z",
+          "content_hash": "sha256:fda1ee910645e65ea00f936ff6cab51ad4162fc962cc1cd3936503d31efc6792",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:bc3185f3-171d-53db-a9aa-29dfb5892c36",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Flydende luciaoptog fejrer 20-års jubilæum i Københavns kanaler",
+          "url": "https://www.berlingske.dk/danmark/flydende-luciaoptog-fejrer-20-aars-jubilaeum-i-koebenhavns-kanaler",
+          "published_at": "2026-12-13T17:06:45.000000Z",
+          "content_hash": "sha256:8a3a3a13a280b53d4b6a73afff7a7aa3e301e0fdaa71b526baa8f5c14586c087",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "gripens-f35s-christmas-tree-formation",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Swedish and Danish fighter jets fly a Christmas-tree formation over Copenhagen",
+        "body": {},
+        "lede": {
+          "text": "Swedish Gripen fighter jets and two Danish F-35s fly in a Christmas-tree formation on Monday over Bornholm, a Danish island in the Baltic Sea, reaching Copenhagen at about 13:49, weather permitting.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4cbdc9e4-8d3e-447f-ad7e-db11679099e2",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Kampfly flyver i juletræsformation over Bornholm og hovedstaden",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/kampfly-flyver-i-juletraesformation-over-bornholm-og-hovedstaden",
+          "published_at": "2026-12-13T12:30:01.000000Z",
+          "content_hash": "sha256:19ca39bd1adb4b2f355d54fb788ce572759dcda643395c3ee8102f173c66fef1",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:7e3e961f-3d61-4c3f-9f20-e0c59cca9e32",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "I morgen flyver kampfly i juletræsformation",
+          "url": "https://www.dr.dk/nyheder/indland/i-morgen-flyver-kampfly-i-juletraesformation",
+          "published_at": "2026-12-13T12:56:26.000000Z",
+          "content_hash": "sha256:16b22fa1b8077375822b8be81e2b067480a8d6b486c05514a6fa5d439217d929",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:6e7a6576-46c5-5d57-8e3a-845f7e434895",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Kampfly flyver i juletræsformation over Bornholm og hovedstaden",
+          "url": "https://www.berlingske.dk/danmark/kampfly-flyver-i-juletraesformation-over-bornholm-og-hovedstaden",
+          "published_at": "2026-12-13T12:32:45.000000Z",
+          "content_hash": "sha256:64b01568e34c8f765d81242f79e7fd1c12549fbcd7d349324378e49fe83762c8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "egebjerg-fire-toxic-smoke",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Firefighters short of water as blaze sends toxic smoke towards Zealand town",
+        "body": {},
+        "lede": {
+          "text": "Smoke that police judge toxic drifted towards Egebjerg, near Nykøbing Sjælland in north-west Zealand, from a fire at a defunct company's buildings on Sunday evening; residents were told to shut doors, windows and ventilation.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d69a2325-3d4e-48ff-bb15-4202bb4e09e6",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Politi tilkalder hjælp til slukning af brand nær Nykøbing Sjælland",
+          "url": "https://www.kristeligt-dagblad.dk/politi-tilkalder-hjaelp-til-slukning-af-brand-naer-nykoebing-sjaelland",
+          "published_at": "2026-12-13T19:23:22.000000Z",
+          "content_hash": "sha256:9ddc3883293d6f9c5935ae7f440476f600141dbca141c74ad8de7db0ea1bc0fc",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:00b90356-970a-42b9-be04-013c25ca1c70",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Brand i nedlagt virksomhed ved Nykøbing Sjælland",
+          "url": "https://www.dr.dk/nyheder/indland/brand-i-nedlagt-virksomhed-ved-nykoebing-sjaelland",
+          "published_at": "2026-12-13T18:51:16.000000Z",
+          "content_hash": "sha256:ba98cd77569900e79c45b0ed991810a69bf1b89f46df42213eb37b49700df78a",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:3b4a2888-eb96-51d8-a673-1c99a39e8d3b",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Politi tilkalder hjælp til slukning af brand nær Nykøbing Sjælland",
+          "url": "https://www.berlingske.dk/indland/politi-tilkalder-hjaelp-til-slukning-af-brand-naer-nykoebing-sjaelland",
+          "published_at": "2026-12-13T19:50:53.000000Z",
+          "content_hash": "sha256:200b5e0ef349eaabc9e7c49dbc9d774a3499066381fee166c46ac80fd7a52438",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "frandsen-warns-ministries-gain-power",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Parliament's speaker fears ministries are gaining power at its expense",
+        "body": {},
+        "lede": {
+          "text": "Henrik Frandsen, speaker of the Folketing, Denmark's parliament, says more and more political work is moving into the ministries and wants a better balance of power between parliament and government.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6536d213-7fcb-4196-b325-0434545b428b",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Formand frygter voksende magt til ministerier på Folketingets bekostning",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/formand-frygter-voksende-magt-til-ministerier-paa-folketingets-bekostning",
+          "published_at": "2026-12-13T05:00:01.000000Z",
+          "content_hash": "sha256:23643df4b5e921d348fd68b0489df485011cf29b1cdbb7ac6d92d53845c97b96",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:682c3ead-5456-536f-8031-e5b4f2b0188f",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Formand frygter voksende magt til ministerier på Folketingets bekostning",
+          "url": "https://www.berlingske.dk/politik/formand-frygter-voksende-magt-til-ministerier-paa-folketingets-bekostning",
+          "published_at": "2026-12-13T05:03:47.000000Z",
+          "content_hash": "sha256:ec1e4b97872f3ac0b7234ddd328d808fb5733099d3b90102b122fccd97ded7f8",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "verian-majority-backs-school-headscarf-ban",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Just over half of Danes want the Muslim headscarf banned in state schools",
+        "body": {},
+        "lede": {
+          "text": "Just over half of Danes want the Muslim headscarf banned in state schools, according to a poll by Verian for Berlingske; experts quoted by the paper single out young people's views.",
+          "sources": [
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f5ecef84-12e5-5532-8948-87cd22210dec",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Et flertal af danskerne vil forbyde tørklædet i folkeskolen. Forskel på generationer overrasker eksperter",
+          "url": "https://www.berlingske.dk/politik/et-flertal-af-danskerne-vil-forbyde-toerklaedet-i-folkeskolen-forskel-paa-generationer-overrasker-eksperter",
+          "published_at": "2026-12-13T20:28:07.000000Z",
+          "content_hash": "sha256:f6d20b505648f3e95a9ff7898a47f3055b8abd6265ec835a77c71c4204383bd5",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "petrol-cut-hidden-extra-cost",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Prices",
+      "copy": {
+        "headline": "Cheaper petrol would cost the state more than the government has said",
+        "body": {},
+        "lede": {
+          "text": "Cutting the price of petrol would cost the public purse far more than the government has disclosed, Jyllands-Posten reports; a party that supports the government calls this 'wild'.",
+          "sources": [
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "jp",
+          "source_id": "19910747",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Alvorlig ekstraregning for billig benzin truer. Regeringen holder den hemmelig",
+          "url": "https://jyllands-posten.dk/politik/ECE19910747/pludselig-staar-danmark-med-en-ekstraregning-for-billig-benzin-som-ingen-har-fortalt-danskerne-om/",
+          "published_at": "2026-12-14T04:00:00.000000Z",
+          "content_hash": "sha256:d1e733a90b482bca41059b43f62854e47e785778c022645af94062adc363de69",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "eisenkot-october-7-commission",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Israel's new prime minister moves to set up an inquiry into the 7 October attack",
+        "body": {},
+        "lede": {
+          "text": "Gadi Eisenkot, Israel's new prime minister, says his government will today consider setting up a state commission of inquiry into why Israel failed to prevent Hamas's attack of 7 October 2023.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e4b66150-046f-4b05-b09a-f608ecfb535f",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Israels nye leder vil nedsætte kommission om 7. oktober",
+          "url": "https://www.kristeligt-dagblad.dk/udland/israels-nye-leder-vil-nedsaette-kommission-om-7-oktober",
+          "published_at": "2026-12-13T10:35:07.000000Z",
+          "content_hash": "sha256:0a9fa0c524739ce5d629e219abb1bfab38f033d090a7db5090249dd398443b63",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4094f7b1-99dd-5854-8449-b682e131209a",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Israels nye leder vil nedsætte kommission om 7. oktober",
+          "url": "https://www.berlingske.dk/internationalt/israels-nye-leder-vil-nedsaette-kommission-om-7-oktober",
+          "published_at": "2026-12-13T10:49:46.000000Z",
+          "content_hash": "sha256:c7051e48b23efb4894edf77036a5d58beabde9dca0f7074705507aeeaa650adc",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/israels-nye-leder-vil-nedsaette-kommission-om-7-oktober",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Israels nye leder vil nedsætte kommission om 7. oktober",
+          "url": "https://borsen.dk/nyheder/udland/israels-nye-leder-vil-nedsaette-kommission-om-7-oktober",
+          "published_at": "2026-12-13T12:04:25.000000Z",
+          "content_hash": "sha256:519ae2c17d3a62eaefb36926fe6da832e85911953e6123419146396b502771d3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lapid-vows-settler-crackdown",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Israel's new foreign minister vows to crack down on extremist settlers",
+        "body": {},
+        "lede": {
+          "text": "Yair Lapid, Israel's new foreign minister, vowed on Sunday to crack down on 'widespread violence by extremist settlers' in the occupied West Bank but ruled out a Palestinian state in the coming years.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7556dbb9-f4dc-48b0-a972-0dc2fcd80704",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Israels nye udenrigsminister vil slå ned på ekstremistiske bosættere",
+          "url": "https://www.kristeligt-dagblad.dk/udland/israels-nye-udenrigsminister-vil-slaa-ned-paa-ekstremistiske-bosaettere",
+          "published_at": "2026-12-13T15:59:00.000000Z",
+          "content_hash": "sha256:cc179c13bb8ea4931efb11b2fd737d7447aef5cb8ed801a238a7092c1bcd1748",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:90cc384a-c744-531d-9999-8d8b72a14b95",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Israels nye udenrigsminister vil slå ned på \"ekstremistiske bosættere\"",
+          "url": "https://www.berlingske.dk/internationalt/israels-nye-udenrigsminister-vil-slaa-ned-paa-ekstremistiske-bosaettere",
+          "published_at": "2026-12-13T16:25:46.000000Z",
+          "content_hash": "sha256:7bd27a3ab676c89c3b113f1de51930c1bce099b804e67d9f8f1f11cead5959cc",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/israels-nye-udenrigsminister-vil-sla-ned-pa-ekstremistiske-bosaettere",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Israels nye udenrigsminister vil slå ned på \"ekstremistiske bosættere\"",
+          "url": "https://borsen.dk/nyheder/udland/israels-nye-udenrigsminister-vil-sla-ned-pa-ekstremistiske-bosaettere",
+          "published_at": "2026-12-13T17:00:39.000000Z",
+          "content_hash": "sha256:6d6890a679ddda451eceee80a8bd988cfe23cb5ecdea50371b22681bbed907b7",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:bb6d2f57-5531-4ffc-9766-8b93a3b6b54f",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Korrespondent: Vestbredden vil kunne se forskel efter ny israelsk regering",
+          "url": "https://www.dr.dk/nyheder/udland/korrespondent-vestbredden-vil-kunne-se-forskel-efter-ny-israelsk-regering",
+          "published_at": "2026-12-13T19:28:11.000000Z",
+          "content_hash": "sha256:75625a9fe2b879831418b2223413241616da1df107074a799b77d4b663b743df",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "serbia-blast-toll-reaches-14",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Death toll from Serbian explosives factory blast rises to 14",
+        "body": {},
+        "lede": {
+          "text": "The death toll from Saturday's explosions at an explosives factory in Barič, outside Belgrade, Serbia's capital, has risen to 14; more than 1,700 people were injured and the cause remains unclear.",
+          "sources": [
+            "berlingske",
+            "kristeligt_dagblad",
+            "borsen",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4cf40fe6-54f0-5ccd-9a4d-f6c385f47a6b",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Eksplosionsbrand i Serbien hærger stadig efter 24 timer: Over 1.700 mennesker er sårede",
+          "url": "https://www.berlingske.dk/internationalt/eksplosionsbrand-i-serbien-haerger-stadig-efter-24-timer-over-1700-mennesker-er-saarede",
+          "published_at": "2026-12-13T10:31:38.000000Z",
+          "content_hash": "sha256:1c81f9f4d7edbc5252f643a03351553e1b75696dd8d9564c8c09ad012560320e",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:482971d9-281a-5f3b-a4ab-f63c98795fa0",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Dødstal efter eksplosion i Serbien stiger til 14",
+          "url": "https://www.berlingske.dk/internationalt/doedstal-efter-eksplosion-i-serbien-stiger-til-14",
+          "published_at": "2026-12-13T18:52:48.000000Z",
+          "content_hash": "sha256:5a767e15caf0026433752c1ebfe6e24421d1271357773032ffe614bde80e7fb6",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2ad10bd0-7f3e-4a3f-aaaa-2fe54c5578e6",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Mindst 20 kinesiske arbejdere sårede efter eksplosioner i Serbien",
+          "url": "https://www.kristeligt-dagblad.dk/udland/mindst-20-kinesiske-arbejdere-saarede-efter-eksplosioner-i-serbien",
+          "published_at": "2026-12-13T06:39:59.000000Z",
+          "content_hash": "sha256:8ab4c876f6c31c596959e4d97e5b92b95aeb4454aba4bea618b76b96801f0211",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/dodelige-eksplosioner-i-serbien-her-er-hvad-vi-ved",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Dødelige eksplosioner i Serbien: Her er, hvad vi ved",
+          "url": "https://borsen.dk/nyheder/udland/dodelige-eksplosioner-i-serbien-her-er-hvad-vi-ved",
+          "published_at": "2026-12-13T14:29:18.000000Z",
+          "content_hash": "sha256:ae4ee3626fedb64eabfc0744f0bf181512901e5de95e59ac1223d45fabe6eadd",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cm4gn5dd5w29o",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-13T20:59:41.000000Z",
+          "content_hash": "sha256:4fc5904fe78426f8ce7c21dca20d9f10ba33044b03d4208b85df6d7415c7f64b",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Death Toll Rises to 13 in Serbia Explosions",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+          "published_at": "2026-12-13T10:59:29.000000Z",
+          "content_hash": "sha256:6dc3fe47eac07bf07cced279487791344eb4b2bb7aca18e5f59b2661c4a81f61",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/12/13/death-toll-rises-serbia-explosives-factory-blast/",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Death toll from Serbia factory explosion rises to 13; more than 1,700 injured",
+          "url": "https://www.washingtonpost.com/world/2026/12/13/death-toll-rises-serbia-explosives-factory-blast/",
+          "published_at": "2026-12-13T15:45:00.000000Z",
+          "content_hash": "sha256:7a0de095193dbb2e6f592be7682a26366c7ad65349ecef38121bc1c4d8358ba0",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004136850",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Blasts at Serbian Arms Plant Kill 13, Injure More Than 1,700",
+          "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f",
+          "published_at": "2026-12-13T15:11:00.000000Z",
+          "content_hash": "sha256:9d2b4c860e113a7902a00b132549ef6d73e496def18569dbcaa5480ab9560c54",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+          "published_at": "2026-12-13T15:59:39.000000Z",
+          "content_hash": "sha256:a3935a4aa55a4e10fb0dce8b1a32821f2a8b89fbc7a3ac7f76ffad390eee4258",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "india-canada-cut-tariffs-95-per-cent",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Canada and India agree to cut tariffs on 95 per cent of their trade",
+        "body": {},
+        "lede": {
+          "text": "Canada and India agreed on Saturday to cut or scrap tariffs on more than 95 per cent of their trade, part of Canada's effort to depend less on America.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "borsen",
+            "ft",
+            "nytimes",
+            "wapo"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e19e021a-2d24-430b-8ea6-9462f5cf71e8",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Aftale mellem Indien og Canada reducerer told på 95 procent af handlen",
+          "url": "https://www.kristeligt-dagblad.dk/udland/aftale-mellem-indien-og-canada-reducerer-told-paa-95-procent-af-handlen",
+          "published_at": "2026-12-13T02:34:25.000000Z",
+          "content_hash": "sha256:9cfcb374d7edca9a72de3305c4f97c9c0e9de9fd3612024af51539befbc21361",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/aftale-mellem-indien-og-canada-reducerer-told-pa-95-pct-af-handlen",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Aftale mellem Indien og Canada reducerer told på 95 pct. af handlen",
+          "url": "https://borsen.dk/nyheder/udland/aftale-mellem-indien-og-canada-reducerer-told-pa-95-pct-af-handlen",
+          "published_at": "2026-12-13T07:04:52.000000Z",
+          "content_hash": "sha256:350021e65e898e2e7b696956849b948cbb605da5edc36c229248e24907aab98b",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:bca0dc3a-d896-4346-b230-6c0c5835bbeb",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Aftale mellem Indien og Canada reducerer told på 95 procent af handelen",
+          "url": "https://www.dr.dk/nyheder/udland/aftale-mellem-indien-og-canada-reducerer-told-paa-95-procent-af-handelen",
+          "published_at": "2026-12-13T03:16:05.000000Z",
+          "content_hash": "sha256:d01affc21dd04efac5c1e9c8b409f97ea369922a8b42a9a5eb2028f0128ef293",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cqp9deerlrgdo",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-13T03:36:30.000000Z",
+          "content_hash": "sha256:786650c450efa9c77f365c2ebc9656c67a968d1f7e740957dd0306fb87e0fb4f",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "70e1687d-5dcb-4671-a2ed-1d74edb8ee49",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Canada and India sign deal to cut or lower 95% of tariffs",
+          "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49",
+          "published_at": "2026-12-12T23:21:34.000000Z",
+          "content_hash": "sha256:5a9f0659353e99f455e67fb8c538cf020962f5fcccb8ba493a131216f2095fde",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Canada and India Reach Sweeping Trade Deal",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+          "published_at": "2026-12-12T23:22:39.000000Z",
+          "content_hash": "sha256:8fed60e570ca2c464cd080faa5c33724f76087c22cff6026f977959389c41af1",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/12/13/canada-carney-hails-historic-trade-deal-with-india/",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Canada and India reach trade deal to eliminate almost all tariffs",
+          "url": "https://www.washingtonpost.com/world/2026/12/13/canada-carney-hails-historic-trade-deal-with-india/",
+          "published_at": "2026-12-13T15:00:00.000000Z",
+          "content_hash": "sha256:0a35d3681ade14a19c27356280328db727083788032acd06b25ca6e9aac43818",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lisnard-draws-15000-in-lyon",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Europe",
+      "copy": {
+        "headline": "Possible Le Pen challenger draws 15,000 to Lyon rally",
+        "body": {},
+        "lede": {
+          "text": "David Lisnard, the mayor of Cannes, drew about 15,000 supporters to his first big rally, in Lyon, on Sunday; new polls show him close to Marine Le Pen in a possible presidential run-off.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2d92d98c-cfab-4c2b-a979-af48b8f32bf7",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Mulig udfordrer til Le Pen samler 15.000 støtter i Lyon",
+          "url": "https://www.kristeligt-dagblad.dk/udland/mulig-udfordrer-til-le-pen-samler-15000-stoetter-i-lyon",
+          "published_at": "2026-12-13T16:07:54.000000Z",
+          "content_hash": "sha256:7f4ff3563c4eabda4bb31029e666d1dfc1c49b7980465ea6471ac1cfb543914a",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/mulig-udfordrer-til-le-pen-samler-15000-stotter-i-lyon",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Mulig udfordrer til Le Pen samler 15.000 støtter i Lyon",
+          "url": "https://borsen.dk/nyheder/udland/mulig-udfordrer-til-le-pen-samler-15000-stotter-i-lyon",
+          "published_at": "2026-12-13T16:58:03.000000Z",
+          "content_hash": "sha256:a4a5706beb216dfa377a670c117a4e00af65cb140c99d2751e8b885b19d961a7",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:6e5aaf13-3ba6-46f8-8dcb-8197321e8a17",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "ANALYSE: Ingen kunne slå Le Pen – før Monsieur Lisnard kom på banen",
+          "url": "https://www.dr.dk/nyheder/udland/analyse-ingen-kunne-slaa-le-pen-foer-monsieur-lisnard-kom-paa-banen",
+          "published_at": "2026-12-13T09:12:00.000000Z",
+          "content_hash": "sha256:c3653997ea7b74762e4c8d1c5c0ed48ead01e86a35948d7af2bb8d22dd551660",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11097156",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Mulig udfordrer til Le Pen samler 15.000 støtter i Lyon",
+          "url": "https://politiken.dk/internationalt/art11097156/Mulig-udfordrer-til-Le-Pen-samler-15.000-st%C3%B8tter-i-Lyon",
+          "published_at": "2026-12-13T16:10:33.000000Z",
+          "content_hash": "sha256:cccf68f6abb361e59335c060c24a7ef1b3500fc22605707740e2f7a11c8ab4ed",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "wideroe-smoke-58-to-hospital",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Nordics",
+      "copy": {
+        "headline": "Smoke in plane's cabin sends 58 people to hospital in Norway",
+        "body": {},
+        "lede": {
+          "text": "Widerøe, a Norwegian regional airline, had smoke in the cabin of a flight from Sandefjord to Bergen on Sunday evening; the plane landed safely and 58 people were taken to hospital in Bergen.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "fda25ed5-a993-46ec-ae81-13e57dcb1e79",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "58 personer kørt på sygehuset efter røg på fly i Norge",
+          "url": "https://www.kristeligt-dagblad.dk/udland/58-personer-koert-paa-sygehuset-efter-roeg-paa-fly-i-norge",
+          "published_at": "2026-12-13T23:35:30.000000Z",
+          "content_hash": "sha256:ef24bd8374987105c5964a0f210044c52cdcc9ec525f302ce9d05e42a47e4ee1",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:4667865f-62aa-4d0a-af47-a16c30ae8e64",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "58 personer kørt på sygehuset efter røg på fly i Norge",
+          "url": "https://www.dr.dk/nyheder/udland/58-personer-koert-paa-sygehuset-efter-roeg-paa-fly-i-norge",
+          "published_at": "2026-12-14T00:28:58.000000Z",
+          "content_hash": "sha256:5491a6758176428529ece6c6852097956f42c957599cab2d46eb10d65d94ed0b",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:944cbd1d-02da-588b-8850-f46fb35fb102",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "58 personer kørt på sygehuset efter røg på fly i Norge",
+          "url": "https://www.berlingske.dk/internationalt/58-personer-koert-paa-sygehuset-efter-roeg-paa-fly-i-norge",
+          "published_at": "2026-12-14T03:06:50.000000Z",
+          "content_hash": "sha256:618d48d06df6c99f9692a404bba335ee90cafcb5f15fe3e789194de955fdb5dd",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "electricity-price-biggest-weekly-fall",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Prices",
+      "copy": {
+        "headline": "Electricity prices see biggest weekly fall since April",
+        "body": {},
+        "lede": {
+          "text": "Electricity cost 30 per cent less on average in the week to Sunday than in the previous, exceptionally expensive week, the biggest weekly fall since April, Norlys, a Danish energy company, said on Sunday.",
+          "sources": [
+            "borsen",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/samfund/elprisen-i-storste-dyk-siden-april",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Elprisen i største dyk siden april",
+          "url": "https://borsen.dk/nyheder/samfund/elprisen-i-storste-dyk-siden-april",
+          "published_at": "2026-12-13T08:25:32.000000Z",
+          "content_hash": "sha256:a59b5adbbe4c2e1fdd490d8b124bcfe69657c9b35987f123527795e8a5f08ef3",
+          "primary": true
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15346333/?publisherId=13559467&lang=da",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Elprisen tager det største dyk siden april",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15346333/elprisen-tager-det-storste-dyk-siden-april?lang=da",
+          "published_at": "2026-12-13T05:00:00.000000Z",
+          "content_hash": "sha256:514fe5996c3775a6e7986dbf6d2d144726d3132272c5269903175ed63ca73304",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "bondi-attack-one-year",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Australia marks a year since 15 people were shot dead on Bondi Beach",
+        "body": {},
+        "lede": {
+          "text": "Australia holds a minute's silence at 08:42 Danish time on Monday for the 15 people two gunmen killed at a Jewish celebration on Sydney's Bondi Beach a year ago.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b81ac057-ab1c-4f5a-a653-2fb17cf06c2f",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Australiere mindes ofre for masseskyderi på berømt Sydney-strand",
+          "url": "https://www.kristeligt-dagblad.dk/udland/australiere-mindes-ofre-masseskyderi-paa-beroemt-sydney-strand",
+          "published_at": "2026-12-14T01:50:18.000000Z",
+          "content_hash": "sha256:cb158a3d48cc3b64631f1f4668bddda8903d328fe481bde1e4bf73499fbed9c3",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:0d839157-43e4-40ea-8111-cf5f620a87bf",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Jødiske mødre beskyttede deres børn under terrorangrebet på Bondi - i dag fylder frygten stadig",
+          "url": "https://www.dr.dk/nyheder/udland/joediske-moedre-beskyttede-deres-boern-under-terrorangrebet-paa-bondi-i-dag-fylder-frygten-stadig",
+          "published_at": "2026-12-14T03:45:00.000000Z",
+          "content_hash": "sha256:fd5e8a4b53c590a1f47d9f43626465c32b00441247fa98465fc5f56c42c7f8c3",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:dd5bd778-bcd2-5c8b-a6aa-48c651e10da6",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Australiere mindes ofre for masseskyderi på berømt Sydney-strand",
+          "url": "https://www.berlingske.dk/internationalt/australiere-mindes-ofre-for-masseskyderi-paa-beroemt-sydney-strand",
+          "published_at": "2026-12-14T01:52:44.000000Z",
+          "content_hash": "sha256:2d52a7a9c6b122a3c3455c8194a9af257cf82b04850f24e5e81b3d19fa137326",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c3dx1e4l99yno",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-13T19:02:42.000000Z",
+          "content_hash": "sha256:ac6a96316f1a897debadcddb90646c2e943b71a5de129191986a644ba41dd41d",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+          "published_at": "2026-12-13T07:05:42.000000Z",
+          "content_hash": "sha256:31546f1010bb81bcf2ed59d81d1a0c79ba6e8d4a1f0e565fc7d85c1a0133ece3",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Bondi anniversary latest updates: Albanese defends G20 trip during Bondi anniversary; five NSW police officers receive awards for ‘exceptional bravery’",
+          "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+          "published_at": "2026-12-14T04:07:40.000000Z",
+          "content_hash": "sha256:cede4bfb66f21851a1d9a56154b07389029ece17d8af80fd50257fd23472986e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "antonsen-wins-world-tour-finals",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Sport",
+      "copy": {
+        "headline": "Denmark's Anders Antonsen wins badminton's season finale",
+        "body": {},
+        "lede": {
+          "text": "Anders Antonsen, a Danish badminton player, won the season finale in China on Sunday, beating Indonesia's Alwi Farhan in the final and taking a record prize.",
+          "sources": [
+            "dr",
+            "berlingske",
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:041218cd-32d6-43d4-9e29-c3c93a053167",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Antonsen vinder sæsonfinalen og rekordstor præmiesum",
+          "url": "https://www.dr.dk/sporten/badminton/antonsen-dyster-om-titlen-ved-saesonfinalen",
+          "published_at": "2026-12-13T10:50:00.000000Z",
+          "content_hash": "sha256:114f3b183e3109ec425ecc773a4f49a0214cbf7321633100609e310c111aa5ba",
+          "primary": true
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:ddd5a3e0-782d-5a5a-9fc2-4f5abd544dbc",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Suveræn Antonsen prygler indoneser i sæsonfinalen",
+          "url": "https://www.berlingske.dk/sport/suveraen-antonsen-prygler-indoneser-i-saesonfinalen",
+          "published_at": "2026-12-13T11:09:43.000000Z",
+          "content_hash": "sha256:49425f513c37559b2a41a91f977472a2bff36442f0a91688f023779e1f621131",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19921636",
+          "input_id": "export-2026-12-14-0430",
+          "original_title": "Antonsen følte sig som Axelsen",
+          "url": "https://jyllands-posten.dk/sport/ECE19921636/antonsen-foelte-sig-som-axelsen/",
+          "published_at": "2026-12-13T13:04:00.000000Z",
+          "content_hash": "sha256:b7eeae90f8aced8905f1cfad89a24350c6ba42f3d0b667cf92d3ed3c7c291457",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "g20-opens-at-trump-doral",
+      "putin-sarmat-missile-in-service",
+      "meta-fake-ads-famous-danes",
+      "netanyahu-protest-only-just-begun",
+      "china-earthquake-gansu-39-dead",
+      "freezing-rain-jutland-monday",
+      "floating-lucia-kayaks-20th-year",
+      "gripens-f35s-christmas-tree-formation",
+      "egebjerg-fire-toxic-smoke",
+      "frandsen-warns-ministries-gain-power",
+      "verian-majority-backs-school-headscarf-ban",
+      "petrol-cut-hidden-extra-cost",
+      "eisenkot-october-7-commission",
+      "lapid-vows-settler-crackdown",
+      "serbia-blast-toll-reaches-14",
+      "india-canada-cut-tariffs-95-per-cent",
+      "lisnard-draws-15000-in-lyon",
+      "wideroe-smoke-58-to-hospital",
+      "electricity-price-biggest-weekly-fall",
+      "bondi-attack-one-year",
+      "antonsen-wins-world-tour-finals"
+    ]
+  }
+}
