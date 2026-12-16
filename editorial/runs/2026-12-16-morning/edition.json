@@ -1,0 +1,2601 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-12-16-morning",
+    "number": 72,
+    "name": "Wednesday edition",
+    "date": "2026-12-16",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-12-16T04:30:00.000000Z",
+    "generated_at": "2026-12-16T04:44:03.422127Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: the Ombudsman's black box, Trump's 'Greenland forever', the war's biggest prisoner swap"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-12-13T04:30:00.000000Z",
+    "checked_until": "2026-12-16T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.091892Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.253844Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.967030Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.001084Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.937034Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.123663Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.030430Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.192017Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.061015Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.223843Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.509633Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.911735Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.460187Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.731638Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.817798Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.627375Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.591209Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.320190Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.379464Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.685940Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.716175Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.594689Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.742357Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.668672Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.396216Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "failed",
+        "last_checked_at": "2026-12-16T04:22:16.391516Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.454211Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.624574Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.544004Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.273316Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.577618Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.675469Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.705832Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.086554Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.741061Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.808168Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.851616Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.886437Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.937052Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.976295Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.810346Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.111423Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.764433Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.143998Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.893401Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.961926Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.270057Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.337986Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.426215Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.303396Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.533513Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.649523Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.611719Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.390333Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.571092Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.494095Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.039729Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.998922Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.854566Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.238190Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.075535Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.930430Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.975338Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.975584Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.974854Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.975048Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.974980Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.930290Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.930364Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.975404Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.051051Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.941745Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.855360Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.785032Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.228621Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.974672Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.110341Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.012949Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:16.179293Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.810005Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:20.691399Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:21.215632Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:20.978959Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:20.608770Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:20.059121Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:21.543339Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:21.074345Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:20.864246Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:20.480342Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.932642Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.922638Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.896600Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.278910Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.278840Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.458478Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.622284Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:14.976838Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.327337Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:14.915816Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.266878Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:14.627744Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.698953Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.156522Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:15.089292Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:14.730174Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.437512Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.472448Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.522732Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.144812Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.304020Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.110814Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.257565Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.208988Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.559400Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.366829Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.177126Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:17.398661Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:18.708093Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:19.284135Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:21.855659Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:21.699475Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:21.889239Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:21.754321Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:21.875363Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:21.659373Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:22.076915Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:22.353792Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:22.267573Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:22.570722Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:22.415923Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:22.454562Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-16T04:22:21.938380Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 05:30 on 13 December and 05:30 on 16 December, Copenhagen time: 3,285 articles. 131 of 132 feeds at 17 publishers polled; Børsen's breaking-news feed failed."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-12-16-0430",
+      "sha256": "sha256:cc597fb86be2a21a551e5219ac65b853997f4f6e5d3e2232ed425c4fdeee04db"
+    }
+  ],
+  "stories": [
+    {
+      "id": "cyber-package-822-million-14-measures",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Parties agree 822 million kroner for Denmark's cyber security",
+        "body": {
+          "extended": [
+            {
+              "text": "Every party in the Folketing, Denmark's parliament, except Borgernes Parti, a far-right populist party, has agreed to spend 822 million kroner on 14 measures to strengthen cyber security from 2027 to 2030. The agreement does not say how the money is split.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The measures span several ministries: better protection of citizens' health data, a sturdier Danish Meteorological Institute, better police IT, a security review of critical state IT systems and stricter rules on security updates.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Lisbeth Bech-Nielsen, the minister for civil security and preparedness, announced the package on Tuesday. 'The serious cyber threat is the new normal, the new reality, and therefore we must act now,' she said. The deal will not finish the job, she added: 'We should have started ten years ago.'",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen"
+              ]
+            },
+            {
+              "text": "In its annual assessment, the Agency for Civil Security keeps the threat from cybercrime and cyber espionage at the highest level.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Eva Flyvholm of Enhedslisten, a far-left party, said governments of left and right had long given the area too low a priority. Politiken reports that experts are sceptical of the package.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Every party in the Folketing, Denmark's parliament, except Borgernes Parti, a far-right populist party, has agreed to spend 822 million kroner on 14 measures to strengthen cyber security from 2027 to 2030. The agreement does not say how the money is split.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The measures include better protection of citizens' health data, a sturdier Danish Meteorological Institute, better police IT and a security review of critical state IT systems.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Lisbeth Bech-Nielsen, the minister for civil security and preparedness, announced the package on Tuesday. 'The serious cyber threat is the new normal, the new reality, and therefore we must act now,' she said. The deal will not finish the job, she added.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen"
+              ]
+            },
+            {
+              "text": "Politiken reports that experts are sceptical of the package.",
+              "sources": [
+                "politiken"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Every party in the Folketing, Denmark's parliament, except Borgernes Parti, a far-right populist party, has agreed to spend 822 million kroner on 14 cyber-security measures from 2027 to 2030, covering health data, the Danish Meteorological Institute and police IT. 'The serious cyber threat is the new normal,' said Lisbeth Bech-Nielsen, the minister for civil security and preparedness.",
+              "sources": [
+                "kristeligt_dagblad",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "headline_short": "822 million kroner for cyber security",
+        "deck": "Fourteen measures run from 2027 to 2030; the minister says the deal will not be enough."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "We should have started ten years ago.",
+          "attribution": "Lisbeth Bech-Nielsen, minister for civil security and preparedness",
+          "attribution_source": "kristeligt_dagblad"
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f5e00189-0ccc-4004-812d-832c5b389a8b",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "822 millioner kroner skal styrke cybersikkerheden hos blandt andet DMI",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/822-millioner-kroner-skal-styrke-cybersikkerheden",
+          "published_at": "2026-12-15T07:47:51.000000Z",
+          "content_hash": "sha256:3d7d0e1dbe917ce5de6544a527956216a35854cf41e53f164aee494c607f0aa8",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:dd95a0e9-3389-5352-bdcf-644e6b9a71eb",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "822 millioner kroner skal styrke cybersikkerheden hos blandt andet DMI",
+          "url": "https://www.berlingske.dk/politik/822-millioner-kroner-skal-styrke-cybersikkerheden-hos-blandt-andet-dmi",
+          "published_at": "2026-12-15T10:30:49.000000Z",
+          "content_hash": "sha256:4acafcfafca3acbdb1a8a83d91607e243b0499bc06d3d377f6783cc728412fa4",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/822-mio-kr-skal-styrke-cybersikkerheden-i-danmark",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "822 mio. kr. skal styrke cybersikkerheden i Danmark",
+          "url": "https://borsen.dk/nyheder/politik/822-mio-kr-skal-styrke-cybersikkerheden-i-danmark",
+          "published_at": "2026-12-15T08:01:04.000000Z",
+          "content_hash": "sha256:7cd82a9c5a458c29e93e1d601d0665e46a2562156d7f3e17dc3a3797193cccfa",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11100305",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Eksperter ryster på hovedet over statens cyberpakke mod hackere",
+          "url": "https://politiken.dk/danmark/art11100305/Eksperter-ryster-p%C3%A5-hovedet-over-statens-cyberpakke-mod-hackere",
+          "published_at": "2026-12-15T20:32:52.000000Z",
+          "content_hash": "sha256:1cf5ff3a3231feb6b0a2b8363e9efc695d803ba394219c271e2908946f406a65",
+          "primary": false
+        },
+        {
+          "source": "information",
+          "source_id": "844881 at https://www.information.dk",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Cybertruslen er alvorlig og stigende. Kunstig intelligens gør truslen værre",
+          "url": "https://www.information.dk/indland/2026/12/cybertruslen-alvorlig-stigende-kunstig-intelligens-goer-truslen-vaerre",
+          "published_at": "2026-12-15T11:58:20.000000Z",
+          "content_hash": "sha256:e5114e6f42c537a3ad58855b6cb129525c52ca26f8ba8f69c8c780cf4a5f339e",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ombudsman-property-valuation-black-box",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Denmark's ombudsman calls the property valuation system a 'black box'",
+        "body": {
+          "standard": [
+            {
+              "text": "Problems with Denmark's property valuation system have 'substantially weakened' basic trust that its decisions are correct, Christian Britten Lundblad, the parliamentary ombudsman, who handles complaints about public authorities, said on Tuesday. He said its IT system is so complex that in practice it can become 'a kind of \"black box\"', and called the situation 'highly unfortunate and worrying'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "politiken",
+                "borsen",
+                "via_ritzau"
+              ]
+            },
+            {
+              "text": "Caseworkers at Vurderingsstyrelsen, the agency that values property, cannot see the calculations behind a valuation. Neither can homeowners or the appeal bodies. The agency says storing them all would be 'far too extensive'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Lars Aagaard, the acting tax and growth minister, has asked his officials to talk to the ombudsman. He says every homeowner should have the right to a second opinion.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Problems with Denmark's property valuation system have 'substantially weakened' trust that its decisions are correct, Christian Britten Lundblad, the parliamentary ombudsman, said on Tuesday. He said the system's IT is so complex that it can become 'a kind of \"black box\"'. Lars Aagaard, the acting tax minister, has asked his officials to talk to him.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "politiken",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Ombudsman faults property valuations",
+        "deck": "He says trust in its decisions is badly weakened; the acting tax minister has told his officials to talk to him."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "29c3816f-c52b-47e4-924e-b2cfa6893530",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Ombudsmanden kommer med kras kritik af ejendomsvurderingssystemet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/ombudsmanden-kommer-med-kras-kritik-af-ejendomsvurderingssystemet",
+          "published_at": "2026-12-15T09:58:43.000000Z",
+          "content_hash": "sha256:f29a21121d7060e3bf637894bf0df1a5dc2c4381ca3d02cdc6847e1d7aebbdf1",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11099397",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Ombudsmanden kalder system til 5 milliarder en »sort boks« – »særdeles uheldigt og bekymrende«",
+          "url": "https://politiken.dk/danmark/art11099397/Ombudsmanden-kalder-system-til-5-milliarder-en-%C2%BBsort-boks%C2%AB-%E2%80%93-%C2%BBs%C3%A6rdeles-uheldigt-og-bekymrende%C2%AB",
+          "published_at": "2026-12-15T12:36:08.000000Z",
+          "content_hash": "sha256:cb145522dd7aba61f1da7cdd8409aa76a4a4d21e09fe8d0a582ec405215605fe",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d8155dba-7c02-48f3-8ad6-83c3dc3b93d0",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Ombudsmand slår alarm om 'sort boks' bag nye ejendomsvurderinger: 'Særdeles uheldigt og bekymrende'",
+          "url": "https://www.dr.dk/nyheder/penge/ombudsmand-slaar-alarm-om-sort-boks-bag-nye-ejendomsvurderinger-saerdeles-uheldigt-og-bekymrende",
+          "published_at": "2026-12-15T09:52:34.000000Z",
+          "content_hash": "sha256:01f8dec7b034d52cdfe29dc88c0a36d712e958467ac6ac94c087e09c0d02202a",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/ombudsmanden-tilliden-til-ejendomsvurderinger-er-alvorligt-svaekket",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Ombudsmanden: Tilliden til ejendomsvurderinger er alvorligt svækket",
+          "url": "https://borsen.dk/nyheder/virksomheder/ombudsmanden-tilliden-til-ejendomsvurderinger-er-alvorligt-svaekket",
+          "published_at": "2026-12-15T13:49:55.000000Z",
+          "content_hash": "sha256:ce51183681ac3c88527e50c164de23f287c51c0f8ca62bc4987fc333d1813e57",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:efa0bb35-cb30-5f9f-ad78-33d98fbf1a45",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Boligskatten er en sort boks. Nu retter ombudsmanden en kras kritik",
+          "url": "https://www.berlingske.dk/dine-penge/boligskatten-er-en-sort-boks-nu-retter-ombudsmanden-en-kras-kritik",
+          "published_at": "2026-12-15T15:20:01.000000Z",
+          "content_hash": "sha256:9de69b1190da286d8ca1e21c4b367c407510e593edad7ea310478217ec7c9050",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15350743/?publisherId=13560792&lang=da",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Manglende mulighed for indsigt udfordrer tilliden til ejendomsvurderingssystemet",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15350743/manglende-mulighed-for-indsigt-udfordrer-tilliden-til-ejendomsvurderingssystemet?lang=da",
+          "published_at": "2026-12-15T09:30:00.000000Z",
+          "content_hash": "sha256:11506e5341f7b7f5580b6385be97321608e09fda90c39159af8dd4ef1da97ecb",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "public-spending-growth-most-since-1978",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Economy",
+      "copy": {
+        "headline": "Public consumption is set for its biggest rise since 1978",
+        "body": {
+          "standard": [
+            {
+              "text": "Public consumption, the goods and services the state, municipalities and regions provide, will grow by 5.8 per cent in 2027, the government forecast on Tuesday, up from 5 per cent. According to Cepos, a centre-right think tank, the last bigger rise was in 1978. From 1980 to 2025 the average was 1.2 per cent a year.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Much of the increase is money set aside for defence. If that money goes to Ukraine instead, it will not count as growth.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "Cepos puts the rise at about 45 billion kroner, against agreed net tax cuts of 2.4 billion kroner up to 2030. Mia Amalie Holstein, its chief economist, called that 'a completely skewed prioritisation' for anyone who wants growth.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Public consumption, the goods and services the state, municipalities and regions provide, will grow by 5.8 per cent in 2027, the government forecast on Tuesday. According to Cepos, a centre-right think tank, the last bigger rise was in 1978. Much of the increase is money set aside for defence.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Biggest rise in public consumption since 1978",
+        "deck": "The government expects growth of 5.8 per cent in 2027, much of it money set aside for defence."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f213df12-7b76-4927-8594-71a756b5181c",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Regeringen venter markant vækst i det offentlige forbrug næste år",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/regeringen-venter-markant-vaekst-i-det-offentlige-forbrug-naeste-aar",
+          "published_at": "2026-12-15T11:00:01.000000Z",
+          "content_hash": "sha256:1360fa63122414cc9082e04a53b692373ee19d473d32da59cace7407955dfb54",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "d1f6b40c-8f45-4c33-870b-c2503157a023",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Dansk økonomi buldrer frem – men velstanden følger ikke med",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/dansk-oekonomi-buldrer-frem-men-velstanden-foelger-ikke-med",
+          "published_at": "2026-12-15T15:00:02.000000Z",
+          "content_hash": "sha256:05def0b3c5f2d060d2d6080da94b9abd35603899514988b0616d2acf86f24bbd",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11097814",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Ikke siden 1978 er det offentlige forbrug steget så meget som til næste år",
+          "url": "https://politiken.dk/danmark/oekonomi/art11097814/Ikke-siden-1978-er-det-offentlige-forbrug-steget-s%C3%A5-meget-som-til-n%C3%A6ste-%C3%A5r",
+          "published_at": "2026-12-15T15:32:18.000000Z",
+          "content_hash": "sha256:be8341e443b8399293f1863f4f5a744777c0383d307a360f74504a8be0d0fc62",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:94fc416a-8138-4d55-b7e8-051b05d3ee67",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Dansk økonomi buldrer frem: Men væksten bliver halveret næste år",
+          "url": "https://www.dr.dk/nyheder/penge/dansk-oekonomi-buldrer-frem-men-vaeksten-bliver-halveret-naeste-aar",
+          "published_at": "2026-12-15T11:06:10.000000Z",
+          "content_hash": "sha256:1d2086f577516a2ccb4cc87820cf6207d3beeb5c7a9a5318bc9272f4a742b6c7",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:31b9e091-d57a-5560-9fb1-063bdc192e60",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Regeringen vil bruge penge som aldrig før – nu råber økonomer op",
+          "url": "https://www.berlingske.dk/business/regeringen-vil-bruge-penge-som-aldrig-foer--nu-raaber-oekonomer-op",
+          "published_at": "2026-12-15T16:11:18.000000Z",
+          "content_hash": "sha256:e1d9d13e1c261051fe19f6afc6643cdaeea2fc0577b8fceb291af097570b5705",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/okonomi/skatte-og-vaekstminister-det-gar-altsa-godt-i-danmark",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Skatte- og vækstminister: “Det går altså godt i Danmark”",
+          "url": "https://borsen.dk/nyheder/okonomi/skatte-og-vaekstminister-det-gar-altsa-godt-i-danmark",
+          "published_at": "2026-12-15T12:12:24.000000Z",
+          "content_hash": "sha256:7301aa8dcda30d7829acbc13b05fab51a91917318814f0b5f919eabfda1de39d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "russia-lists-dignity-undesirable",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Russia lists a Danish anti-torture group as 'undesirable'",
+        "body": {
+          "standard": [
+            {
+              "text": "Russia's justice ministry has added Dignity, the Danish Institute Against Torture, to its official list of undesirable organisations. The reason is unknown, Rasmus Grue Christensen, Dignity's director, told Ritzau on Tuesday. News.ru, a Russian news site, reports that two American organisations and a Norwegian one were listed with it.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr"
+              ]
+            },
+            {
+              "text": "Christensen sees the decision as a possible response to Dignity's work documenting torture and other war crimes in Ukraine and helping the victims. The group also works in Belarus but has no operations or partners in Russia. Its first priority is the safety of colleagues and partners, Christensen said, but 'we are used to working under this kind of political pressure.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Russia's justice ministry has added Dignity, the Danish Institute Against Torture, to its list of undesirable organisations without giving a reason. Rasmus Grue Christensen, Dignity's director, sees it as a possible response to the group's work documenting torture and war crimes in Ukraine.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Russia blacklists Dignity",
+        "deck": "Dignity, which documents torture in Ukraine, sees the listing as a possible response to that work."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7b8ba95c-bd14-4e26-bd16-bdce175de9f2",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Rusland føjer danske Dignity til liste over uønskede organisationer",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/rusland-foejer-danske-dignity-til-liste-over-uoenskede-organisationer",
+          "published_at": "2026-12-15T16:24:56.000000Z",
+          "content_hash": "sha256:59988aafa5b11ef5836a6ce33bea802d1df3de158bd40885322528df7a5adf53",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:b2598e5c-0061-5fdc-8523-2596c258253f",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Rusland føjer danske Dignity til liste over uønskede organisationer",
+          "url": "https://www.berlingske.dk/danmark/rusland-foejer-danske-dignity-til-liste-over-uoenskede-organisationer",
+          "published_at": "2026-12-15T16:54:50.000000Z",
+          "content_hash": "sha256:acbe299db74a3919288918d38885c7eb6da4ab9d06556c6f15ed533a4e9d0fe5",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:06a36504-cbb4-4d6f-aae3-6908e4bcebb8",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Dansk menneskerettighedsorganisation er havnet i Ruslands sorte bog",
+          "url": "https://www.dr.dk/nyheder/udland/dansk-menneskerettighedsorganisation-er-havnet-i-ruslands-sorte-bog",
+          "published_at": "2026-12-15T18:03:00.000000Z",
+          "content_hash": "sha256:8a8a60bfe8104b8683b9dad5bab071c5571cea5cde4838b7ba8db1f9343ed874",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "trump-says-us-has-greenland-forever",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump says America has Greenland 'forever'",
+        "body": {
+          "standard": [
+            {
+              "text": "'We have Greenland now, forever,' Donald Trump told a press conference at the G20 summit. He thanked Denmark and Mark Rutte, NATO's secretary-general, and said he had been told it was 'ridiculous' to try.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "The security and defence agreement that America, Greenland and Denmark signed in late September gives America no ownership. It reaffirms Danish sovereignty and Greenland's right to self-determination. It also lets America set up two new military bases in Greenland, at Mestersvig and Narsarsuaq, and opens the island to Golden Dome, an American missile-defence system. It took effect on 19 November after the Folketing, Denmark's parliament, passed it.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "'We have Greenland now, forever,' Donald Trump said at the G20 summit. The defence agreement signed in September reaffirms Danish sovereignty but lets America set up two new military bases in Greenland.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Trump claims Greenland 'forever'",
+        "deck": "The defence deal he points to reaffirms Danish sovereignty and gives America two new bases, not ownership."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "19ea6962-18ce-4dfe-bd27-3f663c1756fc",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Trump på G20-topmøde: Vi har Grønland for evigt",
+          "url": "https://www.kristeligt-dagblad.dk/udland/trump-paa-g20-topmoede-vi-har-groenland-evigt",
+          "published_at": "2026-12-15T23:02:28.000000Z",
+          "content_hash": "sha256:2dfc921e2485d9e14b8485f6be7180c73a9228ec65b5ec2a4f08f8bfa2047d57",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:97bd0e98-28ce-5c7d-95fc-aef7de1e9679",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Trump på G20-topmøde: Vi har Grønland for evigt",
+          "url": "https://www.berlingske.dk/internationalt/trump-paa-g20-topmoede-vi-har-groenland-for-evigt",
+          "published_at": "2026-12-15T23:22:46.000000Z",
+          "content_hash": "sha256:d0678cee3d15ead7551222255821e9f6ca82e404e341ed5c3e52a73381d5c64a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "largest-prisoner-exchange-of-the-war",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Russia and Ukraine begin the largest prisoner exchange of the war",
+        "body": {
+          "standard": [
+            {
+              "text": "Russia and Ukraine began their largest prisoner exchange since Russia's full-scale invasion on Tuesday. Each side is to free 1,702 prisoners, more than 3,400 in all. About 500 went each way on Tuesday, and the exchange is expected to continue on Wednesday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "berlingske",
+                "bbc",
+                "nytimes"
+              ]
+            },
+            {
+              "text": "Donald Trump announced the swap last week after calls with Vladimir Putin and Volodymyr Zelenskyy. It is the only concrete result so far of talks held in Abu Dhabi, in the United Arab Emirates, in November, with America mediating. The two sides remain far apart on territory.",
+              "sources": [
+                "guardian",
+                "kristeligt_dagblad",
+                "bbc"
+              ]
+            },
+            {
+              "text": "The two countries have freed more than 18,000 soldiers and civilians since February 2022, by official counts.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Russia and Ukraine began their largest prisoner exchange of the war on Tuesday, in Belarus. Each side is to free 1,702 prisoners over two days, under a deal Donald Trump announced last week.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "bbc",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Record prisoner swap begins",
+        "deck": "Each side is to free 1,702 prisoners over two days, handed over in Belarus."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "bd808b3a-ba23-4c77-aaa9-1362addc8c71",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Rusland: Største fangeudveksling hidtil med Ukraine er begyndt",
+          "url": "https://www.kristeligt-dagblad.dk/udland/rusland-stoerste-fangeudveksling-hidtil-med-ukraine-er-begyndt",
+          "published_at": "2026-12-15T14:14:48.000000Z",
+          "content_hash": "sha256:ed1809b2d0fe556f321537eaa6d97ba83cf79977d48ec7da5a8aebc98f4a91f5",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:844670c4-bd6d-54a5-8ddf-dc161205def2",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Rusland og Ukraine sender 500 krigsfanger hver vej i stor udveksling",
+          "url": "https://www.berlingske.dk/internationalt/rusland-og-ukraine-sender-500-krigsfanger-hver-vej-i-stor-udveksling",
+          "published_at": "2026-12-15T20:01:44.000000Z",
+          "content_hash": "sha256:f241a36c0270577f90a04ddcc920e0ad94299f8b3bda38874dc1de1ce4d91666",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:15e56bca-3cda-4d5b-8fe8-52008b26dbe3",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Historisk stor fangeudveksling: 'De kommer hjem med dybe ar på krop og sjæl'",
+          "url": "https://www.dr.dk/nyheder/udland/historisk-stor-fangeudveksling-de-kommer-hjem-med-dybe-ar-paa-krop-og-sjael",
+          "published_at": "2026-12-15T20:47:00.000000Z",
+          "content_hash": "sha256:766c91f37291d454dcec6529e17d13f479ddf09c36b0716227c3d320ce031646",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cm4gn138dl9wo",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-15T21:32:38.000000Z",
+          "content_hash": "sha256:b60ad2b457be957b7a9759fdd445c928fd024f8da4de9db0d728f5a71010177c",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "ckx27dqq15gjo",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-15T17:42:03.000000Z",
+          "content_hash": "sha256:e87aa695651e3a069056de7067c2260d2767de274cc45ab6c4a75670a06bbef3",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Russia and Ukraine to exchange record 3,400 prisoners over two days",
+          "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
+          "published_at": "2026-12-15T13:55:35.000000Z",
+          "content_hash": "sha256:da96216658b6c37e51ca34a967d2283a85ed4b15589c6c65ded3b0dfc560cb29",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Russia and Ukraine Swap Record Number of POWs",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+          "published_at": "2026-12-15T21:50:06.000000Z",
+          "content_hash": "sha256:97f6f2b4ae9b5527bcf29fd538570a4c5f7b8328952441a0f6b72026114cddc1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "sms-breach-900000-notified",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "More than 900,000 people told their data leaked in attack on public text-message supplier",
+        "body": {},
+        "lede": {
+          "text": "Denmark's digitisation agency has told 900,500 people that their phone numbers and texts were exposed in a November cyberattack on OnlineCity.io, a supplier of public-sector text messages; the rest hear on Wednesday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "6a2dd80e-3236-4109-a9c0-edf894cf21cd",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Styrelse har orienteret over 900.000 borgere om tidligere databrud",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/styrelse-har-orienteret-knap-900000-borgere-om-tidligere-databrud",
+          "published_at": "2026-12-15T19:16:48.000000Z",
+          "content_hash": "sha256:18dceb1885757405fd055a225143c4ac4db74c92765879732b8d022e75436326",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a9322279-7e43-5288-be42-0e4332ba6e3a",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Styrelse har orienteret over 900.000 borgere om tidligere databrud",
+          "url": "https://www.berlingske.dk/danmark/styrelse-har-orienteret-over-900000-borgere-om-tidligere-databrud",
+          "published_at": "2026-12-15T19:48:44.000000Z",
+          "content_hash": "sha256:9268f918ba3333952fd886248ef4f49dbe41a40ef0950e9a5b058c77cb5e2459",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "fredshavn-quits-producers-association",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Producers' association chairman quits over TV 2 hoax programme",
+        "body": {},
+        "lede": {
+          "text": "Kasper Fredshavn, whose company Drive Studios helped make 'Alle elsker Rasmus', a withdrawn TV 2 hoax programme, stepped down on Tuesday as chairman of Producentforeningen, the producers' trade association.",
+          "sources": [
+            "kristeligt_dagblad",
+            "politiken",
+            "berlingske",
+            "dr",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "be618485-71d8-4486-83c0-3e11dfe0baf8",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Producentforeningens bestyrelsesleder træder tilbage efter fupprogram",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/producentforeningens-bestyrelsesleder-traeder-tilbage-efter-fupprogram",
+          "published_at": "2026-12-15T21:02:00.000000Z",
+          "content_hash": "sha256:3cf6381abf3bcbbb72b2aba8793706db9c0a8fe6f37db7b32afbb5f95fbf9b42",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4276ef05-f92b-5496-a2e9-c9ae26bea38f",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Producentforeningens bestyrelsesleder træder tilbage efter fupprogram",
+          "url": "https://www.berlingske.dk/danmark/producentforeningens-bestyrelsesleder-traeder-tilbage-efter-fupprogram",
+          "published_at": "2026-12-15T21:35:45.000000Z",
+          "content_hash": "sha256:8eeaa4a3d0dde8bdf8e2d7598f4d0874ea5b248e6fa70a3842dec6a757fca3ed",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:a8399ab0-6e41-43ed-a8a5-e508a3b78918",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Drive-direktør træder tilbage som bestyrelsesleder i forening",
+          "url": "https://www.dr.dk/nyheder/seneste/drive-direktoer-traeder-tilbage-som-bestyrelsesleder-i-forening",
+          "published_at": "2026-12-15T21:05:15.000000Z",
+          "content_hash": "sha256:0de0e69d5f7a4692c9dbeb24808e8dc58320b35d82f8cacc357fcf4ad3089aca",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11100439",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Producentforeningens formand trækker sig efter 'Alle elsker Rasmus'-skandale",
+          "url": "https://politiken.dk/kultur/medier/art11100439/Producentforeningens-formand-tr%C3%A6kker-sig-efter-Alle-elsker-Rasmus-skandale",
+          "published_at": "2026-12-15T21:00:57.000000Z",
+          "content_hash": "sha256:d2272d5e932178241fa4c6583e6a16112baa336d200ce0c0739386b4b751210d",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/generelt/producentforeningens-bestyrelsesleder-traeder-tilbage-efter-fupprogram",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Producentforeningens bestyrelsesleder træder tilbage efter fupprogram",
+          "url": "https://borsen.dk/nyheder/generelt/producentforeningens-bestyrelsesleder-traeder-tilbage-efter-fupprogram",
+          "published_at": "2026-12-15T21:23:25.000000Z",
+          "content_hash": "sha256:a7f0aeb7c4a9ed77ae6a918da90a89f84fee9ee908f9e794dbda80a09afd6a8c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "cph-airport-security-staff-order",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Regulator issues immediate order over strain on Copenhagen Airport security staff",
+        "body": {},
+        "lede": {
+          "text": "Arbejdstilsynet, Denmark's working environment authority, has given Copenhagen Airport an immediate order over pressure on its security staff; the airport says passengers frustrated by queues can turn unpleasant and sometimes violent.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9f7f5b73-1cc3-4ab5-9aca-9f9a0b351567",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Presset sikkerhedspersonale udløser strakspåbud i Københavns Lufthavn",
+          "url": "https://www.kristeligt-dagblad.dk/presset-sikkerhedspersonale-udloeser-strakspaabud-i-koebenhavns-lufthavn",
+          "published_at": "2026-12-15T16:44:34.000000Z",
+          "content_hash": "sha256:f190eb70d0884ef4d42a52b326f21c82442d6a6a4e73c5f1420c410935d10c28",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:fe52fd37-3907-59f6-9935-5cb29a3835cf",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Presset sikkerhedspersonale udløser strakspåbud i Københavns Lufthavn",
+          "url": "https://www.berlingske.dk/business/presset-sikkerhedspersonale-udloeser-strakspaabud-i-koebenhavns-lufthavn",
+          "published_at": "2026-12-15T17:28:47.000000Z",
+          "content_hash": "sha256:078a05cb5b700aa032449bfe67279937ac60e266125f20a6af73316c898a212a",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ce088f4a-7afb-4af9-b30a-27aaa5701561",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Strakspåbud i Københavns Lufthavn efter 'ubehagelige' passagerer",
+          "url": "https://www.dr.dk/nyheder/indland/strakspaabud-i-koebenhavns-lufthavn-efter-ubehagelige-passagerer",
+          "published_at": "2026-12-15T15:00:00.000000Z",
+          "content_hash": "sha256:12035eac479be80ed06cf34545d0debb818d462c46972985a8fe20eb9257434b",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/presset-sikkerhedspersonale-udloser-strakspabud-i-kobenhavns-lufthavn",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Presset sikkerhedspersonale udløser strakspåbud i Københavns Lufthavn",
+          "url": "https://borsen.dk/nyheder/virksomheder/presset-sikkerhedspersonale-udloser-strakspabud-i-kobenhavns-lufthavn",
+          "published_at": "2026-12-15T17:18:31.000000Z",
+          "content_hash": "sha256:21082e939f4bdac541d54f130ff685a2658e42827d078ad427e17557599c012d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "skyfall-drone-production-denmark",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Ukrainian drone maker to set up production in Denmark",
+        "body": {},
+        "lede": {
+          "text": "Skyfall, a Ukrainian drone maker, will set up production at an undisclosed site in Denmark, the Defence Ministry says; it is the second Ukrainian arms maker to produce in the country.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ece81828-412e-49b1-81eb-37cb1d4d41fa",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Endnu en ukrainsk våbenproducent kommer til Danmark",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/endnu-en-ukrainske-vaabenproducent-kommer-til-danmark",
+          "published_at": "2026-12-15T17:42:00.000000Z",
+          "content_hash": "sha256:d256c5b27ce581b06027ff73b0825221e2a0cab12b3036a394f6135e6a0f6654",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:620045ad-c575-5f33-aea6-d130f6980582",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Endnu en ukrainsk våbenproducent kommer til Danmark",
+          "url": "https://www.berlingske.dk/politik/endnu-en-ukrainsk-vaabenproducent-kommer-til-danmark",
+          "published_at": "2026-12-15T17:56:45.000000Z",
+          "content_hash": "sha256:2c05d2a3d29d862dfa8526f4accb9ee91b8836aa64f128a863e4d1e557f1ee65",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:bab798e8-e84b-4844-80f0-69844a5ed0df",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Endnu en ukrainsk våbenproducent kommer til Danmark",
+          "url": "https://www.dr.dk/nyheder/indland/endnu-en-ukrainsk-vaabenproducent-kommer-til-danmark",
+          "published_at": "2026-12-15T19:07:09.000000Z",
+          "content_hash": "sha256:d076788da00c4efc0f1acd387be835290ecf3a09e396811e83f9bd9d60b61e1e",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/ukrainsk-droneproducent-etablerer-produktion-i-danmark",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Ukrainsk droneproducent etablerer produktion i Danmark",
+          "url": "https://borsen.dk/nyheder/politik/ukrainsk-droneproducent-etablerer-produktion-i-danmark",
+          "published_at": "2026-12-15T17:53:03.000000Z",
+          "content_hash": "sha256:8eec123db1140bfc42564eb3d99a72a730f5b4f9ce9685ca21004787a2bbc2b4",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "frederiksen-wants-housing-tax-debate",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Frederiksen wants a housing debate but will not give her own view",
+        "body": {},
+        "lede": {
+          "text": "Mette Frederiksen, the prime minister, said on Tuesday that Copenhagen's housing market holds a 'generational injustice' but offered no solution, pointing to a planned expert commission on taxing home-sale gains.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e9086af9-b71c-4cef-b119-6f8dd48fbcbc",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Mette F. insisterer på boligdebat - men vil ikke dele egen holdning",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/mette-f-insisterer-paa-boligdebat-men-vil-ikke-dele-egen-holdning",
+          "published_at": "2026-12-15T13:45:02.000000Z",
+          "content_hash": "sha256:a115a55376aeb6d3003268f7f8115a2557cbc0340163e71ee378204bf5f7a2f2",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/pelle-dragsted-statsministeren-har-faet-udlaendinge-pa-hjernen",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Pelle Dragsted: Statsministeren har fået udlændinge på hjernen",
+          "url": "https://borsen.dk/nyheder/politik/pelle-dragsted-statsministeren-har-faet-udlaendinge-pa-hjernen",
+          "published_at": "2026-12-15T14:05:28.000000Z",
+          "content_hash": "sha256:cd52f9ec316fbe97230a8c5a18b70b776feb450641c72865f472094807df065d",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19928374",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Mette Frederiksen hoster sig igennem anklager om løftebrud mod boligejerne",
+          "url": "https://jyllands-posten.dk/nyhedsbreve/brevfraborgen/ECE19928374/host-host-loeftebrud/",
+          "published_at": "2026-12-15T13:58:47.000000Z",
+          "content_hash": "sha256:cd689ae8f546a97322910c29071ce851f8d8f6ddc81e94540827aa655a33b381",
+          "primary": false
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/christiansborg/artikel/holstein-aarets-sidste-spoergetime-gav-et-fingerpeg-om-den-naeste-store-politiske-konflikt",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Holstein: Årets sidste spørgetime gav et fingerpeg om den næste store politiske konflikt",
+          "url": "https://www.altinget.dk/christiansborg/artikel/holstein-aarets-sidste-spoergetime-gav-et-fingerpeg-om-den-naeste-store-politiske-konflikt",
+          "published_at": "2026-12-15T14:50:00.000000Z",
+          "content_hash": "sha256:29407f188a6ef1b41913cd4eaca51d4f46ee49183ead522d97a14e521a3d54f7",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lidegaard-red-tape-plan-25-per-cent",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Government plans to cut business red tape by a quarter by 2035",
+        "body": {},
+        "lede": {
+          "text": "Martin Lidegaard, the business minister, on Tuesday launched a plan to cut firms' administrative burdens, which his ministry puts at about 68 billion kroner a year, by 25 per cent by 2035.",
+          "sources": [
+            "kristeligt_dagblad",
+            "borsen",
+            "via_ritzau"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "20923214-c562-4deb-943e-bf85f33c8da9",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Afvikl eller forklar-princip skal fjerne byrder for erhvervslivet",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/afvikl-eller-forklar-princip-skal-fjerne-byrder-erhvervslivet",
+          "published_at": "2026-12-15T18:00:02.000000Z",
+          "content_hash": "sha256:a07c40d997d961c655ca9c46af6711ead56f56bb20cc7aea7a1b1829a2726161",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/lidegaards-nye-plan-skal-spare-erhvervslivet-for-17-mia-kr",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Lidegaards nye plan skal spare erhvervslivet for 17 mia. kr.",
+          "url": "https://borsen.dk/nyheder/politik/lidegaards-nye-plan-skal-spare-erhvervslivet-for-17-mia-kr",
+          "published_at": "2026-12-15T18:00:00.000000Z",
+          "content_hash": "sha256:251f31c973e8504c17a266f65e8b8860e025fea998bab34b40435508a5fe5be2",
+          "primary": false
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/artikel/her-er-lidegaards-store-byrdeplan",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Her er Lidegaards store byrdeplan",
+          "url": "https://www.altinget.dk/artikel/her-er-lidegaards-store-byrdeplan",
+          "published_at": "2026-12-15T18:00:00.000000Z",
+          "content_hash": "sha256:c888dce948a2dbd43964f31422828052fd258f02e23b1eaba5d7050bf623e6f2",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15352036/?publisherId=5540552&lang=da",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Regeringen sætter turbo på regelforenkling og bremser nye byrder",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15352036/regeringen-saetter-turbo-pa-regelforenkling-og-bremser-nye-byrder?lang=da",
+          "published_at": "2026-12-15T18:11:31.000000Z",
+          "content_hash": "sha256:59e46c3a57089661ab86788e0e35fe6d1d773a0253f8afdca30595f62da39cec",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "danish-model-expert-group-andersen",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Former Economic Council chairman to lead expert group on Danish labour model",
+        "body": {},
+        "lede": {
+          "text": "Torben M. Andersen, a former chairman of the Economic Council, will lead a government expert group on the Danish model, in which workers and employers negotiate pay themselves, the Employment Ministry said on Tuesday.",
+          "sources": [
+            "kristeligt_dagblad",
+            "via_ritzau",
+            "berlingske",
+            "altinget"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "52ed4231-be31-45cf-9697-5bee353b4197",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Tidligere overvismand stilles i spidsen for ny ekspertgruppe",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/tidligere-overvismand-stilles-i-spidsen-ny-ekspertgruppe",
+          "published_at": "2026-12-15T14:59:22.000000Z",
+          "content_hash": "sha256:2747df51a960928eb51ecf081c0c50c6fd1905f008a42917c95c88946003085f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f11a894b-2e01-5f52-9d3c-ca5af30f4192",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Tidligere overvismand stilles i spidsen for ny ekspertgruppe",
+          "url": "https://www.berlingske.dk/politik/tidligere-overvismand-stilles-i-spidsen-for-ny-ekspertgruppe",
+          "published_at": "2026-12-15T15:19:44.000000Z",
+          "content_hash": "sha256:aeefda221f20864adfa073646bce7fe19020925e8dd246317c9db71aec043f34",
+          "primary": false
+        },
+        {
+          "source": "altinget",
+          "source_id": "https://www.altinget.dk/artikel/ekspertgruppe-under-regeringen-skal-sikre-den-danske-model",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Her er ekspertgruppen, der skal sikre den danske model",
+          "url": "https://www.altinget.dk/artikel/ekspertgruppe-under-regeringen-skal-sikre-den-danske-model",
+          "published_at": "2026-12-15T15:50:00.000000Z",
+          "content_hash": "sha256:9c20b0da2ba7393fb2eadd81dba84859f56c3d5b17eaec14beea2d6ed4d1930a",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15352208/?publisherId=90520&lang=da",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Regeringen udpeger ekspertgruppe for at styrke den danske model",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15352208/regeringen-udpeger-ekspertgruppe-for-at-styrke-den-danske-model?lang=da",
+          "published_at": "2026-12-15T14:05:26.000000Z",
+          "content_hash": "sha256:1785ae9ce4de71b1c86f775784c1fae0e7b566ac7879df00478f32da9824251f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "father-expelled-reeducation-trip-lebanon",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Father expelled from Denmark for sending his daughter to Lebanon for four years",
+        "body": {},
+        "lede": {
+          "text": "An Aarhus court jailed a 51-year-old man for three and a half years and expelled him for life on Tuesday for sending his daughter, 12, to Lebanon for four years and beating her.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "tv2",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "72c40b1d-d748-4828-9766-19f2cbcf5ca4",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Far udvist for at sende datter på genopdragelsesrejse",
+          "url": "https://www.kristeligt-dagblad.dk/far-udvist-sende-datter-paa-genopdragelsesrejse",
+          "published_at": "2026-12-15T13:41:58.000000Z",
+          "content_hash": "sha256:13edb06138e95ac42c88a5bc04ab5b5851f03e7c0545317635df12d33eb366a7",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:fe517d20-2209-4a0b-a950-2308d2b13e25",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "51-årig udvises af Danmark for at sende datter på genopdragelsesrejse",
+          "url": "https://www.dr.dk/nyheder/indland/51-aarig-udvises-af-danmark-sende-datter-paa-genopdragelsesrejse",
+          "published_at": "2026-12-15T13:28:00.000000Z",
+          "content_hash": "sha256:8973b4c3b77186dc74493421045aaba7df9e02c43d9e5c61ae1a61139d982674",
+          "primary": false
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/krimi/2026-12-15-far-faar-35-aars-faengsel-og-udvisning-i-voldsom-sag-fra-aarhus",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Far får 3,5 års fængsel og udvisning i voldsom sag fra Aarhus",
+          "url": "https://nyheder.tv2.dk/krimi/2026-12-15-far-faar-35-aars-faengsel-og-udvisning-i-voldsom-sag-fra-aarhus",
+          "published_at": "2026-12-15T13:22:21.000000Z",
+          "content_hash": "sha256:40217a98422591ca84225433c78728f10f1febcfa740f59c0caa4e4bdffc1363",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:3a56ed15-20f6-5b9a-873a-756eb92424bd",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Far udvist for at sende datter på genopdragelsesrejse",
+          "url": "https://www.berlingske.dk/indland/far-udvist-for-at-sende-datter-paa-genopdragelsesrejse",
+          "published_at": "2026-12-15T14:49:45.000000Z",
+          "content_hash": "sha256:b6189d43a470c0b1b0ae09700afdfec03466a1b2680a41166f3aa3323d3d7960",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "railway-bells-thief-one-year",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Court jails railway-bell thief for a year but clears him over fatal crash",
+        "body": {},
+        "lede": {
+          "text": "A court in Sønderborg, in southern Denmark, jailed a 52-year-old man for a year on Tuesday for stealing warning bells from a level crossing but cleared him of manslaughter over a fatal crash there.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b4034fa9-7c9c-4ddb-83fb-855b68e6bf12",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "52-årig mand straffes med et års fængsel for tyveri af jernbaneklokker",
+          "url": "https://www.kristeligt-dagblad.dk/52-aarig-mand-straffes-med-et-aars-faengsel-tyveri-af-jernbaneklokker",
+          "published_at": "2026-12-15T08:14:37.000000Z",
+          "content_hash": "sha256:2470765bc4954fac9f8cfc3b341705c7e68c2594ac6fc78a684e7e19720867a8",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:707600e3-2c12-4a4d-bbb2-8c3ba98dfa8b",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Forældrene efter dom i jernbane-sag: 'Vi får sgu ikke vores Nicklas tilbage igen'",
+          "url": "https://www.dr.dk/nyheder/indland/foraeldrene-efter-dom-i-jernbane-sag-vi-faar-sgu-ikke-vores-nicklas-tilbage-igen",
+          "published_at": "2026-12-15T14:40:00.000000Z",
+          "content_hash": "sha256:d1f161cc4ae0b9db2d2ac0a4b28ae067b3d30c786264a9617bc62cb9a5803bc4",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:77ad6621-3d27-5d00-8f12-cbab05bac072",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "52-årig mand straffes med et års fængsel for tyveri af jernbaneklokker",
+          "url": "https://www.berlingske.dk/indland/52-aarig-mand-straffes-med-et-aars-faengsel-for-tyveri-af-jernbaneklokker",
+          "published_at": "2026-12-15T09:20:47.000000Z",
+          "content_hash": "sha256:aa88656a8480b786c12f13e352b63c5816dbeaa8749e79b837ba48b1eb977c28",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "kvinde-ukendt-oscar-shortlist",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Danish drama makes the Oscar shortlist for best international feature",
+        "body": {},
+        "lede": {
+          "text": "'Kvinde ukendt', May el-Toukhy's Danish drama that won Venice's top prize, was shortlisted on Tuesday as one of 15 films for the best international feature Oscar; five nominees are named on 21 January 2027.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "1826a465-5c65-4c37-b940-836a2c317aa1",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Danmarks oscarhåb er tættere på en nominering",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/danmarks-oscarhaab-er-taettere-paa-en-nominering",
+          "published_at": "2026-12-15T19:12:40.000000Z",
+          "content_hash": "sha256:9f2a89cd282908448d6737dea5363cf8e70ab9c915db3d979558737cdaa77be9",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:93637fc7-a86a-4592-a512-06e3cfd71207",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Den danske film 'Kvinde ukendt' er tættere på en Oscar-nominering",
+          "url": "https://www.dr.dk/nyheder/kultur/den-danske-film-kvinde-ukendt-er-taettere-paa-en-oscar-nominering",
+          "published_at": "2026-12-15T20:36:05.000000Z",
+          "content_hash": "sha256:eba1835b2e49638e5db3898672ba1ff95436af08b4dd2e5442d7aa31fe31681d",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11100394",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Danmarks oscarhåb slipper igennem nåleøje",
+          "url": "https://politiken.dk/kultur/film_og_tv/art11100394/Danmarks-oscarh%C3%A5b-slipper-igennem-n%C3%A5le%C3%B8je",
+          "published_at": "2026-12-15T19:14:43.000000Z",
+          "content_hash": "sha256:3412241f15311875229197b444c96c8ffc8593b5482bc6de23d6742698595c8b",
+          "primary": false
+        },
+        {
+          "source": "via_ritzau",
+          "source_id": "https://via.ritzau.dk/pressemeddelelse/15349949/?publisherId=13562282&lang=da",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "KVINDE UKENDT er på Oscar®-shortlisten",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15349949/kvinde-ukendt-er-pa-oscarr-shortlisten?lang=da",
+          "published_at": "2026-12-15T19:13:03.000000Z",
+          "content_hash": "sha256:a522c46b9b86117dbd5ec8aef01364ae5e392fa4ec3166fb187446e2b7b29785",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/15/movies/oscar-shortlist-odyssey-taylor-swift.html",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "‘The Odyssey,’ Taylor Swift Make the Oscar Shortlists",
+          "url": "https://www.nytimes.com/2026/12/15/movies/oscar-shortlist-odyssey-taylor-swift.html",
+          "published_at": "2026-12-15T21:38:13.000000Z",
+          "content_hash": "sha256:715160a06cd0fd3d0cd53cb3509f80dcaecf70ca7daaf221bf22cc8bdc151675",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "echr-faults-denmark-somali-privacy",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "European rights court rules Denmark breached a Somali man's privacy",
+        "body": {},
+        "lede": {
+          "text": "The European Court of Human Rights ruled on Tuesday that Denmark breached the right to privacy of a Somali man born and raised in Denmark by expelling him with a six-year entry ban.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "510eb39f-f662-40ce-9465-b8486a7acb2a",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Danmark dømt for at krænke somaliers ret til privatliv",
+          "url": "https://www.kristeligt-dagblad.dk/danmark-doemt-kraenke-somaliers-ret-til-privatliv",
+          "published_at": "2026-12-15T12:54:36.000000Z",
+          "content_hash": "sha256:ffd7242bbc5b6354e0ce52b66c124ad1d37a0a90fca025239e3029dd0841952b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11099705",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Menneskerettighedsdomstol spænder igen ben for udvisning",
+          "url": "https://politiken.dk/danmark/politik/art11099705/Menneskerettighedsdomstol-sp%C3%A6nder-igen-ben-for-udvisning",
+          "published_at": "2026-12-15T14:50:16.000000Z",
+          "content_hash": "sha256:b1360e22a11bff01be890ad79fe160f4a88b8d7fc306e848a1026280eb535f46",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:dc3ac9ba-915d-59f4-8748-e54339be53e4",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Danmark dømt for at krænke somaliers ret til privatliv",
+          "url": "https://www.berlingske.dk/indland/danmark-doemt-for-at-kraenke-somaliers-ret-til-privatliv",
+          "published_at": "2026-12-15T12:55:49.000000Z",
+          "content_hash": "sha256:a8993fa8575386027185dda4a99db432eae1a7c6f54c4d6b0e90896c8c169151",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "danish-rescue-team-to-ukraine",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Denmark sends a rescue team to Ukraine for the winter",
+        "body": {},
+        "lede": {
+          "text": "About 40 staff and volunteers from Beredskabsstyrelsen, Denmark's emergency management agency, will support Ukraine's rescue services in the west of the country for two months from late January, at Ukraine's request.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4da05594-2359-4236-920c-7b91f7b37819",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Dansk redningsberedskab sendes til Ukraine over vinteren",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/dansk-redningsberedskab-sendes-til-ukraine-over-vinteren",
+          "published_at": "2026-12-15T18:08:10.000000Z",
+          "content_hash": "sha256:fa527e75ec559298a97fc710b3d05184976bb356e52c61955dbd95a7f389cac6",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:37adcfe2-be07-5b5d-afff-50260d63c710",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Dansk redningsberedskab sendes til Ukraine over vinteren",
+          "url": "https://www.berlingske.dk/politik/dansk-redningsberedskab-sendes-til-ukraine-over-vinteren",
+          "published_at": "2026-12-15T18:20:46.000000Z",
+          "content_hash": "sha256:2d0645f00b17eaacc4a18912c93c3cbe278195e04798c5ac08bc86fe1e7d00d2",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "fishing-heaviest-in-protected-seas",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Environment",
+      "copy": {
+        "headline": "Danish fishing is heaviest in protected sea areas",
+        "body": {},
+        "lede": {
+          "text": "Danish vessels fished four times as intensively in protected sea areas as outside them in 2025, finds an analysis by DTU Aqua, a university research institute, for Danmarks Naturfredningsforening, a conservation group.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8152f7cd-fd4a-4f88-aca1-7759a9aaf447",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Der fiskes mest i Danmarks beskyttede havområder",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/der-fiskes-mest-i-danmarks-beskyttede-havomraader",
+          "published_at": "2026-12-15T21:47:30.000000Z",
+          "content_hash": "sha256:165382756f680426fa6782119cbaf06a56338345003a2b145f418526a6b8e463",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "politiken",
+          "source_id": "11081662",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Massivt fiskeri i beskyttet havnatur: »Det er falsk varedeklaration«",
+          "url": "https://politiken.dk/klima/art11081662/%C2%BBDet-er-falsk-varedeklaration%C2%AB",
+          "published_at": "2026-12-15T20:06:01.000000Z",
+          "content_hash": "sha256:eaa5140870517b405540ba80216d2100ca32ce81be6908d327134d7bf9a5966c",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:354c66ee-1bc9-5da1-a8d5-b6674105cd22",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Der fiskes mest i Danmarks beskyttede havområder",
+          "url": "https://www.berlingske.dk/danmark/der-fiskes-mest-i-danmarks-beskyttede-havomraader",
+          "published_at": "2026-12-15T22:18:44.000000Z",
+          "content_hash": "sha256:60e69ba1c7b26de818b1900a98040734b24b29663055ff684be8bd38e341a2a0",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "gold-dealer-four-years-laundering",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Gold dealer jailed for four years for laundering 53 million kroner",
+        "body": {},
+        "lede": {
+          "text": "A Copenhagen court on Tuesday jailed a 29-year-old Swedish gold dealer for four years and expelled him from Denmark for life for laundering at least 53 million kroner through gold trading.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a3be14c5-8178-4d53-9822-43ac64d03562",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Guldhandler idømt fire års fængsel for hvidvask af 53 millioner kroner",
+          "url": "https://www.kristeligt-dagblad.dk/guldhandler-idoemt-fire-aars-faengsel-hvidvask-af-53-millioner-kroner",
+          "published_at": "2026-12-15T15:28:06.000000Z",
+          "content_hash": "sha256:a44576ca26038541fb5b1dec2d6ac0bae7404dc13c91b0194e9e443617e05878",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:6075111b-382c-5776-8046-7d68a90c14b6",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Guldhandler idømt fire års fængsel for hvidvask af 53 millioner kroner",
+          "url": "https://www.berlingske.dk/indland/guldhandler-idoemt-fire-aars-faengsel-for-hvidvask-af-53-millioner-kroner",
+          "published_at": "2026-12-15T16:16:48.000000Z",
+          "content_hash": "sha256:a4c10f84951896c415228eef603439be8d13fdfd6220f4f9a5d223e7c8550924",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/virksomheder/guldhandler-far-fire-ars-faengsel-og-millionbode-til-selskabet-efter-hvidvask-af-53-mio-kr",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Guldhandler får fire års fængsel og millionbøde til selskabet efter hvidvask af 53 mio. kr.",
+          "url": "https://borsen.dk/nyheder/virksomheder/guldhandler-far-fire-ars-faengsel-og-millionbode-til-selskabet-efter-hvidvask-af-53-mio-kr",
+          "published_at": "2026-12-15T18:38:39.000000Z",
+          "content_hash": "sha256:de0d50f0c79ce2fc9cfbe6d99aaaf3ef2775201e8c01bc4845454896fc1dc6ae",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "g20-declaration-omits-ukraine-climate",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "G20 closing text omits Ukraine war and climate change",
+        "body": {},
+        "lede": {
+          "text": "The closing text of the G20 summit near Miami, published by the White House on Tuesday, makes no mention of Russia's war in Ukraine or of climate change.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "0932362a-2fa7-43d0-b625-190620f31c6f",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Ukraine-krigen og klimakrisen er udeladt fra afsluttende G20-tekst",
+          "url": "https://www.kristeligt-dagblad.dk/udland/ukraine-krigen-og-klimakrisen-er-udeladt-fra-afsluttende-g20-tekst",
+          "published_at": "2026-12-15T21:56:14.000000Z",
+          "content_hash": "sha256:f5e36fb54bd8242c04d2a272dce3ee4df01285c47d1f3b4582ccb81fad428af5",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:4e9bff1f-d8fc-5827-8b4e-6f7fa3c9d455",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Ukraine-krigen og klimakrisen er udeladt fra afsluttende G20-tekst",
+          "url": "https://www.berlingske.dk/internationalt/ukraine-krigen-og-klimakrisen-er-udeladt-fra-afsluttende-g20-tekst",
+          "published_at": "2026-12-15T21:58:48.000000Z",
+          "content_hash": "sha256:ffbd9f9877b85eafbaf1b404ce1ae8a551ef00f8a6e395c3a9083455d6d40905",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+          "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+          "published_at": "2026-12-15T21:00:08.000000Z",
+          "content_hash": "sha256:c97fb0b9c1ce3d03bae53c3ef50718a3e3a439a1a8a1b3efe675ad7f4170b2d6",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "zelensky-would-resign-to-end-war",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Zelenskyy says he would step down if it would end the war",
+        "body": {},
+        "lede": {
+          "text": "Volodymyr Zelenskyy, Ukraine's president, told Reuters on Tuesday that he would step down and never stand for election if it would end Russia's war, but that Ukraine needs American-backed security guarantees.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "129c8144-1b63-417f-a53f-c35f08c837cd",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Zelenskyj vil træde tilbage hvis Rusland stopper krigen",
+          "url": "https://www.kristeligt-dagblad.dk/udland/zelenskyj-vil-traede-tilbage-hvis-rusland-stopper-krigen",
+          "published_at": "2026-12-15T22:23:36.000000Z",
+          "content_hash": "sha256:8796f779b5501708f512a67ef6e5377bf8155e8da0c00c54d07a38e139e96902",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:0aee7f48-b7d8-55b8-8bea-554af9897bd3",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Zelenskyj vil træde tilbage hvis Rusland stopper krigen",
+          "url": "https://www.berlingske.dk/internationalt/zelenskyj-vil-traede-tilbage-hvis-rusland-stopper-krigen",
+          "published_at": "2026-12-15T22:24:46.000000Z",
+          "content_hash": "sha256:cddf0a166c2dec00ea24ba5f48d95fe982ff8a500488c433d5c177abe6daf142",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
+          "url": "https://www.theguardian.com/world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict",
+          "published_at": "2026-12-16T00:45:11.000000Z",
+          "content_hash": "sha256:818ccda6fac039bc4017161844d39724382b0ac090d2a4d8df0c6986293099f1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "kyiv-missile-attack-seven-dead",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Russian missile attack on Kyiv kills seven",
+        "body": {},
+        "lede": {
+          "text": "A Russian ballistic missile attack on Kyiv on Tuesday killed at least seven people and injured 12, said Vitali Klitschko, the city's mayor; Ukraine's rights ombudsman said the victims were waiting for a bus.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9b1d1ccd-1ef0-41ab-a02a-160f33acc082",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Syv personer meldes dræbt i russisk angreb på Kyiv",
+          "url": "https://www.kristeligt-dagblad.dk/udland/syv-personer-meldes-draebt-i-russisk-angreb-paa-kyiv",
+          "published_at": "2026-12-16T00:06:30.000000Z",
+          "content_hash": "sha256:3006d2640ea91059d949eeb8e37d58d00f0d6fb0dbfb1b5dc6e9c66803229ce0",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:6308c670-3d18-5b71-9ef2-bbaea117bbad",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Syv personer meldes dræbt i russisk angreb på Kyiv",
+          "url": "https://www.berlingske.dk/internationalt/syv-personer-meldes-draebt-i-russisk-angreb-paa-kyiv",
+          "published_at": "2026-12-16T00:07:47.000000Z",
+          "content_hash": "sha256:b56ece73a55718d73d49fd09cbb7a39fca5e64788299f1f2cb4453567120090b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "huang-admitted-more-affairs",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Nvidia's chief admitted to more affairs with foreign women, sources say",
+        "body": {},
+        "lede": {
+          "text": "Jensen Huang, Nvidia's chief executive, admitted at a closed congressional hearing last week to sex with more foreign women than he had previously acknowledged, sources tell the New York Times and Reuters.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "politiken",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ac86eefc-b877-48f4-8070-488c5bccdbaa",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Medier: Nvidia-topchef havde affærer med flere udenlandske kvinder",
+          "url": "https://www.kristeligt-dagblad.dk/udland/medie-nvidia-topchef-havde-affaerer-med-flere-udenlandske-kvinder",
+          "published_at": "2026-12-16T01:15:12.000000Z",
+          "content_hash": "sha256:dd99b7e2eee3763998abfd455c3a532eb1b048507ba0e40ebdf60d2e1036532b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:344dba69-35e9-5eef-969d-93ecd620150a",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Medier: Nvidia-topchef havde affærer med flere udenlandske kvinder",
+          "url": "https://www.berlingske.dk/internationalt/medier-nvidia-topchef-havde-affaerer-med-flere-udenlandske-kvinder",
+          "published_at": "2026-12-16T01:52:45.000000Z",
+          "content_hash": "sha256:ebe8def7a387150317fd0c520d80e6074087227079ac690fb7484e67bd128fdc",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11100498",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Medie: Nvidia-topchef havde affærer med flere udenlandske kvinder",
+          "url": "https://politiken.dk/internationalt/art11100498/Medie-Nvidia-topchef-havde-aff%C3%A6rer-med-flere-udenlandske-kvinder",
+          "published_at": "2026-12-16T01:32:15.000000Z",
+          "content_hash": "sha256:30604ea7610cc504f4dbefb5552154c001583a00c039a73f501a825b0b4b20e3",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+          "input_id": "export-2026-12-16-0430",
+          "original_title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+          "published_at": "2026-12-16T00:12:24.000000Z",
+          "content_hash": "sha256:7bff6747fa271516fa21a619907975fd6e52dae785a1c175d65c995115b3e6c0",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "ombudsman-property-valuation-black-box",
+      "public-spending-growth-most-since-1978",
+      "russia-lists-dignity-undesirable",
+      "trump-says-us-has-greenland-forever",
+      "largest-prisoner-exchange-of-the-war",
+      "sms-breach-900000-notified",
+      "fredshavn-quits-producers-association",
+      "cph-airport-security-staff-order",
+      "skyfall-drone-production-denmark",
+      "frederiksen-wants-housing-tax-debate",
+      "lidegaard-red-tape-plan-25-per-cent",
+      "danish-model-expert-group-andersen",
+      "father-expelled-reeducation-trip-lebanon",
+      "railway-bells-thief-one-year",
+      "kvinde-ukendt-oscar-shortlist",
+      "echr-faults-denmark-somali-privacy",
+      "danish-rescue-team-to-ukraine",
+      "fishing-heaviest-in-protected-seas",
+      "gold-dealer-four-years-laundering",
+      "g20-declaration-omits-ukraine-climate",
+      "zelensky-would-resign-to-end-war",
+      "kyiv-missile-attack-seven-dead",
+      "huang-admitted-more-affairs"
+    ]
+  }
+}
