@@ -1,0 +1,11 @@
+# Editorial log: Thursday 17 December 2026, morning edition
+
+The window was 3,896 articles from 132 feeds at 17 publishers in the 72 hours to 05:30. 131 feeds polled; Børsen's breaking-news feed failed, and the coverage note says so. The validator made no splits and removed nothing.
+
+**Lead: FE's annual threat assessment.** Eight Danish outlets carried it, the widest event of the day. It is a Danish state document with new claims: Russia plans killings of executives in Europe's defence industry, the Baltic is where military force is most likely, and AI and quantum computing are a new risk. The Ritzau text is the primary. Berlingske's interview with FE chief Thomas Ahrenkiel and DR's two pieces add distinct evidence.
+
+**Secondaries.** First, the Russian ambassador calling Skyfall's Danish factory a "deliberate provocation". Skyfall ran as a brief yesterday, but the ambassador is a new actor. Second, Folketing Speaker Henrik Frandsen accused of selling pigs for cash with no receipts (six outlets). Third, Løkke breaking with the prime minister on headscarves (five). Fourth, a 15-year-old suing Meta over Instagram's terms (six). Fifth, the EU-India trade deal. Sixth, Vestas clearing the V236 design.
+
+**Departures from the ranking.** The ranker put 21 Danish-section stories in its top 24. I promoted the EU-India signing from rank 101. Seven outlets carried it, and only the world weight held it down. I also promoted the UN peacekeepers killed in Syria (103), the Legoland sabotage network (45), Google's children's-privacy settlement (107), the new ECB president (109) and Energinet's chief (100). To make room I dropped Nysted, Haderslev, the cocaine network, the Home appointment, the Guldbagge nomination and the single-outlet municipal cyber story. Syphilis (rank 27) replaced the Nivå verdict so that crime does not take three briefs. I folded the Kyivstoner custody story into the arrest.
+
+**What felt wrong.** The peacekeeper sources disagree: four dead in Berlingske and TV 2, two in the earlier Ritzau text. The writer must say so. I split Nysted into a police operation and a stabbing without knowing whether they are one event. Greenland's answer to Trump is close to yesterday's "forever" story. It runs as a brief only because the premier's reply and FE's view are new.
