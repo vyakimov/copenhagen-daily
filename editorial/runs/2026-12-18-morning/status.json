@@ -1,0 +1,230 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-18-morning",
+ "cutoff_at": "2026-12-18T04:30:00.000000Z",
+ "started_at": "2026-12-18T04:30:05.958074Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-12-18T04:30:06.354287Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-12-18T04:30:06.354709Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-12-18T04:30:06.687772Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-12-18T04:28:22.996965Z",
+   "age_minutes": 1.7
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-12-18T04:31:19.690271Z",
+   "articles": 4197,
+   "feeds": 132,
+   "failed_feeds": 1
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-12-18T04:31:19.984817Z",
+   "editions": [
+    "2026-12-17-morning",
+    "2026-12-16-morning",
+    "2026-12-15-morning",
+    "2026-12-14-morning",
+    "2026-12-13-morning",
+    "2026-12-12-morning",
+    "2026-12-11-morning",
+    "2026-12-10-morning",
+    "2026-12-09-morning",
+    "2026-12-08-morning",
+    "2026-12-07-morning",
+    "2026-12-06-morning",
+    "2026-12-05-morning",
+    "2026-12-04-morning"
+   ],
+   "threads": 19,
+   "next_edition_number": 74
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-12-18T04:36:59.884248Z",
+   "session": {
+    "provider": "claude",
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 339.5,
+    "model": "claude-opus-5-5",
+    "resolved_model": "claude-opus-5-5",
+    "effort": "medium",
+    "cli_version": "2.1.352 (Claude Code)",
+    "auth": "token",
+    "session_id": "c262de3e-2d91-4ab1-9ea2-0c5d0075f1c0",
+    "num_turns": 59,
+    "duration_ms": 338366,
+    "total_cost_usd": 5.393845400000002,
+    "usage": {
+     "input_tokens": 72,
+     "output_tokens": 37336,
+     "cache_read_tokens": 6810177,
+     "cache_write_tokens": 322400,
+     "total_tokens": 7169985
+    },
+    "subtype": "success",
+    "permission_denials": [
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01Aafo7GqCGG1Zd9DvDhfrvt",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --help",
+       "description": "Show editorial tool usage"
+      }
+     }
+    ],
+    "result": "I've finished the editorial desk for 2026-12-18-morning and all its files are in the run directory. The runner takes over from here.\n\n**The edition: 23 stories (1 lead, 5 secondaries, 17 briefs).**\n- **Lead:** Energinet's grid plan, 14 projects costing up to 94 billion kroner. The scorer ranked it second, a hair behind the Kyivstoner case. I put it first because six Danish outlets carried it against four, and it continues the grid-capacity thread.\n- **Secondaries:**\n  - **Kyivstoner case.** Østre Landsret found the suspected Russian-intelligence link too thin to detain two men, and four LTF members are charged with attempted murder. I had split this into two clusters and the story combines them.\n  - **Interest rates.** The ECB and Nationalbanken both raised rates by 0.25 points.\n  - **Media ombudsman.** The Folketing adopted the law despite free-speech objections.\n  - **Epstein files.** Congress overrode Trump's veto of the law releasing more of them. The scorer ranked it only 88th because world stories carry a 0.7 weight, but six Danish outlets carried it and the page needed a world story.\n  - **TikTok.** The EU fined it 1.9 billion euros for addictive design.\n- **Briefs:** these include the finance bill's final vote, the M5 metro law, November unemployment and Novo's US approval for Glemway. I picked Novo and the mediation-council law over higher-ranked items, and the reasons are logged.\n\n**Left out:** the Cavling nominations, the Egon Olsen hat auction and the Dubai extradition were eligible but dropped for space. Burnham's ten-year plan, the Lutnick hearing and the Lolland data-centre vote were outside the budget.\n\n**Things to know:**\n- **One feed failed.** Børsen's breaking-news feed didn't poll, so 131 of 132 feeds came in. The coverage note says so.\n- **Story balance.** The scorer put 23 of its top 24 in the Denmark section, so I brought in the world, economy and business stories to keep the page under the half-page cap.\n- **One live-blog source.** The rate story cites a Børsen live-blog entry. It's the only source in the window with Nationalbanken's new 2.35 per cent rate.\n- **No splits.** The validator split or dissolved no clusters.\n\nThe editorial log is in `NOTES.md`."
+   },
+   "stories": 23,
+   "provider": "claude",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-12-18T04:38:36.263971Z",
+   "stories": 23,
+   "sessions": 23,
+   "cost_usd": 3.9047,
+   "usage": {
+    "input_tokens": 92,
+    "output_tokens": 38725,
+    "cache_read_tokens": 230931,
+    "cache_write_tokens": 385456,
+    "total_tokens": 655204
+   },
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-12-18T04:43:39.711053Z",
+   "rounds": 1,
+   "struck": 0,
+   "send_back": [],
+   "fallen": [],
+   "resumed": false,
+   "provider": "codex",
+   "model": "gpt-6.2-sol"
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-12-18T04:43:40.013568Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-12-18T04:43:50.611120Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-12-18T04:43:50.797598Z",
+   "activated": true,
+   "web_stories": 23
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-12-18T04:43:50.804503Z",
+   "touched": 8,
+   "total": 52
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-12-18T04:43:54.823760Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-12-18T04:43:54.867604Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-18-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:1beed35736981b277ae8b08d34e889c1d2ceb62f550aeb1a0ffef0e6411d8396",
+   "path": "n/2026-12-18-morning/"
+  },
+  "receipt": {
+   "sequence": 74,
+   "manifest_sha256": "sha256:1beed35736981b277ae8b08d34e889c1d2ceb62f550aeb1a0ffef0e6411d8396",
+   "web_story_ids": [
+    "energinet-94bn-fourteen-grid-projects",
+    "kyivstoner-russia-link-too-thin-landsret",
+    "ecb-nationalbank-raise-rates-dec17",
+    "media-ombudsman-law-passed",
+    "congress-overrides-epstein-veto",
+    "tiktok-fined-1-9bn-euros-addictive-design",
+    "skat-mitid-identity-check",
+    "emergency-agency-60m-new-agreement",
+    "unemployment-93800-november",
+    "dalgaard-chairs-work-family-commission",
+    "home-sales-fourth-best-year-2026",
+    "finance-bill-2027-passed-89-22",
+    "m5-metro-construction-law-passed",
+    "fsa-banks-not-ready-cyber-quantum",
+    "us-house-bans-chinese-cars-2042",
+    "terror-promotion-charge-21-year-old",
+    "gymnasium-ai-exam-changes",
+    "pesticide-ban-bill-tabled",
+    "norrebrogade-jeweller-ram-raid",
+    "duck-pate-recall-before-christmas",
+    "arcel-berlin-shooting-star",
+    "mediation-councils-four-years-prison",
+    "novo-glemway-fda-approval"
+   ]
+  }
+ },
+ "roles": {
+  "editor": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "writer": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "checker": {
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  }
+ },
+ "cli_versions": {
+  "claude": "2.1.352 (Claude Code)",
+  "codex": "codex-cli 0.177.4"
+ },
+ "warnings": [
+  "codex_version_unverified"
+ ],
+ "updated_at": "2026-12-18T04:43:54.867769Z",
+ "elapsed_s": 828.9
+}
