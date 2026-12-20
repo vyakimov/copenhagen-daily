@@ -1,0 +1,2474 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-12-20-morning",
+    "number": 76,
+    "name": "Sunday edition",
+    "date": "2026-12-20",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-12-20T04:30:00.000000Z",
+    "generated_at": "2026-12-20T04:43:26.654121Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: Russia blamed for drones on Romanian ships, Netanyahu takes to the streets, Zelensky's hope for a lasting truce"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-12-17T04:30:00.000000Z",
+    "checked_until": "2026-12-20T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.401160Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.491584Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.351555Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.365808Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.337187Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.453395Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.377641Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.466972Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.389469Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.479913Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.636004Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.826688Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.614597Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.754130Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.792801Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.685231Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.665765Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.526154Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.545240Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.688413Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.699686Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.627153Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.710161Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.636789Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.991457Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "failed",
+        "last_checked_at": "2026-12-20T04:28:17.986367Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.009881Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.105149Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.025084Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.954957Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.086007Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.122304Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.137175Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.326852Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.152945Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.169237Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.235665Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.253675Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.271254Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.294960Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.733413Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.871736Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.719137Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.886423Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.762615Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.816107Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.971903Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.003857Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.035173Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.987508Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.109373Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.156042Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.141102Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.019423Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.124653Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.092592Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.843328Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.830945Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.747586Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.957548Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.857642Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.895597Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.895901Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.896051Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.895670Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.895821Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.895748Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.895380Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.895518Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.895974Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.781301Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.710816Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.653156Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.627778Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.930927Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.730581Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.833042Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.762030Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.851062Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.636823Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.316679Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.622112Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.438017Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.261172Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.991303Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.712860Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.537034Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.382722Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.128585Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.332862Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.326025Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.314539Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.499289Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.499212Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.433583Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.546535Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.142888Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.369753Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.098493Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.327105Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:16.949619Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.592147Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.244036Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:17.200002Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:16.999177Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.562750Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.578369Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.595162Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.395665Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.461029Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.378183Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.444289Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.427502Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.612912Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.477205Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.411738Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:18.545170Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.198603Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:19.504825Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.860137Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.819213Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.874171Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.839132Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.866266Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.808155Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:21.026848Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:21.171248Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:21.086205Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:21.261908Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:21.196731Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:21.217199Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-20T04:28:20.907064Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published between 17 December 05:30 and 20 December 05:30 Copenhagen time. All 132 feeds at 17 publishers polled."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-12-20-0430",
+      "sha256": "sha256:5bdd61473cd4e38ef70ac3d31d5bd7b8c9486f51932dc5d7fedf95fc0a9641b8"
+    }
+  ],
+  "stories": [
+    {
+      "id": "folketing-opens-nevn-records-war-inquiries",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Parliament ends anonymity for politicians in Danish war inquiries",
+        "body": {
+          "extended": [
+            {
+              "text": "Future inquiries into Danish military operations abroad will be able to use records of meetings in Udenrigspolitisk Nævn, the parliamentary committee the government consults on foreign policy. Every party in the Folketing, Denmark's parliament, voted on Friday to give 'consent to any request' to use them. Former committee members will no longer be able to remain anonymous.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen"
+              ]
+            },
+            {
+              "text": "The vote was on a citizens' proposal from Morten Kromann, a veteran, which gathered the required 50,000 signatures in August and asked for openness in the Afghanistan inquiry. An amendment from the government parties extended it to all future war inquiries. 'We owe it to our veterans, and we owe it to their families,' the government parties wrote.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "In May the Folketing's presidium, its speaker and deputy speakers, had allowed anonymity in the Afghanistan inquiry on the committee's advice. Veterans were among those who objected, and in October the presidium reversed its decision. Kromann still wants the parties to admit 'here we got it wrong, it was a blunder and a misjudgement'.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The inquiry, by researchers at the Danish Institute for International Studies, is expected to be published in the new year.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "Future inquiries into Danish military operations abroad will be able to use records of meetings in Udenrigspolitisk Nævn, the parliamentary committee the government consults on foreign policy. Every party in the Folketing, Denmark's parliament, voted on Friday to give 'consent to any request' to use them, ending anonymity for former committee members.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen"
+              ]
+            },
+            {
+              "text": "The vote was on a citizens' proposal from Morten Kromann, a veteran, which asked for openness in the Afghanistan inquiry. An amendment from the government parties extended it to all future war inquiries. The Afghanistan inquiry is expected to be published in the new year.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Every party in the Folketing, Denmark's parliament, voted on Friday to let future inquiries into Danish military operations abroad use records of the parliamentary committee the government consults on foreign policy, ending anonymity for its former members. The Afghanistan inquiry is expected in the new year.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "borsen"
+              ]
+            }
+          ]
+        },
+        "deck": "Every party backs openness for future inquiries; the long-delayed Afghanistan inquiry is expected in the new year."
+      },
+      "callouts": [
+        {
+          "kind": "quote",
+          "text": "Here we got it wrong, it was a blunder and a misjudgement.",
+          "attribution": "Morten Kromann, veteran behind the citizens' proposal, on what he wants the parties to admit",
+          "attribution_source": "kristeligt_dagblad"
+        },
+        {
+          "kind": "timeline",
+          "title": "From anonymity to openness",
+          "rows": [
+            {
+              "date": "May",
+              "text": "Presidium allows anonymity in the Afghanistan inquiry"
+            },
+            {
+              "date": "August",
+              "text": "Citizens' proposal reaches 50,000 signatures"
+            },
+            {
+              "date": "October",
+              "text": "Presidium reverses its decision"
+            },
+            {
+              "date": "Friday",
+              "text": "Every party votes for openness in future war inquiries"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "ca7ee15e-3ac5-44e8-9a47-21deefc244c9",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Folketinget vedtager åbenhed som fast praksis i krigsudredninger",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/folketinget-vedtager-aabenhed-som-fast-praksis-i-krigsudredninger",
+          "published_at": "2026-12-19T14:23:37.000000Z",
+          "content_hash": "sha256:32cc2181e8ad54fab992ceb4c06f8637936747a16076c9be26249902d7438735",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:2f9ad180-2a5c-5560-ba63-b51f0e657638",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Folketinget vedtager åbenhed som fast praksis i krigsudredninger",
+          "url": "https://www.berlingske.dk/politik/folketinget-vedtager-aabenhed-som-fast-praksis-i-krigsudredninger",
+          "published_at": "2026-12-19T14:24:47.000000Z",
+          "content_hash": "sha256:ef3cebed9d7dc7301e2a9cb8b0e9af354b9f63d7410b16eda208af3ccf8437c4",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/folketinget-vedtager-abenhed-som-fast-praksis-i-krigsudredninger",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Folketinget vedtager åbenhed som fast praksis i krigsudredninger",
+          "url": "https://borsen.dk/nyheder/politik/folketinget-vedtager-abenhed-som-fast-praksis-i-krigsudredninger",
+          "published_at": "2026-12-19T15:22:01.000000Z",
+          "content_hash": "sha256:55d27cb9971d156e0e93f8b889be507f38f98df851bd320feb2b51095ab8048d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "romania-blames-russia-ship-drones",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Romania blames Russia for drone strikes on three ships in its waters",
+        "body": {
+          "standard": [
+            {
+              "text": "Drones that hit three merchant ships in Romanian waters in the Black Sea on Friday were launched from Crimea, the Russian-controlled peninsula, Nicușor Dan, Romania's president, said on Saturday. Citing the drone debris, he said: 'There is absolutely no doubt: this is Russian aggression against commercial vessels.'",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            },
+            {
+              "text": "The Oris Sofi, a Panamanian-flagged tanker, caught fire, and its captain is missing. The other two ships were hit near Sulina, a Romanian port close to the Ukrainian border. Romanian F-16s shot down another drone on Saturday.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Lars Løkke Rasmussen, the foreign minister, wrote: 'The latest escalation is a threat to European and maritime security.'",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Drones that hit three merchant ships in Romanian waters on Friday were launched from Crimea, the Russian-controlled peninsula, Nicușor Dan, Romania's president, said on Saturday. A tanker's captain is missing. Lars Løkke Rasmussen, the foreign minister, called the attack a threat to European and maritime security.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Romania blames Russia for ship attacks",
+        "deck": "Romania, a Nato member, says the drones flew from Crimea; a tanker's captain is missing."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c6821db9-9139-4977-8f6a-629dcdc423b1",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Løkke fordømmer formodet russisk angreb i rumænsk farvand",
+          "url": "https://www.kristeligt-dagblad.dk/udland/loekke-fordoemmer-formodet-russisk-angreb-i-rumaensk-farvand",
+          "published_at": "2026-12-19T20:38:25.000000Z",
+          "content_hash": "sha256:740a86044a2221eb338e9187d4b8973d6ecd100c7dca36cf138b635d4d3be790",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:91a8ac4d-012b-5e16-9b8c-f66650e8b52a",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Løkke fordømmer formodet russisk angreb i rumænsk farvand",
+          "url": "https://www.berlingske.dk/internationalt/loekke-fordoemmer-formodet-russisk-angreb-i-rumaensk-farvand",
+          "published_at": "2026-12-19T20:39:46.000000Z",
+          "content_hash": "sha256:ea3326b5859fdfc7374133e3b52f61d957ea2a4f0c40a45f76e7a4ac4f91aaa1",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19944432",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Rumænien anklager Rusland for angreb på skibe. Løkke kalder det en »eskalering« og en »trussel«",
+          "url": "https://jyllands-posten.dk/international/ECE19944432/nyhedsoverblik/",
+          "published_at": "2026-12-19T17:50:04.000000Z",
+          "content_hash": "sha256:9f47a85f4e24164d54cf39edb064db7bdc79c24d662ab0a9ef13d123c012e682",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "ck1wrwzzd1vxo",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-19T17:22:40.000000Z",
+          "content_hash": "sha256:81fd5967c37019e10d4bd91fbc99548a918fda8bead8446213a774907fa4e90c",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+          "published_at": "2026-12-20T02:20:41.000000Z",
+          "content_hash": "sha256:e056ce1783232e2264d55900a0338e4c480c27a8765b8208426c1849c149125b",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "zelensky-holiday-truces-permanent-hope",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Zelenskyy sees a 'good chance' that holiday truces lead to a lasting ceasefire",
+        "body": {
+          "standard": [
+            {
+              "text": "Volodymyr Zelenskyy, Ukraine's president, sees a 'very good chance' that three short truces with Russia over Christmas and the New Year will lead to a lasting ceasefire. It 'can of course work if Russia also wants it', he said on Friday. He has discussed extending the truce with Donald Trump, America's president.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "The truces, brokered by America, run from 24 to 26 December, from 31 December to 2 January and from 6 to 8 January, over Orthodox Christmas. They also cover the Black Sea, a vital route for Ukraine's exports. Russia says its army will observe all three.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Earlier holiday truces brought fewer air strikes, but each side accused the other of keeping up other attacks.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Volodymyr Zelenskyy, Ukraine's president, sees a 'very good chance' that three short truces with Russia over Christmas and the New Year will lead to a lasting ceasefire. Russia says its army will observe all three.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Zelenskyy sees a chance of a lasting truce",
+        "deck": "Russia says it will observe three 48-hour pauses over Christmas and the New Year."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:308de8ee-cff6-4059-95bc-293b04323d08",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Zelenskyj tror på 'gode chancer' for permanent våbenhvile",
+          "url": "https://www.dr.dk/nyheder/udland/zelenskyj-tror-paa-gode-chancer-permanent-vaabenhvile",
+          "published_at": "2026-12-19T19:44:00.000000Z",
+          "content_hash": "sha256:6a6cd00ff5d6f9120a4957eedeaf5e9e9b8fb2c0afb09e3a30d907d4faac3659",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "a2548cf6-5e9c-453b-a719-5caee8fd238f",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Zelenskyj ser god chance for permanent våbenhvile med Rusland",
+          "url": "https://www.kristeligt-dagblad.dk/udland/zelenskyj-ser-god-chance-permanent-vaabenhvile-med-rusland",
+          "published_at": "2026-12-18T15:33:51.000000Z",
+          "content_hash": "sha256:63b8544a5b4ef6b82268962b8ced6a7368060c6b2aac781989be1f2e898b50aa",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
+          "published_at": "2026-12-19T02:06:57.000000Z",
+          "content_hash": "sha256:42d04d5334762a31d1ef47dbfa34aefec0c63479d1a489e58245427af8652f66",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "netanyahu-vows-fight-eisenkot-streets",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Netanyahu vows to fight Israel's new government 'in the streets'",
+        "body": {
+          "standard": [
+            {
+              "text": "Benjamin Netanyahu, who has just left office as Israel's prime minister, told thousands of supporters in Tel Aviv on Saturday that he would fight his successor, Gadi Eisenkot, and the new government. In a video speech he promised to fight in the Knesset, Israel's parliament, 'in the streets and everywhere'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "wapo"
+              ]
+            },
+            {
+              "text": "Police said more than 20 demonstrators were arrested and 29 officers hurt; DR later put the number of injured officers at 43. Eisenkot called for calm.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "dr",
+                "guardian"
+              ]
+            },
+            {
+              "text": "Eisenkot's coalition depends on two Arab parties. Netanyahu calls the government illegitimate because it has no 'Jewish majority'. Israel's national security minister accuses him of fuelling hatred and violence against Arab citizens.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Benjamin Netanyahu, who has just left office as Israel's prime minister, vowed on Saturday to fight his successor, Gadi Eisenkot, 'in the streets and everywhere'. Police said 29 officers were hurt and more than 20 people arrested at a protest by his supporters in Tel Aviv.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "guardian"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Netanyahu vows to fight new government",
+        "deck": "At least 29 police officers were hurt as thousands of his supporters protested in Tel Aviv."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "932ba022-e0fa-4b73-8493-2e0e12548ecb",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Netanyahu blæser til kamp mod Eisenkots nye regering",
+          "url": "https://www.kristeligt-dagblad.dk/udland/netanyahu-blaeser-til-kamp-mod-eisenkots-nye-regering",
+          "published_at": "2026-12-19T21:42:39.000000Z",
+          "content_hash": "sha256:4d87cb641c971827aca93feaae08542e54a7c8f712234b8a22df2b07b1402422",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:8bbdc15f-a8b8-458e-b1b1-d4fb47c27b1f",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "43 betjente såret under voldsomme protester: Netanyahu vil vælte Israels nye regering",
+          "url": "https://www.dr.dk/nyheder/udland/43-betjente-saaret-under-voldsomme-protester-netanyahu-vil-vaelte-israels-nye-regering",
+          "published_at": "2026-12-20T04:00:00.000000Z",
+          "content_hash": "sha256:3a0006a5f3d87d3428f45bc2733aa35f6e7d27c78de7dc0c2cd4b12c1a379821",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:8eebd8f9-fd79-56c6-b569-a94cc32263e5",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Netanyahu blæser til kamp mod Eisenkots nye regering",
+          "url": "https://www.berlingske.dk/internationalt/netanyahu-blaeser-til-kamp-mod-eisenkots-nye-regering",
+          "published_at": "2026-12-19T23:32:49.000000Z",
+          "content_hash": "sha256:737390d331383a7da58c7e0b923f8a88fdb0e2b69e182184f701765d07f12f8e",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cqp9d9l7lxr5o",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Police officers injured as Israel anti-government protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-20T00:05:23.000000Z",
+          "content_hash": "sha256:40b5458cbc17392674b40bf0261e8041da6b8a96f2383707a09490cf60331b92",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+          "published_at": "2026-12-19T22:46:48.000000Z",
+          "content_hash": "sha256:a3ffc29af5533d458b776482cdf01886b6c5b2e1220b2ef6f6008496c08f08d4",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+          "published_at": "2026-12-20T00:59:35.000000Z",
+          "content_hash": "sha256:1be99eb1df09000aebbfd6dea2f1d2695db9a59ccbb15b34b8d0be568fe2b11d",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Netanyahu rallies protesters against Israel’s new government",
+          "url": "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/",
+          "published_at": "2026-12-19T20:30:00.000000Z",
+          "content_hash": "sha256:ecfa0fadde21ff5f54fdc52c9fe7371a53714bce5f52f22ead213604fb9fb88d",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "aarhus-driver-remanded-german-cyclists",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Driver is remanded in custody after hitting two German teenagers on a bicycle in Aarhus",
+        "body": {
+          "standard": [
+            {
+              "text": "A 39-year-old man charged with hitting two German 18-year-olds riding one bicycle in Aarhus overnight into Saturday has been remanded in custody until 15 January. One of them was in critical condition on Saturday morning.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "He is charged with negligent bodily harm under particularly aggravating circumstances, driving with alcohol and drugs in his blood, and fleeing without helping the injured. He denies guilt. Police arrested him in Skanderborg, a town south of Aarhus, at 04:58, 50 minutes after the crash was reported.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            },
+            {
+              "text": "The judge held him because he could influence the investigation if freed. He reserved the right to appeal to the High Court.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "A 39-year-old man charged with hitting two German 18-year-olds on one bicycle in Aarhus overnight into Saturday, then fleeing, has been remanded in custody until 15 January. He denies guilt. One of the two was in critical condition on Saturday morning.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Aarhus hit-and-run suspect remanded",
+        "deck": "One of the 18-year-olds was in critical condition on Saturday; the 39-year-old driver denies the charges."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "45984743-b4f9-48dc-a304-ece925e36ec1",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Bilist varetægtsfængslet efter påkørsel af tyske mænd på cykel",
+          "url": "https://www.kristeligt-dagblad.dk/bilist-varetaegtsfaengslet-efter-paakoersel-af-tyske-maend-paa-cykel",
+          "published_at": "2026-12-19T14:44:01.000000Z",
+          "content_hash": "sha256:54d1c46ffd61e57a038b960ff02834d32015dd7bcb215b0ab89a36c10a16716b",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e4ed0e90-ea36-4ad5-a482-ee0e6f1f99d3",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Én er i kritisk tilstand efter påkørsel af to tyske mænd i Aarhus",
+          "url": "https://www.kristeligt-dagblad.dk/cyklist-i-kritisk-tilstand-efter-paakoersel-i-aarhus-0",
+          "published_at": "2026-12-19T04:44:02.000000Z",
+          "content_hash": "sha256:5e801ac0e4297b5b99f6169633ec006b9c35d8b6ad2e4d2b7c31ee5aeb247b12",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:808e203a-23c0-41a5-a6a0-2ddfd59dfd9c",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Cyklist i kritisk tilstand efter påkørsel: Formodet flugtbilist anholdt",
+          "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-formodet-flugtbilist-anholdt",
+          "published_at": "2026-12-19T09:33:57.000000Z",
+          "content_hash": "sha256:5282a7f9f9a53fee6fa718c444d17329d8fc234ad8d94739cbebd242b5a755b5",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "hvidovre-girl-17-charged-killing",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Girl, 17, is charged with stabbing a 69-year-old relative to death",
+        "body": {},
+        "lede": {
+          "text": "A 17-year-old girl is charged with stabbing a 69-year-old relative to death in Hvidovre, a Copenhagen suburb, on Friday; a court on Saturday ordered her held on a psychiatric ward until 14 January.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "8a09d387-9e92-4967-9849-f4fc4c1a1c38",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Sigtelse: Teenagepige dræbte ældre kvinde med knivstik i halsen",
+          "url": "https://www.kristeligt-dagblad.dk/sigtelse-teenagepige-draebte-aeldre-kvinde-med-flere-knivstik",
+          "published_at": "2026-12-19T09:22:10.000000Z",
+          "content_hash": "sha256:db1cdaf1bc8ca060fcbd4d041cff60619c2944e4b60abca8f9646a73a3ae9e4f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "47463fbf-7ab7-43d4-acbf-3712ce083abe",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Ung pige sigtes for at dræbe 69-årig kvinde i Hvidovre fredag",
+          "url": "https://www.kristeligt-dagblad.dk/ung-pige-sigtes-draebe-69-aarig-kvinde-i-hvidovre-fredag",
+          "published_at": "2026-12-19T08:04:56.000000Z",
+          "content_hash": "sha256:5ae2dfc3fca9f9ba1fa20bce81f3290b4f8e34b94fb61e5c4904b8bd9b0babc3",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:5f5d3ba3-d50b-43f7-9a35-12569f1680fb",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Ung pige sigtet for at dræbte 69-årig kvinde",
+          "url": "https://www.dr.dk/nyheder/indland/ung-pige-sigtet-draebte-69-aarig-kvinde",
+          "published_at": "2026-12-19T08:21:02.000000Z",
+          "content_hash": "sha256:a7507180fc30218a98a37f30122562e91f7fa5cb3ed20b896106826fefc1c10c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "lorentzen-weighs-e-scooter-ban",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Transport",
+      "copy": {
+        "headline": "Transport minister considers banning e-scooters",
+        "body": {},
+        "lede": {
+          "text": "Karina Lorentzen, the transport minister, is considering banning e-scooters or raising their minimum age from 15, she tells DR; an evaluation of the trial scheme, running since 2019, reaches her in a month.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7e432674-75b3-4c30-bd1d-f7faef9deef8",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Transportministeren overvejer forbud mod elløbehjul",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/transportministeren-overvejer-forbud-mod-elloebehjul",
+          "published_at": "2026-12-19T07:46:06.000000Z",
+          "content_hash": "sha256:206ec4f57953d1334206179282f6b2d17ffea4554d9195207024c670b1f54de4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:31ec168d-d382-4fc3-9abf-3133bcd742d7",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Transportminister i Kontant-interview: Overvejer forbud mod elløbehjul",
+          "url": "https://www.dr.dk/nyheder/penge/kontant/transportminister-i-kontant-interview-overvejer-forbud-mod-elloebehjul",
+          "published_at": "2026-12-19T06:49:00.000000Z",
+          "content_hash": "sha256:073c313da4d15b77e927da2c4175b0749d0f331b2b101450eea1917846d59263",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "out-of-hours-calls-hour-wait-81975",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Health",
+      "copy": {
+        "headline": "81,975 calls to out-of-hours doctors took more than an hour to answer",
+        "body": {},
+        "lede": {
+          "text": "Callers to Denmark's out-of-hours doctor and emergency lines waited more than an hour for an answer 81,975 times in the first 10 months of this year, according to figures from the five regions.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7196d937-021b-4e3b-be87-3bcf3fba6d2c",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Borgere venter i mere end en time på at komme igennem til lægevagten",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/borgere-venter-i-mere-end-en-time-paa-komme-igennem-til-laegevagten",
+          "published_at": "2026-12-19T06:26:16.000000Z",
+          "content_hash": "sha256:47cd5219c7a547c16589baef85735f74de2b304039d9e2c8ff3f187dbb974e0d",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:635c23c4-b304-5915-ab6e-da177a344a0e",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Borgere venter i mere end en time på at komme igennem til lægevagten",
+          "url": "https://www.berlingske.dk/danmark/borgere-venter-i-mere-end-en-time-paa-at-komme-igennem-til-laegevagten",
+          "published_at": "2026-12-19T12:23:48.000000Z",
+          "content_hash": "sha256:1151a60f2cd822496f669c08c598f4e25214b5ea204e5deb5c681e739c387d3f",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "stojberg-demands-data-centre-halt",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Støjberg demands a halt to all new data centres",
+        "body": {},
+        "lede": {
+          "text": "Inger Støjberg, leader of Danmarksdemokraterne, a right-wing populist party, wants all new data-centre projects stopped, saying they lure municipalities with false hopes of jobs while Danes pay through higher electricity prices.",
+          "sources": [
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:f101663f-ac98-59fa-ac11-fd8dc4ba9a5f",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Inger Støjberg har fundet sine nye jernmarker: Kræver stop for »onde« datacentre",
+          "url": "https://www.berlingske.dk/politik/inger-stoejberg-har-fundet-sine-nye-jernmarker-kraever-stop-foronde-datacentre",
+          "published_at": "2026-12-19T20:05:08.000000Z",
+          "content_hash": "sha256:273c45185a9d2cfad2e66bb3b45a58ee6edc96ec1159c935aee28b125f9a980a",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "io-interactive-007-first-light-sequel",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Denmark's billion-kroner James Bond game gets a sequel",
+        "body": {},
+        "lede": {
+          "text": "IO Interactive, the Danish developer of 007 First Light, said on Friday it will make a sequel to the James Bond game, which it says has sold more than five million copies since May.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "406ce7b4-8a3f-4a4c-b5f4-478ab60a0189",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Milliarddyrt dansk James Bond-spil får en efterfølger",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/milliarddyrt-dansk-james-bond-spil-faar-en-efterfoelger",
+          "published_at": "2026-12-19T15:04:09.000000Z",
+          "content_hash": "sha256:be9fff5ecb81d5adff38ca0c74ff75bb397e6da0174c70304ee7e2965fe580d1",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:3f58fffb-de42-5b9f-ae86-3b1b4d3cabbd",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Milliarddyrt dansk James Bond-spil får en efterfølger",
+          "url": "https://www.berlingske.dk/danmark/milliarddyrt-dansk-james-bond-spil-faar-en-efterfoelger",
+          "published_at": "2026-12-19T15:19:46.000000Z",
+          "content_hash": "sha256:91cde0496ffa4e0de2c8f988373889118914a67d2ebb8c354fb73993a52ea741",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "us-suspects-gru-serbia-blast",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "US suspects Russian military intelligence of deadly blast at Serbian explosives factory",
+        "body": {},
+        "lede": {
+          "text": "US intelligence agencies believe the GRU, Russia's military intelligence service, caused the explosion that killed 16 people at a TNT factory in Serbia on 12 December, unnamed officials told the New York Times.",
+          "sources": [
+            "kristeligt_dagblad",
+            "nytimes"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "db75ca1e-e530-47af-85f7-eafa16ad6c43",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Medie: USA mistænker Rusland for at stå bag eksplosion i Serbien",
+          "url": "https://www.kristeligt-dagblad.dk/udland/medie-usa-mistaenker-rusland-staa-bag-eksplosion-i-serbien",
+          "published_at": "2026-12-19T19:54:01.000000Z",
+          "content_hash": "sha256:f9c87bc3f5f9fbc361511ac9ae9b49723d3cc149b7e64b603bdfee51ffc1bbea",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:31e4838c-8fca-5b06-a0b3-577a85ef60c5",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Medie: USA mistænker Rusland for at stå bag eksplosion i Serbien",
+          "url": "https://www.berlingske.dk/internationalt/medie-usa-mistaenker-rusland-for-at-staa-bag-eksplosion-i-serbien",
+          "published_at": "2026-12-19T19:55:47.000000Z",
+          "content_hash": "sha256:cf17ff8ceb4867169e1840b9f7e710b0f4bde0fb6251aa3f9483939e46f3c8bd",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/medie-usa-mistaenker-rusland-for-at-sta-bag-eksplosion-i-serbien",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Medie: USA mistænker Rusland for at stå bag eksplosion i Serbien",
+          "url": "https://borsen.dk/nyheder/udland/medie-usa-mistaenker-rusland-for-at-sta-bag-eksplosion-i-serbien",
+          "published_at": "2026-12-19T20:08:16.000000Z",
+          "content_hash": "sha256:0ba73cef4381ff31e60a2dcdb07fd9939c94258563d92138ba16e634f037a210",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+          "published_at": "2026-12-19T20:04:12.000000Z",
+          "content_hash": "sha256:76a2da951b51b588a41e47929922c57ea4e751fb55ef06462db7f92b47393b23",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/19/world/europe/us-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosion.html",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/us-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosion.html",
+          "published_at": "2026-12-19T17:12:56.000000Z",
+          "content_hash": "sha256:4b34004f612c57a52c069a5b8545576892baa51cd459fa21741c8647e4869525",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "france-662-arrested-dec-19",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "France arrests 662 at cost-of-living protests watched by 70,000 police",
+        "body": {},
+        "lede": {
+          "text": "Police arrested at least 662 people at protests across France against the rising cost of living on Saturday, according to the interior minister, as about 70,000 police officers and gendarmes were deployed.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7b4dabb8-e614-42bb-8fdf-4776179bbcce",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Titusindvis af politifolk indsat i Frankrig - 662 anholdt",
+          "url": "https://www.kristeligt-dagblad.dk/udland/titusindvis-af-politifolk-indsat-i-frankrig-370-anholdt",
+          "published_at": "2026-12-19T17:37:05.000000Z",
+          "content_hash": "sha256:0cab810d97b18fc53c01caf67b2b7c00dd3ea598e6ad905ce7a351d664a75a4c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:c0bf5da8-987e-48ac-ac46-5d340aa4fe23",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "662 anholdt efter dagens protester i Frankrig",
+          "url": "https://www.dr.dk/nyheder/udland/370-anholdt-efter-protester-i-frankrig-44-af-dem-i-paris",
+          "published_at": "2026-12-19T18:16:02.000000Z",
+          "content_hash": "sha256:5c658193ce2270141e7d9fb41b0b6c2dc099d216f8d232c632eab49315dcedaf",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:aad26441-8054-52d8-8a42-5b54e5e49310",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Titusindvis af politifolk indsat i Frankrig - 662 anholdt",
+          "url": "https://www.berlingske.dk/internationalt/titusindvis-af-politifolk-indsat-i-frankrig-662-anholdt",
+          "published_at": "2026-12-19T19:28:46.000000Z",
+          "content_hash": "sha256:90f6c2af854b9a0741bc0015da8b08d94f80732060b39cd6496f77feb224c74a",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "France deploys 70,000 police to stanch protests over high costs",
+          "url": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+          "published_at": "2026-12-19T21:45:00.000000Z",
+          "content_hash": "sha256:0534bad83cb0a6b537ddbbbf417dd200110d3f1f0d3f9bd4d2c023ac9a1cdfd3",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Police and courts crack down on France’s pre-Christmas protests",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+          "published_at": "2026-12-19T19:19:10.000000Z",
+          "content_hash": "sha256:adf8bdc9a19a2426be35b6b51610dd8c05d3e8acd24b314157b6d58c380f1b7c",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "us-israel-arms-sale-40000-bombs",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Trump administration moves ahead with arms sale to Israel that includes 40,000 bombs",
+        "body": {},
+        "lede": {
+          "text": "The Trump administration has told Congress it will sell Israel arms, including 40,000 bombs, worth nearly 7 billion dollars by the New York Times's count and 6 billion by the Washington Post's.",
+          "sources": [
+            "kristeligt_dagblad",
+            "nytimes",
+            "wapo"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "4b5941b2-54af-4a00-9e34-500654bb8b34",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "USA's regering går videre med milliardsalg af våben til Israel",
+          "url": "https://www.kristeligt-dagblad.dk/udland/usas-regering-gaar-videre-med-milliardsalg-af-vaaben-til-israel",
+          "published_at": "2026-12-19T12:26:26.000000Z",
+          "content_hash": "sha256:b697b133914bfdcd135d9e2f203608f83c821f242799ad7fa4fe2ec3f8f1aebb",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:3f0d6128-0ef5-5b0f-8bbd-be08a539028a",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "USA's regering går videre med milliardsalg af våben til Israel",
+          "url": "https://www.berlingske.dk/internationalt/usas-regering-gaar-videre-med-milliardsalg-af-vaaben-til-israel",
+          "published_at": "2026-12-19T12:27:46.000000Z",
+          "content_hash": "sha256:d3a29a65238ca4daa10b551542ada04af06e08f9bb09a300fbcc4fe992790d28",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/udland/usas-regering-gar-videre-med-milliardsalg-af-vaben-til-israel",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "USA's regering går videre med milliardsalg af våben til Israel",
+          "url": "https://borsen.dk/nyheder/udland/usas-regering-gar-videre-med-milliardsalg-af-vaben-til-israel",
+          "published_at": "2026-12-19T12:49:11.000000Z",
+          "content_hash": "sha256:4722c00e7bd5bce73daed758c24896847595534d4b8f1315759ae0275ec18b7f",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+          "published_at": "2026-12-19T15:55:16.000000Z",
+          "content_hash": "sha256:f421c404b93f6b1905b8b8e6994ff62efbd9531c22e4d555ca9585ebdb7ddadd",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+          "published_at": "2026-12-19T00:58:50.000000Z",
+          "content_hash": "sha256:e788ce4f63e08f89c4cc41c469ff5343c02cb45d6f03c9683660f10cdff8fda8",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/12/19/trump-officials-approve-6b-arms-sale-israel-over-democratic-objections/",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Trump officials approve $6B arms sale to Israel over Democratic objections",
+          "url": "https://www.washingtonpost.com/politics/2026/12/19/trump-officials-approve-6b-arms-sale-israel-over-democratic-objections/",
+          "published_at": "2026-12-19T14:00:00.000000Z",
+          "content_hash": "sha256:b0fb9b62323ff6fc006970feae9f7833728069f0caf57cef35828f89c1ef848a",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cqy7r713k6m4o",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-19T19:12:38.000000Z",
+          "content_hash": "sha256:c0aff5a9c5cdfc872814952488024ac66c422d515c193d98f25fc5506e783d26",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/12/19/jeffries-says-trumps-6-billion-arms-sale-israel-is-unacceptable/",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Jeffries says Trump’s $6 billion arms sale to Israel is ‘unacceptable’",
+          "url": "https://www.washingtonpost.com/politics/2026/12/19/jeffries-says-trumps-6-billion-arms-sale-israel-is-unacceptable/",
+          "published_at": "2026-12-19T20:54:32.000000Z",
+          "content_hash": "sha256:655491f4cdd21d218e255931b58caebd37d6ede6e7f94af5290f53700c85e741",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "vance-booed-americafest-phoenix",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Young conservatives boo Vance at a Phoenix conference",
+        "body": {},
+        "lede": {
+          "text": "J.D. Vance, the American vice-president, was booed on Saturday in Phoenix at AmericaFest, Turning Point USA's annual conference for young conservatives, as groups of young men chanted 'Never Vance' and 'Stop the war'.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "guardian",
+            "nytimes",
+            "wsj"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "74c39d6b-68a4-47bb-b907-ef4d57b45a5a",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Vance mødt med buhråb under tale til konservativt arrangement",
+          "url": "https://www.kristeligt-dagblad.dk/udland/vance-moedt-med-buhraab-under-tale-til-konservativt-arrangement",
+          "published_at": "2026-12-20T00:26:29.000000Z",
+          "content_hash": "sha256:4a4424b0484e0d67e7cef375a000901338fd6fee0363c3783047cbf12740e190",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "tv2",
+          "source_id": "https://nyheder.tv2.dk/udland/2026-12-19-vance-i-skaenderi-med-publikum-hvorfor-faar-du-ikke-din-roev-herop",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Vance i skænderi med publikum: - Hvorfor får du ikke din røv herop?",
+          "url": "https://nyheder.tv2.dk/udland/2026-12-19-vance-i-skaenderi-med-publikum-hvorfor-faar-du-ikke-din-roev-herop",
+          "published_at": "2026-12-19T22:35:46.000000Z",
+          "content_hash": "sha256:65ff754e51df87d8181a2fc9aba8bba9164226d18dd266b456a4806ccbd93fbc",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:91513bdd-a3fb-59d9-b420-d890b22023d1",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Vance mødt med buhråb under tale til konservativt arrangement",
+          "url": "https://www.berlingske.dk/internationalt/vance-moedt-med-buhraab-under-tale-til-konservativt-arrangement",
+          "published_at": "2026-12-20T00:38:51.000000Z",
+          "content_hash": "sha256:ee4fd6472af8df060962af9a276800e666f54cd60e249a47a394b14521e838fb",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "778fbc8e-fcea-45f4-999a-0cc07f0bd93e",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
+          "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e",
+          "published_at": "2026-12-19T22:08:57.000000Z",
+          "content_hash": "sha256:aeeb21cbdb9a5c67af9b4f3fca23fc0c4d869bc24e722c8e802258905647814e",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+          "published_at": "2026-12-19T22:38:37.000000Z",
+          "content_hash": "sha256:403344c487209285eb25167b118e206f8db2bd54177897a2b4329bf61a1de8cb",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "JD Vance Is Jeered During Speech at Conservative Conference",
+          "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+          "published_at": "2026-12-20T02:11:34.000000Z",
+          "content_hash": "sha256:36a8e5e14ad1b42f947535680ceabeca884aa624c4df80285231c794cca14f82",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/12/19/vance-defiant-hecklers-try-overtake-turning-point-speech/",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Vance defiant as hecklers try to overtake Turning Point speech",
+          "url": "https://www.washingtonpost.com/politics/2026/12/19/vance-defiant-hecklers-try-overtake-turning-point-speech/",
+          "published_at": "2026-12-19T21:28:57.000000Z",
+          "content_hash": "sha256:54def67858af1aa7cd9a420872a63b45d5ec922d360481ac8542d4a5000d3e40",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004156381",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Vice President JD Vance was repeatedly interrupted and booed at a major conservative gathering, a sign of the deep divisions over the future of the Republican Party.",
+          "url": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5",
+          "published_at": "2026-12-20T00:52:00.000000Z",
+          "content_hash": "sha256:0aad8430c78a313965c339d8ab72ed2ca68c0c32029cee4a677f5525aee30a6a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "auken-diocese-boundaries-committee",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Church minister sets up committee to review Denmark's diocese boundaries",
+        "body": {},
+        "lede": {
+          "text": "Ida Auken, the church minister, set up a committee on Friday to review the boundaries of Denmark's ten dioceses and whether there should be fewer; it reports by mid-October 2027.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "75c5e4ea-8a4c-4ea7-a4bc-2ee54d6bd8fa",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Minister får udvalg til at se på grænserne for landets ti stifter",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/minister-faar-udvalg-til-se-paa-graenserne-landets-ti-stifter",
+          "published_at": "2026-12-19T11:33:08.000000Z",
+          "content_hash": "sha256:45195d0d0d739fafde5d19b98cfad62489a2ac94249e643f95fc5c98dd675bfb",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c607abf6-f06a-4172-85c7-0eb3ac74a9b3",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Ida Auken klar med tidsplan for stiftsgrænser: I oktober 2027 er der et forslag",
+          "url": "https://www.kristeligt-dagblad.dk/kirke-og-tro/ida-auken-klar-med-tidsplan-stiftsgraenser-i-oktober-2027-er-der-et-forslag",
+          "published_at": "2026-12-18T16:03:00.000000Z",
+          "content_hash": "sha256:1a8d5b62de6cb73e8a3840f68a0147bbfb3e98ccd9b198118798b031d24c9be5",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:791684e2-ee4b-569d-a3e3-3f7180cb34fd",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Minister får udvalg til at se på grænserne for landets ti stifter",
+          "url": "https://www.berlingske.dk/politik/minister-faar-udvalg-til-at-se-paa-graenserne-for-landets-ti-stifter",
+          "published_at": "2026-12-19T11:35:45.000000Z",
+          "content_hash": "sha256:e4949667fd975551537354cb977613305a53dd83b638c5067d2ee48a8c9cb3a1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "hamas-drones-trial-autumn-2027",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Justice",
+      "copy": {
+        "headline": "Trial over drones allegedly bought for Hamas may open next October",
+        "body": {},
+        "lede": {
+          "text": "A court has reserved 4 October to 1 November 2027 for a possible terror trial of a 29-year-old from Loyal To Familia, a banned gang, accused of buying drones for Hamas.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "b3571350-a6c9-41a1-b9b7-8e2afdb99cfa",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Retten kan behandle terrorsag om droner til Hamas næste efterår",
+          "url": "https://www.kristeligt-dagblad.dk/retten-kan-behandle-terrorsag-om-droner-til-hamas-naeste-efteraar",
+          "published_at": "2026-12-19T09:15:00.000000Z",
+          "content_hash": "sha256:eca245d990cf67f1f50b818f00f31970080e87cd0dd58713d4785c1ebc843ce7",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:c786f77e-4c04-5159-8748-6ee82b6d9e89",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Retten kan behandle terrorsag om droner til Hamas næste efterår",
+          "url": "https://www.berlingske.dk/indland/retten-kan-behandle-terrorsag-om-droner-til-hamas-naeste-efteraar",
+          "published_at": "2026-12-19T09:17:48.000000Z",
+          "content_hash": "sha256:41347da8e753c7ee7397b5490fb23f4138ad9caf1f03247af7be2551ef4291ea",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nadine-case-ministry-false-evidence",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Justice",
+      "copy": {
+        "headline": "Immigration Ministry cited evidence that does not exist",
+        "body": {},
+        "lede": {
+          "text": "The Immigration Ministry cited non-existent evidence in the Nadine case, Politiken reports; a law professor says that broke the state's duty to establish the facts correctly, and the ministry denies inventing the claim.",
+          "sources": [
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11099564",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Ministerium brugte bevis, der ikke findes, i Nadine-sagen",
+          "url": "https://politiken.dk/danmark/art11099564/Ministerium-brugte-bevis-der-ikke-findes-i-Nadine-sagen",
+          "published_at": "2026-12-19T20:01:22.000000Z",
+          "content_hash": "sha256:fdec3564d8c466ad3749676b04b8f8fc1f5f4f23cdf925c9703737c7a8ba8379",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "dune-part-three-china-premiere-off",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Culture",
+      "copy": {
+        "headline": "Chinese premiere of Dune: Part Three is called off",
+        "body": {},
+        "lede": {
+          "text": "China's premiere of Dune: Part Three is cancelled; the Hollywood Reporter says a Timothée Chalamet costume angered officials after its designer cited the Dalai Lama, Tibet's exiled Buddhist leader, as inspiration.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske",
+            "politiken",
+            "dr",
+            "guardian"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "43a5508b-971f-4f48-956d-cdb51d5fa02a",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Kina stopper Dune-premiere under mulig Dalai Lama-strid",
+          "url": "https://www.kristeligt-dagblad.dk/kultur/kina-stopper-dune-premiere-under-mulig-dalai-lama-strid",
+          "published_at": "2026-12-19T08:00:04.000000Z",
+          "content_hash": "sha256:2cc790d97bb5baf211ba2b546c631078a13fc7431d7ed7e83768e9bd1320a964",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:f70f7c0c-ecdf-4e6a-b07b-7a9020fd84d1",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "'Dune' undskylder for 'misforståelse' efter kinesisk aflysning af filmpremiere",
+          "url": "https://www.dr.dk/nyheder/kultur/dune-undskylder-misforstaaelse-efter-kinesisk-aflysning-af-filmpremiere",
+          "published_at": "2026-12-19T15:50:00.000000Z",
+          "content_hash": "sha256:be6da4fa3a17649e69c4213b11574acedc1769ebbbe7875df103ddc4f3451ecd",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:ad82e1f8-94aa-50e3-8ce6-d37d7786f48c",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Kina stopper Dune-premiere under mulig Dalai Lama-strid",
+          "url": "https://www.berlingske.dk/internationalt/kina-stopper-dune-premiere-under-mulig-dalai-lama-strid",
+          "published_at": "2026-12-19T08:30:45.000000Z",
+          "content_hash": "sha256:ef89c0a03161718c2634c73ca81bf22ea679788762e11a915d5e32489cddc61c",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11107091",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Kina stopper Dune-premiere under mulig Dalai Lama-strid",
+          "url": "https://politiken.dk/kultur/film_og_tv/art11107091/Kina-stopper-Dune-premiere-under-mulig-Dalai-Lama-strid",
+          "published_at": "2026-12-19T08:07:15.000000Z",
+          "content_hash": "sha256:246e49a7894340c88f91b20d9810afe602dda750adfece03aac697c67bf3a113",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:51e2b6e4-0030-5c2a-ba20-c6af2fc7db82",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Kæmpe blockbuster aflyst i Kina: Designer fandt inspiration hos Dalai Lama",
+          "url": "https://www.berlingske.dk/internationalt/kaempe-blockbuster-aflyst-i-kina-designer-fandt-inspiration-hos-dalai-lama",
+          "published_at": "2026-12-19T19:21:36.000000Z",
+          "content_hash": "sha256:79b193d221384a32fe31abe46dca2d8faf410502bfdb29a60f6cd7de3c5713d7",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6y80857zv9no",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Chinese premiere of Dune: Part Three cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-20T03:56:01.000000Z",
+          "content_hash": "sha256:e7ee92501c71702fcd4ce48d848afaac6e23d19d11acf529919bf1b801332921",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "7ca004e1-27a5-4798-b96a-f49deaa33f8d",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "China pulls first screenings of ‘Dune: Part Three’",
+          "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d",
+          "published_at": "2026-12-19T11:39:02.000000Z",
+          "content_hash": "sha256:8d62d6c860df6c139a14f3dcef201d83324a248e27915e2ab6eaa2f12da4e49b",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama",
+          "url": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
+          "published_at": "2026-12-19T21:26:29.000000Z",
+          "content_hash": "sha256:9f84fad77536a272227f2c806b83730efce8e38470fac6966044df829292703d",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+          "published_at": "2026-12-18T19:13:43.000000Z",
+          "content_hash": "sha256:2d7a482ba9f5f83cfd58f9600ec1658d5092e55f7e7022523cbd6ad76b236998",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "voxmeter-headscarf-ban-44-per-cent",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Support for a school headscarf ban rises to 44 per cent",
+        "body": {},
+        "lede": {
+          "text": "Support for banning headscarves for girls in Danish schools has risen to 44 per cent from 28.2 per cent in August 2022, according to Voxmeter, a pollster; 46 per cent oppose.",
+          "sources": [
+            "kristeligt_dagblad"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "116c726d-c449-461d-aa52-58d5f892ad13",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Opbakning til tørklædeforbud i skoler er vokset markant på fire år",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/opbakning-til-toerklaedeforbud-i-skoler-er-vokset-markant-paa-fire-aar",
+          "published_at": "2026-12-19T12:00:01.000000Z",
+          "content_hash": "sha256:16f37b7e7dba335b6b4e9f3218a1cb5100aaca3bbdbc43978822143eb1edfbd1",
+          "primary": true,
+          "wire": "ritzau"
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "palace-burnham-lords-interference-row",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Burnham sticks to plan to abolish the House of Lords despite the king's concerns",
+        "body": {},
+        "lede": {
+          "text": "Andy Burnham, Britain's prime minister, said on Friday that he would still replace the House of Lords, the unelected upper chamber, with a senate of nations and regions despite King Charles's public intervention.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2022f7ac-63f9-4ad2-8511-f7b222db616c",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Andy Burnham har lagt sig ud med kongehuset, men holder fast: Overhuset skal være fortid",
+          "url": "https://www.kristeligt-dagblad.dk/udland/andy-burnham-har-lagt-sig-ud-med-kongehuset-men-holder-fast-overhuset-skal-vaere-fortid",
+          "published_at": "2026-12-19T10:27:00.000000Z",
+          "content_hash": "sha256:185761a1e5237a1883e1212fa0fe993fc5841de251f48b21ae82cf402e68ee6d",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:dce0e104-557a-4ef9-8ded-4aaf055e0b1a",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Kong Charles med 'usædvanlig' politisk indblanding: 'Han er jo en monark, som skal være politisk neutral'",
+          "url": "https://www.dr.dk/nyheder/udland/kong-charles-med-usaedvanlig-politisk-indblanding-han-er-jo-en-monark-som-skal-vaere-politisk",
+          "published_at": "2026-12-19T12:44:29.000000Z",
+          "content_hash": "sha256:bffbcaf3cbcce3b4c95f3c85d2ea2ad6d5b7df65d356468e2a8fa2cc5949269d",
+          "primary": false
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "2abc6d77-4e1e-48f1-91de-c297155f9d8c",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Burnham vil inddrage kong Charles efter kritik af stor politisk plan",
+          "url": "https://www.kristeligt-dagblad.dk/udland/burnham-vil-inddrage-kong-charles-i-plan-om-skrotte-overhuset",
+          "published_at": "2026-12-18T09:24:43.000000Z",
+          "content_hash": "sha256:3820302bd320cc21bcf7fbbfae3f1b135373dcb558924b53e9f1fb0351b0afcc",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19939746",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "»Det mest vanvittige af det hele«: Kong Charles i politisk krig med premierministeren",
+          "url": "https://jyllands-posten.dk/international/ECE19939746/kong-charles-i-politisk-krig-med-premierministeren/",
+          "published_at": "2026-12-18T13:30:00.000000Z",
+          "content_hash": "sha256:548db6f3d0c04a4bca5e66533bb7e5c97d3545e5a58be20dd8a85eb44a414971",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11105249",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Burnhams forslag sætter gang i debat om 700 år gammel institution",
+          "url": "https://politiken.dk/internationalt/art11105249/Burnhams-forslag-s%C3%A6tter-gang-i-debat-om-700-%C3%A5r-gammel-institution",
+          "published_at": "2026-12-18T15:54:21.000000Z",
+          "content_hash": "sha256:0b3a1827f6cda3ae0a8c6e4cd51859aa738f3e531e31a6c161bcf8d5146b084e",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cjlyddyg22rxo",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Why has the King got involved in Burnham's Lords plan?",
+          "url": "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-18T13:00:09.000000Z",
+          "content_hash": "sha256:7bc20c3fb394e09582af2a2c2eecb9bf7cd5fd4cddddf7518f980b6d91cca50f",
+          "primary": false
+        },
+        {
+          "source": "wsj",
+          "source_id": "WP-WSJ-0004154071",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Burnham’s Plan to Abolish the House of Lords Has Run Into a Problem: King Charles",
+          "url": "https://www.wsj.com/world/uk/burnhams-plan-to-abolish-the-house-of-lords-has-run-into-a-problem-king-charles-084577f8",
+          "published_at": "2026-12-18T16:48:00.000000Z",
+          "content_hash": "sha256:7e1844c7cb03029a3291a4817d8c0eb780899ed34c62a1d8f71d19abc7f6fb2d",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/politics/2026/dec/18/king-charles-lords-intervention-andy-burnham",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Did Charles think he was being bounced? Unpicking the palace’s Lords intervention",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/king-charles-lords-intervention-andy-burnham",
+          "published_at": "2026-12-18T15:58:19.000000Z",
+          "content_hash": "sha256:084d7a5d1cfcf404210788d5e8fce44b0bf1b67fea9d3e6bfab35dd5d1e8525e",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "82152eaf-9cab-48fd-8941-088f99742fec",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Burnham acknowledges King Charles’ ‘legitimate’ concerns over plan to scrap Lords",
+          "url": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec",
+          "published_at": "2026-12-18T18:16:42.000000Z",
+          "content_hash": "sha256:a420c3bb3bab9f4dbd4a694d1a691624815a18cff8272f419e0b09df427f3fec",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+          "published_at": "2026-12-18T17:47:02.000000Z",
+          "content_hash": "sha256:95b015f55e20042c536f335bf5baef089b9fdc5291f0db8c915890af1619c9f3",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cx9877qvz432o",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Palace statement was 'reasonable', Burnham says",
+          "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-18T08:37:28.000000Z",
+          "content_hash": "sha256:a6f300c5898a5d245ef0fb49836eda742b28d71cd9952499872bc835b5a3a6ea",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+          "published_at": "2026-12-19T10:12:25.000000Z",
+          "content_hash": "sha256:31284b11b864f95c055f81e0652117f6b6a641a856d1c1055a9d63afd09d7e02",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c50mddrpy3j4o",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-17T20:47:12.000000Z",
+          "content_hash": "sha256:3595e1e6868cb63be7b18aa8126e20fcea5e5b5a63b43160af7d3319bb2e1799",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "66596aa5-e3c7-4975-89ef-816f8d5bacee",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Palace seeks assurances over Burnham plan to replace House of Lords",
+          "url": "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee",
+          "published_at": "2026-12-17T15:36:40.000000Z",
+          "content_hash": "sha256:8b7a78dc8b3414ec5355104d9c7c6a103eddaf014f3113f0d1bed3a209ed8cf6",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6rrggn0g2kwo",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Watch: Plans to abolish the House of Lords prompts Palace statement",
+          "url": "https://www.bbc.co.uk/news/videos/c6rrggn0g2kwo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-17T19:56:50.000000Z",
+          "content_hash": "sha256:b738d02ca52cc461bad18955d366232096a580495ed6ae469abe7c02373469a5",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "cheap-christmas-pork-despite-welfare-debate",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Danes still buy cheap Christmas pork despite the welfare debate",
+        "body": {},
+        "lede": {
+          "text": "Danes still buy plenty of cheap Christmas roast pork; figures from Danish Crown, a meat-processing cooperative, show little sign in December's first two weeks that shoppers pick animal welfare over price.",
+          "sources": [
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:66c389cc-6971-4d60-8698-d1cd2ebbcbf0",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Trods svinevalg køber danskerne masser af billig julegris: Hvad gør politikerne nu?",
+          "url": "https://www.dr.dk/nyheder/indland/trods-svinevalg-koeber-danskerne-masser-af-billig-julegris-hvad-goer-politikerne-nu",
+          "published_at": "2026-12-19T15:12:00.000000Z",
+          "content_hash": "sha256:cf3ead71360f59ea6b481d65bf0960f1758b12a0190738955a6b78881d4384c0",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:d799538b-5bb7-41e3-a2cf-eb17404b8155",
+          "input_id": "export-2026-12-20-0430",
+          "original_title": "Billig flæskesteg fylder stadig mest i køledisken: ’Danskerne mener ét og gør noget andet’",
+          "url": "https://www.dr.dk/nyheder/indland/billig-flaeskesteg-fylder-stadig-mest-i-koeledisken-danskerne-mener-et-og-goer-noget-andet",
+          "published_at": "2026-12-19T11:19:00.000000Z",
+          "content_hash": "sha256:ed4c61fe764184f1b6097f09ac6792c87b8a1a71e8e8edc2e90ce202dbe0a4e6",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "romania-blames-russia-ship-drones",
+      "zelensky-holiday-truces-permanent-hope",
+      "netanyahu-vows-fight-eisenkot-streets",
+      "aarhus-driver-remanded-german-cyclists",
+      "hvidovre-girl-17-charged-killing",
+      "lorentzen-weighs-e-scooter-ban",
+      "out-of-hours-calls-hour-wait-81975",
+      "stojberg-demands-data-centre-halt",
+      "io-interactive-007-first-light-sequel",
+      "us-suspects-gru-serbia-blast",
+      "france-662-arrested-dec-19",
+      "us-israel-arms-sale-40000-bombs",
+      "vance-booed-americafest-phoenix",
+      "auken-diocese-boundaries-committee",
+      "hamas-drones-trial-autumn-2027",
+      "nadine-case-ministry-false-evidence",
+      "dune-part-three-china-premiere-off",
+      "voxmeter-headscarf-ban-44-per-cent",
+      "palace-burnham-lords-interference-row",
+      "cheap-christmas-pork-despite-welfare-debate"
+    ]
+  }
+}
