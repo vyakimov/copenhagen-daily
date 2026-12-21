@@ -1,0 +1,230 @@
+{
+ "schema_version": 1,
+ "edition_id": "2026-12-21-morning",
+ "cutoff_at": "2026-12-21T04:30:00.000000Z",
+ "started_at": "2026-12-21T04:30:00.600384Z",
+ "dry_run": false,
+ "outcome": "published",
+ "phases": [
+  {
+   "name": "reconcile",
+   "finished_at": "2026-12-21T04:30:00.877620Z",
+   "activated": false
+  },
+  {
+   "name": "inputs",
+   "finished_at": "2026-12-21T04:30:00.878191Z",
+   "recorded": false
+  },
+  {
+   "name": "collect",
+   "finished_at": "2026-12-21T04:30:01.166442Z",
+   "skipped": true,
+   "reason": "recent_poll",
+   "last_poll_at": "2026-12-21T04:25:48.749838Z",
+   "age_minutes": 4.2
+  },
+  {
+   "name": "window",
+   "finished_at": "2026-12-21T04:31:15.467370Z",
+   "articles": 2623,
+   "feeds": 132,
+   "failed_feeds": 2
+  },
+  {
+   "name": "memory",
+   "finished_at": "2026-12-21T04:31:15.713641Z",
+   "editions": [
+    "2026-12-20-morning",
+    "2026-12-19-morning",
+    "2026-12-18-morning",
+    "2026-12-17-morning",
+    "2026-12-16-morning",
+    "2026-12-15-morning",
+    "2026-12-14-morning",
+    "2026-12-13-morning",
+    "2026-12-12-morning",
+    "2026-12-11-morning",
+    "2026-12-10-morning",
+    "2026-12-09-morning",
+    "2026-12-08-morning",
+    "2026-12-07-morning"
+   ],
+   "threads": 20,
+   "next_edition_number": 77
+  },
+  {
+   "name": "editor",
+   "finished_at": "2026-12-21T04:36:28.335270Z",
+   "session": {
+    "provider": "claude",
+    "command": [
+     "claude",
+     "-p"
+    ],
+    "exit_code": 0,
+    "elapsed_s": 312.2,
+    "model": "claude-opus-5-5",
+    "resolved_model": "claude-opus-5-5",
+    "effort": "medium",
+    "cli_version": "2.1.353 (Claude Code)",
+    "auth": "token",
+    "session_id": "fcef2918-8b7b-48e6-b0bf-071884036725",
+    "num_turns": 31,
+    "duration_ms": 311173,
+    "total_cost_usd": 3.8617129999999995,
+    "usage": {
+     "input_tokens": 54,
+     "output_tokens": 35047,
+     "cache_read_tokens": 3679049,
+     "cache_write_tokens": 240061,
+     "total_tokens": 3954211
+    },
+    "subtype": "success",
+    "permission_denials": [
+     {
+      "tool_name": "Bash",
+      "tool_use_id": "toolu_01MJQsKp14vofww3mSYgXKzA",
+      "tool_input": {
+       "command": "/Users/vy/Documents/Development/copenhagen-daily/editorial/edit_news.sh --help",
+       "description": "Show editorial tool usage"
+      }
+     }
+    ],
+    "result": "The desk work for edition 2026-12-21-morning is finished, and every file the skill calls for is in the run directory. I wrote no copy and published nothing; the runner takes it from here.\n\n**The page: 18 stories.**\n- **Lead:** a 16-year-old in Emdrup, Copenhagen, was remanded in custody until 12 January after residents took a pistol from him. Police suspect a contract killing. Five Danish outlets carried it.\n- **Secondaries:**\n  - Novo paying football clubs 100 kroner for each father who takes a health check (six outlets).\n  - Wegovy going on sale as a pill in Denmark from today.\n  - Ukraine's strike on the Crimea bridge railway.\n  - A fatal shooting at a Hezbollah protest in Beirut.\n- **Briefs (13):** the Malmö child-abuse plot, Bent Stuckert's death, polls on a fireworks ban and on trust in the authorities in a crisis, covid and flu rising, fewer newborns on long antibiotic courses, Maersk's cherry-cargo claim in Chile, Britain's 3,034 terror arrests, Melania Trump against Thomas Massie, a poll with the Conservatives at double Venstre, Greenland's hunters helping with defence, JP's nitrogen calculations, and the women's handball final as the only sport.\n\n**Where I went against the ranking (each has a reason in `selection.json`):**\n- The Novo campaign ranked first. I led with Emdrup instead because it is an event with a court decision, while the Novo story is criticism of a marketing campaign.\n- Below the top five the ranking was flat: many single-outlet Danish features shared one score. I took several world stories from past the budget line because four Danish outlets carried each of them and only the world section weight held them back. Hezbollah, for example, ranked 47th.\n- I dropped some eligible items: Altinget's \"most-read of the year\" lists, which are roundups rather than news, and a few small Danish items, to keep the Denmark section under half the page.\n\n**Also worth knowing:**\n- **Feeds:** 130 of 132 feeds polled. Altinget's front-page feed and Børsen's breaking feed failed, and the coverage note says so.\n- **Validator splits:** it removed two TV 2 articles from their clusters, the flu piece [329] and the octopus piece [336]. I think [329] belongs with the covid cluster, but the brief doesn't need it. Both splits are recorded in the log.\n- **Already covered, so not run:** Vance, Netanyahu, Romania, Serbia and the headscarf poll all ran yesterday. I wrote these as \"already covered\" from memory of the 20 December edition without finding each one's decision in `ranking.json`.\n- **Wegovy:** I ran it although the launch date was reported on 8 December, because today is the launch itself.\n\nFiles are in `editorial/runs/2026-12-21-morning/`:\n- clusters.json\n- clusters-checked.json\n- ranking.json\n- selection.json\n- NOTES.md"
+   },
+   "stories": 18,
+   "provider": "claude",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "name": "write",
+   "finished_at": "2026-12-21T04:37:43.978565Z",
+   "stories": 18,
+   "sessions": 18,
+   "cost_usd": 2.8856,
+   "usage": {
+    "input_tokens": 72,
+    "output_tokens": 27261,
+    "cache_read_tokens": 179467,
+    "cache_write_tokens": 288023,
+    "total_tokens": 494823
+   },
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "resumed_stories": 0
+  },
+  {
+   "name": "check",
+   "finished_at": "2026-12-21T04:44:26.692548Z",
+   "rounds": 2,
+   "struck": 1,
+   "send_back": [
+    "emdrup-teen-remanded-contract-shooting",
+    "voxmeter-danes-split-fireworks-ban",
+    "maersk-chile-cherry-cargo-liability",
+    "greenland-hunters-fishers-defence-eyes"
+   ],
+   "fallen": [],
+   "resumed": false,
+   "provider": "codex",
+   "model": "gpt-6.2-sol"
+  },
+  {
+   "name": "preflight",
+   "finished_at": "2026-12-21T04:44:26.916167Z",
+   "valid": true
+  },
+  {
+   "name": "publish",
+   "finished_at": "2026-12-21T04:44:35.256472Z",
+   "status": "published",
+   "device_status": "published"
+  },
+  {
+   "name": "receipt",
+   "finished_at": "2026-12-21T04:44:35.442134Z",
+   "activated": true,
+   "web_stories": 18
+  },
+  {
+   "name": "threads",
+   "finished_at": "2026-12-21T04:44:35.446961Z",
+   "touched": 3,
+   "total": 53
+  },
+  {
+   "name": "deliver",
+   "finished_at": "2026-12-21T04:44:39.372130Z",
+   "bucket": "copenhagen-daily-live",
+   "synced": true,
+   "invalidated": "E67FD57M9R899"
+  },
+  {
+   "name": "archive",
+   "finished_at": "2026-12-21T04:44:39.391661Z",
+   "committed": 13,
+   "bundles_discarded": 1
+  }
+ ],
+ "failure": null,
+ "published": {
+  "edition": "/Users/vy/Documents/Development/copenhagen-daily/editorial/runs/2026-12-21-morning/edition-checked.json",
+  "status": "published",
+  "device_status": "published",
+  "bundle": {
+   "manifest_sha256": "sha256:7587c929481645a77e6f9c09f1a85faa0486e1d2d400ff1a734a2a9dcc206461",
+   "path": "n/2026-12-21-morning/"
+  },
+  "receipt": {
+   "sequence": 77,
+   "manifest_sha256": "sha256:7587c929481645a77e6f9c09f1a85faa0486e1d2d400ff1a734a2a9dcc206461",
+   "web_story_ids": [
+    "emdrup-teen-remanded-contract-shooting",
+    "novo-pays-clubs-fathers-health-checks",
+    "wegovy-pill-on-sale-denmark",
+    "ukraine-strikes-crimea-bridge-railway",
+    "beirut-hezbollah-protest-shooting",
+    "danish-man-remanded-malmo-child-plot",
+    "bent-stuckert-dies-83",
+    "voxmeter-danes-split-fireworks-ban",
+    "covid-high-four-regions-flu-rising",
+    "newborn-antibiotics-down-23-per-cent",
+    "maersk-chile-cherry-cargo-liability",
+    "uk-3034-terror-arrests-2025",
+    "melania-trump-attacks-massie-epstein",
+    "megafon-conservatives-double-venstre",
+    "danes-doubt-authorities-crisis-dr",
+    "greenland-hunters-fishers-defence-eyes",
+    "nitrogen-rules-18-areas-unfarmable",
+    "france-win-womens-handball-euro"
+   ]
+  }
+ },
+ "roles": {
+  "editor": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "writer": {
+   "provider": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium"
+  },
+  "checker": {
+   "provider": "codex",
+   "model": "gpt-6.2-sol",
+   "effort": "medium"
+  }
+ },
+ "cli_versions": {
+  "claude": "2.1.353 (Claude Code)",
+  "codex": "codex-cli 0.177.4"
+ },
+ "warnings": [
+  "codex_version_unverified"
+ ],
+ "updated_at": "2026-12-21T04:44:39.391829Z",
+ "elapsed_s": 878.8
+}

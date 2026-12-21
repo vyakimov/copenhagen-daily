@@ -1,0 +1,2007 @@
+{
+  "schema_version": 2,
+  "title": "copenhagen-daily",
+  "edition": {
+    "id": "2026-12-21-morning",
+    "number": 77,
+    "name": "Monday edition",
+    "date": "2026-12-21",
+    "timezone": "Europe/Copenhagen",
+    "language": "en",
+    "cutoff_at": "2026-12-21T04:30:00.000000Z",
+    "generated_at": "2026-12-21T04:42:44.385124Z"
+  },
+  "presentation": {
+    "emphasis": "many_stories",
+    "ear_right": "Inside: Novo pays clubs for fathers' health checks, Wegovy goes on sale as a pill, Ukraine hits the Crimea bridge railway"
+  },
+  "coverage": {
+    "status": "partial",
+    "checked_from": "2026-12-18T04:30:00.000000Z",
+    "checked_until": "2026-12-21T04:30:00.000000Z",
+    "feeds": [
+      {
+        "feed_id": "altinget.arbejdsmarked",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.197070Z"
+      },
+      {
+        "feed_id": "altinget.by",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.295306Z"
+      },
+      {
+        "feed_id": "altinget.christiansborg",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.147737Z"
+      },
+      {
+        "feed_id": "altinget.eu",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.160711Z"
+      },
+      {
+        "feed_id": "altinget.forside",
+        "source": "altinget",
+        "outcome": "failed",
+        "last_checked_at": "2026-12-21T04:25:51.143940Z"
+      },
+      {
+        "feed_id": "altinget.forsvar",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.209762Z"
+      },
+      {
+        "feed_id": "altinget.klima",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.172541Z"
+      },
+      {
+        "feed_id": "altinget.kommunal",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.271070Z"
+      },
+      {
+        "feed_id": "altinget.sundhed",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.185237Z"
+      },
+      {
+        "feed_id": "altinget.uddannelse",
+        "source": "altinget",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.283218Z"
+      },
+      {
+        "feed_id": "bbc.business",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.430130Z"
+      },
+      {
+        "feed_id": "bbc.culture",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.634228Z"
+      },
+      {
+        "feed_id": "bbc.europe",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.409440Z"
+      },
+      {
+        "feed_id": "bbc.health",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.565867Z"
+      },
+      {
+        "feed_id": "bbc.politics",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.601779Z"
+      },
+      {
+        "feed_id": "bbc.science",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.478290Z"
+      },
+      {
+        "feed_id": "bbc.technology",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.458127Z"
+      },
+      {
+        "feed_id": "bbc.top",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.329594Z"
+      },
+      {
+        "feed_id": "bbc.world",
+        "source": "bbc",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.349115Z"
+      },
+      {
+        "feed_id": "berlingske.business",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.495142Z"
+      },
+      {
+        "feed_id": "berlingske.kultur",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.504630Z"
+      },
+      {
+        "feed_id": "berlingske.latest",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.425731Z"
+      },
+      {
+        "feed_id": "berlingske.opinion",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.515346Z"
+      },
+      {
+        "feed_id": "berlingske.samfund",
+        "source": "berlingske",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.433497Z"
+      },
+      {
+        "feed_id": "borsen.baeredygtig",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.795177Z"
+      },
+      {
+        "feed_id": "borsen.breaking",
+        "source": "borsen",
+        "outcome": "failed",
+        "last_checked_at": "2026-12-21T04:25:49.790596Z"
+      },
+      {
+        "feed_id": "borsen.ejendomme",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.810773Z"
+      },
+      {
+        "feed_id": "borsen.executive",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.909555Z"
+      },
+      {
+        "feed_id": "borsen.finans",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.825532Z"
+      },
+      {
+        "feed_id": "borsen.homepage",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.761221Z"
+      },
+      {
+        "feed_id": "borsen.investor",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.893639Z"
+      },
+      {
+        "feed_id": "borsen.longread",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.926507Z"
+      },
+      {
+        "feed_id": "borsen.markedsberetninger",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.940471Z"
+      },
+      {
+        "feed_id": "borsen.okonomi",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.126233Z"
+      },
+      {
+        "feed_id": "borsen.opinion",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.956140Z"
+      },
+      {
+        "feed_id": "borsen.pleasure",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.972676Z"
+      },
+      {
+        "feed_id": "borsen.politik",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.043386Z"
+      },
+      {
+        "feed_id": "borsen.tech",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.058707Z"
+      },
+      {
+        "feed_id": "borsen.udland",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.074459Z"
+      },
+      {
+        "feed_id": "borsen.virksomheder",
+        "source": "borsen",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.095618Z"
+      },
+      {
+        "feed_id": "dr.indland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.537840Z"
+      },
+      {
+        "feed_id": "dr.kultur",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.689710Z"
+      },
+      {
+        "feed_id": "dr.latest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.525265Z"
+      },
+      {
+        "feed_id": "dr.musik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.703922Z"
+      },
+      {
+        "feed_id": "dr.penge",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.565199Z"
+      },
+      {
+        "feed_id": "dr.politik",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.579864Z"
+      },
+      {
+        "feed_id": "dr.regionale",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.787268Z"
+      },
+      {
+        "feed_id": "dr.regionale_bornholm",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.816695Z"
+      },
+      {
+        "feed_id": "dr.regionale_fyn",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.847424Z"
+      },
+      {
+        "feed_id": "dr.regionale_kbh",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.803047Z"
+      },
+      {
+        "feed_id": "dr.regionale_nord",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.932977Z"
+      },
+      {
+        "feed_id": "dr.regionale_oestjylland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.975994Z"
+      },
+      {
+        "feed_id": "dr.regionale_sjaelland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.961836Z"
+      },
+      {
+        "feed_id": "dr.regionale_syd",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.832085Z"
+      },
+      {
+        "feed_id": "dr.regionale_trekanten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.947743Z"
+      },
+      {
+        "feed_id": "dr.regionale_vest",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.860888Z"
+      },
+      {
+        "feed_id": "dr.senestesport",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.663014Z"
+      },
+      {
+        "feed_id": "dr.sporten",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.650663Z"
+      },
+      {
+        "feed_id": "dr.udland",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.552395Z"
+      },
+      {
+        "feed_id": "dr.vejret",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.718533Z"
+      },
+      {
+        "feed_id": "dr.viden",
+        "source": "dr",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.676464Z"
+      },
+      {
+        "feed_id": "economist.briefing",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.709688Z"
+      },
+      {
+        "feed_id": "economist.business",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.710069Z"
+      },
+      {
+        "feed_id": "economist.culture",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.710251Z"
+      },
+      {
+        "feed_id": "economist.europe",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.709780Z"
+      },
+      {
+        "feed_id": "economist.finance",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.709963Z"
+      },
+      {
+        "feed_id": "economist.international",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.709873Z"
+      },
+      {
+        "feed_id": "economist.latest",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.709412Z"
+      },
+      {
+        "feed_id": "economist.leaders",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.709587Z"
+      },
+      {
+        "feed_id": "economist.science",
+        "source": "economist",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.710157Z"
+      },
+      {
+        "feed_id": "ft.climate_capital",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.577708Z"
+      },
+      {
+        "feed_id": "ft.companies",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.457598Z"
+      },
+      {
+        "feed_id": "ft.global_economy",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.453569Z"
+      },
+      {
+        "feed_id": "ft.homepage.international",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.430597Z"
+      },
+      {
+        "feed_id": "ft.life_arts",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.739147Z"
+      },
+      {
+        "feed_id": "ft.markets",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.529643Z"
+      },
+      {
+        "feed_id": "ft.opinion",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.626793Z"
+      },
+      {
+        "feed_id": "ft.technology",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.561351Z"
+      },
+      {
+        "feed_id": "ft.work_careers",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.643879Z"
+      },
+      {
+        "feed_id": "ft.world",
+        "source": "ft",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.439849Z"
+      },
+      {
+        "feed_id": "guardian.business",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.107319Z"
+      },
+      {
+        "feed_id": "guardian.culture",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.400916Z"
+      },
+      {
+        "feed_id": "guardian.environment",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.275448Z"
+      },
+      {
+        "feed_id": "guardian.europe",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.055936Z"
+      },
+      {
+        "feed_id": "guardian.international",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.799868Z"
+      },
+      {
+        "feed_id": "guardian.opinion",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.583057Z"
+      },
+      {
+        "feed_id": "guardian.science",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.318493Z"
+      },
+      {
+        "feed_id": "guardian.technology",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.224237Z"
+      },
+      {
+        "feed_id": "guardian.world",
+        "source": "guardian",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.997082Z"
+      },
+      {
+        "feed_id": "information.feed",
+        "source": "information",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.143856Z"
+      },
+      {
+        "feed_id": "jp.seneste",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.137548Z"
+      },
+      {
+        "feed_id": "jp.topnyheder",
+        "source": "jp",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.126231Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.artikler",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.303911Z"
+      },
+      {
+        "feed_id": "kristeligt_dagblad.nyheder",
+        "source": "kristeligt_dagblad",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.303837Z"
+      },
+      {
+        "feed_id": "nytimes.arts",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.246086Z"
+      },
+      {
+        "feed_id": "nytimes.books",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.355069Z"
+      },
+      {
+        "feed_id": "nytimes.business",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:48.961073Z"
+      },
+      {
+        "feed_id": "nytimes.climate",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.186742Z"
+      },
+      {
+        "feed_id": "nytimes.europe",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:48.919642Z"
+      },
+      {
+        "feed_id": "nytimes.health",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.148818Z"
+      },
+      {
+        "feed_id": "nytimes.homepage",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:48.749838Z"
+      },
+      {
+        "feed_id": "nytimes.opinion",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.398285Z"
+      },
+      {
+        "feed_id": "nytimes.science",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.054750Z"
+      },
+      {
+        "feed_id": "nytimes.technology",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:49.015384Z"
+      },
+      {
+        "feed_id": "nytimes.world",
+        "source": "nytimes",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:48.821513Z"
+      },
+      {
+        "feed_id": "politiken.debat",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.364646Z"
+      },
+      {
+        "feed_id": "politiken.forbrugogliv",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.379559Z"
+      },
+      {
+        "feed_id": "politiken.ibyen",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.395526Z"
+      },
+      {
+        "feed_id": "politiken.indland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.205006Z"
+      },
+      {
+        "feed_id": "politiken.kultur",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.273166Z"
+      },
+      {
+        "feed_id": "politiken.latest",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.189838Z"
+      },
+      {
+        "feed_id": "politiken.oekonomi",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.255626Z"
+      },
+      {
+        "feed_id": "politiken.politik",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.234835Z"
+      },
+      {
+        "feed_id": "politiken.rejser",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.412139Z"
+      },
+      {
+        "feed_id": "politiken.sport",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.288665Z"
+      },
+      {
+        "feed_id": "politiken.udland",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.220179Z"
+      },
+      {
+        "feed_id": "politiken.viden",
+        "source": "politiken",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:50.347635Z"
+      },
+      {
+        "feed_id": "tv2.nyheder",
+        "source": "tv2",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.016814Z"
+      },
+      {
+        "feed_id": "via_ritzau.latest",
+        "source": "via_ritzau",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:51.309134Z"
+      },
+      {
+        "feed_id": "wapo.business",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.652813Z"
+      },
+      {
+        "feed_id": "wapo.national",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.624016Z"
+      },
+      {
+        "feed_id": "wapo.opinions",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.666593Z"
+      },
+      {
+        "feed_id": "wapo.politics",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.637269Z"
+      },
+      {
+        "feed_id": "wapo.technology",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.659651Z"
+      },
+      {
+        "feed_id": "wapo.world",
+        "source": "wapo",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.615244Z"
+      },
+      {
+        "feed_id": "wsj.business",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.823066Z"
+      },
+      {
+        "feed_id": "wsj.economy",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.964326Z"
+      },
+      {
+        "feed_id": "wsj.markets",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.878986Z"
+      },
+      {
+        "feed_id": "wsj.opinion",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:53.050742Z"
+      },
+      {
+        "feed_id": "wsj.politics",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.986789Z"
+      },
+      {
+        "feed_id": "wsj.technology",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:53.008356Z"
+      },
+      {
+        "feed_id": "wsj.world",
+        "source": "wsj",
+        "outcome": "checked",
+        "last_checked_at": "2026-12-21T04:25:52.690811Z"
+      }
+    ],
+    "note": "Built from headlines and RSS descriptions published in the 72 hours to 05:30 Copenhagen time on Monday 21 December 2026: 2,623 articles, 1,221 of them from Danish publishers. 130 of 132 feeds at 17 publishers polled; Altinget's front-page feed and Børsen's breaking feed failed, and both publishers' other feeds were read."
+  },
+  "inputs": [
+    {
+      "id": "export-2026-12-21-0430",
+      "sha256": "sha256:0c1b978c5727039a969bf1a3d98e0eead8fcd55a2aff193d55d8c6f1e5fea617"
+    }
+  ],
+  "stories": [
+    {
+      "id": "emdrup-teen-remanded-contract-shooting",
+      "device_participation": "required",
+      "role": "lead",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Residents wrest pistol from 16-year-old charged in suspected contract shooting",
+        "body": {
+          "extended": [
+            {
+              "text": "A 16-year-old boy was remanded in custody on Sunday until 12 January, charged with attempted murder. Police suspect someone else ordered the attack. He denies the attempted murder but admits possessing a loaded pistol, the prosecutor says.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske",
+                "jp"
+              ]
+            },
+            {
+              "text": "According to the charge, the boy stood outside a house at Emdrup Banke, a housing estate in Copenhagen, on Saturday evening, meaning to shoot at the windows of a home. The residents approached him and took the pistol. Police arrested him at 22:54.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "jp"
+              ]
+            },
+            {
+              "text": "Police said on Sunday that they suspect the case is another example of 'crime as a service', crime carried out to order. The charge does not say whom the boy was meant to kill, so it is unclear whether the residents were the target.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken"
+              ]
+            },
+            {
+              "text": "The judge closed the hearing to press and public at the prosecution's request, because the investigation is at an early stage. The boy has not appealed the custody ruling to the High Court.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "standard": [
+            {
+              "text": "A 16-year-old boy was remanded in custody on Sunday until 12 January, charged with attempted murder. Police suspect someone else ordered the attack. He denies the attempted murder but admits possessing a loaded pistol, the prosecutor says.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "berlingske",
+                "jp"
+              ]
+            },
+            {
+              "text": "According to the charge, the boy stood outside a house at Emdrup Banke, a housing estate in Copenhagen, on Saturday evening, meaning to shoot at the windows of a home. The residents approached him and took the pistol. Police arrested him at 22:54.",
+              "sources": [
+                "kristeligt_dagblad",
+                "politiken",
+                "jp"
+              ]
+            },
+            {
+              "text": "The charge does not say whom the boy was meant to kill, so it is unclear whether the residents were the target.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "A 16-year-old boy was remanded in custody on Sunday until 12 January, charged with attempted murder in a case police suspect was ordered by someone else. Residents at Emdrup Banke, a housing estate in Copenhagen, took the loaded pistol from him on Saturday evening. He denies attempted murder but admits possessing the gun.",
+              "sources": [
+                "kristeligt_dagblad",
+                "dr",
+                "politiken",
+                "jp"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Boy, 16, remanded after residents take his pistol",
+        "deck": "He is held until 12 January; he denies attempted murder but admits carrying a loaded pistol."
+      },
+      "callouts": [
+        {
+          "kind": "timeline",
+          "title": "How it unfolded",
+          "rows": [
+            {
+              "date": "Saturday evening",
+              "text": "Residents take a loaded pistol from the boy outside their home"
+            },
+            {
+              "date": "22:54",
+              "text": "Police arrest him"
+            },
+            {
+              "date": "Sunday",
+              "text": "Judge remands him in custody behind closed doors"
+            },
+            {
+              "date": "12 January",
+              "text": "Custody runs until this date"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "7ba6b8cf-1167-4b77-90e6-bfc62669e5db",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Sigtelse: Beboere vristede pistol fra 16-årig under drabsforsøg",
+          "url": "https://www.kristeligt-dagblad.dk/sigtelse-beboere-vristede-pistol-fra-16-aarig-under-drabsforsoeg",
+          "published_at": "2026-12-20T11:59:42.000000Z",
+          "content_hash": "sha256:61825bc57eb61cf9d862841e910b56932db476aa67e2e6bd63659b905cbfbd4c",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:3d7e9727-bc5e-5a28-9f13-67bcc884aa1a",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Sigtelse: Beboere vristede pistol fra 16-årig under drabsforsøg",
+          "url": "https://www.berlingske.dk/indland/sigtelse-beboere-vristede-pistol-fra-16-aarig-under-drabsforsoeg",
+          "published_at": "2026-12-20T13:24:49.000000Z",
+          "content_hash": "sha256:4d3edba3e136614869f54e43831567042e3053961b08576108af843d4ba06965",
+          "primary": false
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:62506e74-1ab2-4023-90f7-c5e34d18e23e",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "16-årig varetægtsfængslet i sag om muligt bestillingsdrab",
+          "url": "https://www.dr.dk/nyheder/indland/16-aarig-varetaegtsfaengslet-i-sag-om-muligt-bestillingsdrab",
+          "published_at": "2026-12-20T13:01:52.000000Z",
+          "content_hash": "sha256:3c91b935e3ee94b9295fe95c455028aed48794391511bd7ac3178504fa2a764c",
+          "primary": false
+        },
+        {
+          "source": "politiken",
+          "source_id": "11107575",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Beboere vristede pistol fra 16-årig under muligt bestilt drabsforsøg",
+          "url": "https://politiken.dk/danmark/art11107575/Beboere-vristede-pistol-fra-16-%C3%A5rig-under-muligt-bestilt-drabsfors%C3%B8g",
+          "published_at": "2026-12-20T14:43:06.000000Z",
+          "content_hash": "sha256:1741394ac5ab47a66285f9668cd148dfaedd0e58ed1023bd31386fe4cd6768da",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19944726",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "16-årig varetægtsfængslet: Ifølge sigtelsen vristede beboere skarpladt pistol fra ham under bestilt drabsforsøg",
+          "url": "https://jyllands-posten.dk/indland/ECE19944726/sigtelse-beboere-vristede-skarpladt-pistol-fra-16aarig-under-drabsforsoeg/",
+          "published_at": "2026-12-20T08:14:00.000000Z",
+          "content_hash": "sha256:fe3d861e38c2942333d367c77437c697f12fa43e967d863204664642422374fd",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "novo-pays-clubs-fathers-health-checks",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Novo Nordisk pays football clubs 100 kroner for each parent who takes a health check",
+        "body": {
+          "standard": [
+            {
+              "text": "Novo Nordisk, the Danish drugmaker, gives a local football club 100 kroner each time a parent is checked for long-term blood sugar, cholesterol and BMI. All three fall within Novo's line of business.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            },
+            {
+              "text": "Jan Trzaskowski, professor of marketing law at Aalborg University, told Information, a Danish daily, that the method is 'insane'. Jakob Wested, a lecturer in pharmaceutical law at the University of Copenhagen, objects that children are drawn in: 'That way you push the children in as agents.' Maria Krüger, who chairs the Danish College of General Practitioners, fears needless doctors' visits that take time from the patients who need it most.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            },
+            {
+              "text": "The fathers Information met at a sports hall are not worried about taking part.",
+              "sources": [
+                "information"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Novo Nordisk, the Danish drugmaker, gives a local football club 100 kroner each time a parent is checked for long-term blood sugar, cholesterol and BMI, all within its line of business. Experts in marketing and pharmaceutical law object, and Maria Krüger, who chairs the Danish College of General Practitioners, fears needless doctors' visits.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Novo pays clubs for parents' health checks"
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "f931fc44-1127-4ad0-b50a-39ca5df262f1",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Novo får kritik for kampagne om tjek af fædre i fodboldklubber",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/novo-faar-kritik-kampagne-om-tjek-af-faedre-i-fodboldklubber",
+          "published_at": "2026-12-20T19:15:06.000000Z",
+          "content_hash": "sha256:04d8a8b7505787e6c648835243aa686faf12219f0461966fea5d3abbab0b22f1",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "information",
+          "source_id": "845030 at https://www.information.dk",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "»Det er bedre, at Novo får kunder i biksen, end at folk bliver syge«",
+          "url": "https://www.information.dk/indland/2026/12/bedre-novo-faar-kunder-biksen-folk-syge",
+          "published_at": "2026-12-20T13:45:15.000000Z",
+          "content_hash": "sha256:3717ce62c50a52613d15d4d859a57234cce8f1c77b84c318bf9f3fc319d8b41f",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:cfc4160c-5e43-5832-99f1-ebfb019290a8",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Novo får kritik for kampagne om tjek af fædre i fodboldklubber",
+          "url": "https://www.berlingske.dk/danmark/novo-faar-kritik-for-kampagne-om-tjek-af-faedre-i-fodboldklubber",
+          "published_at": "2026-12-20T19:16:52.000000Z",
+          "content_hash": "sha256:e1114734464161b4866a946e973e72c061112a0a14f704e3f2b906340003c4b2",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "wegovy-pill-on-sale-denmark",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "Health",
+      "copy": {
+        "headline": "Danish doctors can now prescribe Wegovy as a pill",
+        "body": {
+          "standard": [
+            {
+              "text": "From Monday, doctors in Denmark can prescribe Wegovy, Novo Nordisk's weight-loss drug, as a pill taken every morning rather than a weekly injection. The first pack, 30 pills at the lowest dose, costs 1,374 kroner, just under 46 kroner a day. Most patients pay for it themselves.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp"
+              ]
+            },
+            {
+              "text": "Benedikte Jensen, chair of Adipositasforeningen, an organisation for people with severe obesity, tells Ritzau that more will want it because 'you no longer need to inject yourself', but worries that even more people outside the target group will be prescribed it.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp"
+              ]
+            },
+            {
+              "text": "Jens Meldgaard Bruun, a professor at Aarhus University Hospital who also teaches for the drug industry, including at Novo, says much depends on the price of higher doses.",
+              "sources": [
+                "kristeligt_dagblad"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "From Monday, doctors in Denmark can prescribe Wegovy, Novo Nordisk's weight-loss drug, as a daily pill rather than a weekly injection. The first pack of 30 pills costs 1,374 kroner.",
+              "sources": [
+                "kristeligt_dagblad",
+                "jp"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Wegovy comes as a pill",
+        "deck": "A month's starter pack costs 1,374 kroner; a patients' group fears more people outside the target group will take it."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "aea89787-8d7d-4855-b933-2e778c98dbf4",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Vægttabspille vil tiltrække dem der vil undgå stik",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/vaegttabspille-vil-tiltraekke-dem-der-vil-undgaa-stik-0",
+          "published_at": "2026-12-21T04:00:01.000000Z",
+          "content_hash": "sha256:5d7c4b23d050626df89bb440f55525b9fe65a241c6c1b14c1356c3096ae40744",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "jp",
+          "source_id": "19944897",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Vægttabspille vil tiltrække dem, der vil undgå stik",
+          "url": "https://jyllands-posten.dk/indland/ECE19944897/vaegttabspille-vil-tiltraekke-dem-der-vil-undgaa-stik/",
+          "published_at": "2026-12-20T16:02:16.000000Z",
+          "content_hash": "sha256:2428393184475d3b439f113abac782a00c6774eda2c0a4a1e577da8623447884",
+          "primary": false
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/generelt/novos-vaegttabspille-kommer-pa-markedet-i-danmark-hoj-eftersporgsel-ventes",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Novos vægttabspille kommer på markedet i Danmark – høj efterspørgsel ventes",
+          "url": "https://borsen.dk/nyheder/generelt/novos-vaegttabspille-kommer-pa-markedet-i-danmark-hoj-eftersporgsel-ventes",
+          "published_at": "2026-12-19T10:48:12.000000Z",
+          "content_hash": "sha256:e60e03e93384da73ac115640383977c4e0c792e6f1ef4242153c0136448500df",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "ukraine-strikes-crimea-bridge-railway",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Ukraine strikes the Crimean bridge again, halting rail traffic",
+        "body": {
+          "standard": [
+            {
+              "text": "Ukraine's military says it struck the Crimean bridge, the only one linking Russia to the occupied Crimean peninsula, on Sunday. It says it made more than 20 strikes on the section that carries the railway and that all transport links to Crimea have stopped.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "nytimes"
+              ]
+            },
+            {
+              "text": "Russia confirmed the hit. 'The enemy has once again attacked the Crimean bridge,' wrote Sergei Aksyonov, the governor Russia installed on the peninsula. 'Traffic is currently suspended.' Officials are checking the structure for damage.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "bbc"
+              ]
+            },
+            {
+              "text": "It was the second attack on the bridge in three days. The Guardian reports that it involved about 200 drones and rockets. A strike in November destroyed the road section, and destroying the bridge has long been one of Ukraine's main objectives.",
+              "sources": [
+                "guardian",
+                "kristeligt_dagblad",
+                "berlingske",
+                "nytimes"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "Ukraine's military says it made more than 20 strikes on Sunday on the railway section of the Crimean bridge, the only one linking Russia to occupied Crimea, and that all transport links to the peninsula have stopped. Russia confirmed that the bridge was hit and that traffic was suspended.",
+              "sources": [
+                "kristeligt_dagblad",
+                "berlingske",
+                "nytimes",
+                "bbc"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Ukraine hits the Crimean bridge again",
+        "deck": "Russia confirms the hit; the bridge's road section was destroyed in November."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c94d49ab-8cac-4a80-8ee2-f73a03a09856",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Ukraine udfører nye angreb mod Krim-broen",
+          "url": "https://www.kristeligt-dagblad.dk/udland/ukraine-udfoerer-nye-angreb-mod-krim-broen",
+          "published_at": "2026-12-20T14:43:22.000000Z",
+          "content_hash": "sha256:07c5055dff13228f0a2dca217f99e236c6662ff1d09f430d67723bfd4ce14cf4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:7b62c8ee-2c39-526a-ace2-b56ffa5a0944",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Ukraine udfører nye angreb mod Krim-broen",
+          "url": "https://www.berlingske.dk/internationalt/ukraine-udfoerer-nye-angreb-mod-krim-broen",
+          "published_at": "2026-12-20T16:53:47.000000Z",
+          "content_hash": "sha256:632b225e6dd4e37c3ffc6573cbbbe1ff004cd037309ea7d467f4682c64849b74",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cxnvvyqjeldzo",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-20T22:19:15.000000Z",
+          "content_hash": "sha256:03d3be3a3b25c45aaaf6ebdfded05d9a307c818cf2800241fd3f713a8cf9c32c",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+          "published_at": "2026-12-20T15:28:15.000000Z",
+          "content_hash": "sha256:b5da5cb3337f4cc03a9317b27af29675dee266b8b97f6efdef04a07726ab4d23",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+          "published_at": "2026-12-21T02:50:08.000000Z",
+          "content_hash": "sha256:b15dc0218e02c2493862705478eef39234622f9c925511db976de2f80b09cc29",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "beirut-hezbollah-protest-shooting",
+      "device_participation": "optional",
+      "role": "secondary",
+      "kicker": "World",
+      "copy": {
+        "headline": "Gunman kills one at a mass Hezbollah rally in Beirut",
+        "body": {
+          "standard": [
+            {
+              "text": "A gunman opened fire on a Hezbollah rally in central Beirut on Sunday, killing at least one person, according to the Lebanese army. Lebanese media put the toll at two dead and several wounded. Soldiers arrested a suspect in the mainly Sunni district where the shooting took place.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "ft"
+              ]
+            },
+            {
+              "text": "Hezbollah, a party and the only militia not disarmed after Lebanon's civil war, began protesting three weeks earlier against the government's plan to disarm it. About 200,000 people attended Sunday's rally, according to AFP; Naharnet, a Lebanese news site, called it the largest yet.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            },
+            {
+              "text": "In a video address, Naim Qassem, Hezbollah's leader, told the crowd the protests had 'no limits' and called for the American ambassador to be expelled.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian"
+              ]
+            }
+          ],
+          "short": [
+            {
+              "text": "A gunman killed at least one person at a Hezbollah rally of about 200,000 people in central Beirut on Sunday. Naim Qassem, Hezbollah's leader, said the group's protests against the government's plan to disarm it had 'no limits'.",
+              "sources": [
+                "kristeligt_dagblad",
+                "guardian",
+                "ft"
+              ]
+            }
+          ]
+        },
+        "headline_short": "Gunman kills one at Hezbollah rally",
+        "deck": "Hezbollah's leader says the group's protests against the government's plan to disarm it have 'no limits'."
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "54edc0bd-5c51-4f7e-841e-72e975bc0772",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Mindst én er dræbt af skud under Hizbollah-protest i Beirut",
+          "url": "https://www.kristeligt-dagblad.dk/udland/mindst-en-er-draebt-af-skud-under-hizbollah-protest-i-beirut",
+          "published_at": "2026-12-20T15:27:50.000000Z",
+          "content_hash": "sha256:878162931e6b3e0fef409546327f5e7cd9cb268a91713591c0fc8f593aa51550",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:5f00641e-8461-53e5-85ba-05edb3b404ac",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Mindst én er dræbt af skud under Hizbollah-protest i Beirut",
+          "url": "https://www.berlingske.dk/internationalt/mindst-en-er-draebt-af-skud-under-hizbollah-protest-i-beirut",
+          "published_at": "2026-12-20T15:29:46.000000Z",
+          "content_hash": "sha256:8c407ff9fa9bd82ef603f129e2dd5816cf8ae63eb2024dc8a7987a85ccfbfefd",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+          "published_at": "2026-12-21T02:00:16.000000Z",
+          "content_hash": "sha256:d76864cde37fc1bd8657d559bc096f6e2714734d80bd335562edca69f15d2155",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cq3dd9xlz8x9o",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-21T03:20:39.000000Z",
+          "content_hash": "sha256:6ce856c9bb00341c6ad3d1a8c70f00842f170d1308ab62ff4600d119869b54cd",
+          "primary": false
+        },
+        {
+          "source": "bbc",
+          "source_id": "cqkgg2n19l4ro",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-20T16:23:27.000000Z",
+          "content_hash": "sha256:d3ea143b2184c967e9e8c3ac6761058c4971dab8213a20e358f277135b63f9d8",
+          "primary": false
+        },
+        {
+          "source": "ft",
+          "source_id": "bda7bfbd-bb32-4816-ab83-0f5774e9f28a",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+          "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a",
+          "published_at": "2026-12-20T19:36:20.000000Z",
+          "content_hash": "sha256:85ef0f5a26ecd865e27f04f8c2220d006a98e884f28d81a80ad7f45533fd5fe6",
+          "primary": false
+        },
+        {
+          "source": "nytimes",
+          "source_id": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "published_at": "2026-12-20T17:45:26.000000Z",
+          "content_hash": "sha256:c403b7317eb5f9a87d64a3b6bb4a33bc4960c817d872d66dadab9b1c6f0235f4",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Hezbollah supporters hold mass protest in Beirut",
+          "url": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
+          "published_at": "2026-12-20T17:35:00.000000Z",
+          "content_hash": "sha256:6c01a6c30d047724277b603506f1f89e4efa74dee7531e5324733c315bb11727",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "danish-man-remanded-malmo-child-plot",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Crime",
+      "copy": {
+        "headline": "Danish man remanded over plan to rape two children who did not exist",
+        "body": {},
+        "lede": {
+          "text": "A 55-year-old Dane was remanded on Sunday, suspected of planning to rape two children in Malmö who did not exist; he had been chatting with Dumpen, a Swedish child-protection group.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "c2ee052f-257f-430b-a6ac-1bc6bfd4b2ab",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Dansk mand fængslet for at planlægge at voldtage børn i Sverige",
+          "url": "https://www.kristeligt-dagblad.dk/dansk-mand-sigtes-planlaegge-voldtaegt-af-boern-i-sverige",
+          "published_at": "2026-12-20T07:43:06.000000Z",
+          "content_hash": "sha256:0108f38b650fad602c0a0a4c35c1682b5ee99232047849af016db84a0a5ee962",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:00eedd87-2744-4502-9ad5-e98892ecf826",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Dansk mand sigtes for at ville voldtage børn i Sverige",
+          "url": "https://www.dr.dk/nyheder/indland/dansk-mand-sigtes-ville-voldtage-boern-i-sverige",
+          "published_at": "2026-12-20T08:51:17.000000Z",
+          "content_hash": "sha256:c777e5695a94dd85f9dfe4cd1efffa92ab8637844c2a04bbc44a4b98cc3a39a6",
+          "primary": false
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:2b9b8957-84af-5ddf-9c53-4119458884c6",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Dansk mand fængslet for at planlægge at voldtage børn i Sverige",
+          "url": "https://www.berlingske.dk/indland/dansk-mand-faengslet-for-at-planlaegge-at-voldtage-boern-i-sverige",
+          "published_at": "2026-12-20T13:06:50.000000Z",
+          "content_hash": "sha256:59eb9e1c9c37703998ed31649d3d94143d37d6b6f1824b66e98b36894780f4b3",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "bent-stuckert-dies-83",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Obituary",
+      "copy": {
+        "headline": "Bent Stuckert, DR's veteran political reporter, dies at 83",
+        "body": {},
+        "lede": {
+          "text": "Bent Stuckert, who reported on Danish politics at Christiansborg, the seat of parliament, for 48 years, most of them for DR, the public broadcaster, died on Friday aged 83.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr",
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "897f1bd3-5b75-49f2-a660-cabe80481443",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Tidligere DR-journalist Bent Stuckert er død - 83 år",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/tidligere-dr-journalist-bent-stuckert-er-doed-83-aar",
+          "published_at": "2026-12-20T09:17:24.000000Z",
+          "content_hash": "sha256:20ff6ab9034b7c658298e12abcff1f7735f5ea4da3bfa006ddc7c65b01034dbb",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:8348942e-231d-4653-b62e-14f84c244410",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Tidligere DR-journalist Bent Stuckert er død",
+          "url": "https://www.dr.dk/nyheder/indland/tidligere-dr-journalist-bent-stuckert-er-doed",
+          "published_at": "2026-12-20T09:06:28.000000Z",
+          "content_hash": "sha256:bb42be330525655c6438623d0e3a1aa2686b4874fbac9446179d413848985303",
+          "primary": false
+        },
+        {
+          "source": "jp",
+          "source_id": "19944818",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Tidligere Christiansborg-journalist Bent Stuckert er død",
+          "url": "https://jyllands-posten.dk/kultur/ECE19944818/tidligere-christiansborgjournalist-bent-stuckert-er-doed/",
+          "published_at": "2026-12-20T10:11:00.000000Z",
+          "content_hash": "sha256:b903f440ccb14b22edca11dd613964262b173f42f695eef02f9734f402473884",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "voxmeter-danes-split-fireworks-ban",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Danes split almost evenly on banning private fireworks",
+        "body": {},
+        "lede": {
+          "text": "Voxmeter, a polling institute, finds 48.7 per cent of Danes want private fireworks banned outright and 42.5 per cent do not; 80.6 per cent plan to light none this New Year's Eve.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9b6fe693-8e25-4c57-b8f1-17e3c39f1ad2",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Danskerne er uenige om et forbud mod fyrværkeri",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/danskerne-er-uenige-om-et-forbud-mod-fyrvaerkeri",
+          "published_at": "2026-12-20T07:00:02.000000Z",
+          "content_hash": "sha256:e6c2776b341476c10013d54d70e1783fdf5e6d4bef17dbaf76c60c01d411de6f",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:e56f5591-c7c2-596c-a88b-989d2784d8a0",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Danskerne er uenige om et forbud mod fyrværkeri",
+          "url": "https://www.berlingske.dk/danmark/danskerne-er-uenige-om-et-forbud-mod-fyrvaerkeri",
+          "published_at": "2026-12-20T07:02:48.000000Z",
+          "content_hash": "sha256:d52c8a888dbb01e141caf0a4104a74ca4ae4397117c3461d1da474309fdee804",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "covid-high-four-regions-flu-rising",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Health",
+      "copy": {
+        "headline": "Coronavirus in wastewater is high in four of Denmark's five regions as flu rises",
+        "body": {},
+        "lede": {
+          "text": "Coronavirus levels in wastewater are high in four of Denmark's five regions, according to Statens Serum Institut, Denmark's public-health institute; infections and hospital admissions from covid and influenza are rising.",
+          "sources": [
+            "dr",
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:ee96f041-0c12-46d3-b30b-5baa71814c26",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Feber, snot og hoste: Flere ramt af influenza og ny coronavariant",
+          "url": "https://www.dr.dk/nyheder/indland/feber-snot-og-hoste-flere-ramt-af-influenza-og-ny-coronavariant",
+          "published_at": "2026-12-20T10:26:00.000000Z",
+          "content_hash": "sha256:05cac893d5f7b619c10a39b0534b7a66a580d7c0bcf48d2cc59cae55c36283a2",
+          "primary": true
+        },
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/samfund/fire-ud-af-fem-regioner-er-ramt-af-hojt-coronaniveau",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Fire ud af fem regioner er ramt af højt coronaniveau",
+          "url": "https://borsen.dk/nyheder/samfund/fire-ud-af-fem-regioner-er-ramt-af-hojt-coronaniveau",
+          "published_at": "2026-12-20T11:52:39.000000Z",
+          "content_hash": "sha256:a759817ae576cd5ab30c6325f59c5cca5d651114a87e03bf6147d45e5dfe24c0",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "newborn-antibiotics-down-23-per-cent",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Health",
+      "copy": {
+        "headline": "Long antibiotic courses for newborns fall 23 per cent in two years",
+        "body": {},
+        "lede": {
+          "text": "Doctors gave antibiotics for more than 48 hours after birth to 10 in 1,000 newborns in 2025, down from 13 in 2023, figures from Sundhedsvæsenets Kvalitetsinstitut, the health service's quality institute, show.",
+          "sources": [
+            "kristeligt_dagblad",
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "451b4dbd-0f11-4cbc-9562-06369162f491",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Læger er blevet mere restriktive med at give antibiotika til nyfødte",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/laeger-er-blevet-mere-restriktive-med-give-antibiotika-til-nyfoedte",
+          "published_at": "2026-12-20T14:43:02.000000Z",
+          "content_hash": "sha256:451f23e161ce02011b406e5ba5b95edc3415189cc42d0ae39bbc84890e1681f4",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:a11af284-f3f7-5a4b-9ba6-0adf221b73a6",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Læger er blevet mere restriktive med at give antibiotika til nyfødte",
+          "url": "https://www.berlingske.dk/danmark/laeger-er-blevet-mere-restriktive-med-at-give-antibiotika-til-nyfoedte",
+          "published_at": "2026-12-20T14:45:48.000000Z",
+          "content_hash": "sha256:36fde3fcad68227a9426db6ebe69c6acde389cd655ecfd7ea3708a0bca02b07a",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "maersk-chile-cherry-cargo-liability",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Business",
+      "copy": {
+        "headline": "Chilean court annuls its permission for Mærsk to cap cherry damages",
+        "body": {},
+        "lede": {
+          "text": "A Chilean court annulled its permission for Mærsk and two other companies to set up a fund meant to cap their spoiled-cherry liability at about 112 million kroner; exporters claim more than a billion.",
+          "sources": [
+            "kristeligt_dagblad",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "9f763b97-788d-413e-8d80-5be4f1e9fc1f",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Mærsk forsøger at begrænse milliarderstatning i sag om kirsebærlast",
+          "url": "https://www.kristeligt-dagblad.dk/maersk-forsoeger-begraense-milliarderstatning-i-sag-om-kirsebaerlast",
+          "published_at": "2026-12-20T15:42:18.000000Z",
+          "content_hash": "sha256:ea121a4a96dc6f898d5f8fd328d3fe1e47f4797c662ebd2b7d53cc92a657af75",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:73fd7835-2583-4e1f-b243-14b51cab8af1",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Mærsk indblandet i milliardstrid om ødelagt kirsebærlast",
+          "url": "https://www.dr.dk/nyheder/penge/maersk-indblandet-i-milliardstrid-om-oedelagt-kirsebaerlast",
+          "published_at": "2026-12-20T15:12:00.000000Z",
+          "content_hash": "sha256:9772586186890750edb522bfe9a2d228bb8c3e580e6fedf0ec15b1bc7fb8bab1",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "uk-3034-terror-arrests-2025",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Ban on pro-Palestinian group drives British terror arrests above 3,000",
+        "body": {},
+        "lede": {
+          "text": "Britain made 3,034 counter-terrorism arrests in 2025, six times the EU's combined total of 486, and 2,779 of them were linked to support for Palestine Action, a banned pro-Palestinian group.",
+          "sources": [
+            "kristeligt_dagblad",
+            "guardian",
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "08f95b7a-9994-4472-8874-d479c72e7f3e",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Storbritannien foretog over 3000 antiterror-anholdelser i 2025",
+          "url": "https://www.kristeligt-dagblad.dk/udland/storbritannien-foretog-over-3000-antiterror-anholdelser-i-2025",
+          "published_at": "2026-12-20T13:18:14.000000Z",
+          "content_hash": "sha256:664f6c5185df6c06cd614863b902de1844651bda6f597219fd2ff857bded5994",
+          "primary": true,
+          "wire": "ritzau"
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:4e831865-31a8-4123-80bd-8c8a650a3110",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Kontroversielt forbud har sat tempo på britiske terroranholdelser",
+          "url": "https://www.dr.dk/nyheder/udland/kontroversielt-forbud-har-sat-tempo-paa-britiske-terroranholdelser",
+          "published_at": "2026-12-20T15:45:44.000000Z",
+          "content_hash": "sha256:9a953e74fa8b8fe8c927c6a2b437587b67594138a0cde8fbf83fee49b4da9153",
+          "primary": false
+        },
+        {
+          "source": "guardian",
+          "source_id": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
+          "published_at": "2026-12-20T07:00:02.000000Z",
+          "content_hash": "sha256:e2d7ea6d15b32b3cb904c27b56c9548a2fac5ba532ba711d2eb740cdd39135b7",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "melania-trump-attacks-massie-epstein",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "World",
+      "copy": {
+        "headline": "Melania Trump accuses a Republican congressman of lying about her and Epstein",
+        "body": {},
+        "lede": {
+          "text": "Melania Trump accused Thomas Massie, a Republican congressman, of 'baseless lies' for suggesting that files on Jeffrey Epstein, the late sex offender, hold something embarrassing to her; Massie did not back down.",
+          "sources": [
+            "politiken",
+            "kristeligt_dagblad",
+            "wapo",
+            "bbc"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11107294",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Melania Trump går til modangreb på republikansk profil efter Epstein-beskyldninger",
+          "url": "https://politiken.dk/internationalt/art11107294/Melania-Trump-g%C3%A5r-til-modangreb-p%C3%A5-republikansk-profil-efter-Epstein-beskyldninger",
+          "published_at": "2026-12-20T05:34:28.000000Z",
+          "content_hash": "sha256:aa62ba36f3b1c51c35c5ea66468d9b87cffa6fc17e604cdb59a58014a368eb76",
+          "primary": true
+        },
+        {
+          "source": "kristeligt_dagblad",
+          "source_id": "e03cb336-8ae5-40ed-be9e-4583d0e115a2",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Melania Trump angriber republikaner efter Epstein-beskyldninger",
+          "url": "https://www.kristeligt-dagblad.dk/udland/melania-trump-angriber-republikaner-efter-epstein-beskyldninger",
+          "published_at": "2026-12-19T23:11:17.000000Z",
+          "content_hash": "sha256:f9c0b960386912339643c117ade0910c11f51cdd67cb531d32b9ffc9350acaba",
+          "primary": false,
+          "wire": "ritzau"
+        },
+        {
+          "source": "bbc",
+          "source_id": "c6wy4y2m19vdo",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_campaign=rss&at_medium=RSS",
+          "published_at": "2026-12-20T17:12:28.000000Z",
+          "content_hash": "sha256:8a445e590048cd48b069b0f210ecf0630e05934391df2fcfbb417ea080510578",
+          "primary": false
+        },
+        {
+          "source": "wapo",
+          "source_id": "https://www.washingtonpost.com/politics/2026/12/20/melania-trump-accuses-rep-thomas-massie-lies-over-epstein-comments/",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Melania Trump demands Rep. Massie apologize over Epstein allegations",
+          "url": "https://www.washingtonpost.com/politics/2026/12/20/melania-trump-accuses-rep-thomas-massie-lies-over-epstein-comments/",
+          "published_at": "2026-12-20T18:45:00.000000Z",
+          "content_hash": "sha256:6a6236d291920ba2bf0a00b25163f2a8a6729081d57596ea7f7877b4f716a0be",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "megafon-conservatives-double-venstre",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Politics",
+      "copy": {
+        "headline": "Conservatives poll more than twice Venstre's support",
+        "body": {},
+        "lede": {
+          "text": "The Conservatives, a centre-right party, would win more than twice as many votes as Venstre, a liberal party, in a general election held now, according to a new poll by Megafon for TV 2.",
+          "sources": [
+            "borsen"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "borsen",
+          "source_id": "https://borsen.dk/nyheder/politik/meningsmaling-konservative-er-over-dobbelt-sa-store-som-venstre",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Meningsmåling: Konservative er over dobbelt så store som Venstre",
+          "url": "https://borsen.dk/nyheder/politik/meningsmaling-konservative-er-over-dobbelt-sa-store-som-venstre",
+          "published_at": "2026-12-20T08:47:28.000000Z",
+          "content_hash": "sha256:9e236f47e82a59d25f0055a1fffbc797e82e2a098409017c6068c9bc50b2642b",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "danes-doubt-authorities-crisis-dr",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Denmark",
+      "copy": {
+        "headline": "Most Danes fear the authorities could not handle a serious crisis",
+        "body": {},
+        "lede": {
+          "text": "Most Danes fear the authorities would not cope with a serious crisis; Michael Bang Petersen, a political scientist at Aarhus University, says some worry may be needed to get people to change behaviour.",
+          "sources": [
+            "dr"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:986803b9-9f27-4648-90e1-5d008845cd1c",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Har myndighederne styr på det, hvis alvorlig krise rammer? Nej, frygter flertal af danskerne",
+          "url": "https://www.dr.dk/nyheder/indland/har-myndighederne-styr-paa-det-hvis-alvorlig-krise-rammer-nej-frygter-flertal-af-danskerne",
+          "published_at": "2026-12-20T06:55:00.000000Z",
+          "content_hash": "sha256:7ec38f44fb4183a932d4e590cca46f2aa8b207a46d9421d2f51e414043525323",
+          "primary": true
+        },
+        {
+          "source": "dr",
+          "source_id": "urn:dr:umbraco:article:5d028944-50b7-4847-927f-a562025ff597",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Myndighederne vil gøre os klar til kriser – men gør de os også mere bange?",
+          "url": "https://www.dr.dk/nyheder/indland/myndighederne-vil-goere-os-klar-til-kriser-men-goer-de-os-ogsaa-mere-bange",
+          "published_at": "2026-12-20T12:02:00.000000Z",
+          "content_hash": "sha256:d33de7984aba3a1093676ed5f8c1bc4dfd78616cbd742e4901c883ca932ab6c9",
+          "primary": false
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "greenland-hunters-fishers-defence-eyes",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Defence",
+      "copy": {
+        "headline": "Hunters and fishers stand ready to help defend Greenland",
+        "body": {},
+        "lede": {
+          "text": "Hunters and fishers are ready to watch over remote Greenland settlements for the armed forces under a new scheme, as Denmark plans a bigger military presence after Trump's demand to own the island.",
+          "sources": [
+            "politiken"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "politiken",
+          "source_id": "11090072",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Fangere og fiskere klar til at hjælpe med at forsvare Grønland",
+          "url": "https://politiken.dk/danmark/art11090072/Fangere-og-fiskere-klar-til-at-hj%C3%A6lpe-med-at-forsvare-Gr%C3%B8nland",
+          "published_at": "2026-12-20T20:19:46.000000Z",
+          "content_hash": "sha256:0c85c0764f035f9cfdb7e6e9bd29855d070fb83dd18819a9f697b1dd87083438",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "nitrogen-rules-18-areas-unfarmable",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Environment",
+      "copy": {
+        "headline": "Experts say new nitrogen rules will make farming impossible in 18 places",
+        "body": {},
+        "lede": {
+          "text": "New calculations show where a further 7,200 tonnes of nitrogen must be removed, and experts quoted by Jyllands-Posten say the requirements in 18 places are so strict that farming there will be impossible.",
+          "sources": [
+            "jp"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "jp",
+          "source_id": "19935815",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Store områder i Danmark skal lægges brak med nye krav: »Det bliver umuligt at drive landbrug«",
+          "url": "https://jyllands-posten.dk/erhverv/ECE19935815/store-omraader-i-danmark-kan-ikke-laengere-dyrkes-med-nye-krav-det-bliver-umuligt-at-drive-landbrug/",
+          "published_at": "2026-12-21T04:00:00.000000Z",
+          "content_hash": "sha256:7d43ba938ec3b2ae03b0625e08fcb09db6ac2b27fe1fbee13f0bdac1def41fa3",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    },
+    {
+      "id": "france-win-womens-handball-euro",
+      "device_participation": "optional",
+      "role": "brief",
+      "kicker": "Sport",
+      "copy": {
+        "headline": "France beat Germany to win the women's European handball title",
+        "body": {},
+        "lede": {
+          "text": "France beat Germany clearly in the final of the women's European handball championship on Sunday, and Laura Glauser, France's goalkeeper, was decisive.",
+          "sources": [
+            "berlingske"
+          ]
+        }
+      },
+      "callouts": [],
+      "sources": [
+        {
+          "source": "berlingske",
+          "source_id": "urn:bm:article:5d37b33e-87a4-5dfe-a5a4-c4b051abda5e",
+          "input_id": "export-2026-12-21-0430",
+          "original_title": "Sublim keeper sikrer Frankrig suveræn EM-titel",
+          "url": "https://www.berlingske.dk/sport/sublim-keeper-sikrer-frankrig-suveraen-em-titel",
+          "published_at": "2026-12-20T18:40:46.000000Z",
+          "content_hash": "sha256:b37913e0a900a7c3ebbbce02e6804d19ec99890353119e9dc3fa5da086c79a80",
+          "primary": true
+        }
+      ],
+      "limitations": [
+        "digest_of_rss_description",
+        "translated_from_source_language"
+      ]
+    }
+  ],
+  "fit_policy": {
+    "allow_role_fallback": true,
+    "allow_composition_substitution": true,
+    "reserve_story_ids": [],
+    "omittable_story_ids": [
+      "novo-pays-clubs-fathers-health-checks",
+      "wegovy-pill-on-sale-denmark",
+      "ukraine-strikes-crimea-bridge-railway",
+      "beirut-hezbollah-protest-shooting",
+      "danish-man-remanded-malmo-child-plot",
+      "bent-stuckert-dies-83",
+      "voxmeter-danes-split-fireworks-ban",
+      "covid-high-four-regions-flu-rising",
+      "newborn-antibiotics-down-23-per-cent",
+      "maersk-chile-cherry-cargo-liability",
+      "uk-3034-terror-arrests-2025",
+      "melania-trump-attacks-massie-epstein",
+      "megafon-conservatives-double-venstre",
+      "danes-doubt-authorities-crisis-dr",
+      "greenland-hunters-fishers-defence-eyes",
+      "nitrogen-rules-18-areas-unfarmable",
+      "france-win-womens-handball-euro"
+    ]
+  }
+}
