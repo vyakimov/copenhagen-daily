@@ -12,6 +12,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 from .bundle import Bundle
 from .contract import schema_pointer, validate_edition
+from .files import write_atomic
 from .paths import SPEC_SCHEMA_PATH
 from .wire import wire_agency
 
@@ -284,5 +285,4 @@ def build_edition(
 
 
 def write_edition(edition: dict[str, Any], path: Path) -> Path:
-    path.write_text(json.dumps(edition, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
-    return path
+    return write_atomic(path, json.dumps(edition, ensure_ascii=False, indent=2) + "\n")

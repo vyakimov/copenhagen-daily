@@ -16,7 +16,7 @@ from typing import Any
 Response = tuple[int, dict[str, str], bytes]
 Fetch = Callable[[str], Response]
 
-STATES = ("ok", "run_in_progress", "no_edition_today", "broken", "not_delivered", "unreachable", "no_local_edition")
+STATES = ("ok", "run_in_progress", "no_edition_today", "broken", "not_delivered", "site_ahead", "unreachable", "no_local_edition")
 
 
 def http_fetch(url: str) -> Response:
@@ -88,6 +88,9 @@ def verify_live(
     same_edition = report["live_edition"] == edition_id
     same_bytes = body == pointer.read_bytes()
     check("latest_pointer", same_bytes, None if same_bytes else (f"live {report['live_edition']}, local {edition_id}" if not same_edition else "the live pointer differs from the local one"))
+    if str(remote.get("date") or "") > str(local.get("date") or ""):
+        problems.append(f"the site serves {report['live_edition']}, which is newer than the newsroom's {edition_id}; this copy of the newsroom is out of date and must not be delivered")
+        return finish("site_ahead")
     if not same_edition:
         problems.append(f"the site serves {report['live_edition'] or 'no edition'}; the newsroom has {edition_id}")
         return finish("not_delivered", fixable=True)
@@ -163,7 +166,9 @@ def summary(report: dict[str, Any], fix: dict[str, Any] | None = None) -> tuple[
     else:
         subject = f"Copenhagen Daily: live check {state.replace('_', ' ')}, {edition}"
         lines.extend(report["problems"])
-    if fix:
+    if fix and fix.get("error"):
+        lines.append(f"Delivering again did not work: {fix['error']}")
+    elif fix:
         lines.append(f"Fix applied: {fix['applied']}; state afterwards {fix['after']}.")
     elif report.get("fixable"):
         lines.append("Delivering again would fix this: edit_news.sh deliver, or verify-live --fix.")

@@ -12,6 +12,7 @@ from typing import Any
 from . import blocks
 from .bundle import BundleError, load_bundle
 from .cli import ACTIONS, ActionError, action
+from .config import is_live_root, publish_root_of
 from .memory import build_memory, write_memory
 from .paths import POLICY_PATH, REPO, RUNS, VAR
 from .policy import Policy, load_policy
@@ -296,21 +297,31 @@ def run_action(args: argparse.Namespace) -> dict[str, Any]:
 def _publish_root(args: argparse.Namespace) -> Path:
     from .run import load_desk_config
 
-    config = load_desk_config()
-    root = Path(args.publish_root or config["publish_root"])
-    return root if root.is_absolute() else REPO / root
+    return publish_root_of(load_desk_config(), args.publish_root)
+
+
+def _deliver_live(root: Path, config: dict[str, Any]) -> dict[str, Any]:
+    """Delivery outside a run, by hand or as a repair: only the configured publish root is the site, and
+    never beside a run, which delivers for itself."""
+    from .deliver import deliver
+    from .run import run_lock
+
+    if not is_live_root(root, config):
+        raise ActionError("not_the_live_root", f"{root} is not the configured publish root, so delivering it would replace the site with a trial")
+    with run_lock() as held:
+        if not held:
+            raise ActionError("lock_busy", "a run holds the lock; it delivers its own edition")
+        try:
+            return deliver(root, config.get("delivery") or {})
+        except Exception as exc:  # noqa: BLE001 -- the AWS CLI's failure is the message.
+            raise ActionError("delivery_failed", str(exc)) from exc
 
 
 @action("deliver")
 def deliver_action(args: argparse.Namespace) -> dict[str, Any]:
-    from .deliver import deliver
     from .run import load_desk_config
 
-    config = load_desk_config()
-    try:
-        return deliver(_publish_root(args), config.get("delivery") or {})
-    except Exception as exc:  # noqa: BLE001 -- the AWS CLI's failure is the message.
-        raise ActionError("delivery_failed", str(exc)) from exc
+    return _deliver_live(_publish_root(args), load_desk_config())
 
 
 @action("freshness")
@@ -367,12 +378,10 @@ def preflight_action(args: argparse.Namespace) -> dict[str, Any]:
 @action("verify-live")
 def verify_live_action(args: argparse.Namespace) -> dict[str, Any]:
     """Compare the live site with the newsroom's live tree; optionally deliver again, and tell the owner the verdict."""
-    import fcntl
     import zoneinfo
 
-    from .deliver import deliver
     from .notify import notify
-    from .run import LOCK_PATH, load_desk_config
+    from .run import load_desk_config, run_lock
     from .verify import summary, verify_live
 
     config = load_desk_config()
@@ -383,23 +392,16 @@ def verify_live_action(args: argparse.Namespace) -> dict[str, Any]:
     today = dt.datetime.now(zoneinfo.ZoneInfo(_policy().timezone)).date().isoformat()
 
     def run_in_progress() -> bool:
-        if not LOCK_PATH.is_file():
-            return False
-        with LOCK_PATH.open("a+") as lock:
-            try:
-                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-            except OSError:
-                return True
-            fcntl.flock(lock, fcntl.LOCK_UN)
-            return False
+        with run_lock() as free:
+            return not free
 
     root = _publish_root(args)
     report = verify_live(root, site_url, today=today, run_in_progress=run_in_progress())
     fix: dict[str, Any] | None = None
     if args.fix and report["fixable"]:
         try:
-            delivered = deliver(root, delivery)
-        except Exception as exc:  # noqa: BLE001 -- the AWS CLI's failure is the message.
+            delivered = _deliver_live(root, config)
+        except ActionError as exc:
             fix = {"applied": "deliver", "error": str(exc), "after": report["state"]}
         else:
             after = verify_live(root, site_url, today=today, run_in_progress=run_in_progress())

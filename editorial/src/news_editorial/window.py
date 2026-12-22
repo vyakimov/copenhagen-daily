@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Any
 
 from .bundle import Bundle
+from .files import write_atomic
 from .policy import Policy
 from .wire import wire_agency
 
@@ -211,9 +212,8 @@ def _reading_views(window: dict[str, Any]) -> tuple[str, str]:
 
 def write_window(window: dict[str, Any], run_dir: Path) -> Path:
     run_dir.mkdir(parents=True, exist_ok=True)
-    path = run_dir / "window.json"
-    path.write_text(json.dumps(window, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     main, linked = _reading_views(window)
-    (run_dir / "window.md").write_text(main, encoding="utf8")
-    (run_dir / "window-linked.md").write_text(linked, encoding="utf8")
-    return path
+    write_atomic(run_dir / "window.md", main)
+    write_atomic(run_dir / "window-linked.md", linked)
+    # Last: a run that finds window.json takes the whole phase as done.
+    return write_atomic(run_dir / "window.json", json.dumps(window, ensure_ascii=False, indent=1) + "\n")

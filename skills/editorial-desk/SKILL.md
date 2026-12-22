@@ -30,7 +30,9 @@ command: no `cd`, no `sh`, no pipes, and no `jq`, `python`, or `cat`. Anything e
 costs you a turn. Read files with the Read tool; it handles large JSON.
 
 If some phase files already exist from an interrupted attempt, read them and continue from the first
-missing one.
+missing one. If `selection-problems.json` is there, the runner refused the last selection for the
+reasons it lists: keep the clusters and the ranking, and write a new `selection.json` without those
+problems.
 
 ## The steps
 

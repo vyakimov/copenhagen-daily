@@ -8,6 +8,8 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
+from .files import write_atomic
+
 SCHEMA_VERSION = 1
 MAX_CLUSTER_SIZE = 30
 LOW_CONFIDENCE = 0.5
@@ -74,6 +76,16 @@ def _connected_to_core(members: list[int], ties: dict[int, set[str]]) -> tuple[l
     return sorted(core), sorted(m for m in members if m not in core)
 
 
+def thread_ref(thread: Any) -> tuple[str, str | None] | None:
+    """The running story a cluster belongs to: its id, and its description when the desk opens it here.
+    None for no thread and for anything that is not one."""
+    row = thread.get("new", thread) if isinstance(thread, dict) else None
+    if not isinstance(row, dict) or not isinstance(row.get("id"), str) or not row["id"].strip():
+        return None
+    description = row.get("description") if "new" in thread else None
+    return row["id"], description if isinstance(description, str) and description.strip() else None
+
+
 def check_clusters(clusters: dict[str, Any], window: dict[str, Any]) -> dict[str, Any]:
     articles = {a["n"]: a for a in window["articles"]}
     frequency: Counter[str] = Counter()
@@ -107,6 +119,10 @@ def check_clusters(clusters: dict[str, Any], window: dict[str, Any]) -> dict[str
             members = core
         if cluster.get("confidence", 1.0) < LOW_CONFIDENCE:
             flags.append("low_confidence")
+        thread = cluster.get("thread")
+        if thread is not None and thread_ref(thread) is None:
+            flags.append("malformed_thread")
+            thread = None
         assigned.update(members)
         checked.append(
             {
@@ -116,7 +132,7 @@ def check_clusters(clusters: dict[str, Any], window: dict[str, Any]) -> dict[str
                 "removed": removed,
                 "flags": flags,
                 "confidence": cluster.get("confidence"),
-                "thread": cluster.get("thread"),
+                "thread": thread,
             }
         )
     singletons = sorted(n for n in articles if n not in assigned)
@@ -130,5 +146,4 @@ def check_clusters(clusters: dict[str, Any], window: dict[str, Any]) -> dict[str
 
 def write_checked(checked: dict[str, Any], run_dir: Path) -> Path:
     path = run_dir / "clusters-checked.json"
-    path.write_text(json.dumps(checked, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
-    return path
+    return write_atomic(path, json.dumps(checked, ensure_ascii=False, indent=1) + "\n")

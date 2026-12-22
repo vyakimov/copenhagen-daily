@@ -1074,3 +1074,150 @@ def test_runner_stamps_checker_provenance_authoritatively_and_tracks_codex_usage
     assert write_phase["usage"]["input_tokens"] > 0
     check_phase = next(p for p in status["phases"] if p["name"] == "check")
     assert check_phase["provider"] == "claude" and check_phase["model"] == "claude-opus-5-5"
+
+
+def _spoiling_editor(fakes, spoil, times=99):
+    """The desk session, whose selection `spoil` damages the first `times` times. What the session
+    could see of an earlier refusal is kept in `fakes.refusals`."""
+    fakes.refusals = []
+
+    def editor(mode, run_dir, timeout):
+        problems = run_dir / "selection-problems.json"
+        fakes.refusals.append(read_json(problems)["problems"] if problems.is_file() else None)
+        assert not (run_dir / "selection.json").exists(), "a refused selection must not be there to resume from"
+        record = fakes.editor(mode, run_dir, timeout)
+        if len(fakes.refusals) <= times:
+            selection = read_json(run_dir / "selection.json")
+            spoil(selection["stories"], run_dir)
+            (run_dir / "selection.json").write_text(json.dumps(selection))
+        return record
+
+    return editor
+
+
+def _foreign_primary(policy):
+    def spoil(stories, run_dir):
+        foreign = next(a["n"] for a in read_json(run_dir / "window.json")["articles"] if a["source"] not in policy.scoring_publishers)
+        stories[0]["sources"] = [foreign, *stories[0]["sources"]]
+    return spoil
+
+
+def _reused_id(stories, run_dir):
+    stories[1]["id"] = read_json(run_dir / "memory.json")["editions"][0]["stories"][0]["id"]
+
+
+def _source_twice(stories, run_dir):
+    stories[0]["sources"] = [stories[0]["sources"][0], *stories[0]["sources"]]
+
+
+def _with_history(fakes, tmp_path):
+    """A publish root of the test's own whose first edition came out the day before this one."""
+    if not (tmp_path / "publish-root").exists():
+        shutil.copytree(fakes.publish_root, tmp_path / "publish-root")
+        path = tmp_path / "publish-root" / "store" / "n" / "2026-09-18-afternoon" / "edition.json"
+        earlier = read_json(path)
+        earlier["edition"]["cutoff_at"] = "2026-09-14T10:00:00.000000Z"
+        path.write_text(json.dumps(earlier))
+    fakes.publish_root = tmp_path / "publish-root"
+    return fakes
+
+
+@pytest.mark.parametrize("name", ["foreign", "reused", "twice"])
+def test_a_selection_that_cannot_build_is_refused_and_the_desk_is_asked_once_more(policy, tmp_path, name):
+    spoil, says = {"foreign": (_foreign_primary(policy), "primary"), "reused": (_reused_id, "already published"), "twice": (_source_twice, "twice")}[name]
+    fakes = _with_history(Fakes(tmp_path), tmp_path)
+    status = make_runner(policy, tmp_path, fakes, editor=_spoiling_editor(fakes, spoil, times=1)).run()
+    assert status["outcome"] == "published", status["failure"]
+    assert fakes.refusals[0] is None and any(says in p for p in fakes.refusals[1])
+    run_dir = tmp_path / "runs" / EDITION_ID
+    assert len(list(run_dir.glob("selection.invalid-*.json"))) == 1 and not (run_dir / "selection-problems.json").exists()
+
+
+def test_a_desk_that_keeps_choosing_badly_fails_before_any_writing_and_a_retry_starts_from_its_problems(policy, tmp_path):
+    fakes = _with_history(Fakes(tmp_path), tmp_path)
+    status = make_runner(policy, tmp_path, fakes, editor=_spoiling_editor(fakes, _reused_id)).run()
+    assert status["failure"]["type"] == "selection_invalid" and status["failure"]["phase"] == "editor"
+    assert len(fakes.refusals) == 2 and fakes.writer_modes == []
+    again = _with_history(Fakes(tmp_path), tmp_path)
+    status = make_runner(policy, tmp_path, again, editor=_spoiling_editor(again, _reused_id, times=0), retry=True).run()
+    assert status["outcome"] == "published", status["failure"]
+    assert any("already published" in p for p in again.refusals[0])
+
+
+def test_a_selection_that_is_not_json_is_refused_like_any_other(policy, tmp_path):
+    fakes = Fakes(tmp_path)
+
+    def editor(mode, run_dir, timeout):
+        record = fakes.editor(mode, run_dir, timeout)
+        if len([c for c in fakes.calls if c[0] == "editor"]) == 1:
+            (run_dir / "selection.json").write_text('{"stories": [')
+        return record
+
+    status = make_runner(policy, tmp_path, fakes, editor=editor).run()
+    assert status["outcome"] == "published", status["failure"]
+
+
+def test_a_truncated_status_file_does_not_stop_the_retries(policy, tmp_path):
+    run_dir = tmp_path / "runs" / EDITION_ID
+    run_dir.mkdir(parents=True)
+    for broken in ('{"outcome": "runn', "", "[]"):
+        (run_dir / "status.json").write_text(broken)
+        status = make_runner(policy, tmp_path, Fakes(tmp_path), retry=True, dry_run=True).run()
+        assert status["outcome"] == "dry_run", status["failure"]
+        (run_dir / "status.json").unlink()
+    assert len(list(run_dir.glob("status.invalid-*.json"))) == 3
+
+
+def test_a_truncated_status_file_after_publishing_delivers_without_publishing_again(policy, tmp_path):
+    fakes = Fakes(tmp_path)
+    make_runner(policy, tmp_path, fakes).run()
+    (tmp_path / "runs" / EDITION_ID / "status.json").write_text('{"outc')
+    fakes.calls.clear()
+    delivered = []
+    status = make_runner(policy, tmp_path, fakes, retry=True, deliverer=lambda root: delivered.append(root) or {}).run()
+    assert status["outcome"] == "published", status["failure"]
+    assert delivered == [fakes.publish_root] and ("publisher", "publish") not in fakes.calls
+
+
+def test_an_interrupted_write_leaves_the_file_it_was_replacing_whole(policy, tmp_path, monkeypatch):
+    runner = make_runner(policy, tmp_path, Fakes(tmp_path))
+    runner.run_dir.mkdir(parents=True)
+    runner._write_status()
+    runner._write("window.json", {"articles": []})
+    before = {name: (runner.run_dir / name).read_text() for name in ("status.json", "window.json")}
+
+    def power_cut(fd):
+        raise OSError("power cut")
+
+    monkeypatch.setattr("os.fsync", power_cut)
+    runner.status["outcome"] = "published"
+    for write in (runner._write_status, lambda: runner._write("window.json", {"articles": [1]})):
+        with pytest.raises(OSError, match="power cut"):
+            write()
+    assert {name: (runner.run_dir / name).read_text() for name in before} == before
+
+
+@pytest.mark.parametrize("thread", [{"new": {"id": "russia-baltic"}}, {"new": {}}, "budget"])
+def test_a_malformed_thread_never_holds_up_delivery(policy, tmp_path, thread):
+    fakes = Fakes(tmp_path)
+
+    def editor(mode, run_dir, timeout):
+        record = fakes.editor(mode, run_dir, timeout)
+        checked = read_json(run_dir / "clusters-checked.json")
+        checked["clusters"][0]["thread"] = thread
+        (run_dir / "clusters-checked.json").write_text(json.dumps(checked))
+        return record
+
+    delivered = []
+    status = make_runner(policy, tmp_path, fakes, editor=editor, deliverer=lambda root: delivered.append(root) or {}).run()
+    assert status["outcome"] == "published", status["failure"]
+    assert delivered == [fakes.publish_root]
+
+
+def test_a_run_against_another_publish_root_never_delivers(tmp_path):
+    from news_editorial.run import deliverer_for
+
+    config = {"publish_root": str(tmp_path / "site"), "delivery": {"bucket": "live-bucket", "aws_command": "false"}}
+    assert deliverer_for(tmp_path / "site", config) is not None
+    skipped = deliverer_for(tmp_path / "trial", config)(tmp_path / "trial")
+    assert skipped["skipped"] is True and "publish root" in skipped["reason"]

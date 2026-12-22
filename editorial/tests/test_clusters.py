@@ -79,3 +79,16 @@ def test_write_checked(policy, run_dir):
     checked = check_clusters(_clusters(_cluster("gedser", GEDSER)), _window(policy))
     write_checked(checked, run_dir)
     assert read_json(run_dir / "clusters-checked.json")["clusters"][0]["id"] == "gedser"
+
+
+def test_a_malformed_thread_is_dropped_and_flagged_and_the_cluster_stays(policy):
+    for thread in ({"new": {"description": "no id"}}, {"new": "budget"}, {"id": ["a"]}, "budget", {}):
+        cluster = check_clusters(_clusters(_cluster("gedser", GEDSER, thread=thread)), _window(policy))["clusters"][0]
+        assert cluster["thread"] is None and cluster["flags"] == ["malformed_thread"], thread
+        assert cluster["members"] == sorted(GEDSER)
+
+
+def test_a_well_formed_thread_is_left_alone(policy):
+    for thread in ({"id": "russia-baltic"}, {"new": {"id": "russia-baltic", "description": "Pressure"}}, None):
+        cluster = check_clusters(_clusters(_cluster("gedser", GEDSER, thread=thread)), _window(policy))["clusters"][0]
+        assert cluster["thread"] == thread and cluster["flags"] == []

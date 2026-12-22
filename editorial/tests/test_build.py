@@ -3,7 +3,7 @@ import copy
 import pytest
 from conftest import BUNDLE, EDITORIAL_EXAMPLES, WIRE_ARTICLE, read_json, wired_bundle
 
-from news_editorial.build import BuildError, build_edition, validate_spec
+from news_editorial.build import BuildError, build_edition, validate_spec, validate_story_copy
 from news_editorial.bundle import load_bundle
 from news_editorial.contract import validate_edition
 
@@ -134,10 +134,18 @@ def test_an_article_the_feed_linked_over_http_is_cited_over_https():
 
 
 def test_story_copy_may_declare_definitions_but_the_spec_entry_never_carries_them():
-    from news_editorial.build import spec_story, validate_story_copy
+    from news_editorial.build import spec_story
 
     copy = {"headline": "H", "lede": ["A sentence.", ["dr"]], "definitions": [{"term": "X", "definition": "a thing", "wikipedia": "X"}]}
     assert validate_story_copy(copy, "brief") == []
     assert "definitions" not in spec_story({"id": "s", "role": "brief", "kicker": "K", "sources": [1]}, copy)
     bad = {**copy, "definitions": [{"term": "X", "definition": "a thing"}]}
     assert validate_story_copy(bad, "brief")
+
+
+def test_a_writers_paragraph_without_a_citation_is_refused():
+    lead = next(s for s in read_json(EDITORIAL_EXAMPLES / "2026-09-15-morning" / "spec.json")["stories"] if s["role"] == "lead")
+    copy = {k: v for k, v in lead.items() if k in ("headline", "headline_short", "deck", "lede", "extended", "standard", "short", "callouts")}
+    assert validate_story_copy(copy, "lead") == []
+    copy["standard"] = [[copy["standard"][0][0], []], *copy["standard"][1:]]
+    assert any("standard/0/1" in p for p in validate_story_copy(copy, "lead"))

@@ -45,7 +45,17 @@ and the named profile. The sync is two passes so each object gets its cache head
 listing and writing the one bucket and invalidating the one distribution; its key lives in
 `~/.aws/credentials` and never needs a browser, which is what lets the launchd job deliver. The SSO
 profile `copenhagen-daily` is for a person at the keyboard. With no bucket configured the phase is skipped. `edit_news.sh deliver` does the
-same by hand, for example after a manual `recover`. The site is served unlisted: every page carries a
+same by hand, for example after a manual `recover`.
+
+The sync deletes from the site whatever the live tree lacks, so three things guard it. Only the publish
+root in `config/desk.yaml` is ever delivered: a run with another `--publish-root` is a trial and skips
+the phase, and `deliver` and `verify-live --fix` refuse it (`not_the_live_root`). Every delivery first
+lists the editions in the bucket and stops if the live tree lacks one of them, which means the tree is
+the wrong one or an old backup. And `deliver` and `verify-live --fix` take the run lock, so they never
+sync beside a run (`lock_busy`). To take an edition off the site on purpose, remove it from the bucket
+by hand as well as from the live tree.
+
+The site is served unlisted: every page carries a
 `noindex` meta tag and the release root has a `robots.txt` that disallows everything; CloudFront
 adds an `X-Robots-Tag: noindex` header for files that are not HTML, and `verify-live` checks for it.
 
@@ -91,6 +101,8 @@ fetched and must return HTTP 200 (its bytes are not compared). The verdict is on
 - `ok`: everything matches and today's edition is up.
 - `not_delivered`: the site is behind the newsroom, or the files differ. Delivering again is the
   whole remedy; `--fix` does it and checks again.
+- `site_ahead`: the site serves a newer edition than this newsroom has, as after restoring the Mac from
+  a backup. Nothing is delivered. Bring the publish root up to date from the bucket first.
 - `broken`: the stylesheet is missing (delivering again fixes it) or the robots header is gone (the
   CloudFront response function; not fixed automatically).
 - `no_edition_today` / `run_in_progress`: yesterday's paper is correctly on the site and today's is
@@ -285,6 +297,10 @@ Read `runs/<id>/status.json`: `failure.phase` and `failure.type` say which step 
   and the model outputs made beside them are moved to `quarantine-<time>/` inside the run directory,
   kept for inspection, and the next run rebuilds them from block 1 and the publish root. Nothing was
   published; run again.
+- `selection_invalid`: the desk chose something that cannot be built, such as a foreign outlet as the
+  primary source or a story id already used, and did so again when the reasons went back to it. The
+  refused selections are kept as `selection.invalid-<time>.json`. Nothing was written or published; a
+  retry keeps the clusters and the ranking and selects again.
 - `internal_error`: the runner itself raised. The details carry the traceback. Fix, then run again.
 - `lock_busy` from block 1 or block 3: another process holds a lock. Wait, then run again. The same
   type from block 2 means another `run` is in progress; `editorial/var/run.lock` names it.

@@ -9,7 +9,7 @@ from typing import Any
 import yaml
 from pydantic import BaseModel, ConfigDict, ValidationError, field_validator
 
-from .paths import EDITORIAL, VAR
+from .paths import EDITORIAL, REPO, VAR
 
 DESK_CONFIG = EDITORIAL / "config" / "desk.yaml"
 DESK_LOCAL_CONFIG = VAR / "desk.local.yaml"
@@ -128,6 +128,17 @@ class DeskModels(BaseModel):
         )
         _validate_capabilities(updated, supported_providers)
         return updated
+
+
+def publish_root_of(config: dict[str, Any], override: str | None = None) -> Path:
+    """Block 3's publish root: the one asked for, else the configured one. Relative paths are the repository's."""
+    root = Path(override or config["publish_root"])
+    return root if root.is_absolute() else REPO / root
+
+
+def is_live_root(publish_root: Path, config: dict[str, Any]) -> bool:
+    """Only the configured publish root is the site. A run against any other is a trial."""
+    return publish_root.resolve() == publish_root_of(config).resolve()
 
 
 def load_desk_config(path: Path = DESK_CONFIG, local: Path = DESK_LOCAL_CONFIG) -> dict[str, Any]:

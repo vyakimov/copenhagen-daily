@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-from news_editorial.verify import verify_live
+from news_editorial.verify import summary, verify_live
 
 EDITION = "2026-09-30-morning"
 PAGE = b'<!doctype html><link rel="stylesheet" href="/a/broadsheet-v3/web.css"><title>Copenhagen Daily</title>'
@@ -114,3 +114,18 @@ def test_a_pointer_that_differs_in_any_field_is_not_delivered(tmp_path):
     report = verify_live(root, "https://example.test", site, today="2026-09-30")
     assert report["state"] == "not_delivered" and report["fixable"] is True
     assert report["live_edition"] == EDITION
+
+
+def test_a_site_newer_than_the_local_paper_is_never_delivered_over(tmp_path):
+    root = publish_root(tmp_path)
+    newer = json.dumps({"web": {"edition_id": "2026-10-01-morning", "date": "2026-10-01"}}).encode()
+    site = Site(root, **{"/latest.json": (200, {"x-robots-tag": "noindex"}, newer)})
+    report = verify_live(root, "https://example.test", site, today="2026-10-01")
+    assert report["state"] == "site_ahead" and report["fixable"] is False
+    assert "2026-10-01-morning" in report["problems"][0]
+
+
+def test_a_repair_that_failed_is_not_reported_as_applied():
+    report = {"state": "not_delivered", "problems": ["the site is behind"], "fixable": True, "local_edition": EDITION, "site": "x"}
+    _, body = summary(report, {"applied": "deliver", "error": "a run holds the lock", "after": "not_delivered"})
+    assert "a run holds the lock" in body and "Fix applied" not in body

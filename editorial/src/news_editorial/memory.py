@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 from typing import Any
 
+from .files import write_atomic
 from .policy import Policy
 
 SCHEMA_VERSION = 1
@@ -24,9 +25,7 @@ def load_registry(path: Path) -> dict[str, Any]:
 
 def save_registry(path: Path, registry: dict[str, Any]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps(registry, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf8")
-    tmp.replace(path)
+    write_atomic(path, json.dumps(registry, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
 
 
 def activated_editions(publish_root: Path) -> list[dict[str, Any]]:
@@ -109,5 +108,4 @@ def build_memory(publish_root: Path, registry_path: Path, policy: Policy, cutoff
 def write_memory(memory: dict[str, Any], run_dir: Path) -> Path:
     run_dir.mkdir(parents=True, exist_ok=True)
     path = run_dir / "memory.json"
-    path.write_text(json.dumps(memory, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
-    return path
+    return write_atomic(path, json.dumps(memory, ensure_ascii=False, indent=1) + "\n")

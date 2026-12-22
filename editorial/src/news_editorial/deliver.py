@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import subprocess
 from pathlib import Path
 from typing import Any
@@ -31,8 +32,20 @@ def sync_commands(aws: str, live: Path, bucket: str, profile: list[str]) -> list
     ]
 
 
+def remote_editions(aws: str, bucket: str, profile: list[str]) -> set[str]:
+    """The ids of the editions the bucket holds."""
+    listing = [aws, "s3api", "list-objects-v2", "--bucket", bucket, "--prefix", "n/", "--delimiter", "/",
+               "--query", "CommonPrefixes[].Prefix", "--output", "json", *profile]
+    answer = subprocess.run(listing, check=True, capture_output=True, text=True, timeout=120).stdout
+    return {prefix.split("/")[1] for prefix in json.loads(answer) or []}
+
+
 def deliver(publish_root: Path, config: dict[str, Any]) -> dict[str, Any]:
-    """Runs the AWS CLI; a missing bucket in the config means delivery is not set up and is skipped."""
+    """Runs the AWS CLI; a missing bucket in the config means delivery is not set up and is skipped.
+
+    The sync deletes what the live tree does not have, and a published edition is never withdrawn. So a
+    tree that lacks an edition the site holds is the wrong tree, a trial's or an old backup's, and it is
+    refused before anything is touched."""
     bucket = config.get("bucket")
     if not bucket:
         return {"skipped": True, "reason": "no bucket configured"}
@@ -41,6 +54,9 @@ def deliver(publish_root: Path, config: dict[str, Any]) -> dict[str, Any]:
     live = publish_root / "live"
     if not live.is_dir():
         raise RuntimeError(f"{live} does not exist; nothing to deliver")
+    absent = sorted(e for e in remote_editions(aws, bucket, profile) if not (live / "n" / e).is_dir())
+    if absent:
+        raise RuntimeError(f"refusing to deliver {live}: it lacks {len(absent)} edition(s) the site holds, and the sync would delete them: {', '.join(absent[-5:])}")
     for sync in sync_commands(aws, live, bucket, profile):
         subprocess.run(sync, check=True, capture_output=True, text=True, timeout=900)
     result: dict[str, Any] = {"bucket": bucket, "synced": True}

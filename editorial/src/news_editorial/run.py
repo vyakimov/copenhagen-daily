@@ -14,6 +14,7 @@ step blindly; a failure keeps the last activated edition in place and says why.
 from __future__ import annotations
 
 import concurrent.futures
+import contextlib
 import datetime as dt
 import fcntl
 import hashlib
@@ -27,7 +28,7 @@ import threading
 import time
 import traceback
 import zoneinfo
-from collections.abc import Callable
+from collections.abc import Callable, Iterator
 from pathlib import Path
 from typing import Any
 
@@ -35,18 +36,21 @@ from . import blocks
 from .blocks import BlockError
 from .build import BuildError, build_edition, spec_story, validate_story_copy, write_edition
 from .bundle import BundleError, load_bundle
-from .clusters import check_clusters, write_checked  # noqa: F401 -- re-exported for the desk
+from .clusters import check_clusters, thread_ref, write_checked  # noqa: F401 -- re-exported for the desk
 from .config import (  # noqa: F401 -- load_desk_config re-exported for callers/tests
     DESK_CONFIG,
     DESK_LOCAL_CONFIG,
     DeskModels,
     RoleConfig,
+    is_live_root,
     load_desk_config,
     parse_desk_models,
     profile_for,
+    publish_root_of,
 )
 from .contract import validate_edition
 from .deliver import deliver
+from .files import write_atomic
 from .lookups import wikipedia_summary
 from .memory import build_memory, load_registry, save_registry, write_memory
 from .notify import notify
@@ -123,9 +127,27 @@ def edition_date_for(cutoff: str, policy: Policy) -> str:
 
 
 def _write_json_atomic(path: Path, doc: Any) -> None:
-    tmp = path.with_name(path.name + ".tmp")
-    tmp.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
-    tmp.replace(path)
+    write_atomic(path, json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
+
+
+@contextlib.contextmanager
+def run_lock() -> Iterator[bool]:
+    """The run lock, for a delivery made outside a run. Yields False when a run, or another delivery, holds it."""
+    LOCK_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with LOCK_PATH.open("a+") as lock:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            held = True
+        except OSError:
+            held = False
+        yield held
+
+
+def deliverer_for(publish_root: Path, config: dict[str, Any]) -> Callable[[Path], dict[str, Any]]:
+    """Delivery for a run against this publish root: the site for the configured one, nothing for a trial's."""
+    if not is_live_root(publish_root, config):
+        return lambda _: {"skipped": True, "reason": "not the configured publish root; only that one is the site"}
+    return lambda root: deliver(root, config.get("delivery") or {})
 
 
 def _to_record(result: SessionResult | dict[str, Any]) -> dict[str, Any]:
@@ -461,7 +483,7 @@ class Runner:
     def _write_status(self) -> None:
         self.status["updated_at"] = _now()
         self.status["elapsed_s"] = round(time.monotonic() - self.started, 1)
-        (self.run_dir / "status.json").write_text(json.dumps(self.status, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+        _write_json_atomic(self.run_dir / "status.json", self.status)
 
     def _phase(self, name: str, **fields: Any) -> dict[str, Any]:
         record = {"name": name, "finished_at": _now(), **fields}
@@ -485,25 +507,43 @@ class Runner:
         return json.loads(path.read_text(encoding="utf8"))
 
     def _write(self, name: str, doc: Any) -> Path:
+        return write_atomic(self.run_dir / name, json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
+
+    def _set_aside(self, name: str) -> None:
+        """Move a file no run can use out of the way, keeping it for inspection."""
         path = self.run_dir / name
-        path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
-        return path
+        path.rename(path.with_name(f"{path.stem}.invalid-{_now().replace(':', '').replace('.', '')}{path.suffix}"))
+
+    def _previous_status(self) -> dict[str, Any]:
+        """What an earlier attempt recorded. An unreadable record is set aside and counts as none: block 3
+        is asked whether the edition is already published, so nothing is published twice."""
+        path = self.run_dir / "status.json"
+        if not path.is_file():
+            return {}
+        try:
+            previous = json.loads(path.read_text(encoding="utf8"))
+        except ValueError:
+            previous = None
+        if isinstance(previous, dict):
+            return previous
+        self._set_aside("status.json")
+        self.status.setdefault("warnings", []).append("the previous attempt's status.json was unreadable and is set aside")
+        return {}
 
     # -- phases --------------------------------------------------------------------------------------
 
     def run(self) -> dict[str, Any]:
-        if (self.run_dir / "status.json").is_file():
-            previous = json.loads((self.run_dir / "status.json").read_text(encoding="utf8"))
-            if self.retry and previous.get("outcome") in {"published", "dry_run", "skipped"}:
-                self.status = previous
-                self.status["outcome"] = "skipped"
-                self.status["skipped_reason"] = f"the edition already ended as {previous.get('outcome')}"
-                return self.status
-            if previous.get("outcome") == "published":
-                raise RunFailure("conflict", f"{self.edition_id} is already published; an edition id is used once", {"run": str(self.run_dir)})
-            # The history of what went wrong before is kept with the run, not overwritten by the retry.
-            if previous.get("failure"):
-                self.status["previous_failures"] = [*previous.get("previous_failures", []), {**previous["failure"], "at": previous.get("updated_at")}]
+        previous = self._previous_status()
+        if self.retry and previous.get("outcome") in {"published", "dry_run", "skipped"}:
+            self.status = previous
+            self.status["outcome"] = "skipped"
+            self.status["skipped_reason"] = f"the edition already ended as {previous.get('outcome')}"
+            return self.status
+        if previous.get("outcome") == "published":
+            raise RunFailure("conflict", f"{self.edition_id} is already published; an edition id is used once", {"run": str(self.run_dir)})
+        # The history of what went wrong before is kept with the run, not overwritten by the retry.
+        if previous.get("failure"):
+            self.status["previous_failures"] = [*previous.get("previous_failures", []), {**previous["failure"], "at": previous.get("updated_at")}]
         self.lock_path.parent.mkdir(parents=True, exist_ok=True)
         with self.lock_path.open("a+") as lock:
             try:
@@ -675,8 +715,7 @@ class Runner:
         except (json.JSONDecodeError, KeyError, TypeError):
             usable = False
         if not usable:
-            aside = self.run_dir / f"edition.invalid-{_now().replace(':', '').replace('.', '')}.json"
-            path.rename(aside)
+            self._set_aside("edition.json")
             (self.run_dir / "edition-checked.json").unlink(missing_ok=True)
         return usable
 
@@ -684,16 +723,19 @@ class Runner:
 
     _SLUG = re.compile(r"^[a-z0-9][a-z0-9_-]{0,79}$")
 
-    def _selection_problems(self, selection: Any, window: dict[str, Any]) -> list[str]:
+    def _selection_problems(self, selection: Any, window: dict[str, Any], memory: dict[str, Any]) -> list[str]:
         """The desk's decision must be complete before a word is written: one lead first, every story
-        with a role, a kicker and sources the window holds, and the edition's presentation and note."""
+        with a new id, a role, a kicker and sources the window holds, the first of them a scoring
+        publisher's, and the edition's presentation and note. The build refuses the same things, but by
+        then the copy is written and every retry would meet the same selection."""
         problems: list[str] = []
         if not isinstance(selection, dict) or not isinstance(selection.get("stories"), list) or not selection["stories"]:
             return ["stories: a selection names at least one story"]
         edition = selection.get("edition")
         if not isinstance(edition, dict) or not isinstance(edition.get("presentation"), dict) or not str(edition.get("note") or "").strip():
             problems.append("edition: presentation and note are required")
-        numbers = {a["n"] for a in window["articles"]}
+        by_number = {a["n"]: (a["source"], a["source_id"]) for a in window["articles"]}
+        published = {s["id"]: e["id"] for e in memory["editions"] for s in e["stories"]}
         seen: set[str] = set()
         for i, row in enumerate(selection["stories"]):
             where = f"stories[{i}]"
@@ -705,6 +747,8 @@ class Runner:
                 problems.append(f"{where}.id: not a slug")
             elif sid in seen:
                 problems.append(f"{where}.id: {sid} is listed twice")
+            elif sid in published:
+                problems.append(f"{where}.id: {sid} was already published in {published[sid]}; a story id is used once")
             seen.add(str(sid))
             if row.get("role") not in ("lead", "secondary", "brief"):
                 problems.append(f"{where}.role: not lead, secondary or brief")
@@ -714,43 +758,84 @@ class Runner:
             if not isinstance(sources, list) or not sources:
                 problems.append(f"{where}.sources: at least one source")
             else:
-                for ref in sources:
-                    if isinstance(ref, int) and ref not in numbers:
-                        problems.append(f"{where}.sources: [{ref}] is not in the window")
-                    elif isinstance(ref, str) and ":" not in ref:
-                        problems.append(f"{where}.sources: {ref!r} is not publisher:suffix")
-                    elif not isinstance(ref, (int, str)):
-                        problems.append(f"{where}.sources: {ref!r} is not a window number")
+                found: list[tuple[str, str]] = []
+                for i_ref, ref in enumerate(sources):
+                    if isinstance(ref, int):
+                        hits = [by_number[ref]] if ref in by_number else []
+                        if not hits:
+                            problems.append(f"{where}.sources: [{ref}] is not in the window")
+                    elif isinstance(ref, str) and ":" in ref:
+                        publisher, suffix = ref.split(":", 1)
+                        hits = [key for key in by_number.values() if key[0] == publisher and suffix and key[1].endswith(suffix)]
+                        if len(hits) != 1:
+                            problems.append(f"{where}.sources: {ref!r} names {len(hits)} articles in the window, not one")
+                    else:
+                        hits = []
+                        problems.append(f"{where}.sources: {ref!r} is neither a window number nor publisher:suffix")
+                    if len(hits) != 1:
+                        continue
+                    if hits[0] in found:
+                        problems.append(f"{where}.sources: {ref!r} is listed twice")
+                    found.append(hits[0])
+                    if i_ref == 0 and hits[0][0] not in self.policy.scoring_publishers:
+                        problems.append(f"{where}.sources: the first source is the primary and must be a scoring publisher's, not {hits[0][0]}'s")
         roles = [r.get("role") for r in selection["stories"] if isinstance(r, dict)]
         if roles.count("lead") != 1 or roles[0] != "lead":
             problems.append("stories: exactly one lead, first")
         return problems
 
     def _selection(self) -> dict[str, Any]:
-        selection = self._read("selection.json")
-        problems = self._selection_problems(selection, self._read("window.json"))
+        try:
+            selection = self._read("selection.json")
+        except ValueError as exc:
+            raise RunFailure("selection_invalid", "the desk's selection is not JSON", {"problems": [f"selection.json: {exc}"]}) from exc
+        problems = self._selection_problems(selection, self._read("window.json"), self._read("memory.json"))
         if problems:
             raise RunFailure("selection_invalid", "the desk's selection is incomplete", {"problems": problems[:10]})
         return selection
 
     def _desk_on_disk_is_usable(self) -> bool:
-        path = self.run_dir / "selection.json"
-        if not (path.is_file() and (self.run_dir / "NOTES.md").is_file()):
+        if not all((self.run_dir / name).is_file() for name in ("selection.json", "NOTES.md")):
             return False
         try:
-            return not self._selection_problems(json.loads(path.read_text(encoding="utf8")), self._read("window.json"))
-        except (json.JSONDecodeError, RunFailure):
+            self._selection()
+        except RunFailure:
             return False
+        return True
+
+    def _set_aside_refused_selection(self) -> None:
+        """The desk continues from the files it finds, so a refused selection must not be among them. The
+        reasons take its place, for the next session to read."""
+        if not (self.run_dir / "selection.json").is_file():
+            return
+        try:
+            self._selection()
+        except RunFailure as exc:
+            if exc.error_type != "selection_invalid":
+                raise
+            self._write(self.SELECTION_PROBLEMS, {"schema_version": 1, "problems": exc.details["problems"]})
+            self._set_aside("selection.json")
 
     def _editor(self) -> None:
-        """The desk session: it reads, clusters, selects and keeps the log. It writes no copy."""
+        """The desk session: it reads, clusters, selects and keeps the log. It writes no copy. A selection
+        the runner refuses goes back once, with the reasons; the second session keeps the clusters and
+        the ranking and only selects again."""
         if self._desk_on_disk_is_usable():
             self._phase("editor", resumed=True)
             return
-        raw = self._session(lambda: self.editor("desk", self.run_dir, self._budget(self.policy.limits.editor_minutes)))
-        record = _to_record(raw)
-        selection = self._selection()
         extra: dict[str, Any] = {}
+        for attempt in (1, 2):
+            self._set_aside_refused_selection()
+            raw = self._session(lambda: self.editor("desk", self.run_dir, self._budget(self.policy.limits.editor_minutes)))
+            record = _to_record(raw)
+            try:
+                selection = self._selection()
+                break
+            except RunFailure as exc:
+                if exc.error_type != "selection_invalid" or attempt == 2:
+                    raise
+                extra["refused"] = exc.details["problems"]
+        (self.run_dir / self.SELECTION_PROBLEMS).unlink(missing_ok=True)
         if record.get("provider"):
             extra["provider"] = record["provider"]
         if record.get("resolved_model") or record.get("model"):
@@ -841,7 +926,7 @@ class Runner:
                 brief = json.loads(brief_path.read_text(encoding="utf8"))
                 brief["previous_answer_problems"] = problems
                 path = brief_path.with_name("brief-retry.json")
-                path.write_text(json.dumps(brief, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+                self._write_json_atomic(path, brief)
                 self._record_one_input(path)
             raw = self.writer(path, self._budget(self.policy.limits.writer_minutes))
             record = _to_record(raw)
@@ -865,7 +950,7 @@ class Runner:
             story_dir = self.run_dir / "stories" / row["id"]
             story_dir.mkdir(parents=True, exist_ok=True)
             brief_path = story_dir / "brief.json"
-            brief_path.write_text(json.dumps(self._brief(row, window, mode, extra.get(row["id"], {})), ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+            self._write_json_atomic(brief_path, self._brief(row, window, mode, extra.get(row["id"], {})))
             briefs[row["id"]] = brief_path
         self._record_inputs()
         sessions: dict[str, list[dict[str, Any]]] = {}
@@ -1208,10 +1293,12 @@ class Runner:
     # Files the runner writes and the sessions only read: the evidence the checker is judged against.
     INPUT_FILES = ("window.json", "window.md", "window-linked.md", "memory.json", "feeds.json", "check-input.json")
     INPUTS_RECORD = "inputs.json"
+    # Why the runner refused the desk's last selection, for the session that selects again.
+    SELECTION_PROBLEMS = "selection-problems.json"
     # What the sessions produce. When the evidence is found changed, these go with it: they were
     # made beside evidence that can no longer be trusted.
     MODEL_OUTPUTS = (
-        "clusters.json", "clusters-checked.json", "ranking.json", "selection.json", "spec.json",
+        "clusters.json", "clusters-checked.json", "ranking.json", "selection.json", SELECTION_PROBLEMS, "spec.json",
         "edition.json", "edition-checked.json", "NOTES.md", "verdicts.json", "verdicts-round1.json", "send-back.json", "stories",
     )
 
@@ -1343,13 +1430,10 @@ class Runner:
             if story["id"] not in published:
                 continue
             cluster = clusters.get(story.get("cluster"))
-            thread = (cluster or {}).get("thread")
-            if not thread:
+            thread = thread_ref((cluster or {}).get("thread"))
+            if thread is None:
                 continue
-            if "new" in thread:
-                tid, description = thread["new"]["id"], thread["new"]["description"]
-            else:
-                tid, description = thread["id"], None
+            tid, description = thread
             row = by_id.get(tid)
             if row is None:
                 row = {"id": tid, "description": description or tid, "opened_edition_id": self.edition_id, "last_edition_id": None, "last_seen_date": date, "peak_breadth": 0, "story_ids": []}
@@ -1450,9 +1534,7 @@ def run_edition(args: Any, policy: Policy) -> dict[str, Any]:
     if "." not in cutoff:
         cutoff = cutoff.replace("Z", ".000000Z")
     edition_id = args.edition or f"{edition_date_for(cutoff, policy)}-{policy.schedule.edition}"
-    publish_root = Path(args.publish_root or config["publish_root"])
-    if not publish_root.is_absolute():
-        publish_root = REPO / publish_root
+    publish_root = publish_root_of(config, args.publish_root)
     notifier = lambda subject, body: notify(subject, body, config.get("notify") or {})  # noqa: E731
     pool = build_provider_pool(models, notifier=notifier, edition_id=edition_id)
     cli_versions = {name: prov.version() for name, prov in pool.providers.items()}
@@ -1476,7 +1558,7 @@ def run_edition(args: Any, policy: Policy) -> dict[str, Any]:
         dry_run=args.dry_run,
         commit=config.get("commit_runs", True),
         notifier=notifier,
-        deliverer=lambda root: deliver(root, config.get("delivery") or {}),
+        deliverer=deliverer_for(publish_root, config),
         device=bool(config.get("device", False)),
         retry=getattr(args, "retry", False),
         models=models,
