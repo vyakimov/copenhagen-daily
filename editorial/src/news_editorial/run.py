@@ -34,7 +34,7 @@ from typing import Any
 
 from . import blocks
 from .blocks import BlockError
-from .build import BuildError, build_edition, spec_story, validate_story_copy, write_edition
+from .build import BuildError, build_edition, spec_story, validate_selection_fields, validate_story_copy, write_edition
 from .bundle import BundleError, load_bundle
 from .clusters import check_clusters, thread_ref, write_checked  # noqa: F401 -- re-exported for the desk
 from .config import (  # noqa: F401 -- load_desk_config re-exported for callers/tests
@@ -758,6 +758,9 @@ class Runner:
                 problems.append(f"{where}.role: not lead, secondary or brief")
             if not str(row.get("kicker") or "").strip():
                 problems.append(f"{where}.kicker: missing")
+            for key in ("device", "fallback"):
+                if key in row:
+                    problems.append(f"{where}.{key}: the kitchen screen is fitted from the copy; the desk leaves this out")
             sources = row.get("sources")
             if not isinstance(sources, list) or not sources:
                 problems.append(f"{where}.sources: at least one source")
@@ -786,7 +789,7 @@ class Runner:
         roles = [r.get("role") for r in selection["stories"] if isinstance(r, dict)]
         if roles.count("lead") != 1 or roles[0] != "lead":
             problems.append("stories: exactly one lead, first")
-        return problems
+        return [*problems, *validate_selection_fields(selection)]
 
     def _selection(self) -> dict[str, Any]:
         try:

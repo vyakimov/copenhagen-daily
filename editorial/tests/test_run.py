@@ -1259,3 +1259,31 @@ def test_a_run_against_another_publish_root_is_a_trial_in_a_folder_of_its_own(po
     run.run_edition(SimpleNamespace(cutoff=CUTOFF, edition=None, publish_root=root, no_collect=True, dry_run=False), policy)
     assert built["trial"] is trial
     assert built["run_dir"] == (run.VAR / "trials" if trial else run.RUNS) / EDITION_ID
+
+
+@pytest.mark.parametrize("damage, says", [
+    (lambda s: s["edition"]["presentation"].update(emphasis="loud"), "/edition/presentation/emphasis"),
+    (lambda s: s["edition"]["presentation"].update(ear_right=""), "/edition/presentation/ear_right"),
+    (lambda s: s["edition"].update(note=["a"]), "/edition/note"),
+    (lambda s: s["stories"][0].update(kicker=7), "/stories/0/kicker"),
+    (lambda s: s["stories"][1].update(kicker_secondary=None), "/stories/1/kicker_secondary"),
+    (lambda s: s["stories"][0].update(device="optional"), "stories[0].device"),
+    (lambda s: s["stories"][1].update(fallback=True), "stories[1].fallback"),
+])
+def test_a_selection_whose_fields_the_build_would_refuse_goes_back_to_the_desk(policy, tmp_path, damage, says):
+    fakes = Fakes(tmp_path)
+    seen = []
+
+    def editor(mode, run_dir, timeout):
+        problems = run_dir / "selection-problems.json"
+        seen.append(read_json(problems)["problems"] if problems.is_file() else [])
+        record = fakes.editor(mode, run_dir, timeout)
+        if len(seen) == 1:
+            selection = read_json(run_dir / "selection.json")
+            damage(selection)
+            (run_dir / "selection.json").write_text(json.dumps(selection))
+        return record
+
+    status = make_runner(policy, tmp_path, fakes, editor=editor).run()
+    assert status["outcome"] == "published", status["failure"]
+    assert len(seen) == 2 and any(p.startswith(says) for p in seen[1])

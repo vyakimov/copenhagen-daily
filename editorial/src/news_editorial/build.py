@@ -85,6 +85,28 @@ def validate_story_copy(copy: Any, role: str) -> list[str]:
     return problems
 
 
+@lru_cache(maxsize=1)
+def _selection_validator() -> Draft202012Validator:
+    spec_schema = json.loads(SPEC_SCHEMA_PATH.read_text(encoding="utf8"))
+    edition = spec_schema["properties"]["edition"]["properties"]
+    story = spec_schema["$defs"]["story"]["properties"]
+    schema = {
+        "$schema": spec_schema["$schema"],
+        "properties": {
+            "edition": {"properties": {k: edition[k] for k in ("presentation", "note")}},
+            "stories": {"items": {"properties": {k: story[k] for k in DESK_FIELDS}}},
+        },
+        "$defs": spec_schema["$defs"],
+    }
+    return Draft202012Validator(schema, format_checker=FormatChecker())
+
+
+def validate_selection_fields(selection: Any) -> list[str]:
+    """Schema problems with what the spec takes over from the desk's selection. The desk's own notes beside
+    those fields (the cluster, the reasons, the rejected) are its business."""
+    return sorted(f"{schema_pointer(e)}: {e.message}" for e in _selection_validator().iter_errors(selection))
+
+
 def spec_story(selection_row: dict[str, Any], copy: dict[str, Any]) -> dict[str, Any]:
     """One spec entry: the desk's decision from selection.json and the writer's copy."""
     entry: dict[str, Any] = {k: selection_row[k] for k in DESK_FIELDS if k in selection_row}
