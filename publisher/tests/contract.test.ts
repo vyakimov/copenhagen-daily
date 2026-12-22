@@ -37,6 +37,18 @@ test("all nine golden editions validate", async () => {
   }
 });
 
+test("a publisher or agency id that is only a JavaScript object property is unknown", async () => {
+  const pointers = async (change: (source: { source: string; wire?: string }) => void) => {
+    const doc = await readJson(resolve(examples, "wire.json"));
+    const index = doc.stories.findIndex((s: { sources: { wire?: string }[] }) => s.sources.some((x) => x.wire));
+    change(doc.stories[index].sources.find((x: { wire?: string }) => x.wire));
+    const result = validateEdition(doc);
+    return result.valid ? [] : result.issues.map((i) => `${i.pointer.split("/").at(-1)}: ${i.message}`);
+  };
+  assert.ok((await pointers((s) => (s.source = "constructor"))).includes("source: publisher mapping is unknown"));
+  assert.ok((await pointers((s) => (s.wire = "constructor"))).includes("wire: agency mapping is unknown"));
+});
+
 test("every independently versioned artifact example validates against its schema", async () => {
   for (const name of ["composition", "device-artifact-result", "fit-report", "manifest", "publication-receipt"]) {
     const schema = await readJson(resolve(root, `contracts/${name}.v1.schema.json`));

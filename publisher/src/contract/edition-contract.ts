@@ -73,9 +73,9 @@ function semantic(doc: EditionContract, title: TitleConfig): ValidationIssue[] {
     if (story.sources.length > 0 && primary.length !== 1)
       issues.push(issue(`${p}/sources`, "sources require exactly one primary"));
     story.sources.forEach((source, j) => {
-      if (!publisherNames[source.source])
+      if (!Object.hasOwn(publisherNames, source.source))
         issues.push(issue(`${p}/sources/${j}/source`, "publisher mapping is unknown"));
-      if (source.wire !== undefined && !title.agencies?.[source.wire])
+      if (source.wire !== undefined && !Object.hasOwn(title.agencies ?? {}, source.wire))
         issues.push(issue(`${p}/sources/${j}/wire`, "agency mapping is unknown"));
       if (!inputIds.has(source.input_id))
         issues.push(issue(`${p}/sources/${j}/input_id`, "input reference does not exist"));

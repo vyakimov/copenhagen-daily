@@ -30,7 +30,10 @@ function hyphenator(language: string): Hyphenator | null {
 
 /** Break points for one word, after the exception list and the left/right limits. */
 export function hyphenateWord(word: string, language: string): string {
-  const exception = config.exceptions[language]?.[word.toLowerCase()];
+  // Own entries only: "constructor" in the copy must not find Object.prototype.constructor.
+  const exceptions = config.exceptions[language] ?? {};
+  const key = word.toLowerCase();
+  const exception = Object.hasOwn(exceptions, key) ? exceptions[key] : undefined;
   if (exception) {
     // Exceptions are written with ordinary hyphens; keep the word's own casing.
     const parts = exception.split("-");

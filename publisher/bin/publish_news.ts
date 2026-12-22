@@ -460,7 +460,7 @@ async function main(): Promise<void> {
       return doctor();
     case "schema": {
       const name = String(args.options.get("name") ?? "edition");
-      const file = schemaFiles[name];
+      const file = Object.hasOwn(schemaFiles, name) ? schemaFiles[name] : undefined;
       if (!file)
         fail("usage_error", "unknown schema name", {
           name,

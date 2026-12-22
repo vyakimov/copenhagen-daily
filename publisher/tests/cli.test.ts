@@ -38,6 +38,12 @@ test("usage errors use exit 2 and one envelope", () => {
   assert.equal(conflict.body.error.type, "usage_error");
 });
 
+test("schema refuses a name that is only a JavaScript object property", () => {
+  const r = run(["schema", "--name", "constructor"]);
+  assert.equal(r.status, 2);
+  assert.equal(r.body.error.type, "usage_error");
+});
+
 test("schema returns its digest and validate accepts minimal", () => {
   const s = run(["schema", "--name", "edition"]);
   assert.equal(s.status, 0);

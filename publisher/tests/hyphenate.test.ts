@@ -28,6 +28,18 @@ test("short words, exceptions, and non-letter tokens", () => {
   assert.equal(softHyphenate("generation", "fr"), "generation", "unknown language: untouched");
 });
 
+test("a word that is also a JavaScript object property is hyphenated like any other", () => {
+  // "constructor" once resolved to Object.prototype.constructor in the exception list and stopped the publish.
+  for (const language of ["en", "da"]) {
+    for (const word of ["constructor", "Constructor", "CONSTRUCTOR"]) {
+      const out = hyphenateWord(word, language);
+      assert.equal(out.replaceAll(SOFT, ""), word, `${language}: ${word}`);
+    }
+  }
+  const text = "The Italian constructor won again.";
+  assert.equal(softHyphenate(text, "en").replaceAll(SOFT, ""), text);
+});
+
 test("hyphenation is deterministic", () => {
   const text =
     "Copenhagen's city council voted early on Tuesday to back the eastern harbour tunnel, ending a debate.";
