@@ -1221,3 +1221,41 @@ def test_a_run_against_another_publish_root_never_delivers(tmp_path):
     assert deliverer_for(tmp_path / "site", config) is not None
     skipped = deliverer_for(tmp_path / "trial", config)(tmp_path / "trial")
     assert skipped["skipped"] is True and "publish root" in skipped["reason"]
+
+
+def test_a_trial_changes_none_of_the_papers_own_records(policy, tmp_path):
+    fakes = Fakes(tmp_path)
+    registry = json.dumps({"schema_version": 1, "threads": []})
+    fakes.registry.write_text(registry)
+    status = make_runner(policy, tmp_path, fakes, trial=True).run()
+    assert status["outcome"] == "published", status["failure"]
+    assert fakes.registry.read_text() == registry
+    assert not [c for c in fakes.calls if c[0] == "git"]
+    phases = {p["name"]: p for p in status["phases"]}
+    assert phases["threads"]["reason"] == phases["archive"]["reason"] == "trial"
+    assert not (tmp_path / "runs" / EDITION_ID / "bundle").exists()
+
+
+@pytest.mark.parametrize("asked, trial", [(None, False), ("site", False), ("elsewhere", True)])
+def test_a_run_against_another_publish_root_is_a_trial_in_a_folder_of_its_own(policy, tmp_path, monkeypatch, asked, trial):
+    from types import SimpleNamespace
+
+    from news_editorial import run
+
+    built = {}
+
+    class Recorder:
+        def __init__(self, **kwargs):
+            built.update(kwargs)
+
+        def run(self):
+            return {}
+
+    config = {**run.load_desk_config(), "publish_root": str(tmp_path / "site")}
+    monkeypatch.setattr(run, "load_desk_config", lambda: config)
+    monkeypatch.setattr(run, "build_provider_pool", lambda *a, **k: SimpleNamespace(providers={}))
+    monkeypatch.setattr(run, "Runner", Recorder)
+    root = str(tmp_path / asked) if asked else None
+    run.run_edition(SimpleNamespace(cutoff=CUTOFF, edition=None, publish_root=root, no_collect=True, dry_run=False), policy)
+    assert built["trial"] is trial
+    assert built["run_dir"] == (run.VAR / "trials" if trial else run.RUNS) / EDITION_ID

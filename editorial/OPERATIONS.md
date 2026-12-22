@@ -322,3 +322,9 @@ A published edition id is never rerun; the next edition corrects it.
 release under the publish root, and skips `reconcile`, `receipt`, `threads`, `deliver`,
 and `archive`. The `inputs` check and the collect still run. Use it after changing the handbook, the
 policy, or a skill.
+
+`edit_news.sh run --publish-root <dir>` with any root but the configured one is a trial: it writes,
+checks and publishes a whole edition into that root and touches nothing of the paper's. Its files are in
+`var/trials/<edition>/`, not `runs/`; it reads the thread registry without changing it, commits nothing,
+and delivers nothing. It does take the run lock and use the same model allowances as the paper, so do
+not start one close to 05:30.

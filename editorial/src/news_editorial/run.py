@@ -411,6 +411,7 @@ class Runner:
         collect: bool = True,
         dry_run: bool = False,
         commit: bool = True,
+        trial: bool = False,
         repo: Path = REPO,
         notifier: Callable[[str, str], Any] | None = None,
         deliverer: Callable[[Path], dict[str, Any]] | None = None,
@@ -434,6 +435,9 @@ class Runner:
         self.deliverer = deliverer
         self.device = device
         self.retry = retry
+        # A run against a publish root that is not the site: it publishes there, and changes none of the
+        # paper's own records (the thread registry, the committed archive).
+        self.trial = trial
         self.activated_before = False
         self.stray_changes = stray_changes
         self.lock_path = lock_path
@@ -1413,8 +1417,8 @@ class Runner:
 
     def _threads(self) -> None:
         """Advance the thread registry from the web set of an activated receipt, never earlier."""
-        if self.dry_run:
-            self._phase("threads", skipped=True)
+        if self.dry_run or self.trial:
+            self._phase("threads", skipped=True, **({"reason": "trial"} if self.trial else {}))
             return
         published = set(self.status["published"]["receipt"]["web_story_ids"])
         selection = self._read("selection.json") if (self.run_dir / "selection.json").is_file() else {"stories": []}
@@ -1477,6 +1481,9 @@ class Runner:
         self._phase("deliver", **(result or {}))
 
     def _archive(self) -> None:
+        if self.trial and not self.dry_run:
+            self._phase("archive", skipped=True, reason="trial", bundles_discarded=self._discard_bundles())
+            return
         if self.dry_run or not self.commit:
             self._phase("archive", skipped=True)
             return
@@ -1535,12 +1542,15 @@ def run_edition(args: Any, policy: Policy) -> dict[str, Any]:
         cutoff = cutoff.replace("Z", ".000000Z")
     edition_id = args.edition or f"{edition_date_for(cutoff, policy)}-{policy.schedule.edition}"
     publish_root = publish_root_of(config, args.publish_root)
+    trial = not is_live_root(publish_root, config)
     notifier = lambda subject, body: notify(subject, body, config.get("notify") or {})  # noqa: E731
     pool = build_provider_pool(models, notifier=notifier, edition_id=edition_id)
     cli_versions = {name: prov.version() for name, prov in pool.providers.items()}
     runner = Runner(
         policy=policy,
-        run_dir=RUNS / edition_id,
+        # A trial's files stay out of the paper's runs: a trial of today's edition would otherwise be
+        # taken for the paper itself, and the morning run would refuse to publish.
+        run_dir=(VAR / "trials" if trial else RUNS) / edition_id,
         edition_id=edition_id,
         cutoff=cutoff,
         publish_root=publish_root,
@@ -1557,6 +1567,7 @@ def run_edition(args: Any, policy: Policy) -> dict[str, Any]:
         collect=config.get("collect_before_export", True) and not args.no_collect,
         dry_run=args.dry_run,
         commit=config.get("commit_runs", True),
+        trial=trial,
         notifier=notifier,
         deliverer=deliverer_for(publish_root, config),
         device=bool(config.get("device", False)),
